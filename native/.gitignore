@@ -1,0 +1,6 @@
+fastparse/target/
+cpp/*.dll
+cpp/*.obj
+cpp/*.lib
+cpp/*.exp
+skills_dict.json

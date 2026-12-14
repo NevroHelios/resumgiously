@@ -1,0 +1,40 @@
+{
+ "setup": {
+  "users": 20000,
+  "jobs": 2257571,
+  "roles": 80
+ },
+ "exhaustive": {
+  "s": 5.29,
+  "pairs_scored": 7078663569,
+  "users_with_any_match": 1.0
+ },
+ "exhaustive.share_of_top50_in_stated_role": 0.3252,
+ "bucketed.role_label_accuracy_100": {
+  "s": 0.18,
+  "pairs_scored": 118153667,
+  "pairs_skipped_vs_exhaustive": 0.9833,
+  "recall_at_50_vs_exhaustive_any_role": 0.3249,
+  "recall_at_50_vs_exhaustive_same_role": 0.9973,
+  "score_ratio_top50": 0.83,
+  "speedup_vs_exhaustive": 29.5
+ },
+ "bucketed.role_label_accuracy_90": {
+  "s": 0.22,
+  "pairs_scored": 117038611,
+  "pairs_skipped_vs_exhaustive": 0.9835,
+  "recall_at_50_vs_exhaustive_any_role": 0.3069,
+  "recall_at_50_vs_exhaustive_same_role": 0.8958,
+  "score_ratio_top50": 0.8204,
+  "speedup_vs_exhaustive": 24.5
+ },
+ "bucketed.role_label_accuracy_80": {
+  "s": 0.22,
+  "pairs_scored": 116083178,
+  "pairs_skipped_vs_exhaustive": 0.9836,
+  "recall_at_50_vs_exhaustive_any_role": 0.29,
+  "recall_at_50_vs_exhaustive_same_role": 0.7997,
+  "score_ratio_top50": 0.8106,
+  "speedup_vs_exhaustive": 23.8
+ }
+}

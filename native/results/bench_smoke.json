@@ -1,0 +1,203 @@
+{
+ "dict_load_s.rust": 3.09,
+ "dict_load_s.cpp": 3.98,
+ "gen_python_us_per_resume": 109.4,
+ "python_single_us_per_resume.eval_467": 11768.5,
+ "fidelity.eval_467.rust": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 174.7,
+  "speedup_vs_python": 67.4,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "fidelity.eval_467.cpp": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 0.9979,
+  "skills_jaccard": 0.9998,
+  "us_per_resume_1thread": 361.4,
+  "speedup_vs_python": 32.6,
+  "skill_diff_examples": [
+   {
+    "py_only": [
+     "esco:95c35c3a-035f-47c2-90cf-7e934d20fc08"
+    ],
+    "native_only": []
+   }
+  ],
+  "years_diff_examples": []
+ },
+ "python_single_us_per_resume.synthetic_2000": 217.5,
+ "fidelity.synthetic_2000.rust": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 23.3,
+  "speedup_vs_python": 9.3,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "fidelity.synthetic_2000.cpp": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 0.993,
+  "skills_jaccard": 0.9973,
+  "us_per_resume_1thread": 55.5,
+  "speedup_vs_python": 3.9,
+  "skill_diff_examples": [
+   {
+    "py_only": [
+     "m:ru_pc_skills"
+    ],
+    "native_only": []
+   },
+   {
+    "py_only": [
+     "esco:4339176e-3acd-4f7f-a5d9-445bee3d23f2"
+    ],
+    "native_only": []
+   },
+   {
+    "py_only": [
+     "m:welding"
+    ],
+    "native_only": []
+   }
+  ],
+  "years_diff_examples": []
+ },
+ "parse_us_per_resume.rust.rules": {
+  "by_threads": {
+   "1": 8.43,
+   "2": 4.17,
+   "4": 2.49,
+   "6": 1.52,
+   "8": 1.42,
+   "12": 1.38
+  },
+  "speedup_12_vs_1": 6.1,
+  "resumes_per_s_peak": 724637
+ },
+ "parse_us_per_resume.rust.skills": {
+  "by_threads": {
+   "1": 9.86,
+   "2": 4.87,
+   "4": 2.71,
+   "6": 2.77,
+   "8": 1.74,
+   "12": 1.63
+  },
+  "speedup_12_vs_1": 6.0,
+  "resumes_per_s_peak": 613496
+ },
+ "parse_us_per_resume.rust.both": {
+  "by_threads": {
+   "1": 20.36,
+   "2": 10.81,
+   "4": 5.69,
+   "6": 6.54,
+   "8": 3.6,
+   "12": 3.03
+  },
+  "speedup_12_vs_1": 6.7,
+  "resumes_per_s_peak": 330033
+ },
+ "parse_batch_size_us_per_resume.rust.12threads": {
+  "100": 11.61,
+  "1000": 4.85,
+  "10000": 3.65,
+  "100000": 3.11
+ },
+ "parse_us_per_resume.cpp.rules": {
+  "by_threads": {
+   "1": 26.15,
+   "2": 17.89,
+   "4": 8.37,
+   "6": 6.38,
+   "8": 5.21,
+   "12": 4.56
+  },
+  "speedup_12_vs_1": 5.7,
+  "resumes_per_s_peak": 219298
+ },
+ "parse_us_per_resume.cpp.skills": {
+  "by_threads": {
+   "1": 18.65,
+   "2": 11.27,
+   "4": 5.89,
+   "6": 3.82,
+   "8": 2.82,
+   "12": 2.28
+  },
+  "speedup_12_vs_1": 8.2,
+  "resumes_per_s_peak": 438596
+ },
+ "parse_us_per_resume.cpp.both": {
+  "by_threads": {
+   "1": 51.26,
+   "2": 27.37,
+   "4": 15.95,
+   "6": 10.45,
+   "8": 8.5,
+   "12": 6.78
+  },
+  "speedup_12_vs_1": 7.6,
+  "resumes_per_s_peak": 147492
+ },
+ "parse_batch_size_us_per_resume.cpp.12threads": {
+  "100": 20.6,
+  "1000": 8.23,
+  "10000": 7.05,
+  "100000": 7.17
+ },
+ "python_pool_us_per_resume.6procs": 54.3,
+ "python_pool_us_per_resume.12procs": 36.9,
+ "jobs": {
+  "n": 2257571,
+  "skills_nnz": 9247455
+ },
+ "groups.synthetic": {
+  "users": 2000,
+  "groups": 545,
+  "users_per_group_p50": 1.0,
+  "max": 55
+ },
+ "score.python_scipy": {
+  "users": 2000,
+  "ms_per_user": 0.456
+ },
+ "score.rust": {
+  "ms_per_user_by_threads": {
+   "1": 0.0531,
+   "2": 0.0317,
+   "4": 0.017,
+   "6": 0.0137,
+   "8": 0.0091,
+   "12": 0.0078
+  },
+  "speedup_1thread_vs_python": 8.6,
+  "speedup_12_vs_1": 6.8,
+  "top50_same_as_python": 0.9885
+ },
+ "score.cpp": {
+  "ms_per_user_by_threads": {
+   "1": 0.0641,
+   "2": 0.0364,
+   "4": 0.0211,
+   "6": 0.0136,
+   "8": 0.0111,
+   "12": 0.0084
+  },
+  "speedup_1thread_vs_python": 7.1,
+  "speedup_12_vs_1": 7.6,
+  "top50_same_as_python": 0.9885
+ }
+}

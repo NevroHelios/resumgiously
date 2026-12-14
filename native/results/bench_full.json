@@ -1,0 +1,203 @@
+{
+ "dict_load_s.rust": 3.55,
+ "dict_load_s.cpp": 4.05,
+ "gen_python_us_per_resume": 111.0,
+ "python_single_us_per_resume.eval_467": 10958.6,
+ "fidelity.eval_467.rust": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 126.5,
+  "speedup_vs_python": 86.7,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "fidelity.eval_467.cpp": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 263.8,
+  "speedup_vs_python": 41.5,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "python_single_us_per_resume.synthetic_20000": 191.8,
+ "fidelity.synthetic_20000.rust": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 21.5,
+  "speedup_vs_python": 8.9,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "fidelity.synthetic_20000.cpp": {
+  "years_same": 1.0,
+  "stage_same": 1.0,
+  "level_same": 1.0,
+  "skills_exact_same": 1.0,
+  "skills_jaccard": 1.0,
+  "us_per_resume_1thread": 47.9,
+  "speedup_vs_python": 4.0,
+  "skill_diff_examples": [],
+  "years_diff_examples": []
+ },
+ "parse_us_per_resume.rust.rules": {
+  "by_threads": {
+   "1": 8.09,
+   "2": 5.26,
+   "4": 2.89,
+   "6": 1.86,
+   "8": 1.56,
+   "12": 1.47
+  },
+  "speedup_12_vs_1": 5.5,
+  "resumes_per_s_peak": 680272
+ },
+ "parse_us_per_resume.rust.skills": {
+  "by_threads": {
+   "1": 10.45,
+   "2": 7.49,
+   "4": 3.5,
+   "6": 2.48,
+   "8": 2.02,
+   "12": 1.81
+  },
+  "speedup_12_vs_1": 5.8,
+  "resumes_per_s_peak": 552486
+ },
+ "parse_us_per_resume.rust.both": {
+  "by_threads": {
+   "1": 21.11,
+   "2": 13.8,
+   "4": 6.64,
+   "6": 4.9,
+   "8": 4.08,
+   "12": 3.19
+  },
+  "speedup_12_vs_1": 6.6,
+  "resumes_per_s_peak": 313479
+ },
+ "parse_batch_size_us_per_resume.rust.12threads": {
+  "100": 12.38,
+  "1000": 5.0,
+  "10000": 4.05,
+  "100000": 3.11
+ },
+ "parse_us_per_resume.cpp.rules": {
+  "by_threads": {
+   "1": 25.31,
+   "2": 16.57,
+   "4": 8.32,
+   "6": 6.44,
+   "8": 4.77,
+   "12": 3.76
+  },
+  "speedup_12_vs_1": 6.7,
+  "resumes_per_s_peak": 265957
+ },
+ "parse_us_per_resume.cpp.skills": {
+  "by_threads": {
+   "1": 15.58,
+   "2": 8.98,
+   "4": 4.29,
+   "6": 3.03,
+   "8": 2.3,
+   "12": 1.79
+  },
+  "speedup_12_vs_1": 8.7,
+  "resumes_per_s_peak": 558659
+ },
+ "parse_us_per_resume.cpp.both": {
+  "by_threads": {
+   "1": 46.04,
+   "2": 24.83,
+   "4": 13.92,
+   "6": 10.09,
+   "8": 7.43,
+   "12": 5.81
+  },
+  "speedup_12_vs_1": 7.9,
+  "resumes_per_s_peak": 172117
+ },
+ "parse_batch_size_us_per_resume.cpp.12threads": {
+  "100": 17.53,
+  "1000": 7.18,
+  "10000": 6.13,
+  "100000": 6.28
+ },
+ "python_pool_us_per_resume.6procs": 53.6,
+ "python_pool_us_per_resume.12procs": 38.7,
+ "jobs": {
+  "n": 2257571,
+  "skills_nnz": 9247455
+ },
+ "groups.synthetic": {
+  "users": 20000,
+  "groups": 1757,
+  "users_per_group_p50": 2.0,
+  "max": 486
+ },
+ "score.python_scipy": {
+  "users": 20000,
+  "ms_per_user": 0.331
+ },
+ "score.rust": {
+  "ms_per_user_by_threads": {
+   "1": 0.0465,
+   "2": 0.0239,
+   "4": 0.0143,
+   "6": 0.0124,
+   "8": 0.0088,
+   "12": 0.0088
+  },
+  "speedup_1thread_vs_python": 7.1,
+  "speedup_12_vs_1": 5.3,
+  "top50_same_as_python": 0.9877
+ },
+ "score.cpp": {
+  "ms_per_user_by_threads": {
+   "1": 0.0526,
+   "2": 0.03,
+   "4": 0.0163,
+   "6": 0.0118,
+   "8": 0.0091,
+   "12": 0.0068
+  },
+  "speedup_1thread_vs_python": 6.3,
+  "speedup_12_vs_1": 7.7,
+  "top50_same_as_python": 0.9877
+ },
+ "full_run.rust": {
+  "resumes": 1000000,
+  "text_gb": 0.36,
+  "generate_python_s": 113.3,
+  "parse_s": 3.7,
+  "encode+marshal_s": 5.5,
+  "group_s": 0.1,
+  "score_s": 35.4,
+  "groups": 4933,
+  "users_per_group_p50": 11.0,
+  "users_with_50_picks": 1.0,
+  "total_native_s": 39.1
+ },
+ "full_run.cpp": {
+  "resumes": 1000000,
+  "text_gb": 0.36,
+  "generate_python_s": 113.3,
+  "parse_s": 6.7,
+  "encode+marshal_s": 4.8,
+  "group_s": 0.1,
+  "score_s": 38.3,
+  "groups": 4933,
+  "users_per_group_p50": 11.0,
+  "users_with_50_picks": 1.0,
+  "total_native_s": 45.0
+ }
+}

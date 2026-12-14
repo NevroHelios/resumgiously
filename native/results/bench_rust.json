@@ -1,0 +1,271 @@
+{
+ "jobs": {
+  "n": 2257571,
+  "skill_links": 9247455,
+  "fresh_30d": 1167512,
+  "build_s": 3.6
+ },
+ "generate_1m_s": 81.3,
+ "parse_1m": {
+  "s": 2.96,
+  "resumes_per_s": 338193,
+  "skills_per_resume_mean": 6.4
+ },
+ "node_from_resume": {
+  "s": 1.5,
+  "top1_acc": 0.4841,
+  "top3_acc": 0.7845,
+  "nodes": 80
+ },
+ "score.oracle node, groups as is": {
+  "wall_s": 27.14,
+  "groups": 4933,
+  "users_per_group_p50": 11.0,
+  "users_per_group_max": 23847,
+  "jobs_scanned": 18613730,
+  "jobs_after_filters": 8208652,
+  "user_x_job_pairs_scored": 6692473589,
+  "pairs_per_user_mean": 6692,
+  "pairs_per_s": 246622478,
+  "ns_per_pair": 35.44,
+  "busy_thread_s": 237.2,
+  "thread_utilisation": 0.728,
+  "busiest_thread_s": 27.14,
+  "idlest_thread_s": 17.95,
+  "slowest_groups": [
+   {
+    "users": 20651,
+    "jobs_scanned": 24609,
+    "jobs_passed": 12336,
+    "s": 18.71
+   },
+   {
+    "users": 20422,
+    "jobs_scanned": 32111,
+    "jobs_passed": 12709,
+    "s": 17.82
+   },
+   {
+    "users": 23847,
+    "jobs_scanned": 38606,
+    "jobs_passed": 16170,
+    "s": 14.06
+   },
+   {
+    "users": 17608,
+    "jobs_scanned": 23965,
+    "jobs_passed": 9563,
+    "s": 11.19
+   },
+   {
+    "users": 14109,
+    "jobs_scanned": 19958,
+    "jobs_passed": 13761,
+    "s": 10.78
+   }
+  ],
+  "share_of_busy_in_top_1pct_groups": 0.864
+ },
+ "score.oracle node, chunks of 64": {
+  "wall_s": 6.66,
+  "groups": 19263,
+  "users_per_group_p50": 64.0,
+  "users_per_group_max": 64,
+  "jobs_scanned": 224722638,
+  "jobs_after_filters": 101552870,
+  "user_x_job_pairs_scored": 6189647462,
+  "pairs_per_user_mean": 6189,
+  "pairs_per_s": 928931347,
+  "ns_per_pair": 11.17,
+  "busy_thread_s": 69.1,
+  "thread_utilisation": 0.864,
+  "busiest_thread_s": 6.66,
+  "idlest_thread_s": 5.68,
+  "slowest_groups": [
+   {
+    "users": 64,
+    "jobs_scanned": 84484,
+    "jobs_passed": 35342,
+    "s": 0.05
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 84484,
+    "jobs_passed": 35535,
+    "s": 0.04
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 84484,
+    "jobs_passed": 33790,
+    "s": 0.04
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 84484,
+    "jobs_passed": 35535,
+    "s": 0.03
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 38606,
+    "jobs_passed": 16062,
+    "s": 0.03
+   }
+  ],
+  "share_of_busy_in_top_1pct_groups": 0.059
+ },
+ "score.oracle node, chunks of 16": {
+  "wall_s": 7.07,
+  "groups": 65549,
+  "users_per_group_p50": 16.0,
+  "users_per_group_max": 16,
+  "jobs_scanned": 857379682,
+  "jobs_after_filters": 339997208,
+  "user_x_job_pairs_scored": 5384383187,
+  "pairs_per_user_mean": 5384,
+  "pairs_per_s": 761062955,
+  "ns_per_pair": 13.35,
+  "busy_thread_s": 71.9,
+  "thread_utilisation": 0.847,
+  "busiest_thread_s": 7.07,
+  "idlest_thread_s": 5.89,
+  "slowest_groups": [
+   {
+    "users": 14,
+    "jobs_scanned": 2229,
+    "jobs_passed": 965,
+    "s": 0.03
+   },
+   {
+    "users": 16,
+    "jobs_scanned": 13138,
+    "jobs_passed": 6181,
+    "s": 0.03
+   },
+   {
+    "users": 16,
+    "jobs_scanned": 28675,
+    "jobs_passed": 12551,
+    "s": 0.03
+   },
+   {
+    "users": 16,
+    "jobs_scanned": 19958,
+    "jobs_passed": 11548,
+    "s": 0.03
+   },
+   {
+    "users": 16,
+    "jobs_scanned": 84484,
+    "jobs_passed": 32867,
+    "s": 0.03
+   }
+  ],
+  "share_of_busy_in_top_1pct_groups": 0.052
+ },
+ "score.resume node, chunks of 64": {
+  "wall_s": 7.4,
+  "groups": 19197,
+  "users_per_group_p50": 64.0,
+  "users_per_group_max": 64,
+  "jobs_scanned": 223136899,
+  "jobs_after_filters": 103249794,
+  "user_x_job_pairs_scored": 6306363869,
+  "pairs_per_user_mean": 6306,
+  "pairs_per_s": 851861540,
+  "ns_per_pair": 10.83,
+  "busy_thread_s": 68.3,
+  "thread_utilisation": 0.769,
+  "busiest_thread_s": 7.4,
+  "idlest_thread_s": 5.53,
+  "slowest_groups": [
+   {
+    "users": 64,
+    "jobs_scanned": 28675,
+    "jobs_passed": 14100,
+    "s": 0.03
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 32111,
+    "jobs_passed": 12456,
+    "s": 0.03
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 28675,
+    "jobs_passed": 13399,
+    "s": 0.03
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 28675,
+    "jobs_passed": 14283,
+    "s": 0.03
+   },
+   {
+    "users": 64,
+    "jobs_scanned": 10856,
+    "jobs_passed": 4391,
+    "s": 0.03
+   }
+  ],
+  "share_of_busy_in_top_1pct_groups": 0.056
+ },
+ "accuracy.resume_node": {
+  "users_with_50_picks": 1.0,
+  "pick_in_true_node": 0.4841,
+  "own_seed_job_in_top50": 0.1299,
+  "seed_job_is_fresh_30d (upper bound for the line above)": 0.5978,
+  "top10_skill_overlap_with_seed_job": 0.3019
+ },
+ "cross_product.one_thread.1_users_x_all_jobs": {
+  "s": 0.021,
+  "jobs_passed_filters": 766517,
+  "pairs": 766517,
+  "ns_per_user_job": 9.27
+ },
+ "cross_product.one_thread.64_users_x_all_jobs": {
+  "s": 0.264,
+  "jobs_passed_filters": 1104310,
+  "pairs": 70675840,
+  "ns_per_user_job": 1.82
+ },
+ "cross_product.one_thread.512_users_x_all_jobs": {
+  "s": 2.142,
+  "jobs_passed_filters": 1130310,
+  "pairs": 578718720,
+  "ns_per_user_job": 1.85
+ },
+ "cross_product.extrapolated_1M_x_all": {
+  "pairs": 2257571000000,
+  "hours_1_thread": 1.16,
+  "hours_12_threads_at_6x": 0.19
+ },
+ "latency_ms.one_request_one_thread (parse + node + score, ctypes incl.)": {
+  "p50": 0.39,
+  "p90": 0.567,
+  "p99": 0.872,
+  "max": 54.896,
+  "parse_p50": 0.137,
+  "parse_p99": 0.233,
+  "score_p50": 0.246,
+  "score_p99": 0.73
+ },
+ "qps.1_concurrent_callers": {
+  "qps": 2712,
+  "p50_ms": 0.337,
+  "p99_ms": 0.778
+ },
+ "qps.6_concurrent_callers": {
+  "qps": 4616,
+  "p50_ms": 1.247,
+  "p99_ms": 2.387
+ },
+ "qps.12_concurrent_callers": {
+  "qps": 4433,
+  "p50_ms": 2.56,
+  "p99_ms": 5.555
+ }
+}
