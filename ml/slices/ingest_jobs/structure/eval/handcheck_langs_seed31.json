@@ -1,0 +1,174 @@
+{
+ "convention": "ISO codes the JD requires at working level (>=B2 / fluent / unqualified 'German required'); a JD written in a non-English language implies it; nice-to-have, alternatives ('English or German') and B1-or-below are not required; null = none. Sample: seed 31, 20 dev JDs (>200 chars) that name a language + 10 that do not; labelled before scoring.",
+ "labels": [
+  {
+   "uid": "07f159ef352f16344e78c50c8413297fc3d4d531",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "d7ca346bc82bd9d5ad07d58e2c932294f15f6133",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "4bc1d645e920c223dbd3fbc6579cd68995bbf79a",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "b23cbb458bc09af17d8f1da44d7c9c1cb8cfa183",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "02648703382f7667dffc1ed753af129c29318fd6",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "0b4a7a720e6644ee8be6491fa4659b09c5ad3078",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "817cbf3cbf4a54f725e549aef391139a7fc28f28",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "d507388d9526f45c31829021276cc3937d3c98dc",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "eedeea0bef8ccdff97e30919f5d3101dbb68d1dc",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "e7ba2d7a95d8da053fcb442e0335527d89b19d84",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "6afbd7afe52a819af625bb3ca14f2149d41d71b3",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "6b3a2b335560da3862d383169d1e0e79b2a4cbc2",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "8a19af874cab78e1af69b0b5f4a243f5ccf3b37e",
+   "langs": [
+    "en",
+    "fr"
+   ]
+  },
+  {
+   "uid": "5ce1371fc9b4479cc8f793d72b3457de4563f11c",
+   "langs": null
+  },
+  {
+   "uid": "a3a29d16f0c029eb203a0f839a77ff688341e46f",
+   "langs": [
+    "de",
+    "en"
+   ]
+  },
+  {
+   "uid": "52ebf7270a382629014ade7f110e5b97ccb2a062",
+   "langs": [
+    "en"
+   ]
+  },
+  {
+   "uid": "78559a3ad21c2578e68008576a063071d537dcd4",
+   "langs": null
+  },
+  {
+   "uid": "acf16f579239613a699c87173c6b6ed1e99ee415",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "b7b461662a26596945579e8b9edf0ec45ca53c60",
+   "langs": [
+    "sv"
+   ]
+  },
+  {
+   "uid": "280a5a26ef4bf41d348310b75cbb71e670f415d0",
+   "langs": [
+    "en",
+    "zh"
+   ]
+  },
+  {
+   "uid": "524557190eda7308d2a2a0ded07687fffc86d2a6",
+   "langs": [
+    "sv"
+   ]
+  },
+  {
+   "uid": "171541fd4d2e33ab9b6efd43b72d9c68f761211c",
+   "langs": null
+  },
+  {
+   "uid": "eec663da01d2a3c13557467558e35bcf3fd163ba",
+   "langs": [
+    "ja"
+   ]
+  },
+  {
+   "uid": "4b8a9c7145de261582f01dac572ccfe1e5132f45",
+   "langs": null
+  },
+  {
+   "uid": "353947fa4cae59b2de71502a41401d68a375af04",
+   "langs": null
+  },
+  {
+   "uid": "7f616bfa32703333ed8a42765feb271b6ba9a211",
+   "langs": null
+  },
+  {
+   "uid": "d695fbc87b1699ce4174043f62f325c670f36e04",
+   "langs": [
+    "de"
+   ]
+  },
+  {
+   "uid": "a14447ec91535061581ede78095b3aef1a9445bb",
+   "langs": null
+  },
+  {
+   "uid": "c8cd8fa3d1d355387914d58cb8087812b49ca9a7",
+   "langs": [
+    "ru"
+   ]
+  },
+  {
+   "uid": "19a5faa18aa9a5ba7efddb8bbdf6b4c0b80610e3",
+   "langs": [
+    "de"
+   ]
+  }
+ ]
+}

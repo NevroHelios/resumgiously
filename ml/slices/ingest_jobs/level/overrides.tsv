@@ -1,0 +1,111 @@
+id	pattern	mode	level	conf	scope	note
+# C16 layer 2: domain exceptions. First matching row wins (file order = priority, most specific first).
+# mode fixed: the level is final. mode base: the matched words are removed from the title and the generic rules run on the
+#   rest ("Senior" + "Account Manager" -> 3); if no generic cue is left, `level` is used.
+# scope: * | domain:<name> | company:<KEY> (KEY in overrides.py COMPANY), several joined with | (any may match).
+# ---------- numbered ladders: Big Tech, SDE I/II/III, Engineer II, government grades, NHS bands ----------
+sde3	\b(sde|swe|sdet)\s*-?\s*(iii|3)(?![\w.])	fixed	3	0.9	*	SDE3 / SDE-3 / SDE III is senior, not junior (C16 failure case)
+sde2	\b(sde|swe|sdet)\s*-?\s*(ii|2)(?![\w.])	fixed	2	0.9	*	Amazon SDE II
+sde1	\b(sde|swe|sdet)\s*-?\s*(i|1)(?![\w.])	fixed	1	0.9	*	Amazon SDE I
+bigtech_l3	\b(l|e|ic)-?3\b	fixed	1	0.8	domain:software_it|domain:data_ml|domain:engineering_other	Google L3 / Meta E3 new grad
+bigtech_l4	\b(l|e|ic)-?4\b	fixed	2	0.8	domain:software_it|domain:data_ml|domain:engineering_other	L4 / E4
+bigtech_l5	\b(l|e|ic)-?5\b	fixed	3	0.8	domain:software_it|domain:data_ml|domain:engineering_other	L5 / E5 senior
+bigtech_l6	\b(l|e|ic)-?[67]\b	fixed	4	0.8	domain:software_it|domain:data_ml|domain:engineering_other	L6-L7 staff
+ladder_5	\b(engineer|developer|programmer|analyst|technician|technologist|scientist|specialist|associate|accountant|administrator|representative|consultant|nurse|coordinator|designer|architect|officer|auditor|planner|buyer|editor|writer|investigator|inspector|researcher|counsel|attorney|underwriter|adjuster|examiner)\s*[-,]?\s*(v|5)(?=\s*$|\s*[-–—,(|/:])	base	4	0.8	*	Engineer V
+ladder_4	\b(engineer|developer|programmer|analyst|technician|technologist|scientist|specialist|associate|accountant|administrator|representative|consultant|nurse|coordinator|designer|architect|officer|auditor|planner|buyer|editor|writer|investigator|inspector|researcher|counsel|attorney|underwriter|adjuster|examiner)\s*[-,]?\s*(iv|4)(?=\s*$|\s*[-–—,(|/:])	base	3	0.8	*	Engineer IV
+ladder_3	\b(engineer|developer|programmer|analyst|technician|technologist|scientist|specialist|associate|accountant|administrator|representative|consultant|nurse|coordinator|designer|architect|officer|auditor|planner|buyer|editor|writer|investigator|inspector|researcher|counsel|attorney|underwriter|adjuster|examiner)\s*[-,]?\s*(iii|3)(?=\s*$|\s*[-–—,(|/:])	base	3	0.8	*	Engineer III
+ladder_2	\b(engineer|developer|programmer|analyst|technician|technologist|scientist|specialist|associate|accountant|administrator|representative|consultant|nurse|coordinator|designer|architect|officer|auditor|planner|buyer|editor|writer|investigator|inspector|researcher|counsel|attorney|underwriter|adjuster|examiner)\s*[-,]?\s*(ii|2)(?=\s*$|\s*[-–—,(|/:])	base	2	0.8	*	Engineer II
+ladder_1	\b(engineer|developer|programmer|analyst|technician|technologist|scientist|specialist|associate|accountant|administrator|representative|consultant|nurse|coordinator|designer|architect|officer|auditor|planner|buyer|editor|writer|investigator|inspector|researcher|counsel|attorney|underwriter|adjuster|examiner|assistant)\s*[-,]?\s*(i|1)(?=\s*$|\s*[-–—,(|/:])	base	1	0.8	*	Engineer I, Pharmacy Assistant I
+ladder_roman	\b[^\W\d_]{4,}\s+(ii|iii|iv)(?=\s*$|\s*[-–—,(|/:])	base	2	0.6	*	any other noun + II/III/IV (level from numeral, see overrides.py)
+gs_low	\bgs-?\s?0?[1-7]\b	fixed	1	0.8	*	US federal GS-1..7
+gs_mid	\bgs-?\s?(0?9|1[01])\b	fixed	2	0.8	*	GS-9..11
+gs_sr	\bgs-?\s?1[23]\b	fixed	3	0.8	*	GS-12..13
+gs_mgr	\bgs-?\s?1[45]\b	fixed	5	0.8	*	GS-14..15
+uk_heo	\bheo\b	fixed	2	0.8	*	UK civil service Higher Executive Officer
+uk_g7	\bgrade 7\b|\bg7\b	fixed	4	0.75	*	UK civil service Grade 7
+uk_g6	\bgrade 6\b|\bg6\b	fixed	5	0.75	*	UK civil service Grade 6
+nhs_b9	\bband ?9\b	fixed	6	0.85	*	NHS Agenda for Change
+nhs_b8	\bband ?8[a-d]?\b	fixed	5	0.85	*	NHS band 8a-d
+nhs_b7	\bband ?7\b	fixed	3	0.85	*	NHS band 7 (senior / specialist)
+nhs_b6	\bband ?6\b	fixed	2	0.85	*	NHS band 6
+nhs_b5	\bband ?[2-5]\b	fixed	1	0.85	*	NHS band 5 = newly qualified nurse
+# ---------- associate / assistant / deputy variants (before the generic weak 'associate') ----------
+assoc_pm	\bassociate (product|project|program(me)?) manager\b	fixed	1	0.85	*	APM is an entry track
+assoc_dir	\bassociate director\b	fixed	5	0.85	*
+assoc_vp	\b(associate|assistant) vice[- ]president\b|\bavp\b	fixed	2	0.8	*	AVP (banking) sits below VP
+assoc_principal	\bassociate principal\b	fixed	4	0.8	*
+assoc_prof	\bassociate professor\b	fixed	3	0.85	*
+asst_prof	\bassistant professor\b	fixed	2	0.85	*
+assoc_dean	\b(associate|assistant) dean\b	fixed	5	0.8	*
+assoc_gc	\b(associate|assistant|deputy) general counsel\b	fixed	4	0.8	*
+general_counsel	\bgeneral counsel\b	fixed	6	0.85	*
+assoc_mgr	\bassociate manager\b	fixed	3	0.75	*
+asst_mgr	\bassistant (\w+ ){0,2}manager\b|\bassistant (store|general|restaurant)\b	fixed	3	0.8	*	retail ladder: assistant store manager
+deputy_dir	\b(assistant|deputy|vice) (director|head)\b|\bзаместитель (начальника|руководителя|директора)\w*	fixed	5	0.85	*
+vice_principal	\b(vice|assistant|deputy) principal\b	fixed	5	0.85	*
+deputy_mgr	\bdeputy (\w+ ){0,2}manager\b	fixed	4	0.8	*
+chief_of_staff	\bchief of staff\b	fixed	4	0.8	*
+# ---------- consulting (doc: Analyst -> Senior Analyst -> Associate Consultant -> Consultant -> Manager) ----------
+partner_care	\b(patient care|care) partner\b	base	1	0.8	*	nursing aide
+partner_bp	\b(hr |people |finance |hr business |business |talent |channel |strategic |learning |technology )partner\b	base	3	0.75	*	HRBP is a senior IC, not a partner
+partner	\b(associate |managing |equity |senior |salaried )?partner\b(?!\s+\w)	fixed	6	0.85	domain:legal|domain:consulting_strategy|company:LAW|company:CONSULT
+mbb_assoc	\bassociate\b	base	2	0.8	company:MBB	MBB Associate = post-MBA
+consult_sr_analyst	\bsenior (business )?analyst\b	fixed	2	0.8	company:CONSULT	consulting: Senior Analyst is 2nd rung
+consult_analyst	\b(business )?analyst\b	base	1	0.85	company:CONSULT
+consult_assoc_cons	\bassociate consultant\b	base	2	0.85	company:CONSULT|domain:consulting_strategy	two steps above Analyst
+consultant_md	\bconsultant (\w+ )?(physician|psychiatrist|radiologist|surgeon|anaesthetist|anesthetist|paediatrician|pediatrician|cardiologist|neurologist|oncologist|haematologist|hematologist|histopathologist|pathologist|obstetrician|gynaecologist|geriatrician|microbiologist|dermatologist|rheumatologist|urologist|in)\b	fixed	4	0.85	*	UK 'Consultant' doctor is the top of the medical ladder
+consultant	\bconsult(ant|ante|ora|or|eur|euse)\b|\bberater(in)?\b|\bконсультант\w*	base	2	0.6	*	Consultant is ambiguous: mid by default
+# ---------- banking (Analyst -> Associate -> VP (mid) -> Director -> MD) ----------
+bank_svp	\b(senior vice[- ]president|svp)\b	fixed	5	0.8	company:BANK
+bank_vp	\b(vice[- ]president|vp)\b	base	3	0.75	company:BANK	banking VP is a mid/senior title, not an executive
+bank_ed	\bexecutive director\b	fixed	5	0.8	company:BANK
+bank_md	\bmanaging director\b	fixed	6	0.85	company:BANK
+bank_dir	\bdirector\b	base	5	0.75	company:BANK
+bank_assoc	\bassociate\b	base	2	0.8	company:BANK
+bank_analyst	\banalyst\b	base	1	0.8	company:BANK
+# ---------- law ----------
+law_assoc	\bassociate( attorney| lawyer| solicitor)?\b	base	2	0.8	domain:legal|company:LAW	law-firm Associate is mid, not entry
+counsel	\b(legal |senior |of )?counsel\b	base	3	0.7	*
+paralegal	\bparalegal\b	base	1	0.75	*
+# ---------- healthcare ladders ----------
+np	\bnurse practitioner\b|\b(aprn|crna|cnm|np)\b	base	3	0.85	*
+charge_nurse	\bcharge nurse\b	fixed	3	0.85	*
+nurse_mgr	\b(head nurse|ward manager|ward sister|nurse manager)\b	fixed	5	0.85	*
+md_junior	\b(assistenzarzt|assistenzärztin|arzt in weiterbildung|ärztin in weiterbildung|resident physician|junior doctor|foundation (year|doctor)|f[12] doctor|interne en médecine)\b	fixed	1	0.85	*
+md_attending	\b(oberarzt|oberärztin|attending physician|attending)\b	fixed	4	0.8	*
+md_chief	\b(chefarzt|chefärztin|medical director)\b|главный врач	fixed	6	0.85	*
+care_aide	\b(certified nursing assistant|cna|nursing assistant|nurse aide|care assistant|care aide|patient care (tech|technician|assistant)|caregiver|care worker|support worker|pflegehelfer\w*|pflegeassistent\w*|aide[- ]soignant\w*|auxiliar de enfermer\w*|санитар\w*|младш\w* медицинск\w*|undersköterska|helsefagarbeider)\b	base	1	0.8	*	nursing ladder bottom
+nurse	\b(staff nurse|registered nurse|rn|lpn|lvn|krankenpfleger\w*|krankenschwester|pflegefachkraft|pflegefach(frau|mann)|infirmi(er|ère)s?|enfermer[oa]s?|медицинская сестра|медсестра|медбрат|sjuksköterska|sykepleier|verpleegkundige|sairaanhoitaja|pielęgniark\w*)\b	base	2	0.75	*	registered nurse = mid
+staff_prof	\bstaff (pharmacist|physician|physical therapist|therapist|psychologist|veterinarian|attorney)\b	base	2	0.8	*
+staff_acct	\bstaff accountant\b	base	1	0.8	*
+# ---------- academia ----------
+postdoc	\bpostdoc\w*|\bpost-?doctoral\b	fixed	2	0.85	*
+phd	\b(phd (student|candidate|position|researcher)|doktorand\w*|doctoral (student|candidate|researcher|fellow)|promovend\w*|doctorant\w*|doktorant\w*|аспирант\w*)\b	fixed	1	0.85	*
+professor	\bprofessur\b|\b(full )?professor\b(?! of practice)	base	4	0.75	*
+lecturer	\b(lecturer|dozent\w*)\b	base	2	0.7	*
+teacher_romance	\b(profesor|profesora|professeur|professora|professore)\b	base	2	0.7	*	Romance 'profesor' = school teacher
+head_teacher	\b(head ?teacher|headmaster|headmistress|schulleiter\w*|rektor\w*)\b	fixed	6	0.85	*
+school_principal	^\s*((elementary|high|middle|primary|secondary) )?(school )?principal\s*$	fixed	6	0.8	*
+edu_principal	\bprincipal\b	fixed	6	0.75	domain:education
+# ---------- kitchen / hospitality / retail ladders ----------
+commis	\bcommis\b|\bchef de rang\b	fixed	1	0.85	*
+sous_chef	\bsous[- ]?chef\b	fixed	3	0.85	*
+head_chef	\b(head|executive) chef\b|\bchef de cuisine\b|\bküchenchef\w*|шеф[- ]повар	fixed	5	0.85	*
+chef_partie	\bchef de partie\b	fixed	2	0.85	*
+chef_projet	\bchef de (projet|produit|mission)\b	base	3	0.75	*	French project manager is an IC
+chef_service	\bchef de (service|département|departement|bureau|groupe|secteur|rayon)\b	fixed	5	0.8	*
+head_crew	\bhead (cashier|waiter|waitress|bartender|barista|housekeeper|gardener|groundskeeper|porter|lifeguard|cook|baker|server|custodian|janitor)\b	fixed	3	0.75	*
+head_mgr	\bhead (chef|nurse|coach)\b|\bhead of (kitchen|housekeeping)\b	fixed	5	0.8	*
+shift_mgr	\bshift (manager|supervisor|lead|leader)\b|\bkey ?holder\b	fixed	2	0.65	*	restaurant/retail ladder: crew -> shift lead -> assistant -> store manager
+store_mgr	\b(store|restaurant|shop|branch|outlet|hotel|filial|markt) ?(manager|leiter\w*)\b|店長	fixed	5	0.85	*
+gm_hosp	\bgeneral manager\b	fixed	5	0.75	domain:hospitality_retail
+gm	\bgeneral manager\b	fixed	6	0.75	*
+# ---------- 'manager' titles that are individual-contributor roles ----------
+ic_mgr_senior	\b(technical )?(project|program(me)?|product|business development|category|key account|territory|pre-?sales|portfolio|projekt|produkt)\s?-?manag(er|erin)\b|\bprojektleit(er|erin|ung)\b|\bprojectleider\b	base	3	0.7	*	PM / BDM: mid-senior IC
+ic_mgr	\b(account|case|care|content|community|social media|office|property|relationship|campaign|events?|conference|channel|e-?commerce|crm|seo|client|customer success|success|payroll|club|bar|floor|traffic|supply|publishing|tender|bid)\s?manag(er|erin)\b|\bменеджер\w*	base	2	0.65	*	manager in name only
+ic_exec	\b(account|sales|marketing|purchase|purchasing|business development|recruitment|customer service|operations|hr|admin|accounts|telesales|field sales|insurance|banking)\s+executive\b	base	2	0.6	*	'Executive' as IC (UK / India)
+exec_asst	\bexecutive (assistant|secretary)\b	fixed	2	0.8	*
+# ---------- entry-level roles (no seniority word, but the bottom rung of their ladder) ----------
+entry_roles	\bretail (sales )?(consultant|advisor|specialist)s?\b|\b(sales|retail|store|warehouse|operations|seasonal|customer service|fulfil?ment|team|crew|cart|front end|stocking|stock|cleaning|production|delivery|merchandising?) associate\b|\b(cashiers?|crew members?|team members?|pickers?|packers?|dishwashers?|bussers?|housekeepers?|room attendants?|bell ?(person|man|staff)|porters?|cleaners?|janitors?|custodians?|labou?rers?|general labou?r|helpers?|courier|delivery drivers?|call cent(er|re) agents?|customer service representatives?|receptionists?|front desk|baristas?|waiters?|waitress(es)?|bartenders?|food runners?|stockers?|dish ?washers?|kitchen (porter|assistant|helper)|server)\b(?! (engineer|admin|administrator|developer|architect|technician|infrastructure))	base	1	0.7	*
+entry_roles_de	\b\w*(helfer|helferin|hilfskraft|hilfsarbeiter\w*|aushilfe\w*)\b|\bminijob\b|\bkassierer\w*|\bverkäufer\w*|\bservierer\w*|\bkellner\w*|\breinigungskraft|\blagerist\w*	base	1	0.7	*
+entry_roles_other	\b(pomocnik\w*|pomocn[íi]k|caissi(er|ère)|cajer[oa]|camarer[oa]|serveu(r|se)|vendedor[a]?|operari[oa]|pe[óo]n|laitoshuoltaja|siivooja|hjelpearbeider\w*|personlig assistent|personliga assistenter|помощник\w*|грузчик\w*|уборщи\w*|горничная|кассир\w*|продав\w*|официант\w*|сборщик\w*|курьер\w*|разнорабоч\w*|подсобн\w* рабоч\w*|санитарк\w*)\b	base	1	0.7	*

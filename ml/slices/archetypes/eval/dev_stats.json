@@ -1,0 +1,121 @@
+{
+ "jobs": 117172,
+ "k": 80,
+ "fit_s": 61.8,
+ "transform_s": 4.0,
+ "fallback_share": 0.5108,
+ "empty_share": 0.0128,
+ "filler_ge_0_5": 0.5961,
+ "mean_archetypes_per_job": 3.38,
+ "n_features": {
+  "skills": 1920,
+  "title_tokens": 9518
+ },
+ "families": {
+  "skills_in_graph": 1822,
+  "skills_min_df": 1920,
+  "edges": 70931,
+  "n_coarse": 19,
+  "n_fine": 80
+ },
+ "family_examples": {
+  "c2.f1": "customer service, мерчандайзинг, product comprehension, cash handling",
+  "c3.f13": "microsoft office, manage personnel, Christianity, manipulate plastic",
+  "c2.f5": "sales (b2b/b2c), crm, salesforce, strategic planning",
+  "c4.f13": "attention to detail, organise information, assist visitors, make independent operating decisions",
+  "c4.f7": "microsoft excel, budgeting & forecasting, erp systems, bookkeeping",
+  "c11.f54": "python, meteorology, type of file, remote sensing techniques",
+  "c7.f13": "work independently, buy groceries, body language, take care of personal appearance",
+  "c3.f2": "driving licence (car), occupational safety, hvac, forklift operation",
+  "c13.f18": "project management, business processes, alter management, project management software",
+  "c1.f12": "procurement, supply chain management, schedule production, supplier management",
+  "c11.f59": "computer science, electromagnetic spectrum, teach computer science",
+  "c5.f8": "english language, german language, Spanish, Polish",
+  "c1.f41": "troubleshoot, manage maintenance operations, perform sample testing, defense system",
+  "c12.f60": "sql, MDX",
+  "c10.f43": "aws, decommissioning, promote inclusion",
+  "c2.f51": "identify opportunities, manage portfolio, vertical markets, perceive the context",
+  "c6.f76": "ci/cd",
+  "c10.f61": "cloud computing, telecommunication industry, emergent technologies",
+  "c13.f34": "agile, jira, quality assurance methodologies, accept own accountability",
+  "c2.f50": "product management, business model, find grants",
+  "c9.f46": "large language models, trust and safety, liaise with engineers",
+  "c10.f68": "microsoft azure, tuning techniques",
+  "c6.f75": "git",
+  "c10.f14": "cybersecurity, security compliance, computer networking, identity and access management",
+  "c9.f69": "ai agents"
+ },
+ "domains": [
+  {
+   "domain": "other",
+   "len": 33,
+   "share": 0.4469468387699171
+  },
+  {
+   "domain": "software_it",
+   "len": 15,
+   "share": 0.12161636421797055
+  },
+  {
+   "domain": "engineering_other",
+   "len": 6,
+   "share": 0.08112080368644471
+  },
+  {
+   "domain": "healthcare",
+   "len": 3,
+   "share": 0.07661649390059395
+  },
+  {
+   "domain": "sales",
+   "len": 5,
+   "share": 0.06359635851193512
+  },
+  {
+   "domain": "operations_logistics",
+   "len": 3,
+   "share": 0.04317566808164818
+  },
+  {
+   "domain": "finance",
+   "len": 4,
+   "share": 0.03057916259607321
+  },
+  {
+   "domain": "data_ml",
+   "len": 2,
+   "share": 0.0273198059947954
+  },
+  {
+   "domain": "trades_manufacturing",
+   "len": 1,
+   "share": 0.023904830245445978
+  },
+  {
+   "domain": "marketing_growth",
+   "len": 2,
+   "share": 0.023386099751873914
+  },
+  {
+   "domain": "product_design",
+   "len": 2,
+   "share": 0.022443739355217998
+  },
+  {
+   "domain": "hr_people",
+   "len": 2,
+   "share": 0.021155558629514036
+  },
+  {
+   "domain": "admin_support",
+   "len": 1,
+   "share": 0.011982674401514693
+  },
+  {
+   "domain": "consulting_strategy",
+   "len": 1,
+   "share": 0.006155601857055167
+  }
+ ],
+ "total_s": 83.9
+}

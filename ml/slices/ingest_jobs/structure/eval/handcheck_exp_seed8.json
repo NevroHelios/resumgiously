@@ -1,0 +1,159 @@
+{
+ "_convention": "same as handcheck_exp_seed7.json",
+ "_sample": "seed 8 = held-out: labelled after the seed-7 fixes; scored once before any further change (47/50), then 3 misses fixed",
+ "12635c309fb4aaa17645d20d50441b41a60730e8": {
+  "exp_min": null
+ },
+ "7458480a56333e4dbd963bad04866844ef29111e": {
+  "exp_min": 2
+ },
+ "6b979c49389704086d7ba337d8ff0a287f07dc17": {
+  "exp_min": null
+ },
+ "64e96b20dea1a01a874df6ff00bd0546d134078c": {
+  "exp_min": 3
+ },
+ "b3fceb6c9747de6830d1bec37a3b7d32a707e121": {
+  "exp_min": null
+ },
+ "99fcd333e0640c5a6e1b9da80be50480399b829a": {
+  "exp_min": 8
+ },
+ "1b7914a6030ed3406d24da66d9c1d9af74de1abb": {
+  "exp_min": null
+ },
+ "ccdee4a7593de38a1fc12618e9aea8da9d5ba423": {
+  "exp_min": null
+ },
+ "ba5ff1d6b6b71bb706eaa3beb2d3dcb14139cf50": {
+  "exp_min": 3
+ },
+ "cfa330aeadcd3f23df5f00a4be2362c0d508993c": {
+  "exp_min": null
+ },
+ "72b4f3b9ab039923409a46dffcd3664d8d3bb422": {
+  "exp_min": null
+ },
+ "9bf78724a7a06e1e63b09ed7ace96fd90f154c00": {
+  "exp_min": null
+ },
+ "6f97df97829761b1d479698d7d6d075371156fdf": {
+  "exp_min": null
+ },
+ "f4ccce2dc8325356413b8dfa7adfd1234443974a": {
+  "exp_min": 2,
+  "note": "Profil asks '24-monatige Erfahrung' (FAQ: may apply at 18 months) -> 2"
+ },
+ "af02699a9c56aab630eb2ce0db4b1c5fbcfb727b": {
+  "exp_min": 4
+ },
+ "9913542eb3ff4c76ce2c1876ba4b5ec783d3ce73": {
+  "exp_min": 8
+ },
+ "fb45090d4c949b0624859fb86e2e5edcdfac2f83": {
+  "exp_min": 0,
+  "note": "higher education without experience requirement OR vocational + 3-5 years -> easiest path 0"
+ },
+ "325430653f411e0136e37d71a09181be05573293": {
+  "exp_min": null
+ },
+ "77a31cf0c84313a1eaff27af8904052ee7834434": {
+  "exp_min": 0
+ },
+ "0d9811aa785dd98a97ee9369a16606a5204b35d2": {
+  "exp_min": null
+ },
+ "c583f57c22e779f98ee5df2bc0b234db442f6512": {
+  "exp_min": 5,
+  "note": "3 years (qualification) and 'at least 5 years' -> 5"
+ },
+ "f7f3c64ddd646ab58ffd288807430ba105d6f1ec": {
+  "exp_min": null,
+  "note": "'prior inference or ML experience is not required' is not a zero-experience statement; no number -> null"
+ },
+ "562341d93dd119219df56b835a490ac3531c6a06": {
+  "exp_min": null
+ },
+ "7f13fded59e6f189d5c53cb0aeffd30ab9326645": {
+  "exp_min": 2,
+  "note": "'Mehrjährige Praxis ... von Vorteil' -> 2 (several years convention)"
+ },
+ "2ee66eafc99f4e727b6f6b8e4b341501adea0ad2": {
+  "exp_min": null
+ },
+ "bb432ff4cc347f2bd0289c5edd2985abeb012e32": {
+  "exp_min": null
+ },
+ "a98fd33d4a8a2dd9e4f3317ac1ca67fda76368b2": {
+  "exp_min": null
+ },
+ "fe4163ef260aae3e8b49277306904701b7436df0": {
+  "exp_min": null
+ },
+ "f1b793bc3f65d178271af4679b8311ef1f995e5d": {
+  "exp_min": null
+ },
+ "8d418171b09dfd4fb0b821cac97a4a0ab9137be2": {
+  "exp_min": 5
+ },
+ "c28cb23855196191288f9ce933893052e0e01477": {
+  "exp_min": null
+ },
+ "ecc695a8844bc57858bdce005763c07a004c9c66": {
+  "exp_min": null
+ },
+ "da0cb17cf0778d03c61d3729053aefda479853b6": {
+  "exp_min": 2
+ },
+ "788aad3e8d18f322fdb17f31af0470ef1e55b851": {
+  "exp_min": 0
+ },
+ "c4a1e8471c807807de05143ee05fccce32ac2b47": {
+  "exp_min": null
+ },
+ "36018b0c3af2cf134f767293e4b9de13f6a7dffa": {
+  "exp_min": 6
+ },
+ "2b74267bda445a4fdd0becb47123bdd592732b00": {
+  "exp_min": null
+ },
+ "09af54c279abafa018821afb670f26c6fba306f4": {
+  "exp_min": 3
+ },
+ "0d09ca92a9d9db987bd6fab8b026153d5d084c1d": {
+  "exp_min": 3
+ },
+ "28c63b5c4d469852b0463e1f92a88d6d8efd3496": {
+  "exp_min": null
+ },
+ "8c8413d059285da47c4b9bc990d6e7aa3160be17": {
+  "exp_min": 12
+ },
+ "943de8ab27e6505f8fe50cdd253d9336f6ce334d": {
+  "exp_min": null
+ },
+ "00739db4187dac3c1c5df077a73762cd836e59ef": {
+  "exp_min": null
+ },
+ "5253122514a171f9da1280a7268e8ca8360fd939": {
+  "exp_min": null
+ },
+ "bd15b08aa4b8f0dff84d5e5a9b25f4cde80745d6": {
+  "exp_min": 5
+ },
+ "45c3d559432e7cafc30dfcd34d0109b96ae8a206": {
+  "exp_min": null
+ },
+ "2c10c4da6987e9e19420aefec83cc4cb8488c10a": {
+  "exp_min": null
+ },
+ "2f55a292bff68593c61859e86b2b350c051abd35": {
+  "exp_min": null
+ },
+ "fc36874066d25d0304a715c416e42a3fa2591c9f": {
+  "exp_min": 3
+ },
+ "f75673d3975121b3e11cb128ad332f75d8d40bfd": {
+  "exp_min": null
+ }
+}

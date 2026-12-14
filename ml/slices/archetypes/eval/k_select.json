@@ -1,0 +1,10 @@
+{
+ "sample": 50000,
+ "note": "2 seeds per k on a 50k-row dev sample; k=60/120 from the earlier run (numbers reported by the lead, fit_s not kept), k=200 run was killed",
+ "results": [
+  {"k": 60, "stability_mean": 0.892, "stability_p10": 0.619, "skill_npmi": 0.227, "title_purity": 0.121},
+  {"k": 80, "fit_s": 58.4, "stability_mean": 0.899, "stability_p10": 0.674, "skill_npmi": 0.2, "n_scored": 76, "title_purity": 0.13},
+  {"k": 120, "stability_mean": 0.873, "stability_p10": 0.377, "skill_npmi": 0.149, "title_purity": 0.14}
+ ],
+ "chosen_k": 80
+}

@@ -1,0 +1,100 @@
+# ESCO aliases dropped from skills_dict (one per line, case-insensitive; "#" starts a comment).
+# Found by reviewing the ~600 most frequent ESCO hits on a 20k-job dev sample (see README):
+# words that are mostly non-skill in job ads, and phrases that ESCO maps to an unrelated skill.
+# -- single words: everyday / benefit / place words
+pregnancy
+childbirth
+history
+histoire
+historia
+história
+migration
+logging
+energy
+energie
+energi
+énergie
+energia
+consultation
+consulta
+marken
+prägen
+spark
+pools
+morale
+matrices
+haar
+hair
+golf
+football
+ski
+swim
+dance
+yoga
+protein
+allergies
+obesity
+transplant
+couture
+proyecto
+overdracht
+recuperação
+cameras
+autism
+lactation
+# country/region names that ESCO lists as language labels
+latin
+latina
+korea
+romania
+bulgaria
+serbia
+italia
+arabia
+malta
+vietnam
+georgia
+tamil
+# -- phrases mapped to the wrong skill, or job-ad boilerplate
+application process
+regulatory requirements
+help people
+user experience
+financial data
+job opportunities
+help clients
+company policies
+company policy
+family planning
+human rights
+state regulations
+medical equipment
+managing project
+managing projects
+it equipment
+family assistance
+stay focused
+anticipate needs
+set goals
+achieve goals
+security systems
+design software
+production software
+software design
+identify patterns
+record information
+collaborate with stakeholders
+quality checks
+hybrid model
+support staff
+support clients
+quality systems
+community health
+physique
+medizin
+ofertas de empleo
+seguridad social
+ecosystems
+philosophy
+personal development
+persoonlijke ontwikkeling

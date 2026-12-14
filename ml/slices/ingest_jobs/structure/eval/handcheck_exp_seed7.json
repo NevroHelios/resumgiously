@@ -1,0 +1,161 @@
+{
+ "_convention": "exp_min = least years a candidate needs per the JD text (required statements; preferred-only statements count if nothing is required); 'several years/mehrjährig' = 2; explicit beginners/career-changers welcome = 0; alternative degree paths -> easiest path unless a plain requirement exists; null = no statement. Labelled by reading the JD snippets (eval dump) and full text where snippets were empty.",
+ "_sample": "seed 7 = tuning sample: 9/50 wrong before the fixes listed in README",
+ "57db298cf0862858a9eb5a664cadbd8f1a795cc9": {
+  "exp_min": null
+ },
+ "34a4db9f6fb951f814ac98885653d43e029658e7": {
+  "exp_min": 7
+ },
+ "5e95527a4e219ddb14fccf53a94322ddd221df79": {
+  "exp_min": 3
+ },
+ "d21335939208ad041177ab25d8e614112060b3f9": {
+  "exp_min": 2,
+  "note": "idealerweise mehrjährige -> 2 (convention: several years = 2)"
+ },
+ "9843d7ea929fb3c6ecf8cb6e239cdbfc7a9b2beb": {
+  "exp_min": null
+ },
+ "dfc26b5b546cdfd3bc6479fb36cb98fb64c62fd4": {
+  "exp_min": null
+ },
+ "511d2296d5b0a7b18ae0ac53ace35c0a8242f139": {
+  "exp_min": 0,
+  "note": "apprenticeship for inexperienced individuals"
+ },
+ "09be3d41de63d2161b0a8eb5a98ef45ace9b038d": {
+  "exp_min": 5
+ },
+ "b4173f53a8b3de8228213c0db511621a863ed70c": {
+  "exp_min": null
+ },
+ "64fc08ded4522388f37ad4cc55e6624e4c72f0d4": {
+  "exp_min": 3
+ },
+ "bc22cf552c0ba704b7a506d73f995f4f163fa494": {
+  "exp_min": 2,
+  "note": "mehrjährige -> 2"
+ },
+ "05b9f30f5bf66293ba7e31f8b25daaff390a67af": {
+  "exp_min": null
+ },
+ "e444d26bc76e1fadaa85b012e788ab3d372b303b": {
+  "exp_min": 6
+ },
+ "144bb8c7ffb847a7ff95c2b4158a21e22d0d523b": {
+  "exp_min": null
+ },
+ "9a462b96a78337e2e78ca92b65c4044cb415c002": {
+  "exp_min": null
+ },
+ "ed2810d4bfad73da8384566e9450cfd791d1ef58": {
+  "exp_min": 1
+ },
+ "6236c53f27c74677cded09b9ae6993d0cb49c2c4": {
+  "exp_min": null
+ },
+ "199e106c8a40bae8520a67331d83d3e4c1987c77": {
+  "exp_min": null
+ },
+ "724aeda50c2ae2f05ed3faba5ed20786592b28cd": {
+  "exp_min": null
+ },
+ "ea2ec852b02d192bb5a3fb01c3b979580a9afb06": {
+  "exp_min": 5
+ },
+ "e2731df66b36054b63fa8bcabae73bda8836986f": {
+  "exp_min": null
+ },
+ "49620ced294355a34d8ec8ba65dd5723d3ff2e77": {
+  "exp_min": 1,
+  "note": "6 months and 'a year' both required -> 1"
+ },
+ "f24d64c793bb21839bcbba09fa1b30c2a362f572": {
+  "exp_min": null
+ },
+ "9c4d9fbb1b6020e13bbeebe38d1bd19519862c03": {
+  "exp_min": 0
+ },
+ "2cc5a4cdf4c1557c7ca75241078492a31d12cff6": {
+  "exp_min": 1
+ },
+ "362c28cc5df1b824aa732aaa5ee57a38e54eb405": {
+  "exp_min": 2
+ },
+ "de7c7c8a6e1271c887419a3a29eb59cb07f4726b": {
+  "exp_min": 10,
+  "note": "degree paths 9/7/4/13 plus a plain '10+ years' bullet -> 10"
+ },
+ "75cf8b643d852c9f20c1646862adbc67fc9653e2": {
+  "exp_min": null
+ },
+ "5701451f1171913330b61dff827ccb6985ffeefd": {
+  "exp_min": 1
+ },
+ "9af485e2d389851922dc3adf0759981ba425b045": {
+  "exp_min": 5
+ },
+ "6e7a39d6d3f96fddd2b51581631d35b2b66b372b": {
+  "exp_min": null
+ },
+ "db22aad5de912e4a19d7b8fa42339aadbabfa073": {
+  "exp_min": 3
+ },
+ "2f976a167bd4285821f1293b041485a399f8bb2e": {
+  "exp_min": 3
+ },
+ "8cf5c7ce8f16f3d43d46d9b83a568e44c35768fc": {
+  "exp_min": 5,
+  "note": "Japanese 5年以上の経験"
+ },
+ "133ce4208bcf951a2b33e0fc1404beef86abf21c": {
+  "exp_min": 10
+ },
+ "35ba4e1e1f0f387ca2a62edfd0be958de3949720": {
+  "exp_min": null
+ },
+ "d66fd7bcf4dd3eb11220bf134a2d19a18f716d44": {
+  "exp_min": 0
+ },
+ "032a741bc3e9308f59e16c5f23d4ad1be6db513d": {
+  "exp_min": 3
+ },
+ "d7493480764c5cc9d0ec14f73517c571b18c05f5": {
+  "exp_min": 3
+ },
+ "09feb0f8378fdeb7e5d62d03710560053f2a9c5a": {
+  "exp_min": null
+ },
+ "34056f31feca2e44f1e1b07a9c47ea81ee0ee231": {
+  "exp_min": 8
+ },
+ "29cf0aec3f7c9a1a3493b9fc263dbbbe23d99e86": {
+  "exp_min": null
+ },
+ "5faf2a55e001cbe4b3dffeebaf36b336459dc641": {
+  "exp_min": null
+ },
+ "b2c9c786177133dede7ffe638e4748acf098a00f": {
+  "exp_min": 0,
+  "note": "Quereinsteiger willkommen -> 0"
+ },
+ "7519dd3ced92bb11f77a7a7892e5fe34c3fe021d": {
+  "exp_min": 1
+ },
+ "36c5ac8c7643242ac96a8e09cd5f2a7b24fc1bbf": {
+  "exp_min": 0
+ },
+ "5897ab180324f29ba809a5ea3cddad36a2825518": {
+  "exp_min": 8
+ },
+ "51921bef00860b1cc3e050be49a838a63f007e4b": {
+  "exp_min": null
+ },
+ "c571969c7bf2aafcef3fe2521d720e10e236e3f5": {
+  "exp_min": 0
+ },
+ "d7ae0ca638fbad8006376ee5c425b818e3a1aba5": {
+  "exp_min": null
+ }
+}
