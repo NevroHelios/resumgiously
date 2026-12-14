@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Role graph draft</title>
+<meta name="claude:search" content="An interactive network map of job fields and roles, such as deep learning, AI safety, backend, product and growth, linked by parent and related edges. Click a node to see its title phrases, skills, job counts and which neighbouring roles a search would reach within one or two hops. A force-directed taxonomy explorer, like a knowledge graph or skill tree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a review tool for a taxonomy draft, dense and exact
+   IDEA a subway map of careers: fields are interchange stations, roles are stops, cross-links are transfers
+   PICTURE the live force network, coloured by domain, with the reach of a search lit up hop by hop
+   COLOUR oxford blue band, white panels, magenta for AI, cobalt for software, teal for business
+   TYPE Red Hat Display for titles and figures + Red Hat Text
+   LAYOUT band with title and controls; graph two-thirds left, detail panel right; phone: title, graph, panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#070f26);--ink:light-dark(#14161a,#e8ecf6);--muted:light-dark(#5a6275,#9aa4bd);--line:light-dark(#dfe3ec,#22304f);--panel:light-dark(#f4f6fb,#0d1a3a);--band:#0b1f4b;--ai:#e0115f;--sw:#2d5bd7;--biz:#0b8f8a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Red Hat Text",system-ui,sans-serif;overflow-x:clip}
+.top{background:var(--band);color:#fff;padding:22px max(4vw,16px) 18px}
+.top h1{font:700 clamp(30px,4vw,44px)/1.05 "Red Hat Display",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.top p{margin:0;color:#c9d3ec;max-width:70ch}
+.figs{display:flex;flex-wrap:wrap;gap:8px 28px;margin:14px 0 0}
+.figs div{font:700 26px/1.1 "Red Hat Display",sans-serif}
+.figs span{display:block;font:500 13px/1.3 "Red Hat Text",sans-serif;color:#c9d3ec}
+.ctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px}
+.ctl input[type=search]{font:16px "Red Hat Text",sans-serif;padding:10px 12px;border-radius:8px;border:1px solid #4a5f92;background:#13285c;color:#fff;width:min(320px,100%);min-height:44px}
+.ctl input[type=search]::placeholder{color:#9fb0d8}
+.chip{font:600 14px "Red Hat Text",sans-serif;border-radius:999px;border:1px solid #4a5f92;background:transparent;color:#fff;padding:8px 14px;min-height:40px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.chip[aria-pressed=false]{opacity:.45}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid #ff5c9a;outline-offset:2px}
+.hops{display:flex;align-items:center;gap:10px;font-size:14px;color:#c9d3ec}
+.hops input{accent-color:#e0115f;width:110px}
+.hops b{color:#fff;font:700 18px "Red Hat Display",sans-serif;min-width:1ch}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:0;border-bottom:1px solid var(--line)}
+.fig{position:relative;height:min(78svh,760px);min-height:420px;background:var(--bg);border-right:1px solid var(--line)}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;cursor:grab}
+.fig svg text{paint-order:stroke;stroke:var(--bg);stroke-width:4px;font:500 12px "Red Hat Text",sans-serif;fill:var(--ink);pointer-events:none}
+.fig svg text.f{font:700 13px "Red Hat Display",sans-serif}
+.hint{position:absolute;left:12px;bottom:10px;font-size:13px;color:var(--muted);background:var(--bg);padding:2px 6px;border-radius:4px}
+.side{padding:20px;overflow:auto;max-height:min(78svh,760px)}
+.side h2{font:700 26px/1.1 "Red Hat Display",sans-serif;letter-spacing:-.01em;margin:4px 0 6px}
+.kind{font-size:13px;color:var(--muted)}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+.nums div{background:var(--panel);border-radius:8px;padding:10px 12px}
+.nums b{font:700 24px/1.1 "Red Hat Display",sans-serif;display:block;font-variant-numeric:tabular-nums}
+.nums span{font-size:13px;color:var(--muted)}
+.side h3{font:700 15px "Red Hat Display",sans-serif;margin:18px 0 6px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font:500 13px "Red Hat Text",sans-serif;border:1px solid var(--line);border-radius:6px;padding:3px 8px;background:var(--bg);color:var(--ink)}
+button.tag{cursor:pointer;min-height:32px}
+button.tag:hover{border-color:var(--ink)}
+.tag.no{text-decoration:line-through;color:var(--muted)}
+.reach{margin:0;padding:0;list-style:none}
+.reach li{display:grid;grid-template-columns:2.4em minmax(0,1fr) auto;gap:8px;align-items:center;padding:4px 0;border-top:1px solid var(--line);font-size:14px}
+.reach li .h{font:700 13px "Red Hat Display",sans-serif;color:var(--muted)}
+.reach li .n{font-variant-numeric:tabular-nums;color:var(--muted);white-space:nowrap}
+.reach li button{all:unset;cursor:pointer;display:flex;gap:6px;align-items:center}
+.reach li button:hover{text-decoration:underline}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.ex{margin:0;padding-left:18px;font-size:14px}
+.note{font-size:14px;color:var(--muted)}
+.foot{padding:14px max(4vw,16px);font-size:13px;color:var(--muted)}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--muted);font-size:15px}
+@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}.fig{height:62svh;min-height:380px;border-right:0;border-bottom:1px solid var(--line)}.side{max-height:none}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <h1>Role graph, first draft</h1>
+  <p>Fields and roles that jobs are tagged to by title. Pick a node to see what a search for it would reach, one hop at a time.</p>
+  <div class="figs" id="figs"></div>
+  <div class="ctl">
+    <input type="search" id="q" placeholder="Find a field or role, e.g. interpretability" aria-label="Find a node" list="names">
+    <datalist id="names"></datalist>
+    <span id="doms"></span>
+    <label class="hops" for="hop">Search reach <input type="range" id="hop" min="0" max="2" step="1" value="1"> <b id="hopv">1</b> hop</label>
+  </div>
+</header>
+<main class="main">
+  <div class="fig" id="fig"><div id="load">Loading the graph…</div><svg id="svg" role="img" aria-label="Network of job fields and roles"></svg><div class="hint">Drag to move, scroll or pinch to zoom, click a node</div></div>
+  <aside class="side" id="side" aria-live="polite"></aside>
+</main>
+<p class="foot">Draft for review. Counts are in-scope jobs whose title contains one of the node's phrases (all ages / last 30 days); a job can sit under several nodes. Solid lines join a parent to its child, dashed lines are related links, thicker when closer.</p>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<script>
+{
+const DOM = {ai: ["AI and ML", "var(--ai)", "#e0115f"], software: ["Software and infra", "var(--sw)", "#2d5bd7"], business: ["Product, growth, design", "var(--biz)", "#0b8f8a"]};
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const fmt = (n) => (n || 0).toLocaleString();
+const state = {sel: "ai_safety", hops: 1, on: {ai: true, software: true, business: true}};
+fetch("graph.json").then((r) => r.json()).then(start).catch((e) => { document.getElementById("load").textContent = "Could not load the graph: " + e.message; });
+
+function start(g) {
+  document.getElementById("load").remove();
+  const nodes = g.nodes, byId = new Map(nodes.map((n) => [n.id, n]));
+  const links = [];
+  for (const n of nodes) {
+    for (const p of n.parents || []) if (byId.has(p)) links.push({source: p, target: n.id, kind: "parent", w: 1});
+    for (const r of n.related || []) if (byId.has(r.id)) links.push({source: n.id, target: r.id, kind: "related", w: +r.w || 0.5});
+  }
+  const adj = new Map(nodes.map((n) => [n.id, []]));
+  for (const l of links) { adj.get(l.source).push([l.target, l.kind, l.w]); adj.get(l.target).push([l.source, l.kind, l.w]); }
+  const children = new Map(nodes.map((n) => [n.id, []]));
+  for (const n of nodes) for (const p of n.parents || []) if (children.has(p)) children.get(p).push(n.id);
+  const tot = nodes.reduce((a, n) => a + (n.parents?.length ? 0 : 0), 0);
+  document.getElementById("figs").innerHTML = [
+    [nodes.length, "nodes"], [nodes.filter((n) => n.kind === "field").length, "fields"], [links.filter((l) => l.kind === "related").length, "cross-links"], ["81.6%", "in-scope jobs tagged"]
+  ].map(([v, l]) => `<div>${esc(typeof v === "number" ? fmt(v) : v)}<span>${esc(l)}</span></div>`).join("");
+  document.getElementById("names").innerHTML = nodes.map((n) => `<option value="${esc(n.name)}">`).join("");
+  const doms = document.getElementById("doms");
+  doms.innerHTML = Object.entries(DOM).map(([k, [lab, , hex]]) => `<button type="button" class="chip" data-d="${k}" aria-pressed="true"><i style="background:${hex}"></i>${esc(lab)}</button>`).join(" ");
+
+  const reach = (id, k) => {
+    const d = new Map([[id, 0]]); let fr = [id];
+    for (let h = 1; h <= k; h++) {
+      const nx = [];
+      for (const a of fr) for (const [b] of adj.get(a)) if (!d.has(b)) { d.set(b, h); nx.push(b); }
+      fr = nx;
+    }
+    return d;
+  };
+
+  const svg = d3.select("#svg"), fig = document.getElementById("fig");
+  const root = svg.append("g");
+  const lk = root.append("g").selectAll("line").data(links).join("line")
+    .attr("stroke-width", (l) => l.kind === "parent" ? 1.2 : 0.6 + 1.6 * l.w)
+    .attr("stroke-dasharray", (l) => l.kind === "related" ? "4 3" : null);
+  const rad = (n) => 4 + Math.min(16, Math.sqrt(n.n_jobs || 0) / 6) + (n.kind === "field" ? 3 : 0);
+  const nd = root.append("g").selectAll("circle").data(nodes).join("circle")
+    .attr("r", rad).attr("fill", (n) => DOM[n.domain][2]).attr("stroke", "var(--bg)").attr("stroke-width", 1.5)
+    .style("cursor", "pointer").on("click", (e, n) => select(n.id));
+  nd.append("title").text((n) => `${n.name} (${fmt(n.n_jobs)} jobs)`);
+  const lb = root.append("g").selectAll("text").data(nodes).join("text")
+    .attr("class", (n) => n.kind === "field" ? "f" : null).attr("dy", (n) => -rad(n) - 4).attr("text-anchor", "middle").text((n) => n.name);
+
+  const sim = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(links).id((n) => n.id).distance((l) => l.kind === "parent" ? 42 : 120 - 60 * l.w).strength((l) => l.kind === "parent" ? 0.7 : 0.08 + 0.2 * l.w))
+    .force("charge", d3.forceManyBody().strength((n) => n.kind === "field" ? -260 : -70))
+    .force("collide", d3.forceCollide((n) => rad(n) + 3))
+    .force("x", d3.forceX().strength(0.03)).force("y", d3.forceY().strength(0.03))
+    .on("tick", () => {
+      lk.attr("x1", (l) => l.source.x).attr("y1", (l) => l.source.y).attr("x2", (l) => l.target.x).attr("y2", (l) => l.target.y);
+      nd.attr("cx", (n) => n.x).attr("cy", (n) => n.y);
+      lb.attr("x", (n) => n.x).attr("y", (n) => n.y);
+    });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) { sim.stop(); for (let i = 0; i < 300; i++) sim.tick(); sim.on("tick")(); }
+  nd.call(d3.drag().on("start", (e, n) => { if (!e.active) sim.alphaTarget(0.2).restart(); n.fx = n.x; n.fy = n.y; })
+    .on("drag", (e, n) => { n.fx = e.x; n.fy = e.y; }).on("end", (e, n) => { if (!e.active) sim.alphaTarget(0); n.fx = n.fy = null; }));
+  const zoom = d3.zoom().scaleExtent([0.2, 4]).on("zoom", (e) => root.attr("transform", e.transform));
+  svg.call(zoom);
+  const fit = () => { const W = fig.clientWidth, H = fig.clientHeight; svg.call(zoom.transform, d3.zoomIdentity.translate(W / 2, H / 2).scale(W < 520 ? 0.42 : 0.6)); };
+  const ro = new ResizeObserver(fit); ro.observe(fig);
+
+  function paint() {
+    const d = state.sel ? reach(state.sel, state.hops) : null;
+    const vis = (n) => state.on[n.domain];
+    const lit = (id) => !d || d.has(id);
+    nd.attr("display", (n) => vis(n) ? null : "none").attr("opacity", (n) => lit(n.id) ? 1 : 0.14)
+      .attr("stroke", (n) => n.id === state.sel ? "var(--ink)" : "var(--bg)").attr("stroke-width", (n) => n.id === state.sel ? 3 : 1.5);
+    lk.attr("display", (l) => vis(l.source) && vis(l.target) ? null : "none")
+      .attr("stroke", (l) => d && d.has(l.source.id) && d.has(l.target.id) ? "var(--ink)" : "var(--line)")
+      .attr("opacity", (l) => d && !(d.has(l.source.id) && d.has(l.target.id)) ? 0.35 : 0.9);
+    lb.attr("display", (n) => vis(n) && (d ? d.has(n.id) : n.kind === "field") ? null : "none");
+  }
+
+  function select(id) {
+    state.sel = id; const n = byId.get(id); paint();
+    const d = reach(id, state.hops);
+    const groups = [...d.entries()].filter(([x, h]) => h > 0).sort((a, b) => a[1] - b[1] || (byId.get(b[0]).n_jobs || 0) - (byId.get(a[0]).n_jobs || 0));
+    const jobsAt = (k) => [...d.entries()].filter(([, h]) => h <= k).reduce((a, [x]) => a + (byId.get(x).n_jobs_30d || 0), 0);
+    const btn = (x, extra = "") => { const m = byId.get(x); return m ? `<button type="button" class="tag" data-go="${esc(x)}">${esc(m.name)}${extra}</button>` : ""; };
+    const rel = (n.related || []).map((r) => btn(r.id, ` · ${(+r.w).toFixed(1)}`)).join("");
+    document.getElementById("side").innerHTML = `
+      <span class="kind">${esc(DOM[n.domain][0])} · ${n.kind === "field" ? "field" : "role"}</span>
+      <h2>${esc(n.name)}</h2>
+      <div class="nums"><div><b>${fmt(n.n_jobs)}</b><span>jobs tagged, all ages</span></div><div><b>${fmt(n.n_jobs_30d)}</b><span>posted in the last 30 days</span></div></div>
+      ${n.note ? `<p class="note">${esc(n.note)}</p>` : ""}
+      ${(n.parents || []).length ? `<h3>Parents</h3><div class="tags">${n.parents.map((p) => btn(p)).join("")}</div>` : ""}
+      ${children.get(id).length ? `<h3>Children</h3><div class="tags">${children.get(id).map((c) => btn(c)).join("")}</div>` : ""}
+      ${rel ? `<h3>Related, with closeness</h3><div class="tags">${rel}</div>` : ""}
+      <h3>Search reach at ${state.hops} hop${state.hops === 1 ? "" : "s"}: ${fmt(jobsAt(state.hops))} jobs from the last 30 days</h3>
+      ${groups.length ? `<ul class="reach">${groups.slice(0, 40).map(([x, h]) => { const m = byId.get(x); return `<li><span class="h">+${h}</span><button type="button" data-go="${esc(x)}"><i class="dot" style="background:${DOM[m.domain][2]}"></i>${esc(m.name)}</button><span class="n">${fmt(m.n_jobs_30d)}</span></li>`; }).join("")}</ul>${groups.length > 40 ? `<p class="note">and ${groups.length - 40} more</p>` : ""}` : `<p class="note">Only this node. Move the slider to widen the search.</p>`}
+      ${(n.titles || []).length ? `<h3>Title phrases that tag a job here</h3><div class="tags">${n.titles.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+      ${(n.not_titles || []).length ? `<h3>Phrases that veto it</h3><div class="tags">${n.not_titles.map((t) => `<span class="tag no">${esc(t)}</span>`).join("")}</div>` : ""}
+      ${(n.skills || []).length ? `<h3>Key skills</h3><div class="tags">${n.skills.map((t) => `<span class="tag">${esc(t)}</span>`).join("")}</div>` : ""}
+      ${(n.examples || []).length ? `<h3>Real titles</h3><ul class="ex">${n.examples.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>` : ""}`;
+    document.querySelectorAll("#side [data-go]").forEach((b) => b.addEventListener("click", () => select(b.dataset.go)));
+  }
+
+  document.getElementById("hop").addEventListener("input", (e) => { state.hops = +e.target.value; document.getElementById("hopv").textContent = state.hops; select(state.sel); });
+  doms.addEventListener("click", (e) => { const b = e.target.closest("[data-d]"); if (!b) return; state.on[b.dataset.d] = !state.on[b.dataset.d]; b.setAttribute("aria-pressed", state.on[b.dataset.d]); paint(); });
+  document.getElementById("q").addEventListener("change", (e) => {
+    const v = e.target.value.trim().toLowerCase(); if (!v) return;
+    const m = nodes.find((n) => n.name.toLowerCase() === v) || nodes.find((n) => n.name.toLowerCase().includes(v)) || nodes.find((n) => (n.titles || []).some((t) => t.includes(v)));
+    if (m) select(m.id);
+  });
+  select(byId.has(state.sel) ? state.sel : nodes[0].id);
+}
+}
+</script>
+</body>
+</html>

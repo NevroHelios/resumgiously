@@ -1,0 +1,1818 @@
+{
+  "domain": "coverage",
+  "note": "2026-12-09 coverage round: new nodes, and alias extensions on existing nodes (extend)",
+  "nodes": [
+    {
+      "id": "business_dev",
+      "name": "Business Development & Partnerships",
+      "kind": "field",
+      "domain": "business",
+      "parents": [],
+      "related": [
+        {
+          "id": "gtm_eng",
+          "w": 0.5
+        },
+        {
+          "id": "operations.bizops",
+          "w": 0.4
+        },
+        {
+          "id": "growth_marketing",
+          "w": 0.4
+        }
+      ],
+      "titles": [
+        "business development",
+        "business developer",
+        "biz dev",
+        "bizdev",
+        "new business development",
+        "chief business officer",
+        "bdm",
+        "bde",
+        "développeur d'affaires",
+        "développeur commercial",
+        "développeuse commerciale",
+        "desarrollo de negocio",
+        "desarrollo de negocios",
+        "geschäftsentwicklung",
+        "geschäftsentwickler",
+        "business developer manager"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "social worker",
+        "nurse",
+        "liaison",
+        "clinical",
+        "property",
+        "real estate agent",
+        "driver",
+        "business development representative",
+        "business development rep"
+      ],
+      "skills": [
+        "business development",
+        "lead generation",
+        "pipeline management",
+        "crm",
+        "salesforce",
+        "hubspot",
+        "negotiation",
+        "partnerships",
+        "market research",
+        "b2b sales",
+        "account management",
+        "cold outreach",
+        "prospecting",
+        "proposal writing",
+        "go-to-market"
+      ]
+    },
+    {
+      "id": "business_dev.partnerships",
+      "name": "Partnerships & Alliances",
+      "kind": "role",
+      "domain": "business",
+      "parents": [
+        "business_dev"
+      ],
+      "related": [
+        {
+          "id": "gtm_eng.solutions_architect",
+          "w": 0.3
+        },
+        {
+          "id": "growth_marketing.demand_gen",
+          "w": 0.4
+        }
+      ],
+      "titles": [
+        "partnerships",
+        "partnership manager",
+        "partnerships manager",
+        "partnerships lead",
+        "head of partnerships",
+        "director of partnerships",
+        "partnerships director",
+        "strategic partnerships",
+        "partner manager",
+        "partner development manager",
+        "partner development",
+        "alliances",
+        "alliance manager",
+        "alliances manager",
+        "alliances lead",
+        "strategic alliances",
+        "channel partner manager",
+        "channel manager",
+        "channel sales manager",
+        "partner account manager",
+        "partnerships associate",
+        "partnerships specialist",
+        "partnerships coordinator",
+        "ecosystem partnerships",
+        "partner success"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "engineer",
+        "engineering",
+        "developer",
+        "business partner",
+        "hr partner",
+        "people partner",
+        "finance partner",
+        "nurse",
+        "clinical",
+        "community partnerships",
+        "partner marketing",
+        "creator partnerships",
+        "influencer",
+        "marketing",
+        "product manager",
+        "program director",
+        "operations intern"
+      ],
+      "skills": [
+        "partnerships",
+        "partner management",
+        "alliances",
+        "channel sales",
+        "co-selling",
+        "negotiation",
+        "contract negotiation",
+        "ecosystem",
+        "crm",
+        "salesforce",
+        "go-to-market",
+        "joint business planning"
+      ]
+    },
+    {
+      "id": "business_dev.sdr",
+      "name": "Sales / Business Development Representative (SDR / BDR)",
+      "kind": "role",
+      "domain": "business",
+      "parents": [
+        "business_dev"
+      ],
+      "related": [
+        {
+          "id": "business_dev.account_exec",
+          "w": 0.7
+        }
+      ],
+      "titles": [
+        "sales development representative",
+        "business development representative",
+        "sdr",
+        "bdr",
+        "sales development",
+        "sales development rep",
+        "business development rep",
+        "lead generation specialist",
+        "lead generation executive",
+        "appointment setter",
+        "outbound sales representative",
+        "sales development associate"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "engineer",
+        "developer",
+        "nurse",
+        "clinical",
+        "rf",
+        "dsp",
+        "radio",
+        "rfml",
+        "scientist",
+        "home care"
+      ],
+      "skills": [
+        "cold calling",
+        "cold outreach",
+        "prospecting",
+        "lead generation",
+        "crm",
+        "salesforce",
+        "hubspot",
+        "outreach",
+        "salesloft",
+        "linkedin sales navigator",
+        "pipeline",
+        "qualification"
+      ]
+    },
+    {
+      "id": "business_dev.account_exec",
+      "name": "Account Executive / B2B Sales",
+      "kind": "role",
+      "domain": "business",
+      "parents": [
+        "business_dev"
+      ],
+      "related": [
+        {
+          "id": "gtm_eng.sales_engineer",
+          "w": 0.5
+        },
+        {
+          "id": "gtm_eng.tam",
+          "w": 0.4
+        }
+      ],
+      "titles": [
+        "account executive",
+        "enterprise account executive",
+        "founding account executive",
+        "strategic account executive",
+        "commercial account executive",
+        "mid-market account executive",
+        "it sales executive",
+        "it sales",
+        "software sales",
+        "saas sales",
+        "b2b sales",
+        "enterprise sales",
+        "key account manager",
+        "strategic account manager",
+        "enterprise account manager",
+        "sales executive",
+        "inside sales",
+        "sales manager",
+        "account manager",
+        "new business sales",
+        "head of sales",
+        "vp sales",
+        "vp of sales",
+        "director of sales",
+        "sales director",
+        "regional sales manager",
+        "solution sales",
+        "solutions sales",
+        "sales specialist",
+        "sales representative",
+        "sales consultant",
+        "sales lead"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "technical account manager",
+        "technical account",
+        "sales engineer",
+        "sales engineering",
+        "presales",
+        "pre-sales",
+        "solutions engineer",
+        "engineer",
+        "developer",
+        "sales operations",
+        "sales ops",
+        "salesforce",
+        "sales analyst",
+        "nurse",
+        "clinical",
+        "pharmaceutical",
+        "medical sales",
+        "retail",
+        "store",
+        "car sales",
+        "automotive sales",
+        "insurance sales",
+        "real estate",
+        "telecaller",
+        "field sales executive",
+        "counter",
+        "showroom",
+        "recruiting",
+        "sem",
+        "seo",
+        "ppc",
+        "paid media",
+        "performance marketing",
+        "marketing account manager",
+        "regulatory affairs"
+      ],
+      "skills": [
+        "b2b sales",
+        "saas sales",
+        "enterprise sales",
+        "account management",
+        "quota",
+        "pipeline management",
+        "negotiation",
+        "crm",
+        "salesforce",
+        "hubspot",
+        "solution selling",
+        "meddic",
+        "forecasting",
+        "closing",
+        "prospecting"
+      ]
+    },
+    {
+      "id": "consulting",
+      "name": "Management & Strategy Consulting",
+      "kind": "field",
+      "domain": "business",
+      "parents": [],
+      "related": [
+        {
+          "id": "operations.bizops",
+          "w": 0.8
+        },
+        {
+          "id": "program_mgmt",
+          "w": 0.3
+        },
+        {
+          "id": "product.product_strategy",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "management consultant",
+        "management consulting",
+        "strategy consultant",
+        "strategy consulting",
+        "strategic consultant",
+        "business consultant",
+        "business consulting",
+        "consultant, strategy",
+        "consultant - strategy",
+        "strategy & transformation",
+        "strategy and transformation",
+        "transformation consultant",
+        "business transformation consultant",
+        "operations consultant",
+        "operational excellence consultant",
+        "engagement manager",
+        "consulting analyst",
+        "associate consultant",
+        "consulting associate",
+        "consulting manager",
+        "management consultancy",
+        "strategy analyst",
+        "unternehmensberater",
+        "unternehmensberaterin",
+        "consultant en stratégie",
+        "consultor de estrategia",
+        "strategy associate",
+        "consultant, management",
+        "strategieberater",
+        "process consultant",
+        "change management consultant",
+        "organizational consultant",
+        "organisational consultant",
+        "strategy & operations consultant",
+        "advisory associate"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "sap",
+        "oracle",
+        "salesforce",
+        "servicenow",
+        "workday",
+        "dynamics",
+        "d365",
+        "netsuite",
+        "recruitment consultant",
+        "sales consultant",
+        "beauty",
+        "travel consultant",
+        "mortgage",
+        "insurance",
+        "real estate",
+        "estate agent",
+        "medical",
+        "clinical",
+        "nurse",
+        "account executive",
+        "social media",
+        "marketing",
+        "community",
+        "credit",
+        "risk strategy",
+        "application management",
+        "kennis management",
+        "risk management",
+        "asset management",
+        "wealth management",
+        "customer engagement",
+        "patient",
+        "student engagement"
+      ],
+      "skills": [
+        "strategy",
+        "management consulting",
+        "business case",
+        "financial modeling",
+        "stakeholder management",
+        "process improvement",
+        "market analysis",
+        "powerpoint",
+        "excel",
+        "change management",
+        "operating model",
+        "due diligence",
+        "problem solving",
+        "transformation",
+        "workshop facilitation"
+      ]
+    },
+    {
+      "id": "consulting.it",
+      "name": "IT / Technology Consultant",
+      "kind": "role",
+      "domain": "business",
+      "parents": [
+        "consulting"
+      ],
+      "related": [
+        {
+          "id": "software.architect",
+          "w": 0.4
+        },
+        {
+          "id": "gtm_eng.implementation",
+          "w": 0.5
+        },
+        {
+          "id": "software.systems_analyst",
+          "w": 0.5
+        }
+      ],
+      "titles": [
+        "it consultant",
+        "it-consultant",
+        "technology consultant",
+        "technology consulting",
+        "tech consultant",
+        "digital transformation consultant",
+        "digital consultant",
+        "technical consultant",
+        "it advisory",
+        "technology advisory",
+        "consultant it",
+        "consultant informatique",
+        "consultor it",
+        "consultor ti",
+        "consultor tecnológico",
+        "ict consultant",
+        "it strategy consultant",
+        "consultant digital",
+        "it-konsult"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "account executive",
+        "sales",
+        "business development",
+        "marketing",
+        "partner manager",
+        "audit",
+        "prüfung",
+        "tax",
+        "steuer",
+        "m&a",
+        "investment management"
+      ],
+      "skills": [
+        "it strategy",
+        "digital transformation",
+        "solution design",
+        "requirements gathering",
+        "cloud",
+        "erp",
+        "stakeholder management",
+        "architecture",
+        "agile",
+        "project management",
+        "itil"
+      ]
+    },
+    {
+      "id": "infra.it_mgmt",
+      "name": "IT Management (IT Manager / IT Director / CIO)",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "infra.it_ops"
+      ],
+      "related": [
+        {
+          "id": "software.eng_manager",
+          "w": 0.4
+        },
+        {
+          "id": "security.leadership",
+          "w": 0.4
+        },
+        {
+          "id": "software.tpm",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "it manager",
+        "it director",
+        "director of it",
+        "director, it",
+        "director it",
+        "head of it",
+        "it head",
+        "head it",
+        "it lead",
+        "it team lead",
+        "it supervisor",
+        "it-leiter",
+        "it leiter",
+        "leiter it",
+        "leiter/in - it",
+        "leiterin it",
+        "responsable informatique",
+        "responsable it",
+        "directeur informatique",
+        "directeur des systèmes d'information",
+        "dsi",
+        "cio",
+        "chief information officer",
+        "chief digital officer",
+        "chief digital and information officer",
+        "vp of it",
+        "vp, it",
+        "vp it",
+        "vice president of it",
+        "vice president, information technology",
+        "information technology manager",
+        "information technology director",
+        "director of information technology",
+        "director, information technology",
+        "head of information technology",
+        "it infrastructure manager",
+        "it operations manager",
+        "it service manager",
+        "it service delivery manager",
+        "it services manager",
+        "it-manager",
+        "it-manager/in",
+        "it manager/in",
+        "it-teamleiter",
+        "teamleiter it",
+        "it-bereichsleiter",
+        "head of it operations",
+        "head of it infrastructure",
+        "director of it operations",
+        "director, it operations",
+        "it country manager",
+        "regional it manager",
+        "it site lead",
+        "jefe de sistemas",
+        "jefe de it",
+        "gerente de ti",
+        "gerente de it",
+        "responsabile it",
+        "it-chef",
+        "it chef",
+        "it-ansvarig",
+        "manager it",
+        "manager, it",
+        "it delivery manager",
+        "it general manager",
+        "it area manager"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "account executive",
+        "account manager",
+        "sales",
+        "business development",
+        "it recruiter",
+        "it audit",
+        "it risk",
+        "it compliance",
+        "it project manager",
+        "it program manager",
+        "it business analyst",
+        "marketing",
+        "executive assistant",
+        "assistant to the",
+        "project manager",
+        "program manager",
+        "procurement",
+        "category manager",
+        "it advisory",
+        "assistant information technology manager"
+      ],
+      "skills": [
+        "it management",
+        "itil",
+        "it strategy",
+        "vendor management",
+        "budgeting",
+        "team leadership",
+        "it infrastructure",
+        "service management",
+        "active directory",
+        "microsoft 365",
+        "networking",
+        "cybersecurity",
+        "it governance",
+        "disaster recovery",
+        "stakeholder management"
+      ]
+    },
+    {
+      "id": "software.business_analyst",
+      "name": "Business Analyst (IT / Functional)",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "software.systems_analyst"
+      ],
+      "related": [
+        {
+          "id": "data_eng.data_analyst",
+          "w": 0.4
+        },
+        {
+          "id": "product.product_analyst",
+          "w": 0.3
+        },
+        {
+          "id": "software.tpm",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "business analyst",
+        "business analysts",
+        "business analist",
+        "functional consultant",
+        "functional business analyst",
+        "requirements analyst",
+        "business process analyst",
+        "lead business analyst",
+        "agile business analyst",
+        "analista de negocio",
+        "analista de negocios",
+        "analista funcional",
+        "analyste métier",
+        "businessanalyst",
+        "business-analyst",
+        "business analytiker",
+        "bedrijfsanalist",
+        "analityk biznesowy"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "credit",
+        "finance",
+        "financial",
+        "fp&a",
+        "investment",
+        "underwriting",
+        "pricing",
+        "risk",
+        "treasury",
+        "accounting",
+        "actuarial",
+        "marketing",
+        "sales",
+        "account executive",
+        "claims",
+        "loan",
+        "mortgage",
+        "budget",
+        "commercial"
+      ],
+      "skills": [
+        "requirements gathering",
+        "user stories",
+        "process mapping",
+        "bpmn",
+        "uml",
+        "jira",
+        "confluence",
+        "sql",
+        "stakeholder management",
+        "uat",
+        "gap analysis",
+        "agile",
+        "scrum",
+        "visio",
+        "functional specifications"
+      ]
+    },
+    {
+      "id": "data_science.stat_programmer",
+      "name": "Statistical / Clinical Programmer (SAS)",
+      "kind": "role",
+      "domain": "ai",
+      "parents": [
+        "data_science"
+      ],
+      "related": [
+        {
+          "id": "data_eng.data_analyst",
+          "w": 0.4
+        }
+      ],
+      "titles": [
+        "statistical programmer",
+        "statistical programming",
+        "sas programmer",
+        "clinical programmer",
+        "clinical sas programmer",
+        "sas developer",
+        "sas analyst",
+        "biostatistician",
+        "biostatistics",
+        "lead statistical programmer",
+        "principal statistical programmer",
+        "clinical data programmer"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor"
+      ],
+      "skills": [
+        "sas",
+        "r",
+        "cdisc",
+        "sdtm",
+        "adam",
+        "tlf",
+        "clinical trials",
+        "statistics",
+        "sql",
+        "python",
+        "base sas",
+        "sas macros"
+      ]
+    },
+    {
+      "id": "data_science.bioinformatics",
+      "name": "Bioinformatics / Computational Biology",
+      "kind": "role",
+      "domain": "ai",
+      "parents": [
+        "data_science"
+      ],
+      "related": [
+        {
+          "id": "software.hpc",
+          "w": 0.4
+        },
+        {
+          "id": "ai_ml",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "bioinformatics",
+        "bioinformatician",
+        "computational biologist",
+        "computational biology",
+        "genomics data scientist",
+        "computational genomics",
+        "bioinformatik",
+        "bioinformatique"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor"
+      ],
+      "skills": [
+        "python",
+        "r",
+        "genomics",
+        "ngs",
+        "bioconductor",
+        "linux",
+        "nextflow",
+        "snakemake",
+        "statistics",
+        "machine learning",
+        "sequencing",
+        "biopython"
+      ]
+    },
+    {
+      "id": "embedded_hw.simulation",
+      "name": "Simulation / CAE / CFD Engineer",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "embedded_hw"
+      ],
+      "related": [
+        {
+          "id": "software.hpc",
+          "w": 0.5
+        }
+      ],
+      "titles": [
+        "simulation engineer",
+        "simulation engineering",
+        "cae engineer",
+        "cae analyst",
+        "cfd engineer",
+        "cfd",
+        "fea engineer",
+        "fea analyst",
+        "finite element",
+        "computational fluid dynamics",
+        "simulation specialist",
+        "modeling and simulation",
+        "modelling and simulation",
+        "simulation software",
+        "simulation developer",
+        "simulation analyst",
+        "berechnungsingenieur",
+        "simulationsingenieur",
+        "ingénieur simulation",
+        "ingénieur calcul",
+        "multiphysics"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "sales",
+        "account executive",
+        "nurse",
+        "clinical",
+        "patient",
+        "simulation technician",
+        "simulation operations",
+        "healthcare simulation",
+        "fx",
+        "trading",
+        "broker",
+        "marketing",
+        "forex"
+      ],
+      "skills": [
+        "ansys",
+        "abaqus",
+        "star-ccm+",
+        "openfoam",
+        "fluent",
+        "comsol",
+        "matlab",
+        "python",
+        "fea",
+        "cfd",
+        "hypermesh",
+        "ls-dyna",
+        "nastran"
+      ]
+    },
+    {
+      "id": "software.cad_plm",
+      "name": "CAD / PLM Engineering Software",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "software.erp"
+      ],
+      "related": [
+        {
+          "id": "embedded_hw.simulation",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "plm",
+        "pdm",
+        "teamcenter",
+        "windchill",
+        "enovia",
+        "3dexperience",
+        "cad administrator",
+        "cad developer",
+        "cad automation",
+        "cad software",
+        "cad application",
+        "cad applications",
+        "cad systems",
+        "cad support",
+        "cad/plm",
+        "cad plm",
+        "product lifecycle management"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "sales",
+        "account executive",
+        "cnc"
+      ],
+      "skills": [
+        "teamcenter",
+        "windchill",
+        "enovia",
+        "catia",
+        "nx",
+        "solidworks",
+        "creo",
+        "autocad",
+        "plm",
+        "pdm",
+        "c#",
+        "java",
+        "sql",
+        "bom management"
+      ]
+    },
+    {
+      "id": "infra.it_trainer",
+      "name": "IT / Technical Trainer",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "infra.it_ops"
+      ],
+      "related": [
+        {
+          "id": "talent.talent_ops",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "it trainer",
+        "it-trainer",
+        "technical trainer",
+        "software trainer",
+        "it instructor",
+        "technical instructor",
+        "cloud instructor",
+        "technical training specialist",
+        "it training specialist",
+        "it-dozent",
+        "it dozent",
+        "formateur informatique",
+        "formatrice informatique",
+        "formateur développeur",
+        "formateur développement",
+        "coding instructor",
+        "programming instructor",
+        "programming trainer",
+        "data science trainer",
+        "devops trainer",
+        "aws trainer",
+        "azure trainer",
+        "cybersecurity instructor",
+        "cyber security trainer",
+        "java trainer",
+        "python trainer",
+        "full stack trainer",
+        "sap trainer",
+        "salesforce trainer",
+        "software instructor"
+      ],
+      "not_titles": [
+        "sales",
+        "account executive",
+        "personal trainer",
+        "fitness"
+      ],
+      "skills": [
+        "training delivery",
+        "curriculum development",
+        "lms",
+        "presentation",
+        "python",
+        "java",
+        "aws",
+        "azure",
+        "networking",
+        "mentoring",
+        "instructional design"
+      ]
+    },
+    {
+      "id": "software.quantum",
+      "name": "Quantum Computing",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "software"
+      ],
+      "related": [
+        {
+          "id": "software.hpc",
+          "w": 0.5
+        },
+        {
+          "id": "ml_research",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "quantum computing",
+        "quantum software",
+        "quantum engineer",
+        "quantum algorithm",
+        "quantum algorithms",
+        "quantum researcher",
+        "quantum research",
+        "quantum scientist",
+        "quantum developer",
+        "quantum error correction",
+        "quantum information",
+        "quantum hardware",
+        "quantum physicist",
+        "quantum machine learning",
+        "qubit",
+        "quantum applications",
+        "quantum control"
+      ],
+      "not_titles": [
+        "recruiter",
+        "recruitment",
+        "talent acquisition",
+        "sourcer",
+        "teacher",
+        "tutor",
+        "lecturer",
+        "professor",
+        "sales",
+        "account executive",
+        "quantum health",
+        "quantumscape",
+        "marketing"
+      ],
+      "skills": [
+        "qiskit",
+        "cirq",
+        "python",
+        "c++",
+        "quantum mechanics",
+        "linear algebra",
+        "quantum circuits",
+        "quantum error correction",
+        "pennylane"
+      ]
+    },
+    {
+      "id": "software.tech_writer",
+      "name": "Technical Writer / Documentation",
+      "kind": "role",
+      "domain": "software",
+      "parents": [
+        "software"
+      ],
+      "related": [
+        {
+          "id": "gtm_eng.devrel",
+          "w": 0.4
+        },
+        {
+          "id": "growth_marketing.content.content_writing",
+          "w": 0.3
+        }
+      ],
+      "titles": [
+        "technical writer",
+        "technical writing",
+        "technical author",
+        "documentation engineer",
+        "documentation specialist",
+        "api writer",
+        "api documentation",
+        "docs engineer",
+        "documentation writer",
+        "technical documentation",
+        "technical editor",
+        "information developer",
+        "technischer redakteur",
+        "technische redakteurin",
+        "rédacteur technique",
+        "rédactrice technique",
+        "redactor técnico",
+        "developer documentation",
+        "docs writer",
+        "technical communicator"
+      ],
+      "not_titles": [
+        "sales",
+        "account executive",
+        "grant writer",
+        "proposal writer",
+        "medical writer"
+      ],
+      "skills": [
+        "technical writing",
+        "markdown",
+        "docs-as-code",
+        "api documentation",
+        "git",
+        "dita",
+        "confluence",
+        "openapi",
+        "information architecture",
+        "editing"
+      ]
+    }
+  ],
+  "extend": [
+    {
+      "id": "operations.bizops",
+      "generic": true,
+      "titles": [],
+      "not_titles": []
+    },
+    {
+      "id": "growth_marketing.growth.growth_ops",
+      "generic": true,
+      "titles": [],
+      "not_titles": []
+    },
+    {
+      "id": "infra.it_ops",
+      "titles": [
+        "ict specialist",
+        "ict engineer",
+        "ict officer",
+        "it engineer",
+        "it-engineer",
+        "it ingenieur",
+        "it-ingenieur",
+        "it systems engineer",
+        "it infrastructure engineer",
+        "it infrastructure",
+        "it-infrastruktur",
+        "it-fachkraft",
+        "it-spezialistin",
+        "it-mitarbeiterin",
+        "it-allrounder",
+        "it allrounder",
+        "it all-rounder",
+        "it-sachbearbeiterin",
+        "it-referent",
+        "it-referentin",
+        "it-koordinatorin",
+        "informatiker efz",
+        "informatikerin efz",
+        "it-medewerker",
+        "ict-beheerder",
+        "it-beheerder",
+        "it beheerder",
+        "specjalista it",
+        "specjalista ds. it",
+        "specialista it",
+        "tecnico it",
+        "técnico it",
+        "técnico de sistemas",
+        "it-tekniker",
+        "it tekniker",
+        "it-samordnare",
+        "ingénieur informatique",
+        "chargé informatique",
+        "gestionnaire informatique",
+        "it expert",
+        "it-experte",
+        "it-expert",
+        "it specialists",
+        "it associate",
+        "information technology specialist",
+        "information technology analyst",
+        "information technology technician",
+        "information technology engineer",
+        "it services engineer"
+      ],
+      "not_titles": [
+        "it consultant",
+        "it-consultant",
+        "it sales executive",
+        "information technology sales"
+      ]
+    },
+    {
+      "id": "infra.cloud",
+      "titles": [
+        "cloud expert",
+        "cloudops",
+        "cloud-ops",
+        "cloud-engineer",
+        "cloud engineers",
+        "cloud ingenieur",
+        "cloud-spezialist",
+        "cloud technician",
+        "cloud analyst",
+        "cloud admin",
+        "cloud-administrator",
+        "ingeniero cloud",
+        "ingeniero de cloud",
+        "cloud lead",
+        "cloud team lead"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "software",
+      "titles": [
+        "systemutvecklare",
+        "utvecklare",
+        "mjukvaruutvecklare",
+        "programmerare",
+        "mjukvaruingenjör",
+        "anwendungsentwickler",
+        "anwendungsentwicklerin",
+        "entwickler",
+        "entwicklerin",
+        "programmierer",
+        "programmiererin",
+        "applikationsentwickler",
+        "applikationsentwicklerin",
+        "developpeur",
+        "ingénieur développement",
+        "ingénieur d'études",
+        "ingénieur études et développement",
+        "ingénieur développeur",
+        "programador",
+        "programadora",
+        "ingeniero de desarrollo",
+        "desarrollador de software",
+        "softwareontwikkelaar",
+        "software ontwikkelaar",
+        "programmeur",
+        "programistka",
+        "inżynier oprogramowania",
+        "sviluppatore",
+        "sviluppatrice",
+        "programmatore",
+        "programmatrice",
+        "ingegnere del software",
+        "ingegnere software",
+        "software dev engineer",
+        "software dev",
+        "sysdev",
+        "sys dev",
+        "engineer, software",
+        "engineer - software",
+        "engineer (software)",
+        "developer, software",
+        "software-ingenieur",
+        "software ingenieur",
+        "desenvolvedora",
+        "utvikler",
+        "systemudvikler",
+        "softwareudvikler",
+        "ohjelmistokehittäjä"
+      ],
+      "not_titles": [
+        "produktentwickler",
+        "geschäftsentwickler",
+        "business entwickler",
+        "vertrieb",
+        "immobilien",
+        "personalentwickler",
+        "organisationsentwickler",
+        "verfahrensentwickler",
+        "rezepturentwickler",
+        "lebensmittel",
+        "food developer",
+        "food product developer",
+        "culinary",
+        "formulation",
+        "hardware entwickler",
+        "hardware-entwickler",
+        "hardwareentwickler",
+        "elektronikentwickler",
+        "erp-anwendungsentwickler",
+        "programmatore cnc",
+        "programador cnc",
+        "programmeur cnc",
+        "cnc-programmierer",
+        "affärsutvecklare",
+        "forretningsudvikler"
+      ]
+    },
+    {
+      "id": "software.eng_manager",
+      "titles": [
+        "manager, engineering",
+        "manager engineering",
+        "manager - engineering",
+        "director of software development",
+        "vice president, engineering",
+        "vice president engineering",
+        "svp engineering",
+        "svp, engineering",
+        "head of technology",
+        "director, software development",
+        "senior manager, software engineering",
+        "manager, software development",
+        "head of software engineering",
+        "head of platform engineering"
+      ],
+      "not_titles": [
+        "manufacturing",
+        "quality engineering manager",
+        "field engineering",
+        "process engineering",
+        "chemical",
+        "packaging",
+        "project manager",
+        "project management",
+        "water",
+        "wastewater",
+        "ビジネス開発",
+        "事業開発"
+      ]
+    },
+    {
+      "id": "ai_ml.applied_scientist",
+      "titles": [
+        "applied science",
+        "applied sciences",
+        "applied science manager",
+        "manager, applied science",
+        "applied science lead"
+      ],
+      "not_titles": [
+        "control systems"
+      ]
+    },
+    {
+      "id": "ml_research",
+      "titles": [
+        "llm researcher",
+        "researcher, llm",
+        "researcher - llm",
+        "researcher – llm",
+        "researcher, llms",
+        "researcher – llms",
+        "researcher - llms",
+        "llm research",
+        "research scientist, llm",
+        "research engineer, llm",
+        "nlp researcher"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "ai_ml.ai_engineer",
+      "titles": [
+        "copilot engineer",
+        "copilot developer",
+        "copilot studio",
+        "ki-entwickler",
+        "ki-entwicklerin",
+        "ki entwickler",
+        "ki-engineer",
+        "ki engineer",
+        "ki-ingenieur",
+        "ingénieur ia",
+        "ingénieur ai",
+        "développeur ia",
+        "ingeniero de ia",
+        "ingeniero ia",
+        "ingeniero de inteligencia artificial",
+        "desarrollador ia",
+        "desarrollador de ia",
+        "sviluppatore ai",
+        "ai-ontwikkelaar",
+        "ai-utvecklare",
+        "ai utvecklare",
+        "inżynier ai"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "ai_ml.ai_architect",
+      "titles": [
+        "arquitecto ia",
+        "arquitecto de ia",
+        "arquitecto de inteligencia artificial",
+        "architecte ia",
+        "ki-architekt",
+        "ki architekt"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "ai_ml.ai_consultant",
+      "titles": [
+        "consultor ia",
+        "consultor de ia",
+        "consultant ia",
+        "ai-consultant",
+        "ai advisory consultant"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "ai_ml.forward_deployed",
+      "titles": [
+        "forward deployed engineer",
+        "deployed engineer",
+        "frontier engineer",
+        "forward-deployed engineer",
+        "forward deployed software engineer",
+        "forward deployed ai engineer"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.networking",
+      "titles": [
+        "ingénieur système et réseau",
+        "ingénieur systèmes et réseaux",
+        "ingénieur réseaux et systèmes",
+        "administrateur réseaux",
+        "technicien réseaux",
+        "ingeniero de redes",
+        "técnico de redes",
+        "administrador de redes",
+        "nätverkstekniker",
+        "nätverksingenjör",
+        "netzwerkspezialist",
+        "netzwerk-administrator",
+        "netzwerkadministratorin",
+        "sistemista di rete",
+        "tecnico di rete",
+        "administrator sieci",
+        "inżynier sieci"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.sysadmin",
+      "titles": [
+        "ingénieur système windows",
+        "ingénieur système linux",
+        "ingénieur systèmes windows",
+        "ingénieur système / réseau",
+        "ingénieur système réseau",
+        "administrateur système et réseau",
+        "administrador de sistemas",
+        "systemadministratör",
+        "systemtekniker",
+        "sistemista",
+        "amministratore di sistema",
+        "administrator systemów",
+        "administratorka systemów",
+        "fachinformatiker systemintegration",
+        "fachinformatikerin systemintegration",
+        "windows system engineer",
+        "linux system engineer"
+      ],
+      "not_titles": [
+        "ingénieur système embarqué",
+        "ingénieur systèmes embarqués"
+      ]
+    },
+    {
+      "id": "qa.performance",
+      "titles": [
+        "performance engineer",
+        "performance engineering",
+        "performance test engineer",
+        "load and performance",
+        "performance and load"
+      ],
+      "not_titles": [
+        "performance marketing",
+        "vehicle performance",
+        "aircraft performance",
+        "engine performance",
+        "battery performance",
+        "thermal",
+        "powertrain",
+        "flight performance",
+        "sales performance",
+        "paid",
+        "media",
+        "aerodynamic",
+        "propulsion",
+        "combustion",
+        "chassis",
+        "hvac",
+        "building",
+        "gpu",
+        "cpu",
+        "power &",
+        "power and",
+        "kernel",
+        "compiler",
+        "camera",
+        "bess",
+        "silicon",
+        "hardware",
+        "soc",
+        "webkit",
+        "javascript engine",
+        "accelerator",
+        "neuron",
+        "inference",
+        "quant"
+      ]
+    },
+    {
+      "id": "backend",
+      "titles": [
+        "バックエンドエンジニア",
+        "バックエンド開発",
+        "サーバーサイドエンジニア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "frontend",
+      "titles": [
+        "フロントエンドエンジニア",
+        "フロントエンド開発"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "fullstack",
+      "titles": [
+        "フルスタックエンジニア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "mobile",
+      "titles": [
+        "アプリエンジニア",
+        "iosエンジニア",
+        "androidエンジニア",
+        "モバイルエンジニア",
+        "スマホアプリ"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra",
+      "titles": [
+        "インフラエンジニア",
+        "インフラ構築",
+        "インフラ設計",
+        "基盤エンジニア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.cloud",
+      "titles": [
+        "クラウドエンジニア",
+        "awsエンジニア",
+        "azureエンジニア",
+        "gcpエンジニア",
+        "クラウドインフラ"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.networking",
+      "titles": [
+        "ネットワークエンジニア",
+        "ネットワーク構築",
+        "nwエンジニア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.sysadmin",
+      "titles": [
+        "サーバーエンジニア",
+        "サーバエンジニア",
+        "システム管理者"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.it_ops",
+      "titles": [
+        "社内se",
+        "社内システムエンジニア",
+        "情報システム",
+        "情シス",
+        "社内it"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "infra.it_support",
+      "titles": [
+        "ヘルプデスク",
+        "テクニカルサポート",
+        "サポートエンジニア",
+        "インフラ運用保守",
+        "運用監視"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "security",
+      "titles": [
+        "セキュリティエンジニア",
+        "情報セキュリティ",
+        "セキュリティコンサルタント"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "data_eng",
+      "titles": [
+        "データエンジニア",
+        "データ基盤",
+        "データアナリスト"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "data_science",
+      "titles": [
+        "データサイエンティスト"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "ai_ml.ai_engineer",
+      "titles": [
+        "aiエンジニア",
+        "機械学習エンジニア",
+        "生成aiエンジニア",
+        "llmエンジニア",
+        "ai開発エンジニア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "qa",
+      "titles": [
+        "qaエンジニア",
+        "テストエンジニア",
+        "品質保証エンジニア",
+        "qa/テスト"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "software",
+      "titles": [
+        "ソフトウェアエンジニア",
+        "システムエンジニア",
+        "アプリケーションエンジニア",
+        "webエンジニア",
+        "プログラマー",
+        "プログラマ",
+        "ソフトウェア開発",
+        "システム開発",
+        "web開発",
+        "アプリケーション開発",
+        "javaエンジニア",
+        "phpエンジニア",
+        "pythonエンジニア",
+        "rubyエンジニア",
+        "goエンジニア",
+        "c#エンジニア",
+        "テックリード"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "embedded_hw.embedded_sw",
+      "titles": [
+        "組み込みエンジニア",
+        "組込みエンジニア",
+        "組込みソフト",
+        "組み込みソフト",
+        "制御ソフト",
+        "ファームウェア"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "program_mgmt.project_manager",
+      "titles": [
+        "プロジェクトマネージャー",
+        "プロジェクトマネージャ"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "software.eng_manager",
+      "titles": [
+        "エンジニアリングマネージャー",
+        "開発マネージャー",
+        "開発責任者"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "gtm_eng.sales_engineer",
+      "titles": [
+        "セールスエンジニア",
+        "プリセールス"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "consulting.it",
+      "titles": [
+        "itコンサルタント",
+        "システムコンサルタント",
+        "dxコンサルタント"
+      ],
+      "not_titles": []
+    },
+    {
+      "id": "software.sap",
+      "titles": [
+        "sapコンサルタント"
+      ],
+      "not_titles": []
+    }
+  ]
+}

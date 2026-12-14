@@ -1,0 +1,3685 @@
+{
+ "domain": "business",
+ "nodes": [
+  {
+   "id": "product",
+   "name": "Product Management",
+   "kind": "field",
+   "parents": [],
+   "related": [
+    {
+     "id": "design",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing",
+     "w": 0.4
+    },
+    {
+     "id": "data_eng",
+     "w": 0.3
+    }
+   ],
+   "titles": [],
+   "not_titles": [],
+   "skills": [
+    "product strategy",
+    "roadmap",
+    "user research",
+    "a/b testing",
+    "sql",
+    "jira",
+    "stakeholder management",
+    "agile"
+   ],
+   "n_titles_90d": 0,
+   "examples": []
+  },
+  {
+   "id": "product.pm",
+   "name": "Product Manager",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [
+    {
+     "id": "product.technical_pm",
+     "w": 0.8
+    },
+    {
+     "id": "product.apm",
+     "w": 0.8
+    },
+    {
+     "id": "product.ai_pm",
+     "w": 0.7
+    },
+    {
+     "id": "product.growth_pm",
+     "w": 0.7
+    },
+    {
+     "id": "product.data_pm",
+     "w": 0.6
+    },
+    {
+     "id": "product.leadership",
+     "w": 0.6
+    },
+    {
+     "id": "product.product_ops",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "product manager",
+    "product managers",
+    "product management",
+    "produktmanager",
+    "product mgr",
+    "founding product manager",
+    "founding pm",
+    "digital product manager",
+    "group product manager"
+   ],
+   "not_titles": [
+    "product marketing",
+    "sales",
+    "project manager"
+   ],
+   "skills": [
+    "product strategy",
+    "roadmap",
+    "user research",
+    "a/b testing",
+    "sql",
+    "jira",
+    "stakeholder management",
+    "agile"
+   ],
+   "n_titles_90d": 8989,
+   "examples": [
+    "Product Manager",
+    "Senior Product Manager",
+    "Technical Product Manager",
+    "Principal Product Manager",
+    "Associate Product Manager"
+   ]
+  },
+  {
+   "id": "product.apm",
+   "name": "Associate / Junior Product Manager",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.growth",
+     "w": 0.4
+    },
+    {
+     "id": "product.product_analyst",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "associate product manager",
+    "apm",
+    "junior product manager",
+    "jr product manager",
+    "jr. product manager",
+    "assistant product manager",
+    "product management intern",
+    "product manager intern",
+    "product intern",
+    "product management internship",
+    "product internship",
+    "product management trainee",
+    "rotational product manager",
+    "product management associate",
+    "associate product owner",
+    "junior product owner",
+    "product owner jr",
+    "product associate",
+    "product management fellow",
+    "entry level product manager"
+   ],
+   "not_titles": [
+    "marketing",
+    "sales",
+    "engineer"
+   ],
+   "skills": [
+    "user research",
+    "sql",
+    "jira",
+    "figma",
+    "a/b testing",
+    "analytics",
+    "agile"
+   ],
+   "n_titles_90d": 318,
+   "examples": [
+    "Associate Product Manager",
+    "Product Management Intern",
+    "Assistant Product Manager",
+    "Product Manager Intern",
+    "Junior Product Manager"
+   ],
+   "note": "Early-career entry point; key node for APM job seekers."
+  },
+  {
+   "id": "product.leadership",
+   "name": "Product Leadership (Head / Director / VP / CPO)",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [],
+   "titles": [
+    "head of product",
+    "vp product",
+    "vp of product",
+    "vp, product",
+    "vice president of product",
+    "vice president, product",
+    "director of product",
+    "director, product",
+    "product director",
+    "chief product officer",
+    "cpo",
+    "product lead",
+    "lead product manager",
+    "principal product manager",
+    "staff product manager",
+    "group product manager",
+    "director of product management",
+    "director, product management",
+    "vp, product management",
+    "product leader",
+    "product head",
+    "head - product",
+    "head, product"
+   ],
+   "not_titles": [
+    "drug product",
+    "scientist",
+    "product marketing",
+    "product sales",
+    "sales",
+    "product design",
+    "product engineering",
+    "product security",
+    "product development engineer"
+   ],
+   "skills": [
+    "product strategy",
+    "roadmap",
+    "leadership",
+    "okrs",
+    "stakeholder management",
+    "hiring",
+    "p&l"
+   ],
+   "n_titles_90d": 2089,
+   "examples": [
+    "Principal Product Manager",
+    "Lead Product Manager",
+    "Staff Product Manager",
+    "Director, Product Management",
+    "Group Product Manager"
+   ]
+  },
+  {
+   "id": "product.product_owner",
+   "name": "Product Owner",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [
+    {
+     "id": "product.pm",
+     "w": 0.8
+    }
+   ],
+   "titles": [
+    "product owner",
+    "product owners",
+    "scrum product owner",
+    "agile product owner"
+   ],
+   "not_titles": [
+    "business owner",
+    "process owner",
+    "application owner",
+    "technology owner"
+   ],
+   "skills": [
+    "scrum",
+    "agile",
+    "jira",
+    "user stories",
+    "backlog",
+    "stakeholder management",
+    "sprint planning"
+   ],
+   "n_titles_90d": 1505,
+   "examples": [
+    "PRODUCT OWNER",
+    "Senior Product Owner",
+    "Product Owner, Technical - AI Stockbroking",
+    "Product Owner, Technical - AI Neobank",
+    "Product Owner, Technical - AI Investing"
+   ]
+  },
+  {
+   "id": "product.technical_pm",
+   "name": "Technical Product Manager",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [
+    {
+     "id": "software",
+     "w": 0.4
+    },
+    {
+     "id": "infra",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "technical product manager",
+    "technical product owner",
+    "technical product lead",
+    "product owner, technical",
+    "platform product manager",
+    "product manager, platform",
+    "product manager - platform",
+    "api product manager",
+    "infrastructure product manager",
+    "developer platform product manager",
+    "it product manager",
+    "it product owner",
+    "product manager, infrastructure",
+    "product manager, developer"
+   ],
+   "not_titles": [
+    "product marketing"
+   ],
+   "skills": [
+    "apis",
+    "system design",
+    "sql",
+    "jira",
+    "agile",
+    "aws",
+    "roadmap"
+   ],
+   "n_titles_90d": 979,
+   "examples": [
+    "Technical Product Manager",
+    "Senior Technical Product Manager",
+    "Technical Product Lead - AI Investing",
+    "Product Owner, Technical - AI Investing",
+    "Product Owner, Technical - AI Stockbroking"
+   ]
+  },
+  {
+   "id": "product.ai_pm",
+   "name": "AI Product Manager",
+   "kind": "role",
+   "parents": [
+    "product",
+    "ai_ml"
+   ],
+   "parent_w": {
+    "ai_ml": 0.4
+   },
+   "related": [
+    {
+     "id": "ai_ml",
+     "w": 0.6
+    },
+    {
+     "id": "product.technical_pm",
+     "w": 0.6
+    },
+    {
+     "id": "data_science",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "ai product manager",
+    "ai product owner",
+    "ai product lead",
+    "product manager, ai",
+    "product manager - ai",
+    "product manager ai",
+    "ml product manager",
+    "machine learning product manager",
+    "product manager, machine learning",
+    "genai product manager",
+    "generative ai product manager",
+    "llm product manager",
+    "agent product manager",
+    "agentic product manager",
+    "product manager, generative ai",
+    "ai pm",
+    "product manager - genai",
+    "forward deployed product manager",
+    "product manager, ai platform",
+    "senior product manager, ai",
+    "product owner - ai",
+    "product owner, ai",
+    "product lead - ai",
+    "product owner, technical - ai",
+    "technical product manager - ai",
+    "technical product lead - ai",
+    "head of ai product"
+   ],
+   "not_titles": [
+    "product marketing",
+    "engineer"
+   ],
+   "skills": [
+    "llm",
+    "machine learning",
+    "product strategy",
+    "a/b testing",
+    "sql",
+    "rag",
+    "roadmap"
+   ],
+   "n_titles_90d": 899,
+   "examples": [
+    "AI Product Manager",
+    "Product Lead - AI Neobank App",
+    "Product Manager - AI Neobank App",
+    "Product Lead - AI Stockbroking",
+    "Product Owner, Technical - AI Investing"
+   ]
+  },
+  {
+   "id": "product.growth_pm",
+   "name": "Growth Product Manager",
+   "kind": "role",
+   "parents": [
+    "product",
+    "growth_marketing"
+   ],
+   "parent_w": {
+    "growth_marketing": 0.7
+   },
+   "related": [
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "growth product manager",
+    "product manager, growth",
+    "product manager - growth",
+    "product manager growth",
+    "product manager (growth)",
+    "growth pm",
+    "product growth",
+    "product-led growth",
+    "plg",
+    "monetization product manager",
+    "product manager, monetization",
+    "product manager, activation",
+    "product manager, retention",
+    "product manager, onboarding",
+    "growth product lead",
+    "staff product manager, growth",
+    "senior product manager, growth",
+    "senior product manager - growth",
+    "senior product manager (growth)",
+    "growth product owner"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern"
+   ],
+   "skills": [
+    "a/b testing",
+    "experimentation",
+    "sql",
+    "funnel",
+    "retention",
+    "amplitude",
+    "mixpanel"
+   ],
+   "n_titles_90d": 191,
+   "examples": [
+    "Staff Product Manager, Growth",
+    "Senior Growth Product Manager",
+    "Growth Product Manager",
+    "Senior Product Manager - Growth",
+    "Product Growth Lead (Starlink)"
+   ],
+   "note": "Bridge node: growth-minded PMs; strong for early-career product+growth seekers."
+  },
+  {
+   "id": "product.data_pm",
+   "name": "Data Product Manager",
+   "kind": "role",
+   "parents": [
+    "product",
+    "data_eng"
+   ],
+   "parent_w": {
+    "data_eng": 0.4
+   },
+   "related": [
+    {
+     "id": "data_eng",
+     "w": 0.5
+    },
+    {
+     "id": "data_science",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "data product manager",
+    "data product owner",
+    "product manager, data",
+    "product manager - data",
+    "analytics product manager",
+    "data platform product manager",
+    "product manager, analytics"
+   ],
+   "not_titles": [],
+   "skills": [
+    "sql",
+    "data modeling",
+    "data governance",
+    "tableau",
+    "stakeholder management",
+    "roadmap",
+    "python"
+   ],
+   "n_titles_90d": 204,
+   "examples": [
+    "Data Product Manager",
+    "Senior Data Product Manager",
+    "Senior Product Manager, Data Interfaces",
+    "Senior Product Manager - Data Products",
+    "Senior Product Manager, Data"
+   ]
+  },
+  {
+   "id": "product.product_ops",
+   "name": "Product Operations",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [],
+   "titles": [
+    "product operations",
+    "product ops",
+    "product operations manager",
+    "product operations specialist",
+    "product program manager"
+   ],
+   "not_titles": [],
+   "skills": [
+    "jira",
+    "process improvement",
+    "analytics",
+    "documentation",
+    "cross-functional",
+    "sql"
+   ],
+   "n_titles_90d": 247,
+   "examples": [
+    "Product Operations Manager",
+    "Senior Product Operations Manager",
+    "Product Operations Specialist",
+    "Product Operations Intern, Rewards",
+    "Product Operations"
+   ]
+  },
+  {
+   "id": "product.product_strategy",
+   "name": "Product Strategy",
+   "kind": "role",
+   "parents": [
+    "product"
+   ],
+   "related": [
+    {
+     "id": "product.leadership",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "product strategy",
+    "product strategist",
+    "product strategy manager",
+    "product & strategy",
+    "product and strategy",
+    "strategy & product"
+   ],
+   "not_titles": [
+    "product marketing"
+   ],
+   "skills": [
+    "market research",
+    "competitive analysis",
+    "pricing",
+    "financial modeling",
+    "okrs",
+    "strategy"
+   ],
+   "n_titles_90d": 45,
+   "examples": [
+    "Product Strategy Lead - AI Developer Platform",
+    "AI Product Strategy",
+    "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+    "Director-Market Strategy & Product Management",
+    "Product Strategy and Go-To-Market Lead, Consumer Payments"
+   ]
+  },
+  {
+   "id": "product.product_analyst",
+   "name": "Product Analyst",
+   "kind": "role",
+   "parents": [
+    "product",
+    "data_eng"
+   ],
+   "parent_w": {
+    "data_eng": 0.6
+   },
+   "related": [
+    {
+     "id": "data_eng",
+     "w": 0.6
+    },
+    {
+     "id": "data_science",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.5
+    },
+    {
+     "id": "data_eng.product_analytics",
+     "w": 0.95
+    }
+   ],
+   "titles": [
+    "product analyst",
+    "product analytics",
+    "product data analyst",
+    "product data scientist",
+    "product insights"
+   ],
+   "not_titles": [],
+   "skills": [
+    "sql",
+    "python",
+    "a/b testing",
+    "amplitude",
+    "mixpanel",
+    "tableau",
+    "statistics"
+   ],
+   "n_titles_90d": 299,
+   "examples": [
+    "Product Analyst",
+    "Senior Product Analyst",
+    "Product Data Scientist",
+    "Product Data Analyst",
+    "Senior Product Analyst, Digital Measurement"
+   ]
+  },
+  {
+   "id": "growth_marketing",
+   "name": "Growth & Marketing",
+   "kind": "field",
+   "parents": [],
+   "related": [
+    {
+     "id": "product",
+     "w": 0.4
+    },
+    {
+     "id": "data_eng",
+     "w": 0.2
+    }
+   ],
+   "titles": [],
+   "not_titles": [],
+   "skills": [
+    "marketing strategy",
+    "seo",
+    "analytics",
+    "a/b testing",
+    "google ads",
+    "crm",
+    "content"
+   ],
+   "n_titles_90d": 0,
+   "examples": []
+  },
+  {
+   "id": "growth_marketing.growth",
+   "name": "Growth",
+   "kind": "field",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "product.growth_pm",
+     "w": 0.8
+    },
+    {
+     "id": "growth_marketing.performance",
+     "w": 0.8
+    },
+    {
+     "id": "growth_marketing.lifecycle",
+     "w": 0.7
+    },
+    {
+     "id": "growth_marketing.digital_marketing",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.demand_gen",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "growth",
+    "growth marketing",
+    "growth marketer",
+    "growth marketing manager",
+    "head of growth",
+    "growth lead",
+    "growth manager",
+    "growth hacker",
+    "growth hacking",
+    "growth associate",
+    "growth specialist",
+    "growth intern",
+    "growth strategist",
+    "chief growth officer"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "growth platforms",
+    "account manager",
+    "banking",
+    "brokerage",
+    "equity",
+    "growth engineer",
+    "engineer",
+    "product manager",
+    "product designer",
+    "designer",
+    "data scientist",
+    "account director",
+    "growth partner",
+    "professional growth",
+    "customer growth",
+    "consultant, cx strategy",
+    "growth strategy",
+    "real estate",
+    "hospitality",
+    "revenue growth",
+    "relationship",
+    "commercial",
+    "trade growth",
+    "growth product",
+    "product owner",
+    "product growth",
+    "growth pm",
+    "operations specialist",
+    "growth operations"
+   ],
+   "skills": [
+    "a/b testing",
+    "sql",
+    "experimentation",
+    "acquisition",
+    "retention",
+    "funnel",
+    "analytics",
+    "crm"
+   ],
+   "n_titles_90d": 2872,
+   "examples": [
+    "Growth Marketing Manager",
+    "Head of Growth",
+    "Growth Marketing Lead",
+    "Growth Lead",
+    "Growth Manager"
+   ],
+   "note": "'growth' alone is broad: guarded against business-growth sales, banking, growth-equity and engineering/design growth teams."
+  },
+  {
+   "id": "growth_marketing.growth.growth_ops",
+   "name": "Growth Strategy & Operations",
+   "kind": "role",
+   "parents": [
+    "growth_marketing.growth"
+   ],
+   "parent_w": {
+    "growth_marketing.growth": 0.6
+   },
+   "related": [
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.4
+    },
+    {
+     "id": "gtm_eng.gtm_ops",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "growth strategy",
+    "growth operations",
+    "growth ops",
+    "growth strategy & operations",
+    "strategy and operations",
+    "strategy & operations",
+    "bizops",
+    "business operations"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "consulting",
+    "banking",
+    "engineer"
+   ],
+   "skills": [
+    "sql",
+    "excel",
+    "okrs",
+    "analytics",
+    "dashboards",
+    "market research"
+   ],
+   "n_titles_90d": 392,
+   "examples": [
+    "Senior Manager, GTM Strategy & Operations",
+    "Strategy and Operations Senior Associate, Retail Performance Search+, GTM",
+    "Growth Strategy Senior Analyst (Madrid based)",
+    "Growth Strategy Manager - Mandarin speaker (Madrid based)",
+    "Growth Strategy Analyst"
+   ],
+   "note": "Startup bizops/growth-ops roles common for early-career growth generalists."
+  },
+  {
+   "id": "growth_marketing.growth.growth_engineer",
+   "name": "Growth Engineer",
+   "kind": "role",
+   "parents": [
+    "growth_marketing.growth"
+   ],
+   "parent_w": {
+    "growth_marketing.growth": 0.5
+   },
+   "related": [
+    {
+     "id": "fullstack",
+     "w": 0.6
+    },
+    {
+     "id": "frontend",
+     "w": 0.5
+    },
+    {
+     "id": "gtm_eng.gtm_engineer",
+     "w": 0.5
+    },
+    {
+     "id": "product.growth_pm",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "growth engineer",
+    "growth engineering",
+    "software engineer, growth",
+    "ai engineer, growth",
+    "full stack engineer, growth",
+    "frontend engineer, growth",
+    "engineering lead, full stack, growth"
+   ],
+   "not_titles": [
+    "data engineer",
+    "analytics engineer",
+    "machine learning engineer",
+    "project engineer",
+    "gtm",
+    "content strategist",
+    "content strategy",
+    "content writer",
+    "content creator",
+    "content manager",
+    "content specialist",
+    "content editor",
+    "content producer",
+    "copywriter",
+    "copy editor",
+    "journalist",
+    "reporter",
+    "editorial",
+    "marketer",
+    "brand strategist",
+    "communications manager",
+    "communications officer",
+    "communications specialist",
+    "communications lead",
+    "public relations",
+    "social media",
+    "account executive",
+    "account manager",
+    "business development",
+    "recruiter",
+    "talent acquisition",
+    "sourcer",
+    "trainer",
+    "teacher",
+    "tutor",
+    "instructor",
+    "lecturer",
+    "sales manager",
+    "sales representative",
+    "sales executive"
+   ],
+   "skills": [
+    "javascript",
+    "react",
+    "typescript",
+    "a/b testing",
+    "sql",
+    "analytics",
+    "feature flags"
+   ],
+   "n_titles_90d": 97,
+   "examples": [
+    "Growth Engineer",
+    "Software Engineer, Growth",
+    "Engineering Lead, Full Stack, Growth Team",
+    "Staff Software Engineer, Growth",
+    "Growth Engineer "
+   ]
+  },
+  {
+   "id": "growth_marketing.performance",
+   "name": "Performance / Paid Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.digital_marketing",
+     "w": 0.8
+    },
+    {
+     "id": "growth_marketing.demand_gen",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "performance marketing",
+    "performance marketer",
+    "paid media",
+    "paid social",
+    "paid search",
+    "paid ads",
+    "paid acquisition",
+    "ppc",
+    "pay per click",
+    "sem lead",
+    "sem manager",
+    "sem specialist",
+    "sem executive",
+    "sem analyst",
+    "seo/sem",
+    "seo & sem",
+    "sem/ppc",
+    "manager, sem",
+    "director, sem",
+    "sem & ppc",
+    "search engine marketing",
+    "google ads",
+    "meta ads",
+    "facebook ads",
+    "media buyer",
+    "media buying",
+    "user acquisition",
+    "ua manager",
+    "programmatic",
+    "acquisition marketing",
+    "digital advertising",
+    "ads specialist",
+    "ad operations",
+    "sea manager"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "software",
+    "developer",
+    "engineer"
+   ],
+   "skills": [
+    "google ads",
+    "meta ads",
+    "ppc",
+    "roas",
+    "cac",
+    "ga4",
+    "attribution"
+   ],
+   "n_titles_90d": 1591,
+   "examples": [
+    "Performance Marketing Manager",
+    "Performance Marketing Executive",
+    "performance marketing specialist",
+    "Performance Marketer",
+    "Senior Performance Marketing Manager"
+   ]
+  },
+  {
+   "id": "growth_marketing.seo",
+   "name": "SEO",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.content",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.performance",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.digital_marketing",
+     "w": 0.7
+    },
+    {
+     "id": "growth_marketing.content.content_writing",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "seo",
+    "search engine optimization",
+    "search engine optimisation",
+    "aeo",
+    "answer engine optimization",
+    "generative engine optimization",
+    "organic search",
+    "technical seo",
+    "link building",
+    "off page seo",
+    "on page seo"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "content writer",
+    "copywriter"
+   ],
+   "skills": [
+    "seo",
+    "keyword research",
+    "google search console",
+    "ahrefs",
+    "semrush",
+    "technical seo",
+    "ga4",
+    "link building"
+   ],
+   "n_titles_90d": 1459,
+   "examples": [
+    "SEO Executive",
+    "SEO Specialist",
+    "SEO Intern",
+    "SEO Manager",
+    "SEO Analyst"
+   ],
+   "note": "SEO content writers go to content_writing, not here."
+  },
+  {
+   "id": "growth_marketing.lifecycle",
+   "name": "Lifecycle / CRM Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.marketing_ops",
+     "w": 0.5
+    },
+    {
+     "id": "product.growth_pm",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "lifecycle marketing",
+    "lifecycle marketer",
+    "lifecycle manager",
+    "lifecycle & crm",
+    "crm & lifecycle",
+    "crm marketing",
+    "crm manager",
+    "crm lead",
+    "crm executive",
+    "crm specialist",
+    "crm & retention",
+    "crm/retention",
+    "email marketing",
+    "email marketer",
+    "retention marketing",
+    "retention marketer",
+    "customer marketing",
+    "loyalty marketing",
+    "engagement marketing",
+    "push notifications",
+    "customer lifecycle",
+    "marketing crm",
+    "crm and lifecycle",
+    "crm & email"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "developer",
+    "consultant",
+    "administrator",
+    "salesforce",
+    "dynamics",
+    "sap",
+    "engineer",
+    "software",
+    "zoho",
+    "architect",
+    "lifecycle account",
+    "copywriter"
+   ],
+   "skills": [
+    "email marketing",
+    "braze",
+    "klaviyo",
+    "hubspot",
+    "crm",
+    "segmentation",
+    "retention",
+    "a/b testing"
+   ],
+   "n_titles_90d": 647,
+   "examples": [
+    "EMAIL MARKETING SPECIALIST",
+    "Email Marketing Executive",
+    "Lifecycle Marketing Manager",
+    "Customer Marketing Manager",
+    "Senior Lifecycle Marketing Manager"
+   ]
+  },
+  {
+   "id": "growth_marketing.content",
+   "name": "Content Marketing & Strategy",
+   "kind": "field",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.seo",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.brand",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "content marketing",
+    "content marketer",
+    "content marketeer",
+    "content strategy",
+    "content strategist",
+    "content lead",
+    "head of content",
+    "content manager",
+    "editorial lead",
+    "managing editor",
+    "content & community",
+    "content and community",
+    "thought leadership"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "writer",
+    "copywriter",
+    "content moderator",
+    "content moderation",
+    "content safety",
+    "trust and safety",
+    "engineering manager",
+    "product manager",
+    "content developer",
+    "knowledge content",
+    "documentation",
+    "content engineer",
+    "markenbotschafter"
+   ],
+   "skills": [
+    "content strategy",
+    "seo",
+    "copywriting",
+    "storytelling",
+    "editorial",
+    "analytics",
+    "content marketing"
+   ],
+   "n_titles_90d": 511,
+   "examples": [
+    "Content Marketing Manager",
+    "Content Marketing Specialist",
+    "CONTENT MARKETEER",
+    "Content Marketing Executive",
+    "Content Marketing Manager, B2b Marketing"
+   ],
+   "note": "Content strategy/marketing only; pure writing roles split out to content_writing."
+  },
+  {
+   "id": "growth_marketing.content.content_writing",
+   "name": "Content Writing / Copywriting",
+   "kind": "role",
+   "parents": [
+    "growth_marketing.content"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.social",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "content writer",
+    "copywriter",
+    "copy writer",
+    "copywriting",
+    "seo content writer",
+    "seo writer",
+    "blog writer",
+    "marketing writer",
+    "marketing content writer",
+    "content creator",
+    "content creation",
+    "ugc creator",
+    "scriptwriter"
+   ],
+   "not_titles": [
+    "technical writer",
+    "technical content writer",
+    "documentation",
+    "train ai models",
+    "ai trainer",
+    "grant writer",
+    "medical writer",
+    "system administrator"
+   ],
+   "skills": [
+    "copywriting",
+    "seo",
+    "blogging",
+    "editing",
+    "content writing",
+    "canva",
+    "research"
+   ],
+   "n_titles_90d": 328,
+   "examples": [
+    "SEO Content Writer",
+    "Marketing Content Creator",
+    "AI Content Creator",
+    "Marketing Content Writer",
+    "Copywriter - eCommerce Email Marketing Agency"
+   ],
+   "note": "Kept separate from content strategy so writer posts don't flood strategy matches."
+  },
+  {
+   "id": "growth_marketing.social",
+   "name": "Social Media & Influencer Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.content",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.community",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.brand",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "social media",
+    "social media marketing",
+    "social marketing",
+    "influencer marketing",
+    "creator marketing",
+    "creator partnerships",
+    "influencer",
+    "tiktok",
+    "instagram"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "social worker",
+    "social security",
+    "social care"
+   ],
+   "skills": [
+    "social media",
+    "instagram",
+    "tiktok",
+    "linkedin",
+    "canva",
+    "content creation",
+    "analytics",
+    "influencer"
+   ],
+   "n_titles_90d": 1529,
+   "examples": [
+    "Social Media Marketing Intern",
+    "Social Media Marketing Executive",
+    "Social Media Marketing Manager",
+    "Influencer Marketing Manager",
+    "Influencer Marketing"
+   ]
+  },
+  {
+   "id": "growth_marketing.community",
+   "name": "Community",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "gtm_eng.devrel",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.social",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "community manager",
+    "community marketing",
+    "community lead",
+    "community growth",
+    "community builder",
+    "community management",
+    "community & partnerships",
+    "community and partnerships",
+    "community coordinator",
+    "community coördinator",
+    "head of community",
+    "community marketer",
+    "community engagement",
+    "creator community",
+    "community program"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "community banking",
+    "community health",
+    "community nurse",
+    "community care",
+    "community support worker",
+    "community pharmacy",
+    "community development officer",
+    "talent community",
+    "data scientist",
+    "engineer"
+   ],
+   "skills": [
+    "community building",
+    "discord",
+    "slack",
+    "events",
+    "social media",
+    "engagement",
+    "content"
+   ],
+   "n_titles_90d": 69,
+   "examples": [
+    "Community Manager",
+    "Community Growth Associate",
+    "Creator Community & Growth Lead",
+    "Customer Marketing & Community Manager",
+    "Senior Developer Community Manager"
+   ]
+  },
+  {
+   "id": "growth_marketing.product_marketing",
+   "name": "Product Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing",
+    "product"
+   ],
+   "parent_w": {
+    "product": 0.5
+   },
+   "related": [
+    {
+     "id": "product.pm",
+     "w": 0.5
+    },
+    {
+     "id": "gtm_eng.technical_marketing",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "product marketing",
+    "product marketer",
+    "pmm",
+    "go-to-market manager",
+    "go to market manager",
+    "gtm manager",
+    "solutions marketing",
+    "solution marketing",
+    "industry marketing",
+    "launch marketing",
+    "competitive intelligence"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern"
+   ],
+   "skills": [
+    "positioning",
+    "messaging",
+    "go-to-market",
+    "competitive analysis",
+    "sales enablement",
+    "launch",
+    "market research"
+   ],
+   "n_titles_90d": 1624,
+   "examples": [
+    "Product Marketing Manager",
+    "Senior Product Marketing Manager",
+    "Product Marketing Lead",
+    "Director, Product Marketing",
+    "Head of Product Marketing"
+   ]
+  },
+  {
+   "id": "growth_marketing.brand",
+   "name": "Brand & Marketing Communications",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.content",
+     "w": 0.4
+    },
+    {
+     "id": "design.visual_design",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "brand manager",
+    "brand marketing",
+    "brand marketer",
+    "brand strategist",
+    "brand strategy",
+    "brand lead",
+    "head of brand",
+    "brand director",
+    "associate brand manager",
+    "assistant brand manager",
+    "brand executive",
+    "brand management",
+    "marketing communications",
+    "marketing communication",
+    "marcom",
+    "marcomms",
+    "integrated marketing",
+    "creative marketing",
+    "creative strategist",
+    "trade marketing",
+    "pr manager",
+    "public relations",
+    "brand partnerships"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "brand ambassador",
+    "brand promoter",
+    "markenbotschafter",
+    "brand representative",
+    "brand protection",
+    "internal communications",
+    "communications engineer",
+    "network",
+    "telecommunications"
+   ],
+   "skills": [
+    "brand strategy",
+    "positioning",
+    "campaigns",
+    "market research",
+    "pr",
+    "agency management",
+    "consumer insights"
+   ],
+   "n_titles_90d": 1544,
+   "examples": [
+    "BRAND MANAGER",
+    "Brand Marketing Manager",
+    "Marketing Communications Manager",
+    "SENIOR BRAND MANAGER",
+    "Integrated Marketing Manager"
+   ],
+   "note": "Includes FMCG brand/trade marketing; brand ambassador/promoter (field sales) guarded out."
+  },
+  {
+   "id": "growth_marketing.demand_gen",
+   "name": "Demand Generation & Partner Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.field_marketing",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.marketing_ops",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "demand generation",
+    "demand gen",
+    "account based marketing",
+    "account-based marketing",
+    "abm",
+    "pipeline marketing",
+    "b2b marketing",
+    "inbound marketing",
+    "marketing development representative",
+    "campaign manager",
+    "campaign marketing",
+    "marketing campaign",
+    "partner marketing",
+    "channel marketing",
+    "affiliate marketing",
+    "affiliate manager",
+    "alliance marketing",
+    "ecosystem marketing"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "cold calling",
+    "call center"
+   ],
+   "skills": [
+    "hubspot",
+    "salesforce",
+    "marketo",
+    "abm",
+    "lead generation",
+    "linkedin ads",
+    "webinars",
+    "campaigns"
+   ],
+   "n_titles_90d": 939,
+   "examples": [
+    "Demand Generation Manager",
+    "Partner Marketing Manager",
+    "Senior Demand Generation Manager",
+    "Demand Generation Lead",
+    "Channel Marketing Manager"
+   ]
+  },
+  {
+   "id": "growth_marketing.field_marketing",
+   "name": "Field & Event Marketing",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.demand_gen",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "field marketing",
+    "field marketer",
+    "event marketing",
+    "events marketing",
+    "event marketer",
+    "experiential marketing",
+    "regional marketing",
+    "local marketing",
+    "territory marketing"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "field-based sales",
+    "home health",
+    "liaison",
+    "field service",
+    "field engineer"
+   ],
+   "skills": [
+    "events",
+    "trade shows",
+    "salesforce",
+    "budget management",
+    "campaigns",
+    "vendor management"
+   ],
+   "n_titles_90d": 839,
+   "examples": [
+    "Field Marketing Manager",
+    "Senior Field Marketing Manager",
+    "Field Marketing Executive",
+    "Event Marketing Manager",
+    "Regional Marketing Manager"
+   ]
+  },
+  {
+   "id": "growth_marketing.marketing_ops",
+   "name": "Marketing Operations & Automation",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.lifecycle",
+     "w": 0.5
+    },
+    {
+     "id": "gtm_eng.gtm_engineer",
+     "w": 0.6
+    },
+    {
+     "id": "gtm_eng.gtm_ops",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "marketing operations",
+    "marketing ops",
+    "marketing automation",
+    "martech",
+    "marketing technology",
+    "marketing technologist",
+    "marketing systems",
+    "hubspot specialist",
+    "hubspot admin",
+    "marketo",
+    "pardot",
+    "marketing engineer",
+    "campaign operations"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "marketing cloud developer"
+   ],
+   "skills": [
+    "hubspot",
+    "marketo",
+    "salesforce",
+    "marketing automation",
+    "zapier",
+    "attribution",
+    "sql"
+   ],
+   "n_titles_90d": 813,
+   "examples": [
+    "MARKETING OPERATIONS MANAGER",
+    "Marketing Operations Specialist",
+    "Marketing Automation Specialist",
+    "MarTech Multi-Solution Technical Architect",
+    "MarTech Multi-Solution Architect"
+   ]
+  },
+  {
+   "id": "growth_marketing.marketing_analytics",
+   "name": "Marketing Analytics & Science",
+   "kind": "role",
+   "parents": [
+    "growth_marketing",
+    "data_eng"
+   ],
+   "parent_w": {
+    "data_eng": 0.5
+   },
+   "related": [
+    {
+     "id": "data_eng",
+     "w": 0.6
+    },
+    {
+     "id": "data_science",
+     "w": 0.6
+    },
+    {
+     "id": "product.product_analyst",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.performance",
+     "w": 0.5
+    },
+    {
+     "id": "data_science.marketing_science",
+     "w": 0.7
+    }
+   ],
+   "titles": [
+    "marketing analytics",
+    "marketing analyst",
+    "marketing data analyst",
+    "marketing data scientist",
+    "marketing science",
+    "marketing scientist",
+    "marketing measurement",
+    "marketing mix",
+    "media mix",
+    "mmm",
+    "marketing insights",
+    "marketing intelligence",
+    "digital marketing analyst",
+    "growth analyst",
+    "growth analytics",
+    "acquisition analyst",
+    "marketing experimentation",
+    "web analytics",
+    "web analyst",
+    "digital analytics",
+    "digital analyst",
+    "consumer insights",
+    "market research analyst",
+    "customer insights",
+    "marketing effectiveness"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "professor",
+    "faculty",
+    "lecturer",
+    "teacher",
+    "trainer"
+   ],
+   "skills": [
+    "sql",
+    "python",
+    "ga4",
+    "attribution",
+    "tableau",
+    "statistics",
+    "a/b testing",
+    "marketing mix modeling"
+   ],
+   "n_titles_90d": 527,
+   "examples": [
+    "Digital Marketing Analyst",
+    "Marketing Analyst",
+    "AI and Data Science Engineer II - Marketing Measurement",
+    "Growth Analyst",
+    "Sr. Data Scientist - Marketing Experimentation"
+   ]
+  },
+  {
+   "id": "growth_marketing.digital_marketing",
+   "name": "Digital Marketing (generalist)",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.social",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.marketing",
+     "w": 0.7
+    }
+   ],
+   "titles": [
+    "digital marketing",
+    "digital marketer",
+    "online marketing",
+    "internet marketing",
+    "e-commerce marketing",
+    "ecommerce marketing",
+    "marketing digital",
+    "onlinemarketing",
+    "web marketing"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "trainer",
+    "faculty",
+    "teacher",
+    "tutor",
+    "instructor",
+    "lecturer"
+   ],
+   "skills": [
+    "seo",
+    "google ads",
+    "meta ads",
+    "social media",
+    "email marketing",
+    "ga4",
+    "wordpress",
+    "canva"
+   ],
+   "n_titles_90d": 4943,
+   "examples": [
+    "DIGITAL MARKETING EXECUTIVE",
+    "Digital Marketing Intern",
+    "Digital Marketing Specialist",
+    "Digital Marketing Manager",
+    "DIGITAL MARKETING"
+   ],
+   "note": "Mostly India/SMB generalist posts; trainer/faculty teaching jobs guarded out."
+  },
+  {
+   "id": "growth_marketing.marketing",
+   "name": "Marketing (generalist & leadership)",
+   "kind": "role",
+   "parents": [
+    "growth_marketing"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.brand",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.product_marketing",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "marketing",
+    "marketeer",
+    "marketer",
+    "cmo",
+    "chief marketing officer",
+    "werkstudent marketing",
+    "marketingmanager"
+   ],
+   "not_titles": [
+    "business development",
+    "sales executive",
+    "telecaller",
+    "tele caller",
+    "telemarketing",
+    "tele marketing",
+    "tele-marketing",
+    "customer success",
+    "recruiter",
+    "sourcer",
+    "talent acquisition",
+    "account executive",
+    "sales representative",
+    "sales development",
+    "relationship manager",
+    "relationship executive",
+    "inside sales",
+    "field sales",
+    "sales officer",
+    "sales associate",
+    "sales agent",
+    "sales & marketing",
+    "sales and marketing",
+    "marketing & sales",
+    "marketing and sales",
+    "sales marketing",
+    "sales/marketing",
+    "marketing/sales",
+    "sales manager",
+    "sales head",
+    "head of sales",
+    "bde",
+    "bdm",
+    "sales consultant",
+    "sales specialist",
+    "sales coordinator",
+    "sales intern",
+    "marketing cloud",
+    "salesforce",
+    "pharmaceutical sales",
+    "medical representative",
+    "trainer",
+    "faculty",
+    "teacher",
+    "tutor",
+    "marketing representative",
+    "liaison",
+    "home health",
+    "visual merchandiser",
+    "promoter",
+    "door to door",
+    "marketing development representative",
+    "markenbotschafter",
+    "fachkaufmann",
+    "professor",
+    "lecturer"
+   ],
+   "skills": [
+    "marketing strategy",
+    "campaigns",
+    "social media",
+    "seo",
+    "crm",
+    "analytics",
+    "budget management",
+    "market research"
+   ],
+   "n_titles_90d": 23579,
+   "examples": [
+    "Marketing Manager",
+    "DIGITAL MARKETING EXECUTIVE",
+    "Digital Marketing Intern",
+    "Digital Marketing Specialist",
+    "Digital Marketing Manager"
+   ],
+   "note": "Catch-all for generic marketing titles after sales-hybrid guard; specific nodes also tag."
+  },
+  {
+   "id": "design",
+   "name": "Design",
+   "kind": "field",
+   "parents": [],
+   "related": [
+    {
+     "id": "product",
+     "w": 0.5
+    },
+    {
+     "id": "frontend",
+     "w": 0.3
+    }
+   ],
+   "titles": [],
+   "not_titles": [],
+   "skills": [
+    "figma",
+    "user research",
+    "prototyping",
+    "wireframing",
+    "design systems",
+    "usability testing",
+    "interaction design"
+   ],
+   "n_titles_90d": 0,
+   "examples": []
+  },
+  {
+   "id": "design.product_design",
+   "name": "Product Designer",
+   "kind": "role",
+   "parents": [
+    "design"
+   ],
+   "related": [
+    {
+     "id": "design.ux_design",
+     "w": 0.9
+    },
+    {
+     "id": "product",
+     "w": 0.4
+    },
+    {
+     "id": "design.ux_research",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "product designer",
+    "founding designer",
+    "founding product designer",
+    "head of design",
+    "design lead",
+    "lead designer",
+    "design manager",
+    "director of design",
+    "vp design",
+    "vp of design",
+    "principal designer",
+    "staff designer",
+    "digital product designer",
+    "experience designer",
+    "product design intern",
+    "design intern"
+   ],
+   "not_titles": [
+    "mechanical",
+    "civil",
+    "structural",
+    "hardware",
+    "physical design",
+    "chip",
+    "asic",
+    "rtl",
+    "verification",
+    "pcb",
+    "circuit",
+    "interior",
+    "fashion",
+    "landscape",
+    "instructional",
+    "learning experience",
+    "electrical",
+    "analog",
+    "layout",
+    "piping",
+    "hvac",
+    "architectural",
+    "game designer",
+    "level designer",
+    "jewelry",
+    "jewellery",
+    "textile",
+    "print",
+    "cad",
+    "solution design",
+    "database",
+    "system design",
+    "test design",
+    "product design engineer",
+    "design engineer",
+    "engineer",
+    "graphic",
+    "web designer",
+    "website designer",
+    "marketing designer",
+    "motion",
+    "visual designer",
+    "brand designer",
+    "ux",
+    "ui/ux",
+    "ui designer",
+    "ui developer",
+    "service designer",
+    "multimedia",
+    "video",
+    "3d",
+    "designer and developer",
+    "designer/developer",
+    "web page designer",
+    "creative designer",
+    "brand design",
+    "process design",
+    "organizational design",
+    "solution designer",
+    "integration designer",
+    "sound",
+    "game"
+   ],
+   "skills": [
+    "figma",
+    "prototyping",
+    "user research",
+    "design systems",
+    "wireframing",
+    "usability testing",
+    "interaction design"
+   ],
+   "n_titles_90d": 180,
+   "examples": [
+    "FOUNDING PRODUCT DESIGNER",
+    "AI Phone - Product Designer",
+    "Senior Product Designer, Growth",
+    "Lead Product Designer - Incubator",
+    "Senior Product Designer - Growth"
+   ],
+   "note": "Bare 'designer' catches generic product designers; graphic/web/visual go to their own nodes."
+  },
+  {
+   "id": "design.ux_design",
+   "name": "UX / UI Designer",
+   "kind": "role",
+   "parents": [
+    "design"
+   ],
+   "related": [
+    {
+     "id": "design.product_design",
+     "w": 0.9
+    },
+    {
+     "id": "frontend",
+     "w": 0.3
+    },
+    {
+     "id": "design.web_design",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "ux designer",
+    "ui designer",
+    "ux/ui designer",
+    "ui/ux designer",
+    "ui ux designer",
+    "ux ui designer",
+    "ui-ux designer",
+    "ux-designer",
+    "ux lead",
+    "ux manager",
+    "head of ux",
+    "ux design",
+    "ui design",
+    "ux/ui design",
+    "ui/ux design",
+    "interaction designer",
+    "interaction design",
+    "user experience designer",
+    "user experience design",
+    "user interface designer",
+    "conversational designer",
+    "conversation designer",
+    "ux writer",
+    "content designer",
+    "service designer",
+    "design systems",
+    "design system designer",
+    "ux architect",
+    "user experience architect",
+    "ux product designer"
+   ],
+   "not_titles": [
+    "mechanical",
+    "civil",
+    "structural",
+    "hardware",
+    "physical design",
+    "chip",
+    "asic",
+    "rtl",
+    "verification",
+    "pcb",
+    "circuit",
+    "interior",
+    "fashion",
+    "landscape",
+    "instructional",
+    "learning experience",
+    "electrical",
+    "analog",
+    "layout",
+    "piping",
+    "hvac",
+    "architectural",
+    "game designer",
+    "level designer",
+    "jewelry",
+    "jewellery",
+    "textile",
+    "print",
+    "cad",
+    "solution design",
+    "database",
+    "system design",
+    "test design",
+    "ui/ux developer",
+    "ui developer",
+    "ux developer",
+    "engineer",
+    "developer"
+   ],
+   "skills": [
+    "figma",
+    "wireframing",
+    "prototyping",
+    "usability testing",
+    "information architecture",
+    "user flows",
+    "accessibility"
+   ],
+   "n_titles_90d": 188,
+   "examples": [
+    "UI Designer - AI Neobank App",
+    "UX Designer",
+    "Service Designer Digitale Transformation Public Sector (w/m/d) (Berater/in - digitale Transformation)",
+    "UX Designer, AI App",
+    "Senior UX Designer"
+   ],
+   "note": "UX writing / content design / service design folded in (too few posts alone)."
+  },
+  {
+   "id": "design.ux_research",
+   "name": "UX Research",
+   "kind": "role",
+   "parents": [
+    "design"
+   ],
+   "related": [
+    {
+     "id": "design.ux_design",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.marketing_analytics",
+     "w": 0.3
+    },
+    {
+     "id": "product.product_analyst",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "ux researcher",
+    "ux research",
+    "user researcher",
+    "user research",
+    "design researcher",
+    "design research",
+    "usability researcher",
+    "user experience researcher",
+    "user experience research",
+    "quantitative ux researcher"
+   ],
+   "not_titles": [
+    "product manager"
+   ],
+   "skills": [
+    "user interviews",
+    "usability testing",
+    "surveys",
+    "personas",
+    "journey mapping",
+    "user research",
+    "qualitative research"
+   ],
+   "n_titles_90d": 29,
+   "examples": [
+    "UX Researcher",
+    "Senior Quantitative UX Researcher, Merchant Shopping",
+    "Principal UX Researcher",
+    "User Researcher",
+    "Head of UX Research"
+   ]
+  },
+  {
+   "id": "design.ux_engineer",
+   "name": "UX Engineer / Design Technologist",
+   "kind": "role",
+   "parents": [
+    "design",
+    "frontend"
+   ],
+   "parent_w": {
+    "frontend": 0.7
+   },
+   "related": [
+    {
+     "id": "frontend",
+     "w": 0.8
+    },
+    {
+     "id": "design.ux_design",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "ux engineer",
+    "design technologist",
+    "creative technologist",
+    "prototyper",
+    "ux developer",
+    "ux/ui engineer"
+   ],
+   "not_titles": [
+    "mechanical",
+    "civil",
+    "structural",
+    "hardware",
+    "physical design",
+    "chip",
+    "asic",
+    "rtl",
+    "verification",
+    "pcb",
+    "circuit",
+    "interior",
+    "fashion",
+    "landscape",
+    "instructional",
+    "learning experience",
+    "electrical",
+    "analog",
+    "layout",
+    "piping",
+    "hvac",
+    "architectural",
+    "game designer",
+    "level designer",
+    "jewelry",
+    "jewellery",
+    "textile",
+    "print",
+    "cad",
+    "solution design",
+    "database",
+    "system design",
+    "test design",
+    "content strategist",
+    "content strategy",
+    "content writer",
+    "content creator",
+    "content manager",
+    "content specialist",
+    "content editor",
+    "content producer",
+    "copywriter",
+    "copy editor",
+    "journalist",
+    "reporter",
+    "editorial",
+    "marketer",
+    "brand strategist",
+    "communications manager",
+    "communications officer",
+    "communications specialist",
+    "communications lead",
+    "public relations",
+    "social media",
+    "account executive",
+    "account manager",
+    "business development",
+    "recruiter",
+    "talent acquisition",
+    "sourcer",
+    "trainer",
+    "teacher",
+    "tutor",
+    "instructor",
+    "lecturer",
+    "sales manager",
+    "sales representative",
+    "sales executive"
+   ],
+   "skills": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "figma",
+    "design systems",
+    "accessibility",
+    "typescript"
+   ],
+   "n_titles_90d": 97,
+   "examples": [
+    "UI/UX Developer",
+    "Creative Technologist",
+    "Senior UX Engineer",
+    "Staff UX Engineer, Search Design System",
+    "Design Technologist"
+   ]
+  },
+  {
+   "id": "design.visual_design",
+   "name": "Visual / Brand / Graphic Design",
+   "kind": "role",
+   "parents": [
+    "design"
+   ],
+   "parent_w": {
+    "design": 0.7
+   },
+   "related": [
+    {
+     "id": "growth_marketing.brand",
+     "w": 0.4
+    },
+    {
+     "id": "design.product_design",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "visual designer",
+    "visual design",
+    "graphic designer",
+    "graphic design",
+    "graphic designing",
+    "brand designer",
+    "brand design",
+    "marketing designer",
+    "communication designer",
+    "creative designer",
+    "motion designer",
+    "motion graphics",
+    "motion graphic designer",
+    "illustrator",
+    "creative director",
+    "art director",
+    "multimedia designer",
+    "video editor",
+    "presentation designer",
+    "social media designer"
+   ],
+   "not_titles": [
+    "mechanical",
+    "civil",
+    "structural",
+    "hardware",
+    "interior",
+    "fashion",
+    "landscape",
+    "instructional",
+    "jewelry",
+    "jewellery",
+    "textile",
+    "adobe illustrator developer",
+    "visual merchandiser",
+    "visual inspection",
+    "visual localization",
+    "visual erp",
+    "audio visual",
+    "faculty",
+    "trainer"
+   ],
+   "skills": [
+    "photoshop",
+    "illustrator",
+    "indesign",
+    "figma",
+    "typography",
+    "branding",
+    "after effects"
+   ],
+   "n_titles_90d": 380,
+   "examples": [
+    "AI Video Editor",
+    "AI Native Creative Director - EdTech (French fluent )",
+    "Marketing Designer",
+    "Video Editor & AI Content Creator",
+    "Senior Marketing Designer"
+   ],
+   "note": "Graphic/creative/video roles; adjacent to brand marketing."
+  },
+  {
+   "id": "design.web_design",
+   "name": "Web Designer",
+   "kind": "role",
+   "parents": [
+    "design"
+   ],
+   "related": [
+    {
+     "id": "frontend",
+     "w": 0.6
+    },
+    {
+     "id": "design.visual_design",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "web designer",
+    "website designer",
+    "web page designer",
+    "webflow designer",
+    "webflow",
+    "wordpress designer",
+    "landing page designer",
+    "web design"
+   ],
+   "not_titles": [
+    "faculty",
+    "trainer",
+    "teacher"
+   ],
+   "skills": [
+    "html",
+    "css",
+    "webflow",
+    "wordpress",
+    "figma",
+    "responsive design",
+    "seo"
+   ],
+   "n_titles_90d": 126,
+   "examples": [
+    "Web Designer",
+    "Senior Web Designer",
+    "Staff Web Designer",
+    "Website Designer and Developer",
+    "Webflow Developer"
+   ]
+  },
+  {
+   "id": "gtm_eng",
+   "name": "GTM & Solutions Engineering",
+   "kind": "field",
+   "parents": [],
+   "related": [
+    {
+     "id": "product",
+     "w": 0.3
+    },
+    {
+     "id": "software",
+     "w": 0.3
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    }
+   ],
+   "titles": [],
+   "not_titles": [],
+   "skills": [
+    "demos",
+    "solution design",
+    "apis",
+    "poc",
+    "discovery",
+    "salesforce",
+    "presentations"
+   ],
+   "n_titles_90d": 0,
+   "examples": []
+  },
+  {
+   "id": "gtm_eng.sales_engineer",
+   "name": "Sales Engineer / Pre-sales",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "related": [
+    {
+     "id": "gtm_eng.solutions_engineer",
+     "w": 0.9
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "sales engineer",
+    "sales engineering",
+    "presales",
+    "pre-sales",
+    "pre sales",
+    "presales engineer",
+    "presales consultant",
+    "pre-sales consultant",
+    "technical sales",
+    "technical sales engineer",
+    "technical presales",
+    "solutions consultant",
+    "solution consultant",
+    "technical solutions consultant",
+    "value engineer",
+    "demo engineer",
+    "sales architect",
+    "customer engineer",
+    "account engineer"
+   ],
+   "not_titles": [
+    "it sales executive",
+    "sales executive",
+    "account executive",
+    "telecaller",
+    "inside sales",
+    "sales representative",
+    "sales manager",
+    "bench sales",
+    "recruiter",
+    "implementation consultant"
+   ],
+   "skills": [
+    "demos",
+    "poc",
+    "rfp",
+    "solution design",
+    "apis",
+    "salesforce",
+    "discovery"
+   ],
+   "n_titles_90d": 1285,
+   "examples": [
+    "Sales Engineer",
+    "Senior Sales Engineer",
+    "Customer Engineer",
+    "Account Engineer",
+    "Senior IT Solution Consultant"
+   ],
+   "note": "Google 'customer engineer' = pre-sales SE. Pure quota-carrying sales (AE/SDR) excluded."
+  },
+  {
+   "id": "gtm_eng.solutions_engineer",
+   "name": "Solutions Engineer",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "related": [
+    {
+     "id": "gtm_eng.sales_engineer",
+     "w": 0.9
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "solutions engineer",
+    "solution engineer",
+    "solutions engineering",
+    "solution engineering",
+    "ai solutions engineer",
+    "ai solution engineer",
+    "partner engineer",
+    "partner solutions engineer",
+    "channel solutions engineer",
+    "customer solutions engineer",
+    "technical solutions engineer"
+   ],
+   "not_titles": [
+    "support engineer",
+    "technical support"
+   ],
+   "skills": [
+    "demos",
+    "apis",
+    "python",
+    "solution design",
+    "poc",
+    "sql",
+    "integrations"
+   ],
+   "n_titles_90d": 1315,
+   "examples": [
+    "Solutions Engineer",
+    "Senior Solutions Engineer",
+    "AI Solutions Engineer",
+    "Solution Engineer",
+    "Senior Solution Engineer"
+   ],
+   "note": "AI solutions engineer is owned by ai_ml per spec; also tagged here since titles overlap."
+  },
+  {
+   "id": "gtm_eng.solutions_architect",
+   "name": "Solutions Architect (pre-sales / partner)",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "related": [
+    {
+     "id": "infra",
+     "w": 0.5
+    },
+    {
+     "id": "software",
+     "w": 0.4
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    },
+    {
+     "id": "gtm_eng.solutions_engineer",
+     "w": 0.8
+    }
+   ],
+   "titles": [
+    "solutions architect",
+    "solution architect",
+    "partner solutions architect",
+    "customer solutions architect",
+    "specialist solutions architect",
+    "delivery solutions architect",
+    "ai solutions architect",
+    "ai solution architect",
+    "go-to-market applied ai architect",
+    "field architect",
+    "field cto"
+   ],
+   "not_titles": [
+    "salesforce",
+    "servicenow",
+    "sap",
+    "oracle",
+    "dynamics",
+    "sfcc",
+    "enterprise architect",
+    "data solution architect",
+    "data solutions architect",
+    "integration architect",
+    "martech"
+   ],
+   "skills": [
+    "aws",
+    "azure",
+    "gcp",
+    "solution design",
+    "cloud architecture",
+    "demos",
+    "poc"
+   ],
+   "n_titles_90d": 2133,
+   "examples": [
+    "Solution Architect",
+    "SOLUTIONS ARCHITECT",
+    "Senior Solutions Architect",
+    "Senior Solution Architect",
+    "AI Solution Architect"
+   ],
+   "note": "Judgement: generic 'solution architect' is partly IT-delivery architecture; platform-implementation SAs guarded out."
+  },
+  {
+   "id": "gtm_eng.gtm_engineer",
+   "name": "GTM Engineer",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.marketing_ops",
+     "w": 0.6
+    },
+    {
+     "id": "growth_marketing.growth.growth_engineer",
+     "w": 0.5
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    },
+    {
+     "id": "data_eng",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "gtm engineer",
+    "go-to-market engineer",
+    "go to market engineer",
+    "gtm systems engineer",
+    "gtm automation engineer",
+    "gtm automation",
+    "gtm systems",
+    "gtm data engineer",
+    "revenue engineer",
+    "revops engineer",
+    "outbound engineer",
+    "ai gtm engineer",
+    "engineer, gtm systems",
+    "engineer, gtm",
+    "ai enablement engineer, gtm"
+   ],
+   "not_titles": [
+    "recruiter",
+    "sourcer"
+   ],
+   "skills": [
+    "clay",
+    "n8n",
+    "zapier",
+    "python",
+    "hubspot",
+    "salesforce",
+    "apis",
+    "sql"
+   ],
+   "n_titles_90d": 278,
+   "examples": [
+    "GTM Engineer",
+    "Senior GTM Engineer",
+    "Go-To-Market Engineer",
+    "GTM Systems Engineer",
+    "Senior AI Enablement Engineer, GTM"
+   ]
+  },
+  {
+   "id": "gtm_eng.gtm_ops",
+   "name": "GTM / Revenue Operations & Strategy",
+   "kind": "role",
+   "parents": [
+    "gtm_eng",
+    "growth_marketing"
+   ],
+   "parent_w": {
+    "growth_marketing": 0.5
+   },
+   "related": [
+    {
+     "id": "growth_marketing.marketing_ops",
+     "w": 0.5
+    },
+    {
+     "id": "gtm_eng.gtm_engineer",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.product_marketing",
+     "w": 0.4
+    }
+   ],
+   "titles": [
+    "revenue operations",
+    "revops",
+    "rev ops",
+    "gtm operations",
+    "gtm strategy",
+    "go-to-market strategy",
+    "go-to-market operations",
+    "gtm strategist",
+    "gtm enablement",
+    "sales enablement",
+    "sales operations",
+    "sales ops",
+    "gtm lead",
+    "head of gtm",
+    "founding gtm",
+    "gtm associate",
+    "go-to-market associate",
+    "go-to-market specialist",
+    "gtm specialist",
+    "gtm"
+   ],
+   "not_titles": [
+    "recruiter",
+    "sourcer",
+    "talent",
+    "account executive",
+    "sales representative",
+    "finance",
+    "financial analyst",
+    "bd specialist",
+    "business development",
+    "product owner",
+    "product manager",
+    "marketing manager",
+    "partnerships manager",
+    "engineer",
+    "gtm systems",
+    "people business partner",
+    "hrbp",
+    "costing",
+    "rtm"
+   ],
+   "skills": [
+    "salesforce",
+    "hubspot",
+    "forecasting",
+    "sql",
+    "territory planning",
+    "dashboards",
+    "revops"
+   ],
+   "n_titles_90d": 991,
+   "examples": [
+    "Revenue Operations Analyst",
+    "GTM Associate",
+    "Senior Manager, GTM Strategy & Operations",
+    "GTM Enablement Manager",
+    "GTM"
+   ],
+   "note": "Judgement: RevOps/GTM strategy added under gtm_eng (adjacent to GTM engineering); not pure sales."
+  },
+  {
+   "id": "gtm_eng.devrel",
+   "name": "Developer Relations",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "related": [
+    {
+     "id": "growth_marketing.community",
+     "w": 0.5
+    },
+    {
+     "id": "growth_marketing.content",
+     "w": 0.4
+    },
+    {
+     "id": "software",
+     "w": 0.4
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "developer relations",
+    "devrel",
+    "developer advocate",
+    "developer advocacy",
+    "developer evangelist",
+    "tech evangelist",
+    "technology evangelist",
+    "ai evangelist",
+    "developer community",
+    "developer marketing",
+    "community engineer"
+   ],
+   "not_titles": [],
+   "skills": [
+    "public speaking",
+    "technical writing",
+    "apis",
+    "sdks",
+    "python",
+    "javascript",
+    "community building"
+   ],
+   "n_titles_90d": 149,
+   "examples": [
+    "Developer Relations Engineer",
+    "Senior Developer Advocate",
+    "Developer Relations",
+    "Developer Advocate",
+    "Developer Evangelist"
+   ]
+  },
+  {
+   "id": "gtm_eng.tam",
+   "name": "Technical Account Manager",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "parent_w": {
+    "gtm_eng": 0.7
+   },
+   "related": [
+    {
+     "id": "gtm_eng.solutions_engineer",
+     "w": 0.5
+    },
+    {
+     "id": "infra",
+     "w": 0.3
+    },
+    {
+     "id": "gtm_eng.implementation",
+     "w": 0.6
+    }
+   ],
+   "titles": [
+    "technical account manager",
+    "technical account management",
+    "tam",
+    "technical customer success",
+    "customer success engineer",
+    "enterprise technical account manager"
+   ],
+   "not_titles": [],
+   "skills": [
+    "account management",
+    "troubleshooting",
+    "apis",
+    "cloud",
+    "onboarding",
+    "escalation",
+    "customer success"
+   ],
+   "n_titles_90d": 186,
+   "examples": [
+    "Technical Account Manager",
+    "Customer Success Engineer",
+    "Senior Customer Success Engineer",
+    "Senior Technical Account Manager",
+    "Cloud Technical Account Manager, ES - SI - Media and Entertainment"
+   ],
+   "note": "Customer success engineer kept here (technical post-sales); plain CSM excluded."
+  },
+  {
+   "id": "gtm_eng.technical_marketing",
+   "name": "Technical Marketing",
+   "kind": "role",
+   "parents": [
+    "gtm_eng",
+    "growth_marketing.product_marketing"
+   ],
+   "parent_w": {
+    "growth_marketing.product_marketing": 0.8
+   },
+   "related": [
+    {
+     "id": "growth_marketing.product_marketing",
+     "w": 0.7
+    },
+    {
+     "id": "gtm_eng.devrel",
+     "w": 0.5
+    }
+   ],
+   "titles": [
+    "technical marketing engineer",
+    "technical marketing",
+    "technical marketer",
+    "technical product marketing",
+    "technical content marketer"
+   ],
+   "not_titles": [
+    "poultry",
+    "feed",
+    "animal"
+   ],
+   "skills": [
+    "demos",
+    "technical writing",
+    "positioning",
+    "apis",
+    "cloud",
+    "benchmarking",
+    "product marketing"
+   ],
+   "n_titles_90d": 117,
+   "examples": [
+    "Technical Product Marketing Manager",
+    "Technical Marketing Engineer",
+    "Technical Marketing Manager",
+    "Principal Technical Marketing Engineer",
+    "Senior Technical Product Marketing Manager"
+   ]
+  },
+  {
+   "id": "gtm_eng.implementation",
+   "name": "Implementation / Onboarding Engineer",
+   "kind": "role",
+   "parents": [
+    "gtm_eng"
+   ],
+   "parent_w": {
+    "gtm_eng": 0.7
+   },
+   "related": [
+    {
+     "id": "gtm_eng.solutions_engineer",
+     "w": 0.6
+    },
+    {
+     "id": "ai_ml",
+     "w": 0.3
+    },
+    {
+     "id": "software",
+     "w": 0.3
+    }
+   ],
+   "titles": [
+    "implementation engineer",
+    "implementation consultant",
+    "implementation specialist",
+    "implementation manager",
+    "onboarding engineer",
+    "customer onboarding engineer",
+    "professional services engineer",
+    "professional services consultant"
+   ],
+   "not_titles": [
+    "network implementation",
+    "sap",
+    "oracle",
+    "dynamics",
+    "workday",
+    "clinical"
+   ],
+   "skills": [
+    "onboarding",
+    "apis",
+    "integrations",
+    "sql",
+    "project management",
+    "configuration",
+    "data migration"
+   ],
+   "n_titles_90d": 291,
+   "examples": [
+    "Implementation Engineer",
+    "Software Implementation Engineer",
+    "Senior Implementation Engineer",
+    "Microsoft AI Business Solutions Implementation Consultant",
+    "Implementation Consultant"
+   ],
+   "note": "Post-sales technical delivery; adjacent to forward deployed (ai_ml)."
+  }
+ ]
+}
