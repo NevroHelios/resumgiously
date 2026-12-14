@@ -1,0 +1,30 @@
+# data and generated artefacts (large; rebuilt by the pipelines)
+/corpus/
+/features/
+/cache/
+/logs/
+/raw/
+/users/*.parquet
+ml/slices/ingest_jobs/skills/cache/
+*.parquet
+*.npy
+*.npz
+*.pt
+*.safetensors
+
+# python / tooling
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# web app runtime data
+/web/data/
+node_modules/
+
+# secrets
+.env
+.env.*
+
+# public resume eval: third-party resume text stays local (sources in eval/users/public_1209/SOURCES.md)
+/eval/users/public_1209/*.txt
