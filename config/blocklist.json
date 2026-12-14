@@ -1,0 +1,6 @@
+{
+ "note": "Companies never shown to any user. name is matched after the same normalisation as company_key (lowercase, punctuation and legal suffixes dropped). Edited by hand; the matcher reloads this file when it changes.",
+ "companies": [
+  {"name": "actcareers", "reason": "mass-posted listings (489 on one Ashby board), no verifiable employer", "added": "2026-12-08"}
+ ]
+}
