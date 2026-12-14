@@ -1,0 +1,58 @@
+{
+ "dev (hand-written, rules built on it)": {
+  "n": 116,
+  "intent_acc": 1.0,
+  "intent_reason_acc": 1.0,
+  "abstain_rate": 0.0,
+  "acc_when_answered": 1.0,
+  "company_extraction": "15/15",
+  "per_lang": {
+   "de": "24/24",
+   "en": "64/64",
+   "hi": "28/28"
+  },
+  "per_intent": {
+   "apply": "11/11",
+   "like": "13/13",
+   "more_like_this": "8/8",
+   "not_interested": "63/63",
+   "question": "12/12",
+   "stop": "9/9"
+  },
+  "errors": []
+ },
+ "holdout (written after the rules, untuned)": {
+  "n": 44,
+  "intent_acc": 0.659,
+  "intent_reason_acc": 0.636,
+  "abstain_rate": 0.295,
+  "acc_when_answered": 0.903,
+  "company_extraction": "2/4",
+  "per_lang": {
+   "de": "6/11",
+   "en": "15/22",
+   "hi": "7/11"
+  },
+  "per_intent": {
+   "apply": "4/4",
+   "like": "2/4",
+   "more_like_this": "1/4",
+   "not_interested": "15/24",
+   "question": "4/4",
+   "stop": "2/4"
+  },
+  "errors": [
+   "like/None -> other/None x2",
+   "not_interested/company -> other/None x2",
+   "not_interested/role -> other/None x2",
+   "not_interested/other -> other/None x2",
+   "more_like_this/None -> other/None x2",
+   "not_interested/level -> other/None x1",
+   "not_interested/level -> not_interested/other x1",
+   "not_interested/pay -> other/None x1",
+   "more_like_this/None -> like/None x1",
+   "stop/None -> not_interested/role x1",
+   "stop/None -> other/None x1"
+  ]
+ }
+}
