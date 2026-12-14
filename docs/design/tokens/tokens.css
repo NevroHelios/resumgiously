@@ -1,0 +1,68 @@
+/* Daily Match with Kit: design tokens. Generated from tokens.json. */
+:root,
+[data-theme="light"] {
+  --bg: #FFE8F0;
+  --surface: #FFFFFF;
+  --panel: #F1EBFF;
+  --soft: #FFF4F8;
+  --outline: #2A1740;
+  --shadow: #2A1740;
+  --text: #2A1740;
+  --muted: #6B5A82;
+  --accent: #7B4DFF;
+  --me-bg: #7B4DFF;
+  --me-text: #FFFFFF;
+  --focus: #7B4DFF;
+  --accent-text: #6B3FF0;
+  --yellow: #FFD93D;
+  --green: #6EE7B7;
+  --pink: #FF8FB1;
+  --blue: #93C5FD;
+  --orange: #FF8A3D;
+  --on-pastel: #1B0F2E;
+  --kit-fur: #FF8A3D;
+  --kit-cheek: #FF8FB1;
+  --kit-ink: #2A1740;
+  --kit-belly: #FFFFFF;
+}
+[data-theme="dark"] {
+  --bg: #18181B;
+  --surface: #27272A;
+  --panel: #3F3F46;
+  --soft: #2E2E32;
+  --outline: #A1A1AA;
+  --shadow: #52525B;
+  --text: #FAFAFA;
+  --muted: #B4B4BC;
+  --accent: #D4D4D8;
+  --me-bg: #D4D4D8;
+  --me-text: #18181B;
+  --focus: #FFD93D;
+  --accent-text: #D4D4D8;
+}
+:root {
+  --font: 'Noto Sans', 'Inter', system-ui, sans-serif;
+  --r-pill: 999px;
+  --r-card: 22px;
+  --r-job: 20px;
+  --r-window: 26px;
+  --r-bubble: 20px;
+  --r-phone: 40px;
+  --r-chip: 30px;
+  --r-tag: 10px;
+  --s-1: 4px;
+  --s-2: 8px;
+  --s-3: 12px;
+  --s-4: 16px;
+  --s-5: 20px;
+  --s-6: 24px;
+  --s-8: 32px;
+  --s-10: 40px;
+  --bw: 3px;
+  --bw-thin: 2.5px;
+  --bw-window: 4px;
+  --sh-card: 0 7px 0 var(--shadow);
+  --sh-button: 0 4px 0 var(--shadow);
+  --sh-window: 0 10px 0 var(--shadow);
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
