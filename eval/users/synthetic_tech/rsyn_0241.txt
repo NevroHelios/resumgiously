@@ -1,0 +1,40 @@
+user_id: rsyn:0241
+stage: new_grad   (graduated 2026)
+country: US   (based in Chicago)
+target: looking for a full-time mobile developer role with opportunities to grow into full-stack engineering, preferably remote or hybrid, in Chicago or distributed teams
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/new_grad/US, seed 700240
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2026, B.S. Computer Science, GPA: 3.72
+
+Technical Skills
+Mobile Development: Swift, Kotlin, SwiftUI, Jetpack Compose, Android Jetpack
+Offline Data Management: Core Data, Room, SQLite, local caching strategies, sync logic with conflict resolution
+Cloud & APIs: REST, GraphQL, Firebase, AWS Amplify
+Tools & Platforms: Xcode, Android Studio, Git, Jira, Figma, Postman
+Testing & DevOps: XCTest, Espresso, unit testing, CI/CD pipelines (GitHub Actions)
+
+Experience
+MobileHive, Chicago, IL Remote, Jun 2024 – Aug 2024
+- Supported development of a fitness tracking app using Swift and Core Data, enabling offline logging of workouts and nutrition with 80% of users reporting reliable access during low connectivity
+- Implemented local sync for activity data using SQLite with conflict resolution logic, reducing data loss by 40% during network outages
+- Collaborated with UX team to refine onboarding flow, resulting in a 15% improvement in user completion rate
+
+Capstone Project, University of Illinois at Chicago, Sep 2025 – Dec 2025
+- Built a student resource app for campus communities using Kotlin and Jetpack Compose, featuring offline access to event calendars and campus maps
+- Designed a sync layer using Room database and Firebase Realtime Database, allowing users to update events even without internet, with data syncing within 30 seconds of reconnection
+- Integrated user authentication via Firebase Auth and implemented secure offline session handling, improving app reliability in high-latency environments
+
+Personal Projects
+TaskFlow | Swift, SwiftUI, Core Data, Firebase
+- Developed a task manager with local persistence and sync capabilities; users can add, edit, and delete tasks offline, with changes syncing when online
+- Implemented a conflict resolution strategy for duplicate entries, reducing data inconsistencies by 60% in user testing
+
+CampusConnect | Kotlin, Android Jetpack, Room, Retrofit
+- Created a student event discovery app with offline map caching and event filtering; tested on 50+ devices with average load time under 2 seconds
+- Added offline sync for event updates, reducing session dropouts by 35% during campus network outages
+
+Achievements
+Ranked top 10% in university’s mobile development capstone competition
+Received Dean’s List for three semesters
+Completed 12+ open-source contributions to mobile dev repositories on GitHub

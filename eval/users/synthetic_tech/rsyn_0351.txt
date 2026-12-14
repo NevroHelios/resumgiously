@@ -1,0 +1,40 @@
+user_id: rsyn:0351
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Raleigh)
+target: remote or hybrid software or data roles involving full-stack development with a focus on backend services, API design, and database optimization using TypeScript, PostgreSQL, and modern JavaScript frameworks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_0_2/US, seed 700350
+
+Education
+North Carolina State University, Raleigh NC 2023 – 2026, Bachelor of Science in Computer Science, GPA: 3.65
+
+Technical Skills
+Backend Development: TypeScript, PHP, Laravel, Express.js, RESTful APIs, JSON, GraphQL
+Frontend Development: Next.js, React, Tailwind CSS, HTML5, CSS3
+Databases: PostgreSQL, MySQL, SQL queries, indexing, query optimization
+DevOps & Tools: Git, Docker, GitHub Actions, Postman, npm, VS Code
+Cloud & Infrastructure: AWS (EC2, S3), Cloudflare, Vercel
+
+Experience
+BrightPath Analytics, Raleigh, NC Remote 2024 – Present
+Full-Stack Developer
+- Built a real-time dashboard using Next.js and PostgreSQL to visualize user engagement metrics for 12,000+ monthly active users, reducing report generation time from 45 minutes to under 5 minutes
+- Implemented role-based access control in a Laravel-based admin panel, improving data security and reducing unauthorized access incidents by 80%
+- Migrated a legacy PHP application to TypeScript and Next.js, improving code maintainability and reducing frontend bugs by 60% over six months
+- Designed and optimized PostgreSQL queries for a user activity log table, cutting query response time by 40% and reducing database load during peak hours
+
+TechNova Inc., Raleigh, NC Remote Internship 2023
+Software Development Intern
+- Assisted in developing a PHP-based e-commerce inventory system using Laravel, supporting 500+ product SKUs and 300+ daily transactions
+- Collaborated on a REST API to sync product data between frontend and backend, improving data consistency and reducing duplicate entries by 15%
+- Wrote automated test scripts in PHPUnit and Jest to improve test coverage from 40% to 70%
+
+Projects
+TaskFlow Manager | Next.js, TypeScript, PostgreSQL, Tailwind CSS
+- Built a task management app with real-time updates and user authentication, supporting 100+ concurrent users in local testing environments
+
+API Guardian | PHP, Laravel, PostgreSQL, Swagger
+- Created a secure API gateway with rate limiting and logging, reducing API abuse by 35% and improving response time by 20% in production testing
+
+Achievements
+Reduced API response latency by 30% through query optimization and index design
+First project to achieve 99% test coverage in a team of five during a sprint challenge

@@ -1,0 +1,32 @@
+user_id: rsyn:0377
+stage: year_1   (1st-2nd year student)
+country: UK   (based in London)
+target: Business intelligence analyst roles focused on data visualization, customer behavior analysis, and operational KPIs using real-world datasets
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/UK, seed 700376
+
+Education
+University of London, London  Sep 2024 – Sep 2028, BSc in Data Science and Business Analytics, 2.1 (76%)
+
+Technical Skills
+Data Visualization: Tableau, Power BI, Python (matplotlib, seaborn), Google Data Studio
+Programming: Python (pandas, numpy, scikit-learn), SQL (basic queries, joins, aggregations)
+Data Analytics: Google Analytics (GA4), data cleaning, exploratory data analysis, dashboards
+Tools: Excel (advanced functions), Jupyter Notebooks, Git (basic)
+Statistics: descriptive statistics, correlation, basic regression
+
+Experience
+London Data Lab, Intern – Data Analysis Assistant, Remote, Jan 2026 – Mar 2026
+- Built a customer segmentation dashboard in Tableau using 12 months of anonymized retail transaction data from 4,200 users, identifying three high-value segments with 18% higher average spend
+- Developed a Python script with pandas to automate monthly data cleaning from Google Analytics exports, reducing processing time from 4 hours to 15 minutes
+- Created a Power BI report tracking website bounce rate and conversion funnel, highlighting a 23% drop in mobile conversion after a UI redesign, prompting a follow-up A/B test
+
+Projects
+Urban Mobility Trends | Python, pandas, Tableau, Google Analytics
+- Analyzed 1.3 million anonymized public transport usage records from Transport for London (TfL) for a 6-month period, identifying peak congestion times and route inefficiencies; built a Tableau dashboard showing daily ridership patterns by zone, used by a student research group to inform a local policy proposal
+
+E-commerce Click-Through Behavior | Python, SQL, Power BI
+- Extracted and cleaned 80,000 user sessions from a small London-based e-commerce startup’s Google Analytics data; used pandas to calculate click-through rates and drop-off points across product pages, revealing a 32% decline in conversion after a new product category launch
+
+Achievements
+Recognized as top student in the University of London’s Data Science Mini-Project Competition (2026)
+Selected as a finalist in the London Data Hackathon 2026 for a project on footfall prediction in city centres

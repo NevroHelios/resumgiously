@@ -1,0 +1,31 @@
+user_id: rsyn:0009
+stage: new_grad   (graduated 2026)
+country: US   (based in Atlanta)
+target: Full-stack developer roles, preferably remote or hybrid, with focus on building scalable web applications using modern JavaScript and PHP frameworks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/US, seed 700008
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2024 – May 2026, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Frontend: HTML5, CSS3, React, Tailwind CSS
+Backend: TypeScript, Node.js, PHP, Laravel
+Databases: PostgreSQL, MongoDB, MySQL
+DevOps & Tools: Git, Docker, GitHub Actions, CI/CD pipelines, REST APIs
+Testing: Jest, PHPUnit, unit and integration testing
+
+Experience
+CodeFlow Labs, Remote Intern, Remote, Jan 2025 – Apr 2025
+- Built a task management interface in React with TypeScript and Node.js, reducing form submission errors by 40% through improved validation and real-time feedback
+- Implemented a CI/CD pipeline using GitHub Actions that automatically runs tests and deploys to staging when code is pushed to main, cutting manual deployment time from 2 hours to 15 minutes
+- Collaborated with a backend team to design and document API endpoints for user authentication, improving frontend-backend communication efficiency by 30%
+
+Capstone Project – E-Commerce Inventory System | Laravel, Vue.js, PostgreSQL
+- Developed a full-stack inventory management system for a small retail business using Laravel for backend logic and Vue.js for a responsive frontend, supporting 100+ product entries and real-time stock updates
+- Integrated role-based access control so store managers and admins could view or edit inventory with different permissions, reducing unauthorized changes by 90%
+- Implemented automated email alerts for low stock using Laravel's queue system, notifying staff when stock dropped below 10 units
+
+Achievements
+Completed a capstone project with full deployment and real-world business use case
+Received top grade in the university’s software engineering internship course
+Built and maintained a private GitHub repository with 20+ commits and 15+ pull requests over 3 months

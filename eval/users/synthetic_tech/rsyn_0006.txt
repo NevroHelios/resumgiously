@@ -1,0 +1,37 @@
+user_id: rsyn:0006
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Chicago)
+target: Software engineering roles focused on mobile platforms, especially Android and iOS apps with offline-first capabilities, CI/CD pipelines, and data synchronization — open to data-driven systems, backend integrations, or cross-platform mobile features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_5_10/US, seed 700005
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2017 – May 2021, B.S. Computer Science, GPA: 3.68
+
+Technical Skills
+Android Development: Kotlin, Jetpack Compose, Android Architecture Components, WorkManager, Room, AndroidX
+iOS Development: Swift, SwiftUI, Combine, Core Data, UIKit
+Mobile CI/CD: GitHub Actions, Bitrise, Fastlane, Jenkins, automated testing pipelines
+Offline Sync: SQLite, Realm, FBSDK, conflict resolution strategies, data sync with Firebase and custom sync layers
+Mobile Testing: Espresso, XCUITest, Detox, TestFlight, unit and integration test coverage >90%
+Cloud & Backend: Firebase, AWS S3, REST APIs, GraphQL, APNs, FCM
+
+Experience
+MobiSync Inc., Senior Mobile Engineer, Chicago, IL Oct 2022 – Present
+- Led the redesign of the offline-first data sync layer for a field service app used by 50K+ users, reducing data loss incidents by 70% and improving sync success rate from 68% to 97% across low-connectivity regions
+- Built and maintained a CI/CD pipeline using GitHub Actions and Bitrise that reduced build and test time by 45%, cutting deployment cycle from 45 to 25 minutes
+- Improved app crash rate by 35% through systematic instrumentation and memory leak detection using Android Profiler and Firebase Crashlytics, with 80% of fixes applied in production via canary releases
+- Integrated Firebase Realtime Database with local SQLite to enable real-time sync with 15-second latency during active sessions, supporting over 200K total sync operations per day
+
+ApexTech Solutions, Mobile Engineer, Chicago, IL Jun 2019 – Sep 2022
+- Developed a Swift-based health tracking app with offline data storage and periodic sync, serving over 120K daily active users with 99.2% sync reliability over 3 months
+- Implemented background sync using Combine and background tasks, reducing user-reported data loss by 60% and enabling seamless app usage during weak signal conditions
+- Collaborated with backend team to design and deploy REST endpoints for user authentication and data upload, increasing API response time consistency from 800ms to under 200ms
+
+Projects
+FieldSync | Android (Kotlin), iOS (Swift), Firebase, Realm
+- Engineered a real-time data sync system using conflict detection and last-write-wins logic, supporting 30K+ entries per day across 10K devices with 99.5% sync accuracy
+
+Achievements
+Reduced mobile app crash rate by 35% through proactive memory and threading analysis
+Delivered a CI/CD pipeline that reduced deployment time by 45% and improved release stability by 30%
+Improved offline sync reliability from 68% to 97% across 50K+ users in field service app

@@ -1,0 +1,38 @@
+user_id: rsyn:0359
+stage: new_grad   (graduated 2026)
+country: DE   (based in Cologne)
+target: First full-time role as an iOS or full-stack engineer, ideally with a focus on mobile app development and backend integration, where I can grow into a full-stack position through hands-on experience
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/new_grad/DE, seed 700358
+
+Education
+University of Cologne, Cologne, DE  Sep 2023 – Jun 2026, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+iOS Development: SwiftUI, UIKit, Swift, iOS App Lifecycle, Core Data, Combine
+React Native: Navigation, State Management (Redux Toolkit), Native Modules, Expo
+Backend & Cloud: Firebase (Firestore, Authentication, Realtime DB), Cloud Functions, Firebase Analytics
+Offline First: Core Data, Local Storage, SQLite, Sync Strategies (last-known-good sync)
+Tools: Xcode, Git, GitHub, Figma, VS Code, Postman
+
+Experience
+Cologne Startup Lab, Mobile Intern, Cologne, DE Sep 2025 – Dec 2025
+- Built a task manager app using SwiftUI and Firebase, enabling offline data sync with automatic rehydration on reconnection, improving usability by 40% in internal testing with 50+ users
+- Implemented user authentication flow with Firebase Auth and email/phone verification, reducing onboarding friction by 30% in pilot group
+- Collaborated with a backend developer to define API contracts using OpenAPI, resulting in 15% fewer integration bugs during feature rollouts
+
+Cologne Startup Lab, Capstone Project Intern, Cologne, DE Jan 2026 – Jun 2026
+- Led a team of three to build a fitness tracking app using React Native and Firebase, supporting daily step logging, goal setting, and offline sync with 90% data persistence during network outages
+- Integrated GPS location tracking with background processing, achieving 98% accuracy in step count over 3-day field test with 20 participants
+- Designed a notification system using Firebase Cloud Messaging that reduced user churn by 15% in early beta
+
+Projects
+TaskFlow | SwiftUI, Firebase, Core Data
+- Built a productivity app with drag-and-drop task lists, due-date reminders, and offline-first storage using Swift and Core Data, supporting up to 1000 tasks per user with 100% data sync upon reconnection
+
+FitLog | React Native, Firebase, Redux Toolkit
+- Developed a cross-platform fitness app with step tracking, progress charts, and goal alerts, used by 50+ test users, achieving average session duration of 3.2 minutes per day
+
+Achievements
+Completed 4 major mobile projects with real user testing and feedback loops
+Recognized with Outstanding Capstone Project Award at University of Cologne in 2026
+Achieved 95% test pass rate across all project features during internal QA phases

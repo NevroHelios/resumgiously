@@ -1,0 +1,40 @@
+user_id: rsyn:0205
+stage: year_3_4   (final year, graduating 2027)
+country: NG   (based in Lagos; remote-only market)
+target: frontend engineer roles with remote work options, focusing on web performance and scalable UI systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/remote, seed 700204
+
+Education
+Lagos State University, Lagos NG 2022 – 2027, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Web Performance: Lighthouse optimization, critical rendering path, image loading strategies, bundle size reduction
+Design Systems: Figma components library, style guides, responsive UI patterns, accessibility standards
+Frontend Frameworks: Angular, React (introductory), TypeScript, state management (RxJS)
+CSS & Styling: Tailwind CSS, CSS-in-JS, responsive grid systems, custom properties
+Backend & APIs: GraphQL, Apollo Client, schema design, data fetching optimization
+
+Experience
+NexaTech Solutions, Lagos (Remote) – Intern, Frontend Developer, Jan 2025 – Apr 2025
+- Optimized a dashboard component using lazy loading and code-splitting, reducing initial load time by 45% (from 3.2s to 1.7s)
+- Built a reusable form component library in Angular with validation and accessibility features, adopted by 3+ product teams
+- Improved mobile responsiveness of a customer portal by refining media queries and flexbox layouts, reducing mobile bounce rate by 20%
+- Collaborated with UX designers to align component design with Figma style guidelines, reducing design-to-code iteration time by 30%
+
+InnovateLab, Lagos (Remote) – Summer Intern, Product-Focused Frontend, Jul 2024 – Sep 2024
+- Developed a real-time analytics widget using GraphQL and Apollo Client, reducing API calls from 5 to 2 per update and improving load speed by 33%
+- Implemented a dark mode toggle with persistent user preference using local storage and Tailwind CSS classes, increasing user satisfaction in testing by 18%
+- Created a component catalog in Figma with annotated usage examples, used by 5+ junior developers to speed up onboarding
+
+Projects
+TaskFlow Dashboard | Angular, TypeScript, Tailwind CSS, GraphQL
+- Designed and implemented a task management dashboard with dynamic filtering and real-time updates, supporting 500+ users in internal testing
+- Integrated a performance monitoring system using Lighthouse and built reports to track load times, reducing average page load by 30% through image compression and lazy loading
+
+WebKit UI Kit | Figma, Tailwind, Angular
+- Built a scalable UI component library with 120+ reusable components, including forms, tables, and modals, following accessibility and responsive standards
+- Documented component usage with code snippets and design specs, adopted by 3 product teams for faster feature development
+
+Achievements
+Improved front-end performance metrics across two internal tools by 30–45% through targeted optimization
+Recognized as top intern for design-system contributions in NexaTech’s 2025 internal review

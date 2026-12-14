@@ -1,0 +1,38 @@
+user_id: rsyn:0353
+stage: year_3_4   (final year, graduating 2027)
+country: PL   (based in Warsaw)
+target: Software Engineer roles focusing on full-stack development with a strong emphasis on backend systems and scalable web applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/PL, seed 700352
+
+Education
+Warsaw University of Technology, Warsaw, PL  September 2022 – Expected September 2027, B.Sc. in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Backend Development: Node.js, TypeScript, PHP, Laravel, Express.js
+Frontend Development: Next.js, React, Tailwind CSS
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Docker, Git, REST APIs, AWS (S3, EC2), Jenkins
+Testing & Security: Jest, Cypress, OWASP ZAP
+
+Experience
+TechStart Polska, Junior Full-Stack Developer, Warsaw, PL September 2024 – December 2024
+- Developed a real-time inventory tracking system using Node.js and PostgreSQL, reducing manual data entry errors by 40% and enabling stock updates within 2 seconds during peak hours
+- Integrated Laravel-based admin dashboard with a Next.js frontend, improving dashboard load time from 4.2s to 1.8s and increasing user engagement by 30% in internal testing
+- Implemented role-based access control using JWT and PostgreSQL policies, reducing unauthorized access attempts by 70% in the staging environment
+
+OpenSource Labs, Full-Stack Intern, Remote, PL January 2025 – April 2025
+- Built a collaborative task management tool using TypeScript and Next.js, supporting 100+ concurrent users in local testing with zero critical bugs
+- Designed and optimized PostgreSQL queries for a user activity log system, cutting average query response time from 1.2s to 0.3s and reducing database load by 35%
+- Collaborated on automated CI/CD pipeline using Docker and Jenkins, reducing deployment time from 15 minutes to 3 minutes
+
+Projects
+EcoTrack | Node.js, PostgreSQL, TypeScript, Express.js, React
+- Created a web-based tool for monitoring carbon footprints of small businesses, processing over 1,000 user submissions with accurate carbon calculations and real-time visualizations
+- Implemented a data validation layer in TypeScript that reduced input errors by 60% and improved backend reliability during high-volume events
+
+SmartClass | Laravel, PHP, PostgreSQL, Vue.js
+- Developed a student attendance and grade management system for a Polish high school, handling 500+ daily logins and reducing admin workload by 25% through automated report generation
+
+Achievements
+Recognized as Top Intern for Technical Innovation at TechStart Polska in 2024
+Received a scholarship for academic excellence in distributed systems at Warsaw University of Technology

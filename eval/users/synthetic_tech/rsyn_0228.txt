@@ -1,0 +1,36 @@
+user_id: rsyn:0228
+stage: exp_2_5   (2-5 years of work)
+country: FR   (based in Toulouse)
+target: UI engineer roles focused on building accessible, component-driven interfaces with Vue.js and Tailwind, particularly in medium-sized SaaS or design system-led product teams
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/FR, seed 700227
+
+Education
+Université de Toulouse – Toulouse, FR 2019 – 2023, Bachelor of Science in Computer Science, with distinction in software engineering and user experience
+
+Technical Skills
+Frontend Frameworks: Vue.js, React (basic), Storybook
+Styling & Design Systems: Tailwind CSS, CSS Modules, Figma-based design system implementation
+State Management: Redux, Vuex, local state patterns
+Accessibility: ARIA, keyboard navigation, screen reader testing, WCAG 2.1 compliance
+Testing & Tools: Jest, Cypress, Lighthouse, Vitest, ESLint
+Build & CI: Vite, Webpack, GitHub Actions
+
+Experience
+Lumina Labs, UI Engineer, Toulouse, FR May 2023 – Present
+- Led the migration of a legacy React app to Vue 3 with composition APIs, reducing component re-renders by 40% and improving initial load times from 2.1s to 1.3s on average
+- Built and maintained a reusable component library using Storybook and Tailwind, with over 120 components adopted across 8 internal teams, reducing design-to-development cycle from 3 days to 1.5 days
+- Implemented accessibility improvements across 15 core user flows, achieving 98% automated Lighthouse accessibility score and passing all WCAG 2.1 AA checks in internal audits
+- Collaborated with UX designers to standardize a design system based on Figma components and Tailwind, resulting in consistent UI patterns across 4 product modules and a 25% reduction in UI bugs
+
+Innovatech Solutions, Junior Frontend Developer, Toulouse, FR Oct 2021 – Apr 2023
+- Developed a dynamic dashboard in Vue.js with real-time data updates using Vuex and WebSockets, supporting 500+ concurrent users with <100ms latency during peak usage
+- Integrated a design system into the product UI, enabling design teams to preview and validate components in Storybook, cutting onboarding time for new developers by 30%
+- Improved responsive layout performance by optimizing Tailwind class usage and reducing CSS bloat, resulting in a 15% faster mobile render time
+
+Projects
+Toulouse Transit UI | Vue.js, Tailwind, Storybook, TypeScript
+- Created a modular, accessible interface for public transit information with dark mode, dynamic language support, and keyboard navigation, used by 10k+ monthly users in a pilot rollout
+
+Achievements
+Achieved 100% accessibility compliance in all public-facing Vue components through systematic audits and tooling integration
+Reduced component duplication by 45% through standardized reusable components and design system adoption

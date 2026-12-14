@@ -1,0 +1,31 @@
+user_id: rsyn:0157
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: Machine learning scientist roles, preferably remote or hybrid, focused on causal modeling and time series forecasting
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_3_4/US, seed 700156
+
+Education
+North Carolina State University, Raleigh, NC  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.74
+
+Technical Skills
+Machine Learning: scikit-learn, PyTorch, XGBoost, time series forecasting, causal inference, A/B testing
+Programming: Python, SQL, Bash scripting
+Data & Tools: Pandas, NumPy, Matplotlib, Seaborn, Jupyter, Git, Google Colab
+Statistical Methods: regression analysis, hypothesis testing, confidence intervals, Bayesian modeling
+Cloud & DevOps: AWS (S3, EC2, Sagemaker), Docker (basic), GitHub Actions
+
+Experience
+LocalBolt Inc., Raleigh, Remote, Jan 2024 – May 2024
+- Built a Python-based A/B testing framework to evaluate checkout page variations for an e-commerce platform, reducing estimated bounce rate by 12% across 3 test groups with 5,000+ user sessions per variant
+- Implemented causal inference using propensity score matching to assess the impact of a new user onboarding flow, identifying a 9% increase in first purchase conversion among high-intent users
+- Automated weekly forecasting of user engagement using SARIMA models, achieving 85% accuracy in predicting weekly active users for the next 4 weeks
+
+Project
+Sales Forecasting & Causal Impact Analysis | Python, Pandas, scikit-learn, Statsmodels, Google Trends
+- Developed a monthly sales forecasting model for a small retail chain using historical sales data (2018–2024), incorporating seasonal trends and external factors like holidays and weather, achieving MAPE of 7.2%
+- Used difference-in-differences to analyze the causal impact of a store-level promotional campaign, showing a 14% increase in sales for treated stores versus control groups over a 6-week period
+- Deployed a lightweight pipeline using Python and Docker to automate data preprocessing and model retraining every 30 days
+
+Achievements
+Ranked top 10% in the university’s Data Science Capstone Competition for innovative use of causal inference in real-world retail scenarios
+Received Dean’s List for three consecutive semesters with consistent academic performance in machine learning and statistics courses

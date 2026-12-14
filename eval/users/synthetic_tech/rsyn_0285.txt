@@ -1,0 +1,38 @@
+user_id: rsyn:0285
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Chicago)
+target: Data Engineer roles focused on building scalable ETL pipelines and real-time data processing systems in cloud environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700284
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Data Tools: SQL, Python, AWS Glue, Apache Flink, Airflow, AWS S3, AWS Redshift
+Data Engineering: ETL pipelines, data modeling, schema design, batch and stream processing
+Cloud & DevOps: AWS (S3, Lambda, Glue, Redshift), Docker, Git, CI/CD basics
+Programming: Python (Pandas, PySpark), Bash, JSON, REST APIs
+Data Warehousing: Star schema, incremental loading, partitioning, data quality checks
+
+Experience
+LocalHealth Analytics, Chicago, IL, Remote, Jan 2024 – Apr 2024
+- Built a daily ETL pipeline using AWS Glue and Python to extract patient visit data from 12 hospital sources, reducing data processing time by 40% and improving data availability for clinical analytics by 3 days per week
+- Implemented incremental loading with partitioned S3 tables using Glue, cutting storage costs by 15% through selective data ingestion
+- Designed a schema for patient demographics using a star model with 50+ dimensions, enabling faster query performance in Redshift (average query time reduced from 12s to 4s)
+- Automated data validation checks in Airflow to catch data quality issues early, reducing downstream errors by 25%
+
+Urban Mobility Lab, Chicago, IL, Remote, Jun 2023 – Dec 2023
+- Developed a real-time traffic data pipeline using Apache Flink to process 10,000+ GPS events per minute from city transit sensors, enabling real-time route optimization dashboards
+- Integrated Flink with AWS S3 for streaming data ingestion and used Kinesis to buffer high-volume inputs during peak hours, achieving 99.9% data delivery reliability
+- Designed a stateful processing model to track vehicle movement patterns over 10-minute windows, which helped identify congestion hotspots with 85% accuracy in early testing
+
+Projects
+Real-Time Ride Analytics | Python, Flink, AWS S3, Airflow
+- Built a Flink-based stream processor to analyze ride-sharing GPS data in real time, processing 50,000 events per second from Uber-like test fleet data and storing processed metrics into a time-series database for dashboarding
+
+City Data Warehouse | SQL, AWS Glue, Redshift, Python
+- Migrated 5TB of historical city transportation data from flat files to a centralized warehouse using AWS Glue and Redshift, improving query performance by 60% and enabling weekly reporting for 20+ departmental dashboards
+
+Achievements
+Ranked top 10% in the university’s Data Engineering Capstone competition for innovative data pipeline design
+Received the Illinois Innovation in Data Science Award for project on real-time transit analytics

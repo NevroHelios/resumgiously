@@ -1,0 +1,99 @@
+{
+ "users": 1000000,
+ "archetypes": 80,
+ "group_keys": {
+  "archetype|level|country": {
+   "groups": 20968,
+   "users_per_group_mean": 47.7,
+   "p50": 10,
+   "p90": 99,
+   "max": 2937,
+   "share_users_in_groups_under_10": 0.04
+  },
+  "archetype|level|region(IN,NA,ROW)": {
+   "groups": 1680,
+   "users_per_group_mean": 595.2,
+   "p50": 218,
+   "p90": 1478,
+   "max": 11150,
+   "share_users_in_groups_under_10": 0.0
+  },
+  "archetype|level": {
+   "groups": 560,
+   "users_per_group_mean": 1785.7,
+   "p50": 941,
+   "p90": 4222,
+   "max": 15275,
+   "share_users_in_groups_under_10": 0.0
+  }
+ },
+ "stage": [
+  {
+   "stage": "exp_0_2",
+   "proportion": 0.200389
+  },
+  {
+   "stage": "exp_10_plus",
+   "proportion": 0.079351
+  },
+  {
+   "stage": "exp_2_5",
+   "proportion": 0.140466
+  },
+  {
+   "stage": "exp_5_10",
+   "proportion": 0.099888
+  },
+  {
+   "stage": "new_grad",
+   "proportion": 0.179547
+  },
+  {
+   "stage": "year_1",
+   "proportion": 0.079632
+  },
+  {
+   "stage": "year_3_4",
+   "proportion": 0.220727
+  }
+ ],
+ "engineering_share": 0.45,
+ "top_countries": [
+  {
+   "country": "RU",
+   "count": 187214
+  },
+  {
+   "country": "US",
+   "count": 172347
+  },
+  {
+   "country": "DE",
+   "count": 158668
+  },
+  {
+   "country": "IN",
+   "count": 90148
+  },
+  {
+   "country": "BR",
+   "count": 43994
+  },
+  {
+   "country": "AT",
+   "count": 30202
+  },
+  {
+   "country": "NL",
+   "count": 27367
+  },
+  {
+   "country": "SE",
+   "count": 27004
+  }
+ ],
+ "seed": 7,
+ "priors_s": 0.0,
+ "generate_s": 3.3,
+ "archetypes_source": "features/dev/archetypes_2026-12-07.parquet"
+}

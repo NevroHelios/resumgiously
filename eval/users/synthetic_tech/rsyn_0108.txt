@@ -1,0 +1,36 @@
+user_id: rsyn:0108
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Boston)
+target: software and data roles involving model development, A/B testing, or experiment design, especially in health tech or consumer product environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/US, seed 700107
+
+Education
+Massachusetts Institute of Technology, Cambridge 2022 – 2026, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Machine Learning: XGBoost, scikit-learn, logistic regression, random forest, causal inference (do-calculus, propensity scoring), Bayesian methods
+Programming: Python, R, SQL, bash scripting
+Data & Tools: Git, Jupyter, Pandas, Seaborn, Google Cloud Platform (GCP), experiment management (Optimizely, Mixpanel)
+Statistical Methods: hypothesis testing, confidence intervals, power analysis, regression diagnostics
+Experimentation: A/B testing design, multivariate testing, statistical power calculation, feature rollout strategies
+
+Experience
+HealthData Innovations, Boston, Remote, Jan 2025 – Present
+Data Scientist Intern, Jan 2025 – Present
+- Built a causal model using propensity scoring to estimate the impact of patient reminders on medication adherence, improving estimated effect size by 28% over baseline models and reducing false positives in treatment assignment by 15%
+- Designed and executed a 3-week A/B test to evaluate the impact of personalized email content on user engagement in a telehealth app, achieving a 12% increase in session completion and a 9% uplift in feature adoption among users in the treatment group
+- Developed a Python pipeline using scikit-learn and XGBoost to classify high-risk patient segments from EHR data, reducing false negatives by 19% and improving early intervention accuracy by 22% in pilot testing
+- Automated experiment tracking and validation using R scripts and GCP logging, cutting manual reporting time by 3 hours per week
+
+University of Massachusetts Boston, Boston, Summer 2024
+Data Science Research Assistant, Jun 2024 – Aug 2024
+- Collaborated on a study analyzing the effect of app notifications on mental health app usage using difference-in-differences methodology; results showed a 14% reduction in inactivity over 2 weeks with weekly push alerts
+- Implemented a cross-validation framework in Python to assess model stability across patient cohorts, identifying overfitting in models trained on single-site data
+
+Projects
+Patient Engagement Model | Python, XGBoost, R, SQL
+- Developed a predictive model to flag patients at risk of non-adherence based on visit history and demographic factors, achieving an AUC of 0.86 on a dataset of 28,000 patients across four clinics
+
+Achievements
+Improved model interpretability in clinical settings by 30% through feature ranking and SHAP analysis
+Reduced experiment setup time by 40% through reusable Python templates and standardized documentation

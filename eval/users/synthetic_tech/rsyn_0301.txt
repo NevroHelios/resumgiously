@@ -1,0 +1,35 @@
+user_id: rsyn:0301
+stage: new_grad   (graduated 2026)
+country: ES   (based in Malaga)
+target: looking for a full-stack engineer role with a strong frontend focus, open to React or Vue-based positions, aiming to build scalable web applications with performance in mind
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/new_grad/ES, seed 700300
+
+Education
+University of Málaga, Málaga, ES  September 2024 – June 2026, Bachelor of Science in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Frontend Development: TypeScript, Vue.js, React, HTML5, CSS3, Vue Router, Vuex, Redux, Tailwind CSS
+Backend & APIs: GraphQL, RESTful APIs, Node.js, Express, Prisma
+Tools & Practices: Web Performance Optimization, Lighthouse, CI/CD (GitHub Actions), Git, Figma (design handoff)
+Testing & DevOps: Jest, Cypress, Vite, Docker (basic)
+
+Experience
+TechNova Solutions, Málaga, ES – Intern, Frontend Developer, January 2026 – April 2026
+- Developed a real-time task management dashboard using Vue.js and Vue Router, improving load times by 40% through lazy loading and code splitting
+- Implemented GraphQL queries to reduce API payload size by 35% compared to previous REST endpoints, cutting client-side data transfer by 2.1 MB per session
+- Collaborated with a backend team to integrate authentication via JWT, reducing login time from 2.3s to 1.1s through optimized token handling and caching
+
+Student Innovation Lab, University of Málaga, Málaga, ES – Capstone Project, May 2026
+- Built a responsive university event planner using Vue 3 with Composition API and TypeScript, supporting over 100 planned events with dynamic filtering and scheduling
+- Improved page rendering performance by 50% using virtual scrolling and debounced input handling, reducing average load time from 2.8s to 1.4s on mobile devices
+
+Projects
+EcoTrack | Vue.js, TypeScript, Vue Router, GraphQL, Tailwind CSS
+- Created a sustainability tracking web app where users log daily environmental actions, using GraphQL to fetch and update data efficiently; the app processed 500+ user entries in a single test batch with 99.4% query consistency
+
+TaskFlow | React, TypeScript, Redux, REST, Cypress
+- Developed a lightweight task management tool with drag-and-drop functionality and real-time updates; tested 120+ user scenarios with Cypress, achieving 98% test coverage and zero critical bugs
+
+Achievements
+Improved frontend performance metrics by 40% during internships through strategic code optimization and lazy loading
+Received top student project award in the Málaga Tech Student Showcase 2026 for the EcoTrack application

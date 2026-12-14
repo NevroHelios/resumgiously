@@ -1,0 +1,39 @@
+user_id: rsyn:0240
+stage: new_grad   (graduated 2026)
+country: US   (based in Seattle)
+target: Backend developer roles focused on building scalable APIs and services using Java, Python, and .NET, with a strong interest in cloud-based systems and data-driven applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/US, seed 700239
+
+Education
+University of Washington, Seattle  Sep 2024 – May 2026, Bachelor of Science in Computer Science, GPA: 3.74
+
+Technical Skills
+Languages: Java, Python, C#, JavaScript
+Frameworks & Tools: Spring Boot, gRPC, ASP.NET Core, Flask, Django, REST, GraphQL
+Databases: PostgreSQL, MongoDB
+DevOps & Cloud: Docker, AWS (EC2, S3, Lambda), Git, Jenkins
+Systems Design: API design, microservices architecture, request/response modeling, rate limiting
+
+Experience
+CodeCraft Labs, Seattle  Jun 2025 – Aug 2025, Backend Intern, Remote
+- Built a gRPC-based inventory service in Java that reduced order processing latency by 40% compared to legacy REST calls, handling 1.2k concurrent requests per second during peak load
+- Designed and implemented a PostgreSQL schema for real-time stock tracking with referential integrity and transactional safety, reducing data inconsistencies by 90% in test environments
+- Integrated AWS Lambda functions to trigger email alerts when stock thresholds were breached, improving alert response time from 12 minutes to under 30 seconds
+
+TechBridge Solutions, Seattle  Jan 2025 – May 2025, Full-Stack Intern, Seattle
+- Developed a Python-based REST API using Flask to manage user authentication and profile data, supporting 500+ active users with secure JWT-based sessions and password hashing
+- Implemented rate limiting and input validation using Flask-Limiter and Pydantic, reducing API errors by 65% and improving system stability during high-volume sign-up periods
+- Collaborated with frontend teams to deliver a real-time dashboard for team performance metrics using PostgreSQL and a lightweight caching layer with Redis
+
+Projects
+E-Commerce Order Pipeline | Java, Spring Boot, PostgreSQL, gRPC
+- Designed a microservice-based order processing pipeline that handles 500+ orders per hour, with automated validation, inventory checks, and order confirmation via gRPC messages
+- Implemented retry mechanisms and circuit breakers using Hystrix to improve service reliability during transient failures, reducing downtime by 30% in simulation tests
+
+Student Data Analytics Service | Python, Flask, PostgreSQL, Pandas
+- Built a service that ingests and processes student enrollment data to generate real-time academic performance reports, processing 10k+ records per week with 99.2% data accuracy
+- Used PostgreSQL indexing and query optimization to reduce report generation time from 20 seconds to under 3 seconds
+
+Achievements
+Top 10% in university’s software engineering capstone project in 2026
+Recognized for academic excellence in computer systems design with Dean’s List for three consecutive semesters

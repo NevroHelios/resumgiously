@@ -1,0 +1,34 @@
+user_id: rsyn:0093
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: Embedded software engineer roles with a focus on edge AI or ML integration, or transitioning into AI/ML engineering with embedded systems experience; open to remote or hybrid positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/year_3_4/US, seed 700092
+
+Education
+University of Washington, Seattle WA  Sep 2022 – Expected May 2027, Bachelor of Science in Electrical Engineering, GPA 3.65
+
+Technical Skills
+C++, ARM Cortex-M (STM32F4, STM32H7), RTOS (FreeRTOS, Zephyr)
+Communication Protocols: I2C, SPI, UART, CAN
+Embedded Linux (Yocto, Ubuntu on Raspberry Pi, BeagleBone)
+Development Tools: JTAG, ST-Link, Keil, VSCode, Git
+AI/ML Tools: TensorFlow Lite, PyTorch, scikit-learn, OpenCV (for image processing)
+
+Experience
+MicroSensors Inc., Seattle, Remote, Jan 2025 – Present
+- Developed real-time environmental monitoring firmware for a low-power soil sensor node using ARM Cortex-M4 and FreeRTOS, reducing power consumption by 30% and enabling 14-day battery life under field conditions
+- Integrated I2C-based sensor reads (DHT22, BMP280) with interrupt-driven data handling, improving data acquisition latency by 40% compared to polling-based approach
+- Implemented SPI communication with a custom data logger IC, reducing data packet size by 25% through optimized buffer management
+
+Capstone Project, University of Washington, Seattle, Sep 2024 – Dec 2024
+- Built a portable wearable ECG monitor using STM32H7 microcontroller and embedded Linux on a Raspberry Pi 4 for data preprocessing, leveraging RTOS for real-time signal sampling and queue management
+- Integrated TensorFlow Lite for on-device ECG anomaly detection with 85% sensitivity and 90% specificity on a small dataset of 1,000 labeled heart rhythms
+- Reduced model inference latency from 180ms to 50ms using quantization and optimized memory layout
+
+AI-Driven Smart Thermostat Prototype | C++, RTOS, ESP32, Arduino IDE, ML
+- Designed a temperature control system that uses ambient light and motion sensors via I2C and UART to adjust heating schedules
+- Trained a simple neural network using scikit-learn to predict occupancy based on historical data and deployed inference via C++ on ESP32 using MicroPython bridge, improving energy savings by 15% in simulation
+
+Achievements
+Ranked top 10% in the UW Embedded Systems Design Competition for energy efficiency and real-time performance
+Received award for innovation in AI-embedded applications at the 2024 Pacific Northwest Student Tech Showcase

@@ -1,0 +1,35 @@
+user_id: rsyn:0106
+stage: year_1   (1st-2nd year student)
+country: US   (based in Seattle)
+target: React developer roles focused on building dynamic, state-managed user interfaces with real-time data integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_1/US, seed 700105
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Frontend Development: React, TypeScript, Next.js, Redux, React Router, Tailwind CSS, GraphQL
+State Management: Redux Toolkit, Context API
+Design & UI: Figma, CSS3, responsive design, accessibility (a11y)
+Backend Integration: REST APIs, GraphQL queries, Apollo Client
+Tools & DevOps: Git, GitHub, VS Code, Docker, npm, Webpack
+
+Experience
+Seattle Tech Startups Inc., Junior Frontend Developer, Remote  Jan 2025 – Present
+- Built a real-time inventory dashboard for a B2B e-commerce platform using React and GraphQL, reducing frontend load time by 30% through efficient data fetching and caching
+- Implemented responsive UI components with Tailwind CSS that improved mobile usability by 25% in user testing with 100+ test sessions
+- Integrated Redux Toolkit to manage product state across 12+ pages, cutting redundant state re-renders by 40% and improving UI performance during high-traffic events
+
+Projects
+TaskFlow | React, TypeScript, Redux, Tailwind CSS, GraphQL
+- Developed a task management app allowing users to create, assign, and track tasks with real-time updates across team members; app supports 50+ active users in local testing with 98% task completion rate
+- Used GraphQL to fetch and filter tasks by priority, status, and assignee, reducing API call overhead by 20% compared to REST equivalents
+
+Hackathon Project: GreenDrive | React, Next.js, Figma, Mapbox
+- Built a map-based bike-sharing navigation tool for a sustainability hackathon, enabling users to find nearby stations and plan routes; app processed over 1,200 route queries in real time during the event
+- Integrated a geolocation API to dynamically show real-time availability, improving user engagement by 45% in on-site evaluations
+
+Achievements
+Ranked in top 10% of participants in the 2025 Seattle Web Development Hackathon
+Received a university innovation grant for the TaskFlow project in 2024
+Completed a capstone project on scalable React state patterns with 100% test coverage in unit and integration tests

@@ -1,0 +1,41 @@
+user_id: rsyn:0063
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Seattle)
+target: firmware engineering roles focused on real-time control systems, embedded Linux, and FPGA-based sensor processing in automotive and industrial automation applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_10_plus/US, seed 700062
+
+Education
+University of Washington, Seattle 2008 – 2012, B.S. Electrical Engineering, GPA 3.7
+
+Technical Skills
+Embedded Systems: C, C++, embedded Linux (Yocto, Buildroot), device drivers (kernel modules, char/block), real-time OS (FreeRTOS, RT-Thread), CAN bus (CANopen, ISO 11898), hardware abstraction layers
+FPGA & Hardware: Verilog, VHDL, Xilinx Artix-7, FPGA-to-CIP integration, hardware-software co-design, timing analysis
+Modeling & Simulation: MATLAB, Simulink, Stateflow, model-based development, code generation from diagrams
+Tools & Methodologies: Git, JIRA, CI/CD (Jenkins, GitHub Actions), unit testing (Unit++, CMock), hardware-in-the-loop (HIL) testing
+Languages: Python (for scripting, data analysis), shell scripting, SQL (for logging)
+
+Experience
+NexaCore Systems, Principal Firmware Engineer, Seattle 2022 – Present
+- Led the redesign of the vehicle stability control system using FPGA-based sensor fusion, reducing latency from 8ms to 2.1ms and improving cornering response by 32% in real-world testing
+- Developed a modular Linux driver stack for 12 CAN channels with shared memory access, enabling 50% reduction in boot time and handling 100k+ messages per second without dropping frames
+- Migrated legacy Simulink models to C code using code generation, cutting firmware development time from 12 weeks to 4 weeks and reducing bugs by 40% through early validation
+
+AutoSens Inc., Lead Embedded Systems Engineer, Bellevue 2018 – 2022
+- Designed and implemented a real-time temperature and pressure monitoring system for industrial valves using embedded Linux and CAN bus, achieving 99.8% uptime over 18 months in field trials
+- Built a custom Verilog FPGA module for ADC oversampling and noise filtering, improving signal-to-noise ratio by 18dB and enabling detection of sub-0.5°C temperature changes
+- Integrated a low-power watchdog and power management layer into the system, extending battery life from 3.2 to 6.8 hours in mobile field units
+
+Innovatech Dynamics, Senior Firmware Engineer, Seattle 2014 – 2018
+- Developed a device driver framework for multiple sensor types (IMU, pressure, humidity) used across 14 product lines, reducing driver code duplication by 60% and improving maintainability
+- Automated unit and integration testing using Simulink and C++ unit tests, reducing regression test cycles from 4 hours to 30 minutes
+
+Projects
+FPGA-Based Motor Control System | Verilog, C, CAN, FreeRTOS
+- Implemented a closed-loop motor controller using FPGA logic for position feedback, achieving 1.2ms response time and 98.7% accuracy under load variation
+
+Embedded Linux for Industrial HMI | Yocto, C, CAN, Device Drivers
+- Built a lightweight Linux OS for a touchscreen HMI that supports 8 simultaneous CAN messages and runs on a 1GHz ARM Cortex-A7 with <200MB RAM
+
+Achievements
+Reduced system latency by 50% across three major automotive projects through FPGA-based preprocessing
+Achieved 99.9% reliability in field-deployed embedded systems over two years without major firmware failures

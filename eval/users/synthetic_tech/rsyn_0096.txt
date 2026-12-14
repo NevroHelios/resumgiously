@@ -1,0 +1,38 @@
+user_id: rsyn:0096
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in San Francisco)
+target: transitioning into ML/AI engineering roles with a strong foundation in data pipelines, while remaining open to scalable big data engineering positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_2_5/US, seed 700095
+
+Education
+Stanford University, Stanford, CA  Sep 2019 – Jun 2023, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Big Data Platforms: Apache Spark, Apache Flink, Databricks, Delta Lake, Kafka
+Languages: Python, Scala, SQL
+Data Engineering Tools: Airflow, Docker, Kubernetes, AWS S3, Glue, EMR
+Machine Learning & AI: Scikit-learn, PyTorch, Pandas, NumPy, TensorFlow (side projects)
+Cloud & DevOps: AWS (S3, EC2, Lambda), Terraform, Git, CI/CD pipelines
+
+Experience
+DataFlow Inc., Senior Data Engineer, Remote (based in San Francisco) Oct 2023 – Present
+- Built a real-time fraud detection pipeline using Flink and Kafka, processing 10M+ events per hour from payment gateways, reducing false positives by 35% and improving detection latency from 12s to under 1s
+- Migrated 3 legacy batch ETL jobs to Databricks with Delta Lake for ACID transactions and schema evolution, cutting data inconsistencies by 40% and improving query performance by 60% on large customer transaction datasets
+- Designed and deployed a scalable Spark job to ingest and transform user behavior logs from 100M+ daily events, reducing ETL run times from 4 hours to 18 minutes using partitioning and caching strategies
+
+CloudScale Analytics, Data Engineer, San Francisco, CA Jun 2021 – Sep 2023
+- Developed a daily data ingestion pipeline using Kafka and Spark Streaming to process 500M+ user interactions per day, enabling near-real-time dashboarding for product teams
+- Created a data catalog with metadata tracking and lineage in Databricks, improving team onboarding time by 30% and reducing errors in data queries by 25%
+- Automated nightly data validation checks using Python scripts and Airflow, reducing data quality incidents by 50% over 6 months
+
+Projects
+Real-Time Anomaly Detection in Financial Transactions | Flink, Kafka, Python, Pandas
+- Built a streaming pipeline that detects unusual transaction patterns (e.g., high-value transfers in short timeframes) using rolling window statistics and threshold rules, achieving 92% sensitivity and 85% specificity on test data
+
+ML-Driven User Retention Prediction | Scikit-learn, Spark, Python
+- Trained a logistic regression model on 10M user sessions to predict churn risk, achieving 88% accuracy and improving retention strategy planning by 20% in pilot cohorts
+
+Achievements
+Reduced data pipeline runtime by 60% across key systems in 18 months
+Recognized as “Top Contributor in Data Engineering” at DataFlow Inc. in 2024
+Completed a certification in ML Engineering fundamentals through Coursera in 2025

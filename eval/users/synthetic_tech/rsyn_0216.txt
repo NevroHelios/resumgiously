@@ -1,0 +1,38 @@
+user_id: rsyn:0216
+stage: exp_10_plus   (10+ years of work)
+country: FR   (based in Lyon)
+target: transitioning into ML/AI engineering roles with a focus on scalable data pipelines and model deployment, while remaining open to high-impact backend engineering positions with strong systems and data foundations
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/FR, seed 700215
+
+Education
+École Polytechnique, Paris 2008 – 2011, Master of Science in Computer Science, with distinction in algorithms and distributed systems
+
+Technical Skills
+Languages: Python, JavaScript, Go, Java
+Frameworks: Django, Express.js, FastAPI, TensorFlow, PyTorch, Scikit-learn
+Systems: Kafka, Kubernetes, Docker, Redis, PostgreSQL, RabbitMQ, gRPC
+DevOps & Infrastructure: Terraform, Jenkins, AWS (EC2, S3, Lambda), GCP (Cloud Run, BigQuery)
+Data & AI: Pandas, NumPy, MLflow, feature stores, time-series modeling, active learning
+
+Experience
+SensoryAI Solutions, Lead Backend Engineer, Lyon, France, Jan 2022 – Present
+- Architected a real-time anomaly detection microservice using Kafka and Python, reducing alert false positives by 62% and processing 1.2M events per hour with 99.9% throughput reliability
+- Led migration of legacy monolith to 12 microservices on Kubernetes, cutting deployment time from 45 minutes to 5 minutes and reducing downtime from 3% to 0.1%
+- Built a distributed logging system with Elasticsearch and Logstash, enabling sub-second trace correlation across 40+ services and reducing incident diagnosis time by 70%
+
+DataSage, Senior Backend Engineer, Lyon, France, Jun 2018 – Dec 2021
+- Designed and deployed a high-concurrency task queue using Celery and Redis, supporting 50K+ daily scheduled jobs with 99.95% success rate and sub-100ms job processing latency
+- Implemented a Django-based API for customer data pipelines that handled 1.8M records per day with zero data loss, improving data consistency by 98%
+- Integrated Kafka streams for real-time dashboard updates, reducing latency from 8 seconds to 200ms and increasing user engagement by 35%
+
+OpenMind Labs, Software Engineer, Paris, France, Mar 2015 – May 2018
+- Developed a scalable fraud detection engine in Python using scikit-learn and rule-based logic, reducing false positives by 40% and increasing detection accuracy from 82% to 94% on a 20M transaction dataset
+
+Projects
+TimeSeriesAI | Python, PyTorch, Kafka, Pandas
+- Built a lightweight LSTM-based time-series forecasting model trained on 10 years of industrial sensor data, achieving 91% R² on out-of-sample validation and deployed to production with 500ms inference time
+
+Achievements
+Solved 47 problems on Codeforces in 2014, including 3 top-1000 ranked solutions
+First in the French national programming competition (2013)
+Recognized as "Top 10% Engineer in Distributed Systems" at PyCon France 2023

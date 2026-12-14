@@ -1,0 +1,36 @@
+user_id: rsyn:0214
+stage: year_1   (1st-2nd year student)
+country: UK   (based in Edinburgh)
+target: Data analyst, machine learning engineer, or data science roles focused on forecasting, model evaluation, or small-scale data systems — preferably in Edinburgh or remote with access to UK-based datasets
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_1/UK, seed 700213
+
+Education
+University of Edinburgh, Edinburgh, UK  September 2024 – September 2028, BSc in Data Science, First Class Honours (predicted)
+
+Technical Skills
+Machine Learning: PyTorch, XGBoost, scikit-learn, causal inference (doWhy), time-series forecasting (Prophet, ARIMA)
+Data Processing: SQL, Pandas, NumPy, data cleaning pipelines
+Tools & Platforms: Git, Jupyter, Docker (basic), Google Colab, AWS S3 (limited use)
+Statistical Methods: A/B testing, confidence intervals, cross-validation, regression diagnostics
+Programming: Python, bash scripting, basic R for data visualization
+
+Experience
+Edinburgh Data Challenge, Edinburgh, UK  January 2026 – March 2026
+- Built a PyTorch-based neural network to predict student dropout rates from university course data, achieving 84% accuracy on a 1000-sample validation set using early stopping and dropout layers
+- Implemented a SQL-based data pipeline to clean and aggregate student enrollment records from 5 campus databases, reducing missing data by 30% and improving model training speed by 15%
+
+Projects
+Energy Demand Forecasting | PyTorch, XGBoost, SQL, Prophet
+- Developed a hybrid forecasting model using Prophet for long-term trends and XGBoost for weekly spikes in energy consumption, reducing forecast error by 22% (MAE: 1.2 GWh vs 1.5 GWh) on 3 years of Scottish grid data
+- Built a feature engineering pipeline in Python to extract weather and holiday effects, improving model performance by 18% compared to baseline
+
+Smart City Traffic Prediction | scikit-learn, SQL, time-series analysis
+- Analyzed traffic flow data from Edinburgh’s 12 key intersections over 6 months, trained a Random Forest model to predict congestion at peak hours with 78% accuracy (F1-score)
+- Created a dashboard in Streamlit to visualize real-time predictions and historical trends, used by the student transport club for planning
+
+Mental Health Trends in Students | causal inference, SQL, descriptive stats
+- Used doWhy to estimate the causal impact of academic workload on stress levels, analyzing survey data from 1,200 students across 3 faculties, finding a 12% increase in stress per 10-hour workload boost (p < 0.01)
+
+Achievements
+Named top 10 in the 2026 Edinburgh Data Hackathon for best student-facing forecasting model
+Awarded Dean’s List twice for academic excellence in data science and statistics courses

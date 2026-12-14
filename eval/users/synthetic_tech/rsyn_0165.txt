@@ -1,0 +1,38 @@
+user_id: rsyn:0165
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Denver)
+target: moving toward ML/AI engineer roles with a strong foundation in backend systems, while remaining open to Go engineer opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700164
+
+Education
+University of Colorado Boulder, Boulder 2022 – 2026, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+Backend Development: REST API design, FastAPI, Node.js, Java, microservices, AWS Lambda, Docker, Kubernetes
+Cloud & DevOps: AWS EC2, S3, RDS, CloudWatch, CI/CD pipelines (GitHub Actions)
+Databases: PostgreSQL, MongoDB, Redis
+Languages: Python, Java, Go (introductory)
+Tools: Git, Postman, Swagger/OpenAPI, Jira, Terraform
+
+Experience
+Nexora Solutions, Backend Engineer, Denver, CO, Mar 2025 – Present
+- Built a scalable REST API using FastAPI to manage user authentication and profile data, serving 10K+ monthly active users with 99.5% uptime and <200ms average response time
+- Designed and deployed a microservices architecture with Node.js and Java services for order processing, reducing service latency by 40% compared to monolith
+- Containerized and orchestrated services using Docker and Kubernetes on AWS ECS, cutting deployment time from 45 minutes to 10 minutes
+- Integrated AWS S3 and RDS for storing and retrieving user-generated content, improving data retrieval speed by 35% and reducing backend costs by 18%
+
+Aurora Labs, Summer Intern, Denver, CO, Jun 2024 – Aug 2024
+- Assisted in developing a real-time inventory tracking system using Node.js and REST APIs, handling 500+ concurrent requests per second during peak hours
+- Wrote unit and integration tests for core order service, improving code coverage from 50% to 82% and reducing production bugs by 60%
+
+Projects
+SmartCrop Predictor | Python, TensorFlow, Flask, AWS S3
+- Developed a lightweight machine learning model to predict crop yield based on soil data and weather patterns, achieving 88% accuracy on a 10K-sample test set
+- Deployed the model as a REST API using Flask and hosted it on AWS EC2, enabling farmers to get yield forecasts in under 3 seconds
+
+AI Chatbot for Fitness | Python, FastAPI, LangChain, Redis
+- Built a rule-based and retrieval-augmented chatbot that answers fitness-related questions, supporting 500+ daily queries with 90% intent accuracy
+
+Achievements
+Received "Top Performer" award at Nexora for optimizing backend performance in Q1 2025
+Successfully transitioned from monolith to microservices without downtime during system migration

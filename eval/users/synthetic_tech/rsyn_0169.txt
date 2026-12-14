@@ -1,0 +1,37 @@
+user_id: rsyn:0169
+stage: year_1   (1st-2nd year student)
+country: US   (based in New York)
+target: backend developer roles focused on scalable APIs, microservices, and real-time data systems using Python, Java, and cloud-native tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_1/US, seed 700168
+
+Education
+Columbia University, New York, NY  Sep 2024 – May 2029, B.S. Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+API Development: FastAPI, gRPC, Spring Boot, REST, OpenAPI
+Languages: Python, Java, TypeScript
+Databases: PostgreSQL, Redis, MongoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, GitHub Actions
+Tools: Git, Postman, Swagger, JUnit, IntelliJ, VS Code
+
+Experience
+OpenSource Labs, Remote  Jan 2026 – Mar 2026
+- Built a gRPC service in Python to stream real-time sensor data from IoT devices, reducing latency by 40% compared to polling-based REST endpoints
+- Designed a Redis-backed cache layer that reduced database load by 35% during peak traffic hours (simulated load: 10k concurrent connections)
+
+Projects
+RealTime Chat API | FastAPI, Redis, PostgreSQL, gRPC
+- Implemented a scalable chat service with real-time message delivery using gRPC streaming and Redis pub/sub, supporting up to 500 active users in live testing with <100ms end-to-end latency
+- Added rate limiting and message persistence using Redis TTL and PostgreSQL, reducing duplicate message storage by 60%
+
+Microservice Booking Engine | Spring Boot, Java, MySQL, Docker
+- Developed a booking microservice for a student event platform, handling 200+ concurrent reservations with a 99.4% availability rate during peak hours
+- Integrated Spring Boot with REST APIs and JWT authentication, reducing login time from 1.2s to 0.4s through optimized token handling
+
+Data Pipeline for Campus Events | Python, AWS Lambda, S3, Redis
+- Created a pipeline to ingest and process event attendance data from 10+ campus sources, storing it in Redis for real-time analytics and offloading to S3 for long-term storage
+- Processed 100k+ records per month with 98% successful ingestion rate, reducing manual reporting time by 40%
+
+Achievements
+Ranked top 10% in the annual Columbia CS Hackathon for best real-time system design
+Awarded Best Student Project in the 2026 ACM-ICPC Regional Challenge for efficient API design and performance under load

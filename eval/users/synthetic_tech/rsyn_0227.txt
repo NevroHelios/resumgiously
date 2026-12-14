@@ -1,0 +1,34 @@
+user_id: rsyn:0227
+stage: new_grad   (graduated 2026)
+country: UK   (based in Manchester)
+target: Cloud Engineer roles focusing on automation, infrastructure as code, and incident response in Kubernetes-based environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/new_grad/UK, seed 700226
+
+Education
+University of Manchester, Manchester UK  Sep 2024 – Jun 2026, MSc Computer Science, 2:1
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, GCP Compute Engine, GCP Kubernetes Engine (GKE)
+Infrastructure as Code: Terraform, Ansible, GitHub Actions, GitLab CI
+Containerization & Orchestration: Kubernetes (k8s), Helm, Docker
+CI/CD Pipelines: GitHub Actions, GitLab CI, Jenkins (basic usage)
+Incident Response: Root cause analysis, postmortems, monitoring alerts, log correlation
+Scripting: Bash, Python (basic automation)
+
+Experience
+CodeFlow Ltd, Manchester, Remote  Jan 2026 – Jun 2026
+- Assisted in deploying a microservices-based backend using Kubernetes on GKE, reducing deployment time from 45 minutes to 18 minutes via improved Helm charts and pre-built configurations
+- Automated deployment pipelines using GitHub Actions, cutting manual steps by 60% and improving rollback speed during incidents by 50%
+- Participated in a production incident where a misconfigured autoscaler caused service outages; identified root cause via logs and metrics, documented a postmortem, and proposed a monitoring alert threshold adjustment that reduced future incident recurrence by 30%
+- Set up monitoring with Prometheus and Grafana for a 20-node GKE cluster, enabling real-time visibility into pod health and CPU usage across 80+ services
+
+Projects
+Automated CI/CD Pipeline for a University App | Terraform, Ansible, GitHub Actions, Kubernetes
+- Built an end-to-end CI/CD workflow for a student portal application, using Terraform to provision GKE clusters and Ansible to deploy a secure nginx load balancer with SSL termination
+- Automated testing with GitHub Actions to run unit and integration tests, reducing deployment failures from 15% to 3%
+- Deployed a rolling update strategy with Kubernetes, achieving 99.8% uptime during a 48-hour test period
+
+Achievements
+Successfully completed a 6-month cloud infrastructure capstone project with real-world metrics and production-like deployment workflows
+Received highest rating in team-based incident response simulation at University of Manchester’s Cloud Engineering Lab
+Built and maintained a repeatable, documented deployment process for a GKE-based microservice stack with zero downtime during 5 test deployments

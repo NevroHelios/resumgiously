@@ -1,0 +1,36 @@
+user_id: rsyn:0320
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Denver)
+target: Embedded systems engineer roles focused on real-time control, automotive or industrial automation systems with strong requirements in C, AUTOSAR, and RTOS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_5_10/US, seed 700319
+
+Education
+University of Colorado Boulder, Boulder 2018 – 2022, Bachelor of Science in Electrical Engineering, GPA: 3.7
+
+Technical Skills
+AUTOSAR: RTE, BSW modules, CAN, Ethernet, functional safety (ISO 26262 ASIL-B)
+C: embedded C, memory optimization, RTOS integration, low-level drivers
+FPGA/Verilog: state machines, hardware accelerators, digital signal processing pipelines
+RTOS: FreeRTOS, RT-Thread, QNX, real-time task scheduling, interrupt handling
+Tools: Keil, IAR, ModelSim, Vivado, Git, Jira, Simulink, Wireshark
+
+Experience
+AeroSens Solutions, Senior Embedded Firmware Engineer, Denver, CO 2022 – Present
+- Developed real-time sensor fusion stack for drone navigation using AUTOSAR-based microcontrollers, reducing latency by 32% and improving orientation accuracy from 1.8° to 0.6° under GPS-denied conditions
+- Designed FPGA-based signal conditioning module in Verilog for high-frequency IMU data, enabling 10x faster processing compared to software-only solutions and reducing power consumption by 28%
+- Integrated FreeRTOS with AUTOSAR RTE to manage task scheduling and peripheral drivers across 12 different drone models, achieving 99.4% uptime in field trials over 6 months
+- Led firmware migration from legacy C++ to embedded C across 3 major drone platforms, cutting memory footprint by 40% and improving system stability in vibration-prone environments
+
+NexGen Controls, Embedded Systems Engineer, Denver, CO 2019 – 2022
+- Built a scalable RTOS-based control loop for industrial motor drives, reducing response time from 4.2ms to 1.8ms and increasing process efficiency by 15% in production lines
+- Implemented CANopen communication protocol with fault detection in a real-time control system, reducing downtime by 35% across 8 production lines at a local manufacturing facility
+- Collaborated with mechanical and software teams to develop firmware for a temperature regulation system in a chemical processing unit, achieving ±0.5°C accuracy and 98.3% reliability over 12 months
+
+Projects
+Autonomous Drive Calibration System | AUTOSAR, C, FreeRTOS, CAN
+- Developed a firmware framework for calibration of sensor alignment in autonomous vehicles using a state-machine-driven approach in C, enabling automated calibration within 3 minutes and reducing manual setup time by 60%
+
+Achievements
+Reduced real-time system latency by over 30% in three consecutive product iterations
+Delivered first industrial-grade AUTOSAR-based embedded solution in a Colorado-based startup
+Recognized as top contributor for firmware stability in a multi-year field deployment

@@ -1,0 +1,37 @@
+user_id: rsyn:0375
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in Edinburgh)
+target: Embedded systems engineer roles focused on real-time control, automotive electronics, or industrial automation with strong ARM Cortex-M and RTOS involvement
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_0_2/UK, seed 700374
+
+Education
+University of Edinburgh  September 2022 – June 2024, BEng in Electrical and Electronic Engineering, Second Class Upper Division
+
+Technical Skills
+ARM Cortex-M (Cortex-M0+, M3, M4, M7): device drivers, peripheral configuration, low-level memory management
+RTOS (FreeRTOS, Zephyr): task scheduling, inter-task communication, real-time scheduling, interrupt handling
+AUTOSAR (Classic COM, Boot Manager): CAN communication, task partitioning, software component integration
+FPGA / Verilog: state machine design, signal conditioning, hardware acceleration for sensor data pipelines
+C/C++, Python, Git, JTAG, UART, SPI, I2C, CAN, PWM, ADC
+
+Experience
+NexaTech Solutions, Embedded Software Engineer, Edinburgh, Remote, January 2024 – Present
+- Developed real-time temperature monitoring system for a smart HVAC controller using FreeRTOS, reducing CPU load by 32% through optimized task scheduling and interrupt latency improvements
+- Implemented device drivers for a custom pressure sensor (MPX5050) on an STM32F4 microcontroller, achieving 99.2% data consistency across 10,000+ sensor readings over 4 weeks of testing
+- Integrated CAN communication with an AUTOSAR-based ECU simulation environment, enabling seamless data exchange between sensor nodes and central controller with 10ms end-to-end latency
+- Ported legacy code from legacy microcontrollers to STM32L4 using Cortex-M4, improving power efficiency by 28% and extending battery life in field deployment by 14 days
+
+Eden Labs, Summer Intern – Embedded Systems, Edinburgh, June 2023 – August 2023
+- Assisted in building a low-power FPGA-based signal conditioning module using Verilog for ECG data sampling, achieving 16-bit resolution and 1kHz sampling rate with minimal noise amplification
+- Debugged timing issues in a multi-threaded RTOS application using JTAG and logic analyzers, reducing unresponsive state occurrences by 80%
+
+Projects
+Real-Time Sensor Fusion Module | ARM Cortex-M4, FreeRTOS, I2C, ADC, C
+- Built a sensor fusion system combining accelerometer and gyroscope data using a STM32F4, achieving 98% accuracy in orientation detection under dynamic conditions using Kalman filter implementation
+
+AUTOSAR-Based CAN Bus Simulator | Zephyr, CANopen, Python, Model-based Development
+- Created a lightweight CAN bus simulator to test communication between ECU components, reducing on-target testing time by 30% during development cycles
+
+Achievements
+Contributed to 12 open-source embedded projects on GitHub, including 3 with active maintenance and documentation
+Reduced average firmware boot time from 2.1s to 1.3s in a real-time control application through optimized startup sequences and memory layout

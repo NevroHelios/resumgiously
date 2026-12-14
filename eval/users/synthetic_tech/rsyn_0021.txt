@@ -1,0 +1,38 @@
+user_id: rsyn:0021
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Chicago)
+target: QA and automation roles in software development, particularly in API testing, CI/CD pipelines, and mobile app testing for scalable web and mobile products
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_0_2/US, seed 700020
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2023 – May 2025, B.S. Computer Science, GPA: 3.6
+
+Technical Skills
+Test Automation: Appium, Postman, JMeter, Selenium, TestNG
+CI/CD & DevOps: Jenkins, GitHub Actions, Git, Docker
+API Testing: REST, JSON validation, request/response logging, schema validation
+Test Planning & Strategy: test case design, test coverage analysis, defect tracking (Jira)
+Scripting & Tools: Python (basic scripting), Bash, Excel macros
+
+Experience
+QuickStart Labs, QA Automation Engineer, Chicago, IL Sep 2025 – Present
+- Built and maintained 30+ automated test scripts for mobile app features using Appium, reducing regression test time by 40% for the app’s core login and payment flows
+- Integrated test scripts into Jenkins pipelines, enabling automatic execution on every code merge, cutting manual test cycle time from 4 hours to 30 minutes
+- Designed and executed API test suites using Postman for user authentication and order placement endpoints, identifying 12 critical API flaws before production rollout
+- Improved test coverage for mobile UI components by 25% through targeted test planning and scenario mapping across iOS and Android platforms
+
+TechBridge Solutions, QA Intern, Chicago, IL Jun 2024 – Aug 2024
+- Assisted in validating API responses for a customer onboarding microservice using JMeter, simulating 500 concurrent users and identifying performance bottlenecks in the user data validation layer
+- Created test cases for a mobile dashboard using Appium, resulting in 15 critical UI defects being caught before launch
+- Supported integration of test reports into Jira, improving defect traceability and reducing resolution time by 15%
+
+Projects
+Mobile Banking App Test Suite | Appium, Postman, Python, GitHub Actions
+- Automated end-to-end test flows for account creation, balance checks, and transaction history, with 95% pass rate across 20 test cases over 3 months
+
+API Load Testing for E-Commerce Checkout | JMeter, Postman, REST
+- Performed load testing on checkout API endpoints, identifying latency spikes under 200 concurrent users and recommending optimization to reduce average response time from 2.1s to 1.3s
+
+Achievements
+First automation engineer at a startup to reduce mobile regression time by 40%
+Recognized as top intern for test coverage improvements in 2024

@@ -1,0 +1,39 @@
+user_id: rsyn:0120
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Ahmedabad)
+target: Looking for ML/AI engineer or quantitative analyst roles with remote or hybrid options, focusing on scalable models and real-world forecasting problems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_5_10/IN, seed 700119
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2017 – 2021, B.Tech in Computer Science and Engineering, GPA: 3.7/4.0
+
+Technical Skills
+Statistics: hypothesis testing, Bayesian inference, A/B testing design
+Machine Learning: scikit-learn, XGBoost, random forests, neural networks (PyTorch), time-series forecasting
+Programming: Python, SQL, Bash
+Data Engineering: Pandas, NumPy, PostgreSQL, data pipelines
+Experimentation: experiment design, feature validation, statistical significance testing
+
+Experience
+NeuroLogix Solutions, Senior Data Scientist, Ahmedabad, Remote, Jan 2023 – Present
+- Built a customer churn prediction model using XGBoost on 2.3M transaction records, improving retention forecasts by 18% and reducing customer acquisition costs by ₹14.2L/month
+- Designed and deployed a weekly forecasting pipeline for sales demand using ARIMA and Prophet, reducing forecast errors by 22% and enabling 15% better inventory planning accuracy
+- Led A/B testing framework for email campaign personalization, using statistical significance testing and multi-arm bandit models, resulting in a 12% uplift in open rates and 9% increase in conversion
+
+DataSage Analytics, Data Scientist, Ahmedabad, Jan 2021 – Dec 2022
+- Developed a real-time fraud detection system using anomaly detection and ensemble models, processing 500K+ daily transactions with 94% recall and 92% precision
+- Built a forecasting model for electricity consumption in rural clusters using time-series decomposition and SARIMA, improving utility planning accuracy by 16% across 12 districts
+
+Aether Labs, Data Analyst, Ahmedabad, Jun 2019 – Dec 2020
+- Automated data validation and quality checks across 15 datasets using SQL and Python scripts, reducing manual errors by 35% and cutting reporting time by 40%
+
+Projects
+StockFlow Predictor | Python, scikit-learn, XGBoost, SQL, Pandas
+- Built a rolling 30-day stock price forecast model using technical indicators and historical data, achieving MAE of 2.4% and R² of 0.87 on 3-year S&P 500 data
+
+Retail Demand Forecasting | Python, Prophet, SQL, Jupyter
+- Created a hybrid time-series model for retail inventory planning using daily sales data from 80 stores, reducing overstock by 14% and improving forecast confidence to 89%
+
+Achievements
+Reduced model drift by 30% through automated retraining pipelines
+Recognized as internal innovator for the fraud detection system at NeuroLogix

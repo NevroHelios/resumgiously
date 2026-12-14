@@ -1,0 +1,28 @@
+user_id: hypo:sg_data_scientist
+stage: exp_2_5   (2.5 years of full-time work)
+country: SG   (based in Singapore; Singapore citizen)
+target: Data scientist / machine learning engineer roles (Python, statistics, forecasting, experimentation, scikit-learn, SQL); mid level; Singapore onsite or hybrid
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+National University of Singapore, 2018 – 2022, Bachelor of Science in Statistics and Data Science (Honours)
+Languages: English (fluent), Mandarin (fluent), Malay (basic)
+
+Technical Skills
+Programming: Python (pandas, scikit-learn, statsmodels, PyTorch basics), SQL, R
+Methods: time-series forecasting, A/B testing and causal inference, gradient boosting (LightGBM, XGBoost), clustering, survival analysis
+Tools: Airflow, Databricks, MLflow, Tableau, Git, Docker, AWS SageMaker
+
+Experience
+Lumen Grocers Pte Ltd, Data Scientist, Singapore, Jun 2024 – Present
+- Built a LightGBM demand-forecasting model for 9,000 SKUs across 60 stores, cutting fresh-produce waste by 12%
+- Designed and analysed 20+ A/B tests on promotions with CUPED variance reduction; wrote the team's experimentation guide
+- Deployed models as batch jobs on Databricks with MLflow tracking and drift monitoring
+
+Carrot Insurance, Associate Data Scientist, Singapore, Jul 2022 – May 2024
+- Built churn and claims-fraud models (XGBoost, survival analysis) and Tableau dashboards for the underwriting team
+
+Projects
+Singapore HDB resale price model | Python, scikit-learn, Streamlit
+- Public app predicting resale flat prices from 200k transactions, with SHAP explanations

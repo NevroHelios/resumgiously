@@ -1,0 +1,40 @@
+user_id: rsyn:0223
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Boston)
+target: DevOps engineer roles focused on Kubernetes operations, cloud automation, and monitoring in medium to large-scale SaaS environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_5_10/US, seed 700222
+
+Education
+National University of Singapore, Singapore  July 2018 – January 2021, Master of Science in Computer Engineering, GPA: 3.78
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, EKS, IAM, CloudFormation), Kubernetes (EKS, Helm, Kustomize), Docker, Terraform
+Languages & Tools: Go, Bash, Python, YAML, JSON
+Monitoring & Observability: Prometheus, Grafana, ELK Stack, OpenTelemetry
+Systems & Networking: Linux (RHEL, Ubuntu), systemd, network troubleshooting, CI/CD pipelines (GitLab CI, Jenkins)
+Security & Compliance: IAM policies, security groups, audit logging, role-based access control
+
+Experience
+ApexCloud Systems, Senior DevOps Engineer, Boston, MA  September 2023 – Present
+- Built and maintained a production-grade Kubernetes cluster on AWS EKS serving 8 million monthly active users, reducing pod restarts by 65% through improved liveness and readiness probe tuning
+- Automated deployment pipelines using GitLab CI/CD and Helm charts, cutting deployment time from 45 minutes to under 8 minutes across 12 microservices
+- Implemented Prometheus-based monitoring with Grafana dashboards tracking CPU, memory, and request latency; reduced incident response time by 40% with real-time alerting and auto-scaling triggers
+- Migrated 12 legacy monoliths to containerized microservices, achieving 30% improvement in service availability and 20% reduction in infrastructure costs
+
+Skyline Solutions, DevOps Engineer, Cambridge, MA  April 2021 – August 2023
+- Designed and deployed a scalable CI/CD pipeline using Jenkins and Docker, enabling 100+ automated builds per day with zero deployment failures
+- Led the migration of a 3-node AWS EC2 infrastructure to Kubernetes, improving service uptime from 98.2% to 99.9% over 6 months
+- Set up automated backup and disaster recovery workflows using AWS S3 lifecycle policies and cross-region replication, reducing data loss risk to under 5 minutes
+
+OpenLogic Labs, DevOps Associate, Remote  June 2019 – March 2021
+- Supported deployment of a Go-based API service on AWS with container orchestration; maintained 99.5% uptime over 12 months
+- Configured monitoring with Prometheus and Grafana, identifying and resolving 15+ performance bottlenecks in API latency and response time
+
+Projects
+ServiceMesh Monitor | Go, Kubernetes, Prometheus, Grafana
+- Developed a lightweight Go-based monitoring agent that collects service mesh metrics from Istio and visualizes them in Grafana, reducing observability overhead by 35% in a 200-service environment
+
+Achievements
+Reduced mean time to recovery (MTTR) from 45 minutes to under 15 minutes in production environments
+Achieved 99.99% service availability across key microservices in a high-traffic SaaS platform
+Led successful migration of 30+ services from traditional VMs to Kubernetes with zero downtime

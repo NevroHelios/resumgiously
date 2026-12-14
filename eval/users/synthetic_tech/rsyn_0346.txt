@@ -1,0 +1,37 @@
+user_id: rsyn:0346
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Raleigh)
+target: Java developer roles focused on building scalable microservices and event-driven systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700345
+
+Education
+North Carolina State University, Raleigh NC 2022 – 2024, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Backend Development: C#, .NET, Java, Spring Boot, Spring Cloud, REST, gRPC
+Message Brokers: Apache Kafka, RabbitMQ
+Databases: PostgreSQL, MongoDB, MySQL
+DevOps & Tooling: Docker, Kubernetes, Jenkins, Git, CI/CD pipelines
+Systems Design: Microservices architecture, event-driven design, service discovery
+
+Experience
+TechFlow Solutions, Raleigh, NC Remote 2024 – Present
+Backend Engineer
+- Built and deployed 5 core microservices using Spring Boot and Java 17, reducing API response time by 40% and improving system uptime to 99.95%
+- Integrated Kafka for real-time order processing, handling 10K+ messages per second with 99.8% message delivery success rate
+- Designed and implemented service-to-service communication using gRPC and Spring Cloud LoadBalancer, cutting latency by 25% across service calls
+- Migrated legacy C# services to Java-based microservices, reducing deployment time from 4 hours to 30 minutes using Docker and Jenkins pipelines
+
+North Raleigh Systems, Raleigh, NC Remote 2023 – 2024 (Intern)
+Software Engineering Intern
+- Assisted in developing a user authentication service with JWT and Spring Security, supporting 50K+ login attempts per day with zero auth failures
+- Contributed to a logging module using structured logging (JSON) and Kafka, enabling real-time monitoring and error tracking across 12 services
+
+Projects
+InventorySync | Java, Spring Boot, Kafka, PostgreSQL
+- Developed a distributed inventory sync system that pulls product data from 3 external suppliers and pushes updates to 10 retail partners in real time
+- Used Kafka to buffer and process 200+ messages per minute with zero data loss, reducing sync latency from 12 seconds to under 3 seconds
+
+Achievements
+Successfully completed a 1-year career gap due to family health responsibilities, during which I maintained technical skills through self-directed learning and open-source contributions
+Received internal recognition for clean, maintainable code in a high-volume microservice environment

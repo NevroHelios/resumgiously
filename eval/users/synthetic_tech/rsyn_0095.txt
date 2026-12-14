@@ -1,0 +1,43 @@
+user_id: rsyn:0095
+stage: exp_10_plus   (10+ years of work)
+country: UK   (based in Leeds)
+target: computer vision engineer roles focused on scalable object detection and image classification in industrial and retail settings
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/UK, seed 700094
+
+Education
+University of Leeds, Leeds, UK  Jul 2008 – Jun 2012, BSc in Computer Science, Second Class Upper Division
+
+Technical Skills
+MLOps: MLflow, Kubernetes, Docker, GitHub Actions, CI/CD pipelines, AWS SageMaker, Azure ML
+Computer Vision: OpenCV, PyTorch, YOLOv8, RetinaNet, Vision Transformers, image augmentation, detection metrics (mAP, precision, recall)
+Fine-Tuning & LLMs: LoRA, QLoRA, prompt engineering, adapter-based fine-tuning, model quantization
+Vector Databases: Pinecone, Weaviate, Chroma, semantic search, embedding retrieval (text and image)
+Cloud & DevOps: AWS (S3, EC2, Lambda), GCP (Vertex AI), Terraform, Prometheus, logging stacks
+
+Experience
+DeepSight Analytics, Leeds, UK  Jan 2023 – Present
+Principal AI Engineer – Computer Vision & MLOps
+- Led the deployment of a YOLOv8-based object detection pipeline across 12 industrial sites, processing 4M images/month with 92%  and 98% detection accuracy in real-time edge devices
+- Architected an MLflow-based pipeline that reduced model versioning errors by 60% and enabled automated rollback for drift detection, improving production stability by 35%
+- Integrated Weaviate with a product catalog system to enable image-based product search, achieving 30% user engagement increase in retail use cases
+- Implemented LoRA fine-tuning on a pre-trained RetinaNet model to adapt to domain-specific defects in manufacturing, reducing false positives by 40% without retraining from scratch
+
+NexaVision Ltd, Leeds, UK  Mar 2019 – Dec 2022
+Lead ML Engineer – Computer Vision Systems
+- Built a scalable pipeline for quality inspection in textile manufacturing, processing 100K images/day across 5 production lines using PyTorch and OpenCV, cutting defect detection time by 50%
+- Introduced automated model monitoring via MLflow and Prometheus, enabling early drift alerts and reducing model retraining frequency by 45%
+- Developed a vector database-backed retrieval system for image similarity matching, improving product classification accuracy by 22% in e-commerce applications
+
+Aether AI Solutions, Manchester, UK  Jun 2016 – Feb 2019
+Senior ML Engineer – Vision & NLP
+- Designed and deployed a multi-model vision system for warehouse logistics, using YOLOv5 and transformer-based segmentation, achieving 94% detection accuracy on 500K images
+- Optimized inference latency from 280ms to 80ms via model pruning and quantization, enabling real-time deployment on Raspberry Pi edge devices
+
+Projects
+Industrial Defect Detection System | PyTorch, OpenCV, YOLOv8, AWS S3, MLflow, Docker
+- Trained and deployed a YOLOv8 model on 1.2M labeled images from automotive parts inspection, achieving 91% mAP and 96% F1-score with 10ms inference time on GPU
+
+Achievements
+Reduced industrial defect detection latency by 50% across three manufacturing partners
+Achieved 92% model stability in production over 18 months using automated drift monitoring
+Pioneered use of LoRA for domain-adapted vision models in low-data industrial settings

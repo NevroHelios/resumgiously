@@ -1,0 +1,44 @@
+{"id": 1001, "text": "yes!! this is perfect for me", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 1002, "text": "sounds promising, saving it", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 1003, "text": "ok this one I'm definitely applying for", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 1004, "text": "done, application sent", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 1005, "text": "kar diya apply 👍", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 1006, "text": "badiya job hai", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 1007, "text": "Passt perfekt, danke!", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 1008, "text": "Bewerbung ist raus", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 1009, "text": "Meesho again? no", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "company", "company": "Meesho"}
+{"id": 1010, "text": "I interviewed there and they ghosted me", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "company", "company": "Meesho"}
+{"id": 1011, "text": "Meesho walon ne mujhe reject kiya tha, skip", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "company", "company": "Meesho"}
+{"id": 1012, "text": "Mit der Firma habe ich schlechte Erfahrungen gemacht", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "company", "company": "Meesho"}
+{"id": 1013, "text": "I'm a designer, why are you sending me dev jobs", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 1014, "text": "I want product roles, not engineering", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 1015, "text": "ye toh call center ka kaam hai", "lang": "hi", "context": {"company": "Meesho", "title": "Customer Care Executive"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 1016, "text": "Ich suche was im Marketing, nicht IT", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 1017, "text": "requires 8 years, I'm a fresher", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 1018, "text": "this is a manager role, I'm just starting out", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 1019, "text": "mujhe internship nahi, full time job chahiye", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 1020, "text": "Das ist eine Führungsposition, zu hoch für mich", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 1021, "text": "I can't do Gurgaon, family is in Chennai", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 1022, "text": "it says 5 days in office, no thanks", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 1023, "text": "Hyderabad shift nahi ho sakta", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 1024, "text": "München ist mir zu teuer und zu weit", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 1025, "text": "20k per month for a full time job is insulting", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 1026, "text": "they don't even mention pay", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 1027, "text": "stipend bahut kam hai bhai", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 1028, "text": "Für das Gehalt mache ich das nicht", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 1029, "text": "meh", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 1030, "text": "not for me", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 1031, "text": "rehne do", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 1032, "text": "eher nicht", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 1033, "text": "more backend jobs like this one pls", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 1034, "text": "these are good, keep them coming", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 1035, "text": "aur bhejo aise jobs", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 1036, "text": "Gerne mehr in die Richtung", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 1037, "text": "can you stop for now, I'm busy with exams", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 1038, "text": "I accepted an offer, thanks for everything", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 1039, "text": "ab mat bhejna, job mil gayi", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 1040, "text": "Ich habe einen Job gefunden, bitte stoppen", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 1041, "text": "what's the team size?", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 1042, "text": "is this a contract role", "lang": "en", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 1043, "text": "isme kitne rounds hain?", "lang": "hi", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 1044, "text": "Muss man Deutsch können?", "lang": "de", "context": {"company": "Meesho", "title": "Software Engineer"}, "intent": "question", "reason": null, "company": null}

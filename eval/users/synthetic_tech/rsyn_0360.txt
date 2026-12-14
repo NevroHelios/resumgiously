@@ -1,0 +1,41 @@
+user_id: rsyn:0360
+stage: exp_10_plus   (10+ years of work)
+country: FR   (based in Toulouse)
+target: transitioning into ML/AI engineering roles with a focus on scalable data pipelines, while remaining open to senior Go backend positions in remote or hybrid settings
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/FR, seed 700359
+
+Education
+École Nationale Supérieure d’Informatique de Toulouse, Toulouse, FR 2012 – 2015, Master’s in Computer Science, with distinction in distributed systems and data engineering
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, ECS, RDS, CloudWatch), Kubernetes, Terraform, CI/CD (GitHub Actions, Jenkins)
+Data & Streaming: Apache Kafka, Redis (in-memory caching, pub/sub), PostgreSQL (partitioning, indexing, replication), Apache Flink
+Backend & Frameworks: FastAPI, Spring Boot, Python (PyTorch, NumPy), Go (goroutines, channels, HTTP/2)
+DevOps & Observability: Prometheus, Grafana, ELK Stack, Docker, GitOps
+AI/ML Tools: Scikit-learn, PyTorch, TensorFlow, Hugging Face, MLflow, feature store design
+
+Experience
+DataFlow Systems, Toulouse, FR Remote 2022 – Present
+- Led the design and deployment of a Kafka-based event streaming pipeline that ingests 1.2M events/day from 45+ IoT sensors, reducing latency by 60% and achieving 99.95% message delivery reliability
+- Built a scalable FastAPI microservice layer processing real-time analytics, serving 30K+ requests per minute with <50ms average response time, reducing backend cost by 22% via efficient caching with Redis
+- Implemented PostgreSQL partitioning and indexing strategies that improved query performance by 4x for reporting workloads, cutting daily report generation time from 4 hours to 18 minutes
+
+NexaTech Solutions, Toulouse, FR 2018 – 2022
+- Architected a Spring Boot-based order management system handling 500K+ transactions/month with 99.99% uptime, reducing transaction errors by 70% through improved validation and audit logging
+- Migrated legacy monolith to microservices using Docker and Kubernetes, cutting deployment time from 12 hours to 20 minutes and enabling faster feature rollouts
+
+OpenMind AI, Toulouse, FR Remote 2016 – 2018
+- Developed a real-time anomaly detection pipeline using FastAPI and Python, processing 200K+ daily logs with 94% accuracy in identifying infrastructure failures
+- Collaborated on a feature store prototype using Redis and PostgreSQL to cache ML model inputs, reducing inference latency by 35%
+
+Projects
+Real-Time Anomaly Detector | Python, Kafka, FastAPI, PyTorch
+- Built a time-series anomaly detection model trained on 10M+ sensor logs, achieving 92% precision in detecting hardware failures in real time
+
+EdgeAI Pipeline | Go, Redis, AWS S3, MLflow
+- Designed a lightweight Go backend for preprocessing edge device data, reducing model input size by 60% and enabling faster inference on low-power devices
+
+Achievements
+Reduced operational cost of real-time analytics by 30% through optimized Kafka consumer group design
+Achieved 99.95% data pipeline availability across 12 months with minimal downtime
+First in France to implement a Redis-backed feature store for ML model serving in production

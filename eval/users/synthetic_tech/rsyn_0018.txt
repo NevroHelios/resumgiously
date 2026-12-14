@@ -1,0 +1,37 @@
+user_id: rsyn:0018
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Pune)
+target: Data Analyst roles focused on business intelligence, operational metrics, and scalable reporting with a strong emphasis on Python, SQL, and visualization tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_5_10/IN, seed 700017
+
+Education
+University of Mumbai, Mumbai, IN  Jul 2018 – Jun 2021, MSc in Data Science, First Class (GPA: 3.8/4.0)
+
+Technical Skills
+Statistics & Probability: hypothesis testing, regression models, confidence intervals, A/B testing
+Data Processing: Python (pandas, numpy), SQL, Excel (advanced functions, pivot tables, VBA macros)
+Visualization & BI: Tableau, Looker, Power BI, dashboards for KPIs and performance tracking
+Data Engineering: ETL pipelines, data cleaning, schema design, data quality checks
+Version Control & Tools: Git, Jupyter Notebooks, Google Colab, Slack, Confluence
+
+Experience
+ZetaFlow Solutions, Pune, IN Jan 2023 – Present
+Senior Data Analyst
+- Built a real-time sales performance dashboard in Tableau using Looker-based data sources, reducing reporting time by 40% and enabling weekly forecasting accuracy to improve by 18%
+- Designed a Python-based ETL pipeline using pandas and SQL to clean and consolidate 15+ monthly datasets from 3 regional branches, improving data consistency and reducing manual errors by 35%
+- Developed a customer churn prediction model using logistic regression and feature selection, identifying 25% of high-risk accounts with 88% accuracy, leading to targeted retention campaigns that reduced churn by 12% in Q3 2023
+- Automated weekly financial reports using Looker and Python scripts, cutting report generation time from 6 hours to 45 minutes
+
+Apex Analytics Pvt Ltd, Pune, IN Aug 2020 – Dec 2022
+Data Analyst
+- Created a product usage analytics dashboard in Tableau for 50K+ user sessions, highlighting feature adoption trends and helping prioritize development sprints with 20% higher feature utilization post-intervention
+- Conducted statistical analysis on user engagement data, identifying drop-off points in onboarding flow; recommendations led to a 14% improvement in first-day activation rate
+- Collaborated with product and marketing teams to build a monthly performance scorecard using Excel and SQL, tracking 12 KPIs across 4 product lines
+
+Projects
+Customer Retention Insights | Python, pandas, SQL, Tableau
+- Analyzed 2 years of customer transaction data from 18K users, identifying key behavioral patterns linked to churn using logistic regression and cohort analysis, with insights used to refine customer outreach strategy
+
+Achievements
+Recognized with "Top Performer in Data-Driven Decision Making" at ZetaFlow Solutions in 2023
+Delivered a scalable data reporting system adopted by 5 cross-functional teams across Pune offices

@@ -1,0 +1,36 @@
+user_id: rsyn:0160
+stage: year_1   (1st-2nd year student)
+country: US   (based in Denver)
+target: software engineering roles focused on mobile development, particularly iOS and Android apps with a strong emphasis on user experience and responsive design
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_1/US, seed 700159
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – May 2027, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Mobile Development: Kotlin, Swift, SwiftUI, Android SDK, iOS SDK, Jetpack Compose
+UI/UX Tools: Figma, Xcode, Android Studio
+Version Control: Git, GitHub
+Testing & Debugging: XCTest, JUnit, Espresso
+Basic DevOps: Docker, CI/CD pipelines (GitHub Actions)
+
+Experience
+Local Innovations Inc., Mobile App Developer Intern, Denver, CO Aug 2024 – Sep 2024
+- Assisted in building a fitness tracking app for iOS and Android using Kotlin and SwiftUI, improving UI responsiveness by 25% through optimized state management with Combine
+- Collaborated with a product team to implement user authentication flows, reducing login error rates by 40% via improved form validation and error messaging
+- Contributed to a CI/CD pipeline integration that reduced app build time by 30% using GitHub Actions and precompiled release assets
+
+Projects
+TaskFlow Tracker | iOS (SwiftUI), Android (Kotlin)
+- Built a cross-platform task management app with drag-and-drop functionality and local syncing using Core Data (iOS) and Room (Android), enabling 100+ daily active users in internal testing
+- Implemented real-time sync with Firebase, allowing users to update tasks across devices with sub-1-second latency during active sessions
+
+SmartStadium | iOS (Swift), Figma
+- Designed and developed a fan engagement app for a local sports venue, featuring live score updates and event reminders, used in a 3-day hackathon with 50+ participants
+- Integrated push notifications using Apple Push Notification service, increasing user retention by 22% in the prototype phase
+
+Achievements
+Completed a full-stack mobile app from concept to MVP in under 6 weeks during a university hackathon
+Received recognition for innovation in UI design during the CU Boulder Mobile Dev Challenge 2024
+
+Background note: Took a year off in 2023–2024 due to family health reasons to focus on personal well-being and return with renewed focus on technical fundamentals. Re-entered academic studies with a strong foundation in software design and user-centered development.

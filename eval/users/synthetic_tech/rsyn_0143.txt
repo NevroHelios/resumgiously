@@ -1,0 +1,39 @@
+user_id: rsyn:0143
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Atlanta)
+target: looking for full-stack engineer roles with a focus on scalable web applications, while remaining open to senior web developer positions that allow for growth in both front-end and back-end responsibilities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_10_plus/US, seed 700142
+
+Education
+Georgia Tech, Atlanta, GA  Jan 2008 – Jun 2011, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Testing & Automation: Jest, Playwright, Cypress, Mocha, unit test coverage >90% in key modules
+Frontend Frameworks: React, Vue.js, Angular, TypeScript, Vuex, NgRx, state management patterns
+APIs & Data: GraphQL, REST, Apollo Client, Axios, schema stitching for microservices
+Build & DevOps: Webpack, Vite, ESLint, Prettier, Docker, CI/CD pipelines (GitHub Actions, Jenkins)
+Tools & Platforms: Git, Figma, Storybook, Chrome DevTools, Postman, Jira, Confluence
+
+Experience
+Apex Solutions, Principal Frontend Engineer, Atlanta, GA  Jul 2022 – Present
+- Led migration of a large-scale enterprise dashboard from Angular 8 to React with TypeScript and Redux, reducing bundle size by 45% and improving initial load time from 4.2s to 1.8s
+- Architected a shared component library with Storybook and TypeScript interfaces used across 12+ internal teams, cutting redundant code by 30% and standardizing UI patterns
+- Implemented end-to-end Playwright tests for core user flows, reducing regression bugs by 60% and cutting manual QA effort by 35%
+- Mentored 4 junior engineers in React best practices and debugging patterns, resulting in 90% of new code passing automated linting and testing on first commit
+
+Nexora Labs, Senior Frontend Lead, Atlanta, GA  Jan 2019 – Jun 2022
+- Built a real-time analytics platform using React, GraphQL, and Apollo, supporting 50k+ daily active users with sub-200ms latency for data rendering
+- Integrated Vue.js for internal admin tools, improving team productivity by 25% through faster development cycles and reusable components
+- Led a refactoring of legacy Angular services into micro-frontend modules using React and Webpack, enabling independent deployment of 8 key modules
+
+DevFlow Inc., Senior Frontend Engineer, Remote  Mar 2014 – Dec 2018
+- Developed a customer onboarding flow with React and GraphQL that reduced drop-off rate by 40% and increased conversion by 22% in 6 months
+- Designed and implemented a centralized config system using environment-specific GraphQL schemas to reduce duplication across 10+ product features
+
+Projects
+Realtime Dashboard Analytics | React, TypeScript, GraphQL, D3.js, Node.js
+- Built a live data visualization suite that updates every 300ms with streaming data from AWS Kinesis, supporting 10k+ concurrent users in production
+
+Achievements
+Reduced frontend error rate by 70% across 3 major product lines through proactive testing and observability
+Recognized with internal Innovation Award for developing a modular component system adopted company-wide

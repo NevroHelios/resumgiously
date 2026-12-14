@@ -1,0 +1,35 @@
+user_id: rsyn:0239
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: Site Reliability Engineer roles focused on cloud-native systems, container orchestration, and automation in production environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/US, seed 700238
+
+Education
+New York University, New York, NY  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.87
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, RDS, Lambda, CloudWatch), Kubernetes (EKS, pods, deployments, services, ingress), Terraform (IaC, state management, modules), Helm (charts, releases, values), CI/CD (GitHub Actions, GitLab CI)
+Scripting & Automation: Bash, Python (automation scripts, monitoring), Go (simple CLI tools)
+Monitoring & Logging: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana)
+DevOps Practices: Infrastructure as Code, CI/CD pipelines, canary deployments, rollbacks, incident response
+
+Experience
+CodeCraft Labs, New York, NY Remote, Jan 2025 – Present
+- Built a scalable CI/CD pipeline using GitHub Actions and Terraform that reduced deployment time from 45 minutes to 12 minutes for 3 microservices, increasing release frequency by 4x
+- Automated infrastructure provisioning for a test environment using Helm and Terraform, reducing setup time from 3 hours to 15 minutes across 4 environments
+- Implemented monitoring with Prometheus and Grafana for a Kubernetes-based service, reducing incident detection time from 30 minutes to under 5 minutes
+
+Project
+AutoScale-Web | AWS, Kubernetes, Terraform, Helm
+- Designed and deployed a Kubernetes cluster on AWS EKS with auto-scaling policies based on CPU load; the system maintained 99.9% uptime during peak traffic (up to 10K concurrent users) and reduced compute costs by 28% compared to static scaling
+- Used Terraform to provision VPCs, subnets, and security groups with cross-region replication, ensuring consistent deployment across dev/staging/prod environments
+
+Project
+RealTime Scoreboard | Python, React, Docker, Kubernetes
+- Containerized a real-time scoreboard app using Docker and deployed it on a Kubernetes cluster with 3 replica sets, supporting 5K+ simultaneous users during live events with <100ms latency
+- Automated rollbacks and health checks using Kubernetes liveness/readiness probes, cutting downtime during failures to under 30 seconds
+
+Achievements
+Ranked in the top 10 in the ACM ICPC regional competition in 2024
+Solved 120+ competitive programming problems in C++ and Python, including 40+ on LeetCode and Codeforces with a consistent 400+ rating
+Received the Dean’s List for 3 consecutive semesters with a focus on systems and distributed computing

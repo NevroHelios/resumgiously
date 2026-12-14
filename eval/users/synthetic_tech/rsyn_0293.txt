@@ -1,0 +1,31 @@
+user_id: rsyn:0293
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Atlanta)
+target: backend developer roles focused on building scalable microservices, REST APIs, and event-driven systems using .NET and cloud platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700292
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.68
+
+Technical Skills
+Backend Development: C#, .NET 6/8, REST API design, microservices architecture, ASP.NET Core, Entity Framework Core
+Cloud & DevOps: AWS (EC2, S3, Lambda), Kubernetes (EKS), Docker, CI/CD (GitHub Actions)
+Messaging & Data: Apache Kafka, RabbitMQ, JSON schema validation, message batching
+Databases: PostgreSQL, MongoDB, Redis (caching), schema design, indexing
+Tools: Git, Postman, Swagger, Grafana, Prometheus, Jenkins
+
+Experience
+CodeFlow Inc., Atlanta, GA Remote Jan 2024 – Present
+- Developed a microservice for user authentication using C# and ASP.NET Core, handling 10K+ login requests per day with 99.5% success rate and reduced latency by 40% through optimized query caching
+- Integrated Kafka for asynchronous event processing between user profile and order services, enabling real-time order updates with a 500ms average latency and 99.9% message delivery rate
+- Containerized and deployed the authentication service on Kubernetes with EKS, reducing deployment time from 45 minutes to under 5 minutes using automated rollouts and canary deployments
+
+Project
+OrderSync Microservice | .NET 8, Kafka, PostgreSQL, Docker, Kubernetes
+- Built a distributed order processing system for a retail SaaS platform, handling up to 500 orders per minute with message queuing via Kafka and stateful processing using PostgreSQL
+- Implemented retry logic and dead-letter queues to ensure 99.95% message delivery reliability across service boundaries, reducing data loss by 80% compared to a monolithic approach
+- Deployed the service in a staging cluster using Docker and Kubernetes with horizontal scaling triggered by CPU thresholds, supporting peak loads of 1000 orders per minute
+
+Achievements
+Ranked top 10% in Georgia Tech’s Software Engineering Capstone competition for innovation in distributed systems design
+Received Dean’s List for three consecutive semesters with strong performance in distributed systems and cloud infrastructure courses

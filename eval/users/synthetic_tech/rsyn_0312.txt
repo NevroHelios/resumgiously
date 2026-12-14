@@ -1,0 +1,41 @@
+user_id: rsyn:0312
+stage: exp_10_plus   (10+ years of work)
+country: RO   (based in Bucharest; remote-only market)
+target: Remote React developer roles focused on high-performance, accessible web applications with strong design system integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_10_plus/remote, seed 700311
+
+Education
+University of Bucharest, Bucharest, RO  Jan 2010 – Jun 2013, MSc in Computer Science, GPA 3.7/4.0
+National University of Physical Education and Sports, Bucharest, RO  Sep 2006 – Jun 2010, BSc in Software Engineering, GPA 3.5/4.0
+
+Technical Skills
+Frontend Frameworks: React, Next.js, Vue.js, Redux, GraphQL, Svelte
+Performance & Optimization: Lighthouse scoring >95, critical render path optimization, image & code splitting, server-side rendering, lazy loading
+Accessibility: WCAG 2.2 AA compliance, ARIA, keyboard navigation, screen reader testing, semantic HTML
+Design Systems: Figma-based component libraries, Storybook, design token management, theme customization
+Tools & DevOps: Git, Docker, CI/CD pipelines (GitHub Actions), Webpack, Vite, Jest, Cypress
+
+Experience
+CodeCraft Labs, Lead Frontend Engineer, Remote, Jan 2022 – Present
+- Led migration of a 5M monthly active user dashboard from Angular to React with Next.js, reducing page load time from 4.2s to 800ms (Lighthouse), improving user retention by 18%
+- Built and maintained a reusable design system with 120+ components in Figma and Storybook, adopted across 8 product teams, reducing UI dev time by 30%
+- Implemented GraphQL with Apollo Client to replace legacy REST APIs, cutting API call overhead by 40% and reducing data transfer by 35%
+- Spearheaded accessibility audit of core product, achieving 98% WCAG 2.2 AA compliance and reducing error reports by 60%
+
+Nexa Solutions, Principal Frontend Engineer, Bucharest, RO  Mar 2018 – Dec 2021
+- Architected a real-time analytics platform using React and Redux, handling 100K+ concurrent users with sub-100ms state updates and 99.9% uptime
+- Introduced performance monitoring with React DevTools and Lighthouse integrations, reducing mean page load from 3.1s to 1.4s across all user segments
+- Developed a shared UI toolkit with design tokens and theming, adopted by 10+ internal teams, standardizing component usage and cutting redundant code by 25%
+
+TechBridge Group, Senior Frontend Engineer, Remote, Jun 2014 – Feb 2018
+- Built a customer onboarding flow with React and Next.js, increasing conversion rate from 2.1% to 4.3% within 6 months
+- Implemented dynamic routing and client-side routing in Next.js, improving navigation performance by 38% and reducing bounce rate by 15%
+
+Projects
+Realtime Health Dashboard | React, Next.js, Redux, GraphQL, Figma
+- Developed a real-time patient monitoring dashboard with live data updates and offline support, achieving 99.8% uptime and 120K+ daily active users
+
+Achievements
+Reduced average page load time by over 70% across multiple large-scale applications
+Achieved full WCAG 2.2 AA compliance for all core products
+Led design system adoption across 10+ teams, reducing component duplication by 40%

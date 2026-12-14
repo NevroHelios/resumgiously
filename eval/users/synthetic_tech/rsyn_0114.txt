@@ -1,0 +1,36 @@
+user_id: rsyn:0114
+stage: exp_5_10   (5-10 years of work)
+country: UK   (based in Leeds)
+target: Software Engineer roles focusing on full-stack development with a strong emphasis on scalable web applications using modern JavaScript frameworks and backend services
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_5_10/UK, seed 700113
+
+Education
+Leeds Metropolitan University, Leeds, UK  Sep 2019 – Jun 2022, BSc Computer Science, 2:1
+
+Technical Skills
+Frontend: Next.js, React, TypeScript, Tailwind CSS, GraphQL, HTML5, CSS3
+Backend: Python (Django, FastAPI), PHP (Laravel), Ruby on Rails, Node.js
+Databases: PostgreSQL, MongoDB, MySQL
+DevOps & Tools: Docker, GitHub Actions, AWS (EC2, S3), Linux, Git, RESTful APIs
+Testing & QA: Jest, PyTest, Cypress
+
+Experience
+UrbanFlow Ltd, Senior Full-Stack Engineer, Leeds, UK  Jan 2023 – Present
+- Led the migration of a legacy PHP/Laravel monolith into a modern Next.js and Python FastAPI microservices architecture, reducing API latency by 45% and cutting deployment time from 4 hours to 15 minutes
+- Built a real-time dashboard using GraphQL and WebSocket integration in Next.js to monitor user activity and system performance, improving internal team response time by 30%
+- Developed a reusable component library in TypeScript with automated testing, reducing frontend development time by 25% across 8 internal product teams
+- Implemented CI/CD pipelines with GitHub Actions and Docker, increasing release frequency from once per month to twice per week while reducing production bugs by 35%
+
+TechBridge Solutions, Full-Stack Engineer, Manchester, UK  Aug 2021 – Dec 2022
+- Developed a customer onboarding platform using React and Node.js, processing over 15,000 user signups in the first quarter with a 99.2% success rate in form validation and data capture
+- Integrated Stripe and Twilio APIs into a Ruby on Rails backend, reducing payment processing errors by 60% and cutting average transaction time from 8 to 2 seconds
+- Collaborated with UX to build an accessible checkout flow using ARIA and responsive design, increasing conversion rate from 2.1% to 3.8%
+
+Projects
+TaskFlow Pro | Next.js, TypeScript, Python, PostgreSQL
+- Built a task management application with real-time updates via WebSocket, supporting 500+ concurrent users with sub-200ms response times during peak load
+
+Achievements
+Delivered a 60% reduction in frontend bugs through improved testing and code reviews
+Achieved 99.9% system uptime on critical production services during 2023–2024
+Recognized as top performer in team innovation for introducing a shared design system in 2023

@@ -1,0 +1,38 @@
+user_id: rsyn:0350
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Atlanta)
+target: applied scientist roles focused on large language models, retrieval-augmented generation, and autonomous agent systems in real-world product settings
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/US, seed 700349
+
+Education
+Georgia Institute of Technology, Atlanta, GA  Sep 2020 – Jun 2024, MS in Computer Science, GPA: 3.7
+
+Technical Skills
+Machine Learning: PyTorch, Hugging Face, LoRA, fine-tuning, model evaluation
+Natural Language Processing: RAG, LangChain, LangGraph, prompt engineering, tool calling, retrieval strategies
+Recommender Systems: collaborative filtering, matrix factorization, user behavior modeling
+Software & Infrastructure: Docker, Kubernetes, AWS (S3, SageMaker, EC2), Git, Airflow
+Data & Analytics: Pandas, NumPy, SQL, evaluation metrics (AUC, precision@k, recall, MAP)
+
+Experience
+Nexora AI, Atlanta, GA  Mar 2024 – Present
+Senior ML Engineer – Applied AI Research
+- Built a RAG-powered recommendation engine for e-commerce products using LangGraph to orchestrate retrieval, reasoning, and tool calls, improving product relevance by 28% in A/B tests with 1.2M monthly active users
+- Implemented LoRA fine-tuning on a 13B parameter LLM to adapt product descriptions and user reviews, reducing hallucination errors by 40% and improving user engagement by 15% in testing
+- Designed a dynamic retrieval pipeline with hybrid scoring (BM25 + dense retrieval) that reduced average retrieval latency by 32% and increased precision@10 from 0.23 to 0.38
+- Integrated agent-based workflows using LangChain agents with tool calling for dynamic search suggestions, increasing click-through rate on product pages by 22% in a 3-week rollout
+
+Aurora Labs, Remote  Jun 2022 – Feb 2024
+ML Engineer – Recommender Systems
+- Developed a matrix factorization model with implicit feedback handling for a fitness app, increasing retention by 18% and reducing churn by 12% over 6 months
+- Built a hybrid collaborative-filtering system that incorporated user session behavior, achieving 0.42 AUC on a 500k-user test set and outperforming baseline by 14%
+- Deployed a lightweight PyTorch model on AWS SageMaker with automated model retraining every 7 days, cutting inference cost by 30% while maintaining 95% accuracy
+
+Projects
+Personalized Health Agent | LangChain, LangGraph, RAG, PyTorch, Postgres
+- Designed an agent system that retrieves patient records, retrieves treatment guidelines, and recommends personalized care plans using RAG with a medical corpus of 10M+ documents, reducing decision latency by 45% in clinical simulations
+
+Achievements
+Improved product recommendation precision by 28% in live production
+Reduced model inference cost by 30% through efficient PyTorch deployment
+First to deploy a LangGraph-based agent for real-time tool calling in a consumer product setting

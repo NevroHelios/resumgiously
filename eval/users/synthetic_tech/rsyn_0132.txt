@@ -1,0 +1,33 @@
+user_id: rsyn:0132
+stage: exp_2_5   (2-5 years of work)
+country: ES   (based in Seville)
+target: Looking for ML or AI engineering roles with a focus on scalable model development and deployment, while remaining open to machine learning scientist positions that involve research-driven problem solving.
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/ES, seed 700131
+
+Education
+University of Seville, Seville, ES  January 2020 – June 2023, MSc in Data Science and Artificial Intelligence, GPA 3.7/4.0
+
+Technical Skills
+Machine Learning: XGBoost, PyTorch, scikit-learn, Random Forest, LSTM, Bayesian Optimization
+Programming: Python, SQL, bash, R
+Data Processing: pandas, NumPy, geopandas, polars
+Statistics & Math: hypothesis testing, A/B testing, cross-validation, regression analysis, probability distributions
+Tools & Platforms: Git, Docker, AWS (S3, EC2, SageMaker), Jupyter, VS Code, Google Colab
+
+Experience
+Data Insights Lab, Seville, ES  August 2023 – Present
+- Built a customer churn prediction model using XGBoost on 1.2M transaction records, reducing false positives by 22% and improving model accuracy from 78% to 86% (AUC 0.89), enabling targeted retention campaigns that saved €185K annually.
+- Developed a real-time fraud detection pipeline in PyTorch with streaming data from 35K daily transactions, achieving 94% detection rate with under 0.8% false negatives during pilot testing.
+- Automated feature engineering using pandas and scikit-learn pipelines, cutting preprocessing time from 4 hours to 15 minutes for weekly batch jobs.
+
+Cubos Analytics, Madrid, ES  June 2021 – July 2023 (remote)
+- Created a demand forecasting system using ARIMA and LSTM models on retail sales data (5 years, 1.8M entries), reducing inventory overstock by 19% and improving forecast accuracy by 14% (MAE reduction from 12.3 to 10.5 units).
+- Collaborated with product teams to deploy a Python-based anomaly detection tool using statistical thresholds and pandas, identifying 17% more outliers in supply chain logs than existing manual checks.
+
+Projects
+SmartCity Traffic Predictor | Python, PyTorch, pandas, scikit-learn
+- Trained a time-series model on 3 years of traffic sensor data from 800 GPS points in Seville, achieving 91% accuracy in predicting peak-hour congestion, reducing average prediction error by 18% compared to baseline.
+
+Achievements
+Improved model deployment speed by 40% through containerization with Docker and AWS SageMaker.
+Won the Spanish AI Challenge 2023 in the urban mobility category with a scalable PyTorch-based model.

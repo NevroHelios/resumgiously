@@ -1,0 +1,33 @@
+user_id: rsyn:0336
+stage: year_1   (1st-2nd year student)
+country: IN   (based in Kolkata)
+target: software and AI research roles involving agent systems, RAG pipelines, or tool-using models – especially in education, healthcare, or local language applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/IN, seed 700335
+
+Education
+Indian Institute of Technology Kolkata, Kolkata IN 2025 – 2029, B.Tech in Computer Science and Engineering, GPA: 3.6/4.0
+
+Technical Skills
+AI/ML Frameworks: Hugging Face Transformers, LangChain, LangGraph, ONNX
+Agents & Tooling: Agent-based workflows, tool calling, function calling, memory management
+Vector Databases: Chroma, FAISS, Pinecone (basic usage)
+Data & Processing: Pandas, PyTorch, Python (advanced), OpenAI API (limited)
+Dev Tools: Git, VS Code, Docker (basic), Jupyter notebooks
+
+Experience
+Kolkata AI Lab (University-affiliated startup), Research Intern, Kolkata IN May 2026 – Aug 2026
+- Built a local language RAG system using Hugging Face’s TinyBERT and Chroma to answer Bengali health queries, improving retrieval accuracy by 22% over baseline with 800+ queries from a local hospital dataset
+- Designed a simple agent pipeline with LangGraph to chain tool calls (search, summarize, generate) for a student research assistant, reducing response time from 12s to 4.3s on average across 300 test cases
+- Implemented ONNX export for a fine-tuned sentiment classifier, achieving 91% inference speed reduction on a Raspberry Pi 4, enabling edge deployment for small-scale sentiment monitoring
+
+Projects
+Bengali QA Agent | LangChain, Hugging Face, FAISS, Python
+- Developed a RAG-based QA agent for rural education, using student-written Bengali texts as retrieval corpus; achieved 68% accuracy on a test set of 150 questions, reducing retrieval latency to under 3 seconds
+- Integrated tool calling for external search and document summarization, enabling the agent to answer 40% of questions that required multi-step reasoning
+
+Bengali-to-English Translation Pipeline | Transformers, ONNX, PyTorch
+- Fine-tuned a lightweight BERT-based model on 2,500 Bengali-English sentence pairs from open educational resources; achieved 89% BLEU-4 score on held-out data, 12% faster inference than baseline using ONNX runtime
+
+Achievements
+Ranked 4th in the National AI Hackathon 2026 for best use of tool calling in a real-world scenario
+Won the IITK Student Innovation Challenge 2026 with a low-resource RAG system for local language documentation

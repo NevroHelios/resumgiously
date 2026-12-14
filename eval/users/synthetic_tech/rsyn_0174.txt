@@ -1,0 +1,37 @@
+user_id: rsyn:0174
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Munich)
+target: solutions architect roles for cloud-native applications at mid-sized tech companies in Europe
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/exp_0_2/DE, seed 700173
+
+Education
+Technische Universität München, Munich, DE 2022 – 2026, B.Sc. Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud Platforms: Azure, AWS (basic), Google Cloud (intro)
+Containers & Orchestration: Kubernetes, Docker, Helm
+Programming: Python, Bash, Go (basic)
+Infrastructure as Code: Terraform, Azure Resource Manager templates
+Serverless: Azure Functions, AWS Lambda (basic)
+Monitoring & Observability: Prometheus, Grafana, Azure Monitor
+Cost Optimization: Azure Cost Management, reserved instances, auto-scaling policies
+DevOps Practices: CI/CD pipelines (GitHub Actions, Azure DevOps), logging, security best practices
+
+Experience
+CloudFlow GmbH, Junior Cloud Engineer, Munich, DE Oct 2024 – Present
+- Deployed and managed a Kubernetes cluster on Azure AKS for a customer-facing microservices platform, reducing container startup time by 40% and increasing deployment frequency to 12 times per week
+- Automated infrastructure provisioning using Terraform, cutting provisioning time from 45 minutes to under 5 minutes and reducing human error by 85%
+- Implemented cost-saving measures including auto-scaling policies and spot VMs, reducing monthly cloud spend by 18% over three months
+- Integrated Python scripts into CI/CD pipelines to validate environment configurations and detect drift, improving compliance and reducing post-deployment issues by 30%
+
+StartupLab GmbH, Intern, Remote, DE Jan 2024 – Apr 2024
+- Assisted in building a serverless-based notification system using Azure Functions and Event Grid, handling 12,000+ daily events with 99.7% uptime
+- Configured logging and monitoring with Application Insights and Grafana to track function execution times and errors, reducing incident response time from 2 hours to under 15 minutes
+
+Projects
+E-Commerce Scalability Pilot | Python, Kubernetes, Azure, Terraform
+- Built a scalable order-processing microservice on Kubernetes with automated scaling policies, supporting peak traffic of 15,000 requests per minute during sales events with <200ms latency
+
+Achievements
+Successfully delivered a Kubernetes-based solution that reduced deployment failures by 60% in production
+Recognized as top intern at StartupLab GmbH for contributing to a serverless cost optimization report

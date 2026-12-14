@@ -1,0 +1,39 @@
+user_id: rsyn:0206
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Chicago)
+target: product analyst roles focused on user behavior, feature adoption, and product health metrics across SaaS platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_10_plus/US, seed 700205
+
+Education
+University of Illinois at Chicago, Chicago, IL 2010 – 2014, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Data Analysis & Visualization: Google Analytics, Tableau, Looker, Power BI, Excel (advanced pivot tables, VLOOKUP, macros)
+Programming & Automation: Python (Pandas, NumPy, SQL), Shell scripting, API integration
+Data Modeling & Systems: SQL, data warehousing (Google BigQuery, Snowflake), ETL pipelines
+Product Analytics Frameworks: A/B testing, funnel analysis, cohort analysis, retention tracking
+Statistical & Business Tools: Descriptive statistics, regression analysis, dashboard KPIs, segmentation
+
+Experience
+Data Strategy & Product Analytics Lead, CloudScale Inc., Chicago, IL 2023 – Present
+- Built a cross-functional product analytics framework tracking user onboarding success, reducing drop-off by 32% in the first 90 days through improved funnel insights
+- Developed automated daily reports in Looker that surface critical metrics (feature adoption, session duration, churn) for product managers and engineering leads, cutting manual reporting time by 75%
+- Integrated Google Analytics 4 with internal data warehouse to unify user behavior data across 4 product lines, enabling real-time tracking of conversion paths with 95% accuracy
+- Led the redesign of a retention dashboard in Tableau, adding cohort analysis and feature engagement trends that helped identify a key engagement gap in the enterprise tier, leading to a 14% improvement in 30-day retention
+
+Senior Data Analyst, TechFlow Solutions, Chicago, IL 2019 – 2023
+- Designed and maintained a Python-driven ETL pipeline that processed 20M+ daily user events from mobile and web apps into a centralized analytics layer, reducing data latency from 48 hours to under 1 hour
+- Built a comprehensive product health dashboard in Tableau that monitored 25+ KPIs across 5 product features, enabling faster decision-making in sprint planning and prioritization
+- Partnered with product teams to validate hypotheses around feature usage, resulting in a 28% increase in adoption for the new collaboration tool after data-informed redesign
+
+Product Data Analyst, UrbanLink Mobility, Chicago, IL 2014 – 2019
+- Analyzed user behavior data from 12 million rides over 3 years to identify peak usage patterns and retention drivers, informing a dynamic pricing model that increased ride volume by 18%
+- Created automated monthly reports in Excel and Looker that tracked key metrics including active users, average session time, and service satisfaction, used by leadership to assess product performance
+
+Projects
+User Engagement Dashboard | Python, SQL, Tableau
+- Developed a dashboard tracking daily active users, feature usage, and drop-off points across two product versions using Python for data cleaning and SQL for query optimization, resulting in a 20% faster insight delivery cycle
+
+Achievements
+Recognized as "Top Data Contributor" at CloudScale for driving data-led product decisions in 2024
+Reduced product team’s reliance on ad-hoc data requests by 60% through standardized reporting automation

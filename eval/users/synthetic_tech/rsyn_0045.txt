@@ -1,0 +1,31 @@
+user_id: rsyn:0045
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: Data Engineer roles focused on building scalable data pipelines and ETL workflows in cloud environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700044
+
+Education
+Columbia University, New York, NY – Sep 2022 – Expected Jun 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud Platforms: AWS (S3, Glue, Lambda), Snowflake, Databricks
+Data Pipelines: Apache Kafka, Apache Airflow, AWS Glue, Python (Pandas, PySpark)
+Query & Analytics: SQL (advanced joins, window functions), Databricks SQL, Snowflake SQL
+DevOps & Tooling: Git, Docker, Bash scripting, CI/CD basics
+
+Experience
+UrbanMetrics Inc., Data Pipeline Intern, Remote – Jan 2025 – Apr 2025
+- Built a daily ingestion pipeline using AWS Glue and Kafka to process 10M+ user activity logs from mobile apps, reducing data latency by 40% and cutting ETL runtime from 4 hours to 1 hour
+- Designed and deployed an Airflow DAG to orchestrate nightly data loads into Snowflake, improving job reliability from 70% to 98% with automated error retry and monitoring
+- Collaborated with product team to define schema standards for user engagement data, resulting in 30% less data reprocessing due to schema misalignment
+
+Startup Lab, Data Engineering Project, Remote – Aug 2024 – Dec 2024
+- Developed a real-time user behavior dashboard using Databricks and Kafka, processing 50K events per minute from web analytics tools and enabling product teams to monitor funnel drops in real time
+- Built a data quality layer in Snowflake with automated checks for nulls, duplicates, and outliers, catching ~150 data anomalies per week and reducing downstream errors by 30%
+
+Achievements
+Completed a full-stack data pipeline from raw logs to analytics dashboards in 8 weeks during a capstone project
+Received top student recognition in the university’s Data Engineering Challenge for most practical pipeline implementation
+
+Background note
+A one-year career gap in 2024 was due to family health challenges, during which I focused on personal recovery and deepened my understanding of data systems through self-paced learning and hands-on projects. This time allowed me to build a strong foundation in cloud data architecture, which I’ve applied directly in recent internships and academic work.

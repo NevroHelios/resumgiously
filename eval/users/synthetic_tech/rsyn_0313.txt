@@ -1,0 +1,36 @@
+user_id: rsyn:0313
+stage: new_grad   (graduated 2026)
+country: NL   (based in The Hague)
+target: First full-time role as a backend engineer, ideally in a platform or systems-oriented position with opportunities to grow into ML/AI engineering through hands-on exposure and side projects
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/NL, seed 700312
+
+Education
+University of Applied Sciences The Hague, The Hague, NL  January 2024 – June 2026, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud & DevOps: Kubernetes, Docker, Terraform, AWS EC2, S3, CloudWatch
+Languages: Node.js, TypeScript, Python, Go
+APIs & Services: REST API design, gRPC, OpenAPI/Swagger, OAuth2
+Databases: PostgreSQL, MongoDB, Redis
+Tools & Practices: Git, CI/CD pipelines (GitHub Actions), Prometheus, Grafana, Linux CLI
+
+Experience
+Nexora Labs, Junior Backend Developer, Remote, March 2025 – June 2025
+- Built and deployed a microservices-based user authentication system using Node.js and Express, reducing login latency by 40% through API caching with Redis
+- Designed and implemented a REST API for user profile management serving over 10,000 monthly active users with 99.5% uptime during peak hours
+- Integrated JWT-based authentication with OAuth2 flows, improving security compliance and reducing session expiration issues by 60%
+
+University Capstone Project, "Smart Parking System" | Node.js, Express, PostgreSQL, Kubernetes, gRPC
+- Developed a backend service using Node.js to manage parking spot availability and real-time updates across 200+ sensors in a pilot city district
+- Containerized the service using Docker and deployed it on a local Kubernetes cluster with 3 nodes, achieving 98% service availability during high-traffic periods
+- Used gRPC for internal communication between parking sensors and the central dashboard, reducing inter-service latency by 30% compared to REST alternatives
+
+University Research Project, "AI-Driven Anomaly Detection for Network Traffic" | Python, TensorFlow, Flask, PostgreSQL
+- Built a small-scale ML model in Python using LSTM networks to detect unusual network patterns from 10GB of anonymized logs per day
+- Achieved 87% accuracy in detecting anomalies using a 70/30 train-test split, with real-time inference running on a lightweight Flask server
+- Integrated model outputs into a backend monitoring dashboard to flag suspicious activity, providing early warning in test environments
+
+Achievements
+Successfully passed all technical assessments at two mid-sized tech startups during internship evaluations
+Completed 12+ coding challenges in competitive programming platforms with a focus on systems and distributed design
+Developed a reusable Kubernetes deployment template adopted by two university teams for microservice projects

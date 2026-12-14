@@ -1,0 +1,38 @@
+user_id: rsyn:0249
+stage: year_3_4   (final year, graduating 2027)
+country: DE   (based in Berlin)
+target: computer vision engineer roles focusing on vision models, object detection, and real-time inference pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/DE, seed 700248
+
+Education
+Technische Universität Berlin, Berlin, DE  Sep 2022 – Sep 2027, Master of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Machine Learning: PyTorch, Transformers, LoRA fine-tuning, RAG, active learning, gradient checkpointing
+Computer Vision: YOLOv8, EfficientNet, CNNs, image augmentation, dataset preprocessing, evaluation metrics (mAP, F1)
+Vector Databases: Pinecone, Weaviate, hybrid search with image embeddings
+Tools & Platforms: Git, Docker, CUDA, Linux, Jupyter, Hugging Face, AWS EC2, Colab
+Languages: Python, SQL, Bash
+
+Experience
+AI Startup Berlin GmbH, Intern – Computer Vision & Model Development, Berlin, DE Mar 2025 – Jun 2025
+- Built a real-time object detection pipeline using YOLOv8 with custom preprocessing on 120K frames from traffic cameras, reducing false positives by 22% and improving detection speed by 18% on average at 30 FPS
+- Implemented a lightweight model with LoRA fine-tuning on 5000 labeled urban traffic images, achieving 89%  on a test set with 10% fewer parameters than baseline model
+- Integrated Weaviate for retrieval-based grounding in a visual QA system, enabling 40% faster query responses via semantic image matching
+
+Open Vision Labs, Research Assistant – Vision and Retrieval Systems, Berlin, DE Jan 2024 – Feb 2025
+- Developed a multi-modal RAG system for visual question answering using CLIP embeddings and local vector database indexing, achieving 72% accuracy on a custom dataset of 10K image-text pairs
+- Designed a tool-calling agent for image analysis that automatically detected and reported defects in product photos using PyTorch-based segmentation models, reducing manual inspection time by 35% in prototype testing
+
+Projects
+Real-Time Traffic Monitoring System | PyTorch, YOLOv8, Docker, AWS EC2
+- Deployed a real-time traffic monitoring system processing 100+ video streams from city cameras using YOLOv8 and edge computing on NVIDIA Jetson devices, achieving 94% detection accuracy and 20ms average inference latency
+- Optimized model size via pruning and quantization, reducing model footprint from 300MB to 80MB with <1% drop in mAP
+
+Urban Defect Detection Agent | LoRA, OpenCV, PyTorch, RAG, Weaviate
+- Built a tool-calling agent that analyzes product photos, identifies surface defects using a fine-tuned CNN, and retrieves relevant product specs via RAG from internal knowledge base, achieving 87% recall in defect classification
+
+Achievements
+Completed a 1-year research internship in AI vision at TU Berlin’s AI Lab during summer 2024
+Achieved top 5 in the German Student AI Challenge for computer vision applications in 2024
+Short-term career gap due to family health reasons, managed through focused self-directed learning and project work

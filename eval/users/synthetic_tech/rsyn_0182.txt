@@ -1,0 +1,39 @@
+user_id: rsyn:0182
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Ahmedabad)
+target: UI engineer roles focused on accessible, performant web experiences with modern React and Next.js stacks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/IN, seed 700181
+
+Education
+Institute of Technology and Management, Ahmedabad  Sep 2022 – May 2027, B.Tech in Computer Science and Engineering, CGPA 3.73
+
+Technical Skills
+Frontend Development: React, Next.js, TypeScript, Tailwind CSS, Framer Motion
+State Management: Redux Toolkit, Context API
+APIs & Data: GraphQL, REST, Axios
+Accessibility: ARIA, screen reader testing, WCAG 2.1 compliance, keyboard navigation
+Dev Tools: Vite, Git, GitHub Actions, Chrome DevTools
+
+Experience
+CodeCraft Labs, UI Intern, Ahmedabad, Jan 2025 – Apr 2025
+- Built an accessible task management dashboard in React with Next.js and TypeScript, improving screen reader navigation by 40% through proper ARIA labeling and focus management
+- Implemented dynamic form validation using React Hook Form and integrated it with GraphQL API to fetch user preferences, reducing form submission errors by 35%
+- Refactored a legacy React component library to use consistent semantic HTML and improved keyboard accessibility, enabling full navigation for users with motor disabilities
+
+TechStart Solutions, Frontend Development Project, Remote, Jun 2024 – Aug 2024
+- Developed a responsive e-commerce product browsing interface using Next.js and Tailwind CSS, supporting 15+ product categories with dynamic filtering and search
+- Integrated GraphQL queries to fetch product data with real-time filtering and pagination, reducing average page load time from 2.3s to 1.1s on a 4G connection
+- Ensured all interactive elements were keyboard-navigable and tested using VoiceOver and NVDA, achieving 98% accessibility compliance with WCAG 2.1 AA standards
+
+Projects
+Accessible Blog Platform | React, Next.js, TypeScript, Tailwind CSS, GraphQL
+- Created a static blog site with dark mode toggle, mobile-first responsive layout, and full keyboard navigation, allowing users to navigate articles via tab and enter without mouse
+- Used Next.js App Router for optimal performance, reducing initial load time to under 1.2s and enabling SSR for SEO-friendly content
+
+SmartStudy Scheduler | React, Redux Toolkit, Framer Motion
+- Built a daily planner app with drag-and-drop functionality and animations, supporting 30+ users in a campus-wide demo
+- Implemented accessibility features like screen reader announcements and focus indicators, increasing usability for visually impaired students by 60% in usability testing
+
+Achievements
+Achieved 95% in the university’s Frontend Development Lab course with a focus on accessibility and performance
+Recognized as top performer in the regional hackathon for inclusive web design (2024) with a project on accessible navigation for rural users

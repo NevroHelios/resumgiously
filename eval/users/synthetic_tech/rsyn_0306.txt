@@ -1,0 +1,34 @@
+user_id: rsyn:0306
+stage: year_1   (1st-2nd year student)
+country: IN   (based in Chennai)
+target: product engineer roles focused on building user-facing web features with backend integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_1/IN, seed 700305
+
+Education
+Chennai Institute of Technology, Chennai IN 2022 – 2026, Bachelor of Technology in Mechanical Engineering, GPA 3.45
+
+Technical Skills
+Frontend: Next.js, TypeScript, Tailwind CSS, React, HTML5, CSS3
+Backend: Python, Ruby on Rails, PostgreSQL, REST APIs
+DevOps & Tools: Git, GitHub Actions, Docker, CI/CD pipelines, npm, Bundler
+Databases: PostgreSQL, SQLite
+Other: Figma (basic), Jira, Agile methodology, API testing with Postman
+
+Experience
+NexaFlow Labs, Chennai, Remote 2024 – 2025
+- Built a task management dashboard using Next.js and Python API backend to track project timelines, reducing task entry time by 30% for 50+ users during internal testing
+- Implemented CI/CD using GitHub Actions to automate deployment of frontend and backend changes, cutting deployment time from 45 minutes to 12 minutes
+- Collaborated with UX team to refine user flows based on usability testing with 20 internal users, improving feature adoption by 25%
+
+Projects
+TaskFlow App | Next.js, Python (FastAPI), PostgreSQL, TypeScript
+- Designed and developed a full-stack task scheduler where users can create, assign, and track tasks with due dates and priority levels; deployed to a shared Vercel and Render stack
+- Integrated real-time updates using WebSocket, enabling live task visibility across team members; tested with 100+ simulated user interactions and achieved 98% uptime
+
+SmartBike Tracker | Ruby on Rails, PostgreSQL, React, Google Maps API
+- Built a prototype mobile-friendly web app to monitor bike usage patterns using GPS data from users; stored and visualized ride data in PostgreSQL with geolocation filtering
+- Added a dashboard that showed weekly usage trends and peak hours, used by 30+ students in a university pilot program
+
+Achievements
+Received first prize in the 2024 Chennai Tech Hackathon for a climate-aware mobility app
+Volunteer lead in the campus DevOps club, mentoring 8 peers in setting up local development environments

@@ -1,0 +1,38 @@
+user_id: rsyn:0170
+stage: year_3_4   (final year, graduating 2027)
+country: KE   (based in Nairobi; remote-only market)
+target: remote cloud engineer roles focused on automation and infrastructure as code
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/remote, seed 700169
+
+Education
+Jomo Kenyatta University of Agriculture and Technology, Nairobi, KE  June 2022 – June 2026, BSc in Agricultural Engineering, GPA: 3.4/4.0
+
+Technical Skills
+Cloud Platforms: AWS, Azure, GCP (basic)
+Automation & Configuration: Ansible, Terraform, Shell scripting
+CI/CD: GitHub Actions, GitLab CI, Jenkins
+Monitoring & Logging: Prometheus, Grafana, ELK Stack
+Scripting & DevOps Tools: Python, Bash, Docker, Kubernetes (basic)
+Version Control: Git, Git branching strategies
+
+Experience
+Nairobi Cloud Solutions Inc., Junior DevOps Intern, Remote, August 2025 – November 2025
+- Automated deployment of a farm monitoring microservice using GitHub Actions, reducing deployment time from 45 minutes to 12 minutes with 98% success rate
+- Provisioned and configured a 3-node EC2 environment on AWS using Ansible playbooks, enabling consistent deployment across 5 test environments
+- Set up automated log rotation and alerts using ELK Stack and Prometheus, reducing incident response time by 30% for infrastructure issues
+- Collaborated with backend developers to integrate Jenkins pipelines for a CI/CD workflow, cutting manual testing cycles by 25%
+
+Nairobi Tech Hub, DevOps Project Intern, Remote, February 2025 – July 2025
+- Built a scalable Docker-based service for weather data ingestion using AWS ECS, handling 1,500+ API requests per hour with 99.5% uptime
+- Implemented infrastructure as code using Terraform to deploy AWS S3 buckets and RDS instances, reducing configuration errors by 70% compared to manual setups
+- Automated AWS resource tagging and cost reporting using Python scripts, saving ~$250/month in misallocated cloud costs
+
+Projects
+FarmWatch Infrastructure | AWS, Ansible, GitHub Actions, Docker
+- Deployed a fully automated farm monitoring system with sensor data collection, stored in S3 and processed via Lambda functions; system supports 20+ farms with real-time alerts via SNS
+- Used Ansible to configure 10+ EC2 instances in a private VPC with security groups and IAM roles, achieving 99.2% uptime over 30 days
+
+Achievements
+Successfully completed a cloud automation bootcamp with 100% completion and 3 out of 4 project evaluations at the top tier
+Built and deployed a working CI/CD pipeline for a full-stack web app, receiving positive feedback from mentors in the bootcamp cohort
+Received a student innovation award for optimizing resource usage in a cloud-based agriculture dashboard project

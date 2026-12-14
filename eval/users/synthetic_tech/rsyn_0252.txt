@@ -1,0 +1,36 @@
+user_id: rsyn:0252
+stage: exp_2_5   (2-5 years of work)
+country: UK   (based in London)
+target: computer vision engineer roles focusing on real-time object detection and image classification at scale
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/UK, seed 700251
+
+Education
+University of London, London UK  Sep 2020 – Jun 2024, BSc in Computer Science, First Class
+
+Technical Skills
+Machine Learning: LLMs, Transformers, Recommender Systems, Neural Networks, CNNs, RNNs
+Frameworks & Tools: PyTorch, TensorFlow, LangChain, LangGraph, Hugging Face, OpenCV, NVIDIA CUDA, PyTorch Lightning
+Databases & Systems: Pinecone, Weaviate, PostgreSQL, Redis
+Computer Vision: YOLOv8, RetinaNet, DenseNet, Image Segmentation, Real-time Streaming, Edge Inference
+DevOps & Cloud: Docker, Kubernetes, AWS (S3, EC2, SageMaker), Linux
+
+Experience
+VisionFlow Ltd, London UK  Mar 2024 – Present
+Senior ML Engineer – Computer Vision
+- Built a real-time object detection pipeline using YOLOv8 and CUDA-optimized inference on NVIDIA Jetson devices, reducing latency from 380ms to 120ms on average across 100+ concurrent streams in a retail surveillance use case
+- Integrated LangGraph to manage stateful detection workflows for moving objects, improving detection consistency by 22% in dynamic environments with high motion complexity
+- Deployed a scalable vector database using Weaviate to store and retrieve object embeddings from 1.2M images, enabling 30ms retrieval latency and 99.4% accuracy in cross-image matching for product recognition
+
+NexaTech Solutions, Remote (UK-based)  Jun 2022 – Feb 2024
+ML Engineer
+- Developed a recommendation engine combining user behavior with visual content embeddings, achieving a 17% increase in click-through rate on product pages using collaborative filtering and CNN-based image features
+- Designed a vector search layer using Pinecone to power image similarity searches for fashion products, reducing average search time by 40% and improving user engagement by 14%
+- Implemented CUDA-accelerated image preprocessing pipelines for 10K+ images per day, cutting preprocessing time by 60% compared to CPU-only baseline
+
+Projects
+Real-Time Pedestrian Detection System | PyTorch, CUDA, OpenCV, NVIDIA Jetson, LangGraph
+- Built a low-latency pedestrian detection system for urban traffic monitoring using YOLOv8 and optimized with CUDA kernels, achieving 96% detection accuracy at 30 FPS on embedded hardware
+
+Achievements
+Improved inference speed by 50% through CUDA kernel tuning in a high-throughput computer vision pipeline
+Achieved 96% detection accuracy in a real-world pedestrian tracking system under dynamic lighting and occlusion conditions

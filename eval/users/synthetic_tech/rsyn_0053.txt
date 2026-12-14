@@ -1,0 +1,30 @@
+user_id: rsyn:0053
+stage: new_grad   (graduated 2026)
+country: US   (based in San Francisco)
+target: Android developer roles with focus on offline-first mobile experiences and mobile CI/CD integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/new_grad/US, seed 700052
+
+Education
+Stanford University, Stanford, CA  Sep 2023 – May 2026, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Android Development: Kotlin, Jetpack Compose, Room, WorkManager, Android Architecture Components
+iOS Development: SwiftUI, UIKit, Core Data, Combine
+Mobile CI/CD: GitHub Actions, Gradle, Firebase Test Lab, App Bundle Signing
+Offline Sync: Room with conflict resolution, SQLite, FCM-based sync triggers, local cache validation
+Testing: Espresso, JUnit, Mockito, Test Coverage > 85% in unit and UI tests
+
+Experience
+LocalFusion Inc., Mobile Engineering Intern, San Francisco, CA  Jun 2025 – Aug 2025
+- Implemented offline-first task management feature using Jetpack Compose and Room, enabling users to create, edit, and delete tasks without internet, with sync resumed on reconnection; reduced crash rate by 40% during low-connectivity scenarios
+- Configured GitHub Actions pipeline to automate build, test, and APK generation for both debug and release variants, cutting manual testing time by 30% and improving deployment reliability
+- Collaborated with UX team to redesign the task list screen in Compose, improving scroll performance from 1.8s to 0.4s during heavy data loads
+
+Capstone Project, Stanford University, Fall 2025
+- Built a personal health tracker app using Android and Kotlin with offline sync capabilities via Room and conflict resolution logic; stored daily activity data locally with automatic sync when network available; app supported up to 10,000 daily entries with 99.2% data integrity during offline use
+- Integrated Firebase for real-time notifications and crash reporting; reduced app restarts by 50% through improved lifecycle management
+
+Achievements
+Completed 3 full Android projects with production-grade offline sync and CI/CD workflows
+Received Dean’s List for three semesters and earned a Stanford Innovation Fellowship for mobile app development
+First-time developer at LocalFusion to deliver a fully functional offline-first module without prior production experience

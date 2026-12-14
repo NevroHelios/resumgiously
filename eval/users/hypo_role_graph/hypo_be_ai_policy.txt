@@ -1,0 +1,26 @@
+user_id: hypo:be_ai_policy
+stage: exp_2_5   (3 years of full-time work)
+country: BE   (based in Brussels)
+target: AI policy / AI governance / public policy roles at think tanks, AI labs or government; Brussels, London or remote Europe
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+College of Europe, Bruges, 2021 – 2022, MA in European Political and Governance Studies
+KU Leuven, Leuven, 2018 – 2021, BSc in Political Science
+
+Skills
+Policy: policy analysis, legislation, eu ai act, ai governance, regulation, briefings, stakeholder management
+Research: research, writing, literature review, interviews, economics (basic), Python (basic), Excel
+Languages: English (fluent), French (fluent), Dutch (native), German (basic)
+
+Experience
+Centre for Digital Futures (think tank), Policy Analyst, AI Governance, Brussels, Sep 2023 – Present
+- Wrote 9 policy briefs on the EU AI Act's general-purpose AI rules and the codes of practice, cited in two Parliament committee reports
+- Ran a working group of 15 AI labs and civil-society groups on frontier model evaluations and incident reporting
+- Briefed MEP offices and Commission staff; organised 4 roundtables on AI risk management
+
+European Parliament, Trainee, Committee on Internal Market and Consumer Protection, Brussels, Oct 2022 – Jul 2023
+- Tracked amendments to the AI Act and the Data Act; drafted voting lists and briefing notes for the committee secretariat
+
+Fellowships
+Summer AI Governance Fellowship (research track), London, Jul 2023 – Aug 2023, paper on compute thresholds in AI regulation

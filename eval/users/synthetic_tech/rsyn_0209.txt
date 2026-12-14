@@ -1,0 +1,36 @@
+user_id: rsyn:0209
+stage: year_3_4   (final year, graduating 2027)
+country: CA   (based in Toronto; remote-only market)
+target: Remote Java or ML/AI engineer roles, focusing on scalable backend systems with an interest in AI integration, preferably in remote-first companies
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/remote, seed 700208
+
+Education
+University of Toronto, Toronto, CA  Sep 2022 – Sep 2027, B.Sc. Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Backend Development: Spring Boot, C#, .NET, REST APIs, microservices, gRPC
+Systems & Databases: Redis, PostgreSQL, MongoDB, Kafka, Docker, Kubernetes (basic)
+Languages: Rust, Java, C#, Python
+DevOps & Tools: Git, Jenkins, AWS (EC2, S3), Linux, CI/CD pipelines
+
+Experience
+CodeCraft Labs, Remote Intern, Sep 2024 – Dec 2024
+- Built a real-time inventory tracking system using Spring Boot and Redis, reducing API latency by 40% for high-traffic product updates
+- Implemented a distributed cache layer with Redis, cutting read query time from 350ms to 120ms during peak load (500+ concurrent users)
+- Designed a RESTful API that served 10k+ requests per day with 99.5% uptime using Spring Boot and automated health checks
+
+Project
+SmartCrop AI | Python, TensorFlow, Flask, Redis, Spring Boot
+- Developed a lightweight image classification model in Python using TensorFlow to detect crop types from satellite images; achieved 89% accuracy on a test set of 10,000 images
+- Integrated the model into a Spring Boot microservice that processes image uploads and returns crop predictions, with Redis caching results to reduce inference time by 60%
+- Built a local inference pipeline using Rust for preprocessing images, reducing memory usage by 30% compared to pure Python processing
+
+Project
+Student Feedback Dashboard | Java, Spring Boot, PostgreSQL, Redis
+- Designed and deployed a scalable feedback collection system for university courses, handling 500+ submissions per week with real-time analytics
+- Used Redis for session storage and rate limiting, preventing 500 errors during peak submission hours (e.g., exam weeks)
+- Implemented a dashboard with filtering and visualizations using Java and Thymeleaf, reducing admin workload by 30% through automated reporting
+
+Achievements
+Ranked top 10% in university’s software engineering capstone competition
+Received award for innovation in a student-led AI project focused on sustainability analytics

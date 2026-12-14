@@ -1,0 +1,36 @@
+user_id: rsyn:0150
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: transitioning into backend engineering roles with a strong foundation in test automation, open to QA automation positions that allow for growth in system design and backend development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_5_10/US, seed 700149
+
+Education
+North Carolina State University, Raleigh NC 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Automation Frameworks: Appium, Selenium WebDriver, Cypress, Playwright, JMeter
+Languages: Java, JavaScript, Python, TypeScript
+CI/CD Tools: Jenkins, GitHub Actions, GitLab CI
+Testing Methodologies: Behavior-Driven Development, API testing, end-to-end automation, performance testing
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Terraform
+
+Experience
+TechFlow Solutions, Senior QA Automation Engineer, Raleigh, NC 2022 – Present
+- Designed and maintained a cross-platform end-to-end automation suite using Appium and Cypress, reducing regression test execution time by 40% and increasing test coverage from 65% to 92% across 12+ mobile and web platforms
+- Built a scalable API testing framework with Playwright and Postman, enabling 50+ automated API validations per release, reducing manual validation effort by 70% and improving release stability by 25%
+- Integrated automated tests into Jenkins pipelines with GitHub Actions, cutting deployment cycle time from 4 hours to 18 minutes for 10+ feature releases monthly
+- Collaborated with backend engineers to define test data strategies, improving data consistency in test environments by 30% and reducing flaky test failures by 55%
+
+ApexEdge Inc, QA Automation Lead, Durham, NC 2019 – 2022
+- Spearheaded the migration of legacy Selenium tests to Cypress, reducing test script maintenance time by 60% and improving test execution speed by 35% on a high-traffic web dashboard (1M+ monthly active users)
+- Implemented JMeter performance testing for payment processing endpoints, identifying and resolving a critical bottleneck that reduced average response time from 3.2s to 1.1s under peak load
+- Automated 200+ test cases across core user workflows, cutting weekly regression cycle time from 8 hours to 2.5 hours and improving defect detection early in the SDLC
+
+Projects
+LoanValidator API | Python, Playwright, FastAPI, PostgreSQL
+- Developed a backend validation service for loan eligibility that integrates with frontend forms; automated 15+ validation flows using Playwright and Python, reducing form error rates by 45% in user testing
+
+Achievements
+Solved 3 algorithmic problems in the Google Code Jam within top 10% of participants in 2022
+Reduced test flakiness by 60% through improved environment isolation and retry logic
+Maintained 98% test coverage across all major product modules for 2 consecutive years

@@ -1,0 +1,31 @@
+user_id: rsyn:0148
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in New York)
+target: test engineer roles with remote or hybrid options, focusing on API and frontend automation, especially using Playwright and Cypress in cloud-based or scalable systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_0_2/US, seed 700147
+
+Education
+New York University, New York, NY  Sep 2022 – May 2024, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Automation Tools: Appium, Cypress, Playwright, Postman, REST API testing
+CI/CD Integration: GitHub Actions, Jenkins, automated test pipelines
+Test Planning & Strategy: test case design, defect tracking, test coverage analysis
+Scripting & Languages: JavaScript, TypeScript, Python (for API testing), Bash
+Reporting & Collaboration: Jira, Confluence, TestRail
+
+Experience
+TechFlow Solutions, Remote QA Engineer, Remote, Jan 2024 – Present
+- Automated 40+ API endpoints using Postman and Playwright, reducing regression test cycle time by 35% across 3 microservices (user auth, order processing, notification services)
+- Built a CI/CD pipeline using GitHub Actions that triggers automated Cypress tests on every pull request, decreasing manual test feedback time by 50%
+- Wrote test plans for a new onboarding flow that covered 95% of user journey paths and reduced critical bugs in production by 40% during the launch phase
+- Integrated Appium scripts for mobile testing across Android 10–14 devices, improving mobile regression coverage from 60% to 90% for a mobile banking app
+
+Project
+E-Commerce Checkout Automation | Cypress, Playwright, Postman, Node.js
+- Created a scalable test suite for a checkout flow with 8 key steps (product selection, cart update, payment, shipping) and validated 100% of edge cases (e.g., invalid credit card, empty cart, tax calculation)
+- Achieved 98% test execution success rate in 150+ test runs across 3 browser environments (Chrome, Safari, Edge) with no critical failures
+
+Achievements
+Reduced daily regression test execution time from 45 minutes to 20 minutes through automation of repetitive API and UI workflows
+First team member to deploy a fully automated test suite for a production-facing feature with zero test failures in 30 days of continuous testing

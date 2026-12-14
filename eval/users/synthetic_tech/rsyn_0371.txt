@@ -1,0 +1,38 @@
+user_id: rsyn:0371
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Noida)
+target: Full-stack engineer roles with a focus on modern web development, open to frontend positions with strong backend or system integration opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/IN, seed 700370
+
+Education
+Indian Institute of Technology Delhi, New Delhi 2022 – 2027, B.Tech in Mechanical Engineering (Expected), CGPA 3.62
+
+Technical Skills
+Frontend: React, TypeScript, Tailwind CSS, Redux, HTML5, Responsive Design
+Backend & Systems: Node.js, Express, REST APIs, GraphQL, WebSockets
+Tools & Practices: Git, Webpack, Jest, Lighthouse, Chrome DevTools, CI/CD pipelines
+Performance & Design: Web performance optimization, critical rendering path, design systems, accessibility (a11y)
+
+Experience
+CodeCraft Labs, Noida – Intern, Frontend Developer, Jan 2025 – Mar 2025
+- Built a responsive dashboard for a logistics tracking platform using React and TypeScript, reducing page load time by 40% through lazy loading and code splitting
+- Implemented a state management system with Redux Toolkit, improving component reusability and reducing UI lag by 30% in high-traffic scenarios
+- Collaborated with a backend team to integrate real-time shipment updates via WebSockets, cutting API round-trip latency from 1.2s to 0.3s
+
+NexaTech Solutions, Remote – Intern, Frontend & System Integration, Jun 2024 – Aug 2024
+- Developed a reusable UI component library in React with Tailwind, adopted across 8 internal tools, cutting redundant code by 25%
+- Integrated a TypeScript-based form validation system with a React-based admin panel, reducing user errors by 18% in onboarding flows
+- Conducted performance audits using Lighthouse, identifying and resolving 3 major render-blocking resources, improving score from 52 to 86
+
+Projects
+EcoTrack Dashboard | React, TypeScript, Tailwind CSS, Redux, Node.js, PostgreSQL
+- Created a real-time environmental monitoring dashboard for urban areas, tracking air quality and noise levels with live data feeds
+- Built a modular design system with reusable components and theme switching, used across 5+ pages with consistent styling and 90% accessibility compliance
+
+SmartHome Control Panel | React, TypeScript, WebSockets, Tailwind CSS
+- Developed a responsive UI for IoT device control using React and real-time updates via WebSockets
+- Implemented dynamic configuration options and local storage for user preferences, improving user retention in testing by 22%
+
+Achievements
+First student at IIT Delhi to build a full-stack IoT dashboard with React and TypeScript during internship
+Received top performer rating in the university’s web development hackathon for performance and scalability

@@ -1,0 +1,37 @@
+user_id: rsyn:0171
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Austin)
+target: web developer roles focused on building accessible, high-performance user interfaces using Vue.js and modern CSS frameworks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700170
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2019 – Jun 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend Development: Vue.js, Angular, React (intro), Redux, HTML5, CSS3, Tailwind CSS
+Accessibility: ARIA, WCAG 2.1, screen reader testing, keyboard navigation, contrast compliance
+Performance: Lighthouse optimization, image lazy loading, code splitting, critical rendering path
+Testing & Tools: Jest, Cypress, Chrome DevTools, Web Vitals monitoring
+Version Control: Git, GitHub, feature branches, pull requests
+
+Experience
+NexaFlow Inc., Frontend Developer, Austin, TX  Jan 2023 – Present
+- Led development of a Vue.js dashboard for internal operations, reducing load time by 42% via server-side rendering and optimized image delivery
+- Implemented full accessibility suite across 12+ pages, improving screen reader compatibility and achieving 98% WCAG 2.1 AA compliance
+- Integrated Redux for state management in a real-time analytics app, reducing UI state bugs by 60% and improving data consistency
+- Collaborated with UX team to redesign navigation, cutting bounce rate by 28% in Q3 2023
+
+SparkPoint Labs, Junior Frontend Engineer, Austin, TX  Sep 2021 – Dec 2022
+- Built reusable component library in Vue with Tailwind, reducing UI development time by 30% across product teams
+- Improved mobile responsiveness and performance by optimizing CSS-in-JS bundles, reducing average page load from 2.1s to 1.3s
+- Debugged and fixed critical accessibility issues in an Angular-based onboarding flow, increasing completion rate by 15%
+
+Project
+TaskFlow Planner | Vue.js, Tailwind CSS, Vuex, Firebase
+- Developed a task management app with drag-and-drop features, implemented keyboard navigation, and ensured full ARIA support
+- Achieved 95% accessibility score on automated testing and reduced form error rates by 40%
+
+Achievements
+Improved accessibility compliance across all internal tools during a 6-month overhaul
+Reduced average page load time by over 30% across key product features
+Successfully transitioned from Angular to Vue.js in a mid-sized product, improving team velocity and reducing dependency on legacy frameworks

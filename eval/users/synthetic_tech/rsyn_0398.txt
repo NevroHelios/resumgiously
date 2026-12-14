@@ -1,0 +1,39 @@
+user_id: rsyn:0398
+stage: new_grad   (graduated 2026)
+country: TR   (based in Istanbul; remote-only market)
+target: Remote data engineering roles with a path toward machine learning, especially those involving data pipelines, feature stores, or scalable batch/real-time processing
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/remote, seed 700397
+
+Education
+Istanbul Technical University, Istanbul TR  Sep 2023 – Jun 2026, B.Sc. Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Data Pipelines: Apache Airflow, Apache Spark, Apache Flink, DAG orchestration, error handling, cron-based triggers
+Querying & Analytics: SQL (PostgreSQL, BigQuery), window functions, CTEs, performance tuning, query optimization
+Data Storage & Processing: Parquet, Delta Lake, S3, Kafka, Hive, partitioning strategies
+ML Integration: scikit-learn, pandas, feature extraction, data preprocessing, model evaluation
+Scripting & Tools: Python (Pandas, NumPy), Bash, Git, Jupyter Notebooks
+
+Experience
+Data Analytics Intern, NEXA Solutions, Remote Oct 2025 – Dec 2025
+- Built a daily ETL pipeline using Airflow to extract user activity logs from Kafka, transform them in Spark, and load into a Delta Lake table, reducing processing time by 40% compared to manual scripts
+- Implemented error retry logic and alerting in Airflow DAGs, which reduced failed job instances by 60% over three weeks
+- Created a schema validation layer using PySpark to catch data quality issues before loading, preventing 200+ invalid records from entering the downstream analytics database
+
+Capstone Project, Istanbul Technical University, Jun 2026
+- Designed a real-time fraud detection pipeline using Apache Flink on Kafka, processing 10k transactions per second with 98% latency below 100ms
+- Integrated Spark for nightly batch reprocessing of historical data, generating feature vectors for a logistic regression model that improved detection accuracy by 12%
+- Documented the pipeline architecture, including data flow, monitoring, and deployment steps, in a modular Airflow DAG structure
+
+Projects
+Traffic Flow Prediction System | Python, Spark, Pandas, SQL, Airflow
+- Processed 5 million city traffic sensor readings monthly, aggregated by hour and zone, and stored in a partitioned Parquet format for faster querying
+- Built a daily Spark job to compute average speed and congestion indices, reducing query time from 18 seconds to under 3 seconds using columnar compression
+
+Smart City Sensor Data Pipeline | Flink, Kafka, PostgreSQL, Airflow
+- Developed a real-time data ingestion pipeline that processed over 10k sensor updates per minute, storing them in a time-series database with 10ms latency
+- Added data validation and outlier detection using Z-score thresholds, reducing false positives in downstream alerts by 35%
+
+Achievements
+Completed a 12-month data engineering capstone focused on scalable real-time systems
+Developed a feature engineering workflow used in a student ML project that achieved 88% model accuracy on traffic prediction

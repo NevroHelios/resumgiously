@@ -1,0 +1,39 @@
+user_id: rsyn:0278
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in San Francisco)
+target: site reliability engineer roles focused on scalable cloud infrastructure, containerized microservices, and automated operations in production environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_5_10/US, seed 700277
+
+Education
+Stanford University, Stanford, CA  Sep 2017 – Jun 2021, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Infrastructure as Code: Terraform, Ansible, Helm
+CI/CD Pipelines: GitHub Actions, GitLab CI, Jenkins
+Cloud Platforms: AWS (EC2, S3, Lambda, EKS), GCP (GKE, Cloud Run)
+Monitoring & Observability: Prometheus, Grafana, Datadog, ELK Stack
+DevOps Tooling: Docker, Kubernetes, Jenkins pipelines, GitOps, ArgoCD
+
+Experience
+Nexora Inc., Senior Site Reliability Engineer, San Francisco, CA  Jan 2023 – Present
+- Built and maintained a Kubernetes cluster across 12 AWS regions using Terraform and Helm, reducing deployment time by 40% and achieving 99.99% service availability for a core e-commerce platform handling 1.2M monthly active users
+- Automated 85% of infrastructure provisioning and configuration using Ansible playbooks and GitOps workflows, cutting onboarding time for new engineers from 3 days to 4 hours
+- Implemented a CI/CD pipeline with GitHub Actions that reduced deployment failures by 60% through pre-deployment testing, canary rollouts, and automated rollback triggers
+- Led the migration of legacy monoliths to microservices on EKS, reducing mean time to recovery (MTTR) from 90 minutes to 12 minutes via improved logging and health checks
+
+ScaleUp Labs, Site Reliability Engineer, San Francisco, CA  Jul 2020 – Dec 2022
+- Designed and deployed a scalable CI/CD system using Jenkins and GitHub Actions that reduced build times from 15 minutes to under 2 minutes for 40+ services, improving release frequency from once a week to daily
+- Managed 50+ containerized services on GKE using Helm charts and Kubernetes operator patterns, ensuring 99.9% uptime for a real-time analytics platform used by 200K monthly users
+- Integrated Prometheus and Grafana for real-time monitoring, reducing incident response times by 35% through automated alerts and dashboard visibility
+
+OpenSentry, DevOps Engineer, Remote  Mar 2019 – Jun 2020
+- Automated infrastructure provisioning across 15 environments using Terraform and Ansible, reducing configuration drift by 90% and enabling consistent environments across staging and production
+- Developed a secure secrets management system using HashiCorp Vault, improving compliance with SOC 2 requirements and reducing key exposure incidents by 100%
+
+Projects
+CloudOps for FinTech Startup | Terraform, Helm, Kubernetes, GitHub Actions
+- Deployed a full-stack infrastructure for a fintech SaaS product with 50+ microservices, achieving zero downtime during 30+ rolling deployments in a 6-month period
+
+Achievements
+Reduced incident frequency by 55% over 2 years through automation and proactive monitoring
+Achieved 99.99% uptime for primary services across 3 AWS regions in 2024

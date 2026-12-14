@@ -1,0 +1,43 @@
+user_id: rsyn:0255
+stage: exp_10_plus   (10+ years of work)
+country: FR   (based in Toulouse)
+target: LLM engineer roles focused on large-scale language model fine-tuning, prompt engineering, and deployment at scale using efficient training techniques like LoRA and quantization
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/FR, seed 700254
+
+Education
+Université de Toulouse, Toulouse, FR 2010 – 2014, Master of Science in Computer Science, with distinction in AI and machine learning systems
+
+Technical Skills
+Natural Language Processing: Transformers, BERT, T5, LoRA, prompt engineering, text classification, dialogue systems
+Computer Vision: CNNs, object detection, image captioning, vision-language models
+ML Frameworks: TensorFlow, PyTorch, MLflow, Hugging Face Transformers, TensorBoard
+Deployment & Infrastructure: CUDA, NVIDIA DGX, Kubernetes, Docker, AWS SageMaker, TPU utilization
+Model Efficiency: Quantization (4-bit, 8-bit), model pruning, memory optimization, mixed-precision training
+
+Experience
+DeepScale AI, Toulouse, FR 2023 – Present
+Principal ML Engineer – Language Models
+- Led the fine-tuning of a 13B parameter LLM on 10M+ dialogue samples using LoRA with 16GB GPU memory per node, reducing training cost by 40% compared to full-parameter updates
+- Built a scalable pipeline using MLflow to track 120+ experiments across 150+ training jobs, achieving 98% reproducibility and reducing debugging time by 30%
+- Deployed a low-latency inference service on Kubernetes with dynamic batching, improving response time from 420ms to 180ms at 10K QPS under production load
+- Integrated RAG with domain-specific knowledge bases, increasing retrieval accuracy from 58% to 82% in medical QA use cases
+
+NeuralFlow, Toulouse, FR 2019 – 2023
+Lead ML Engineer – NLP & Vision Systems
+- Developed a multilingual NLP pipeline processing 150M+ text entries monthly, achieving 94% entity recognition accuracy across 12 languages using fine-tuned BERT variants
+- Designed a vision-language model for industrial defect detection, integrating CNN features with CLIP-based embeddings, reducing false positives by 35% in real-time inspections
+- Optimized training on 100+ NVIDIA A100 GPUs using mixed-precision and gradient accumulation, reducing training time by 38% for a 3B parameter model
+
+Toulouse AI Labs, Toulouse, FR 2016 – 2019
+Senior ML Engineer
+- Built a scalable text classification system handling 500M+ documents with 99.2% precision and 98.1% recall in fraud detection
+- Implemented CUDA-optimized data loading pipelines, cutting preprocessing time by 50% and enabling 2x faster model training
+
+Projects
+EfficientLoRA | PyTorch, Hugging Face, CUDA, MLflow
+- Engineered a LoRA fine-tuning framework for 10B+ parameter models with 16-bit precision, achieving 90% performance retention with 90% lower GPU memory usage than baseline
+
+Achievements
+Reduced LLM fine-tuning cost by 40% through LoRA and quantization strategies
+Scaled inference to 10K QPS with sub-200ms latency on GPU clusters
+Achieved 82% retrieval accuracy in medical QA using RAG with domain-relevant embeddings

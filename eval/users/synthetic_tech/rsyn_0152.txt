@@ -1,0 +1,35 @@
+user_id: rsyn:0152
+stage: exp_5_10   (5-10 years of work)
+country: PT   (based in Lisbon; remote-only market)
+target: remote data engineering roles focused on scalable ETL pipelines, data modeling, and orchestration with Airflow, preferably in cloud environments or hybrid setups involving PostgreSQL, Snowflake, or BigQuery
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_5_10/remote, seed 700151
+
+Education
+University of Lisbon, Lisbon, PT  Jan 2017 – Jun 2021, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+ETL & Data Pipelines: Python, SQL, Apache Airflow, AWS Glue, dbt, Apache NiFi
+Data Modeling: Star schemas, dimensional modeling, data lineage, schema evolution
+Cloud & Infrastructure: AWS (S3, Redshift, Lambda), Docker, Kubernetes, Terraform
+Database Systems: PostgreSQL, Snowflake, MySQL, ClickHouse
+Monitoring & Operations: Prometheus, Grafana, ELK stack, Slack integrations
+
+Experience
+DataFlow Solutions, Lisbon, Remote  Mar 2023 – Present
+- Built and maintained end-to-end ETL pipelines in Airflow processing 15TB of daily transactional data from 12 sources, reducing data ingestion latency by 40% and decreasing pipeline failures from 18% to 3.2%
+- Designed a normalized data model for customer and order analytics, improving query performance by 35% and enabling faster reporting for cross-functional teams
+- Implemented automated data validation and error alerting using Python scripts and Slack, cutting manual audit time by half and improving data quality score from 72% to 91%
+- Containerized Airflow DAGs with Docker and orchestrated them via Kubernetes, achieving 99.9% uptime and reducing deployment time from 45 to 12 minutes
+
+Sensory Analytics, Lisbon, Remote  Jun 2020 – Feb 2023
+- Developed a daily ETL pipeline processing 200M+ sensor records from IoT devices, ingested via Kafka into PostgreSQL, enabling real-time dashboarding and reducing lag from 12 minutes to under 90 seconds
+- Improved data model consistency across reporting by introducing a versioned schema registry using dbt, reducing schema drift incidents by 60%
+- Automated nightly data backups and recovery procedures using AWS S3 and Lambda, cutting restore time from 2 hours to 15 minutes
+
+Project: Retail Sales Analytics Platform | Python, SQL, Airflow, Snowflake, dbt
+- Designed a scalable data warehouse pipeline processing 500M+ daily retail transactions, integrating data from POS, inventory, and CRM systems
+- Built reusable Airflow DAGs with parameterized workflows and error retry logic, reducing pipeline runtime by 30% and enabling weekly ad-hoc reporting for sales teams
+
+Achievements
+Reduced ETL pipeline failure rate by 50% over two years through robust error handling and monitoring
+Received internal innovation award in 2023 for improving data onboarding processes for new product lines

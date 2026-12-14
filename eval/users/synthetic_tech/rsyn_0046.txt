@@ -1,0 +1,38 @@
+user_id: rsyn:0046
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Hyderabad)
+target: Flutter developer roles with a focus on cross-platform mobile apps for education and wellness startups
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_3_4/IN, seed 700045
+
+Education
+Jawaharlal Nehru Institute of Technology, Hyderabad, Telangana – Sep 2022 – Sep 2027, B.Tech in Computer Science and Engineering, CGPA 3.63
+
+Technical Skills
+Mobile Development: React Native, Flutter, Jetpack Compose, Kotlin, Android SDK
+Backend & Cloud: Firebase (Firestore, Authentication, Cloud Functions), REST APIs, AWS S3
+DevOps & CI/CD: GitHub Actions, GitLab CI, mobile build pipelines, automated testing
+Tools & Platforms: Android Studio, VS Code, Figma, Postman, Jira
+Version Control: Git, branching strategies, pull requests, code reviews
+
+Experience
+TechNest Solutions Pvt Ltd, Mobile Intern, Hyderabad – Jan 2024 – Apr 2024
+- Implemented a real-time messaging feature in a React Native chat app using Firebase Realtime Database, reducing message latency by 40% and improving load time from 2.1s to 1.3s
+- Collaborated with a product team to refactor UI components using modular architecture, reducing component duplication by 35% and improving maintainability
+- Set up a basic CI/CD pipeline in GitHub Actions for automated builds and linting, cutting build failures by 60% during the sprint
+
+Growth Labs, Mobile Development Intern, Remote – Jun 2023 – Aug 2023
+- Assisted in building a health tracking app in Flutter with daily step and sleep logging, achieving 85% user retention in the test group over 30 days
+- Integrated Firebase Authentication with email and phone sign-in, reducing onboarding time from 3 minutes to under 90 seconds
+- Conducted UI testing on Android and iOS devices, identifying and fixing 12 critical layout issues across multiple screen sizes
+
+Projects
+HealthSync | Flutter, Firebase, Provider, SQLite
+- Built a wellness app allowing users to log daily activity, set goals, and receive personalized reminders; 150+ active users in beta, with 92% satisfaction in usability surveys
+
+TaskFlow | React Native, Redux, Firebase, Navigation
+- Developed a task management app with drag-and-drop functionality and sync across devices; achieved 98% stable performance on Android 10–14, with zero crashes in 10,000+ test runs
+
+Achievements
+Completed 12+ mobile development projects with real-world user testing
+Ranked in top 10% of students in the university’s mobile app design and development hackathon
+Received recognition for best use of Firebase in a team project during the 2024 CSE innovation challenge

@@ -1,0 +1,38 @@
+user_id: rsyn:0139
+stage: exp_10_plus   (10+ years of work)
+country: IN   (based in Pune)
+target: business intelligence analyst roles focused on building scalable dashboards and reporting systems for operational and financial performance tracking
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_10_plus/IN, seed 700138
+
+Education
+Pune University, Pune 2012 – 2016, B.Tech in Computer Science and Engineering, 3.7 GPA
+
+Technical Skills
+Data Analysis: Excel (advanced pivot tables, VBA scripting), pandas (data wrangling, time series analysis, missing value handling), Power BI (DAX, data modeling, enterprise-level dashboards), Looker (LookML, query optimization, data exploration)
+Data Visualization: Tableau (basic), Power BI (custom visuals, KPIs, drill-downs)
+Database & ETL: SQL (performance tuning, joins, window functions), Python (pandas, NumPy), AWS S3, Redshift (partitioning, data ingestion)
+Business Metrics: KPIs, CAC, LTV, conversion rates, revenue by segment, churn rate, operational efficiency
+
+Experience
+Zensify Solutions, Pune, Lead Data Analyst, Jan 2022 – Present
+- Built a Power BI solution for sales operations, integrating 12 data sources from CRM, ERP, and field logs, reducing reporting cycle from 48 to 12 hours and improving sales team access to real-time performance by 70%
+- Developed Looker models for financial forecasting, enabling cross-functional teams to generate monthly revenue projections with 95% accuracy using historical trends and seasonality adjustments
+- Automated monthly churn analysis using pandas scripts that processed 20M+ user records, identifying key drop-off points and reducing manual effort by 65%
+- Collaborated with product and operations to design a dashboard tracking customer lifetime value by region, leading to a 12% increase in targeted retention campaigns
+
+Innovatech Systems, Pune, Senior Business Intelligence Analyst, Jun 2018 – Dec 2021
+- Created a Power BI dashboard for supply chain performance, aggregating 500K+ daily inventory records from 8 warehouses, enabling real-time visibility into stockouts and lead times
+- Built a Python-based ETL pipeline to clean and standardize raw data from legacy systems, reducing data anomalies by 40% and improving downstream reporting accuracy
+- Implemented DAX measures to track order-to-cash cycle time, reducing operational review time by 30% and highlighting bottlenecks in fulfillment processes
+
+CogniFlow Labs, Pune, Business Intelligence Analyst, Mar 2016 – May 2018
+- Developed automated Excel templates with VBA for departmental KPI tracking, used by 15+ teams to monitor project timelines and budget variances
+- Supported migration from on-premise reporting tools to cloud-based Power BI, managing data migration of 10TB of historical records with zero downtime
+
+Projects
+Retail Analytics Dashboard | Power BI, pandas, SQL
+- Integrated transaction data from 3 retail outlets and built a dynamic dashboard tracking daily sales, product categories, and regional performance, used by store managers to adjust staffing and promotions
+
+Achievements
+Recognized as "Top Performer" in 2023 for driving dashboard adoption across 10+ departments
+Reduced end-to-end reporting time by 50% through automation and better data modeling practices

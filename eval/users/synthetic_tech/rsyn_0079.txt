@@ -1,0 +1,42 @@
+user_id: rsyn:0079
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Chicago)
+target: Data analyst roles with strong reporting requirements, stakeholder engagement, and hands-on work with Power BI and SQL, preferably in mid-sized companies or government agencies with clear business impact metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_10_plus/US, seed 700078
+
+Education
+University of Illinois at Chicago, Chicago, IL 2012 – 2016, Bachelor of Science in Statistics, GPA 3.7
+
+Technical Skills
+Data Visualization: Power BI, Tableau, Excel (Advanced Pivot Tables, VBA macros)
+Data Extraction & Querying: SQL (PostgreSQL, SQL Server), Python (pandas, SQLAlchemy)
+Statistical Analysis: Regression, hypothesis testing, time series forecasting, A/B testing
+Data Management: ETL pipelines, data cleaning, data governance, metadata tracking
+Stakeholder Communication: Report design, executive dashboards, cross-functional presentations
+
+Experience
+PulseMetrics Solutions, Chicago, IL Remote 2022 – Present
+Senior Data Analyst (Lead Reporting)
+- Built a Power BI dashboard tracking customer churn for 1.2 million accounts across 20 regional service lines, reducing monthly reporting time by 40% and enabling proactive retention actions that cut churn by 12% over 6 months
+- Designed and maintained a SQL-based data warehouse that aggregated data from 15 legacy systems, improving data accuracy by 35% and supporting 80+ monthly stakeholder reports
+- Led a cross-departmental initiative to standardize KPI definitions across 3 product lines, resulting in a 25% improvement in reporting consistency and reducing stakeholder confusion by 60%
+
+VeriFlow Analytics, Chicago, IL 2018 – 2022
+Data Analyst Manager
+- Scaled a Power BI reporting suite from 5 to 30 dashboards serving 50+ internal teams, reducing manual data compilation effort by 50% and increasing user adoption by 70%
+- Partnered with product and sales teams to build predictive models using regression and logistic analysis, identifying high-value customer segments that increased targeted outreach ROI by 22%
+- Implemented automated weekly reports for key financial and operational metrics, cutting analyst workload by 30% and enabling faster decision-making
+
+Metropolitan Transit Authority, Chicago, IL 2014 – 2018
+Data Analyst
+- Developed Excel-based models for bus route optimization using historical ridership data, improving route efficiency by 18% and reducing fuel costs by $1.2M annually
+- Built SQL queries to extract and clean 10M+ daily transit records, enabling accurate real-time service performance reporting used by city planners
+
+Projects
+Chicago 311 Call Analytics | Power BI, SQL, Python
+- Analyzed 2.3M service requests from 2019–2023 to identify peak issue times and neighborhood trends, resulting in a 15% improvement in response time for high-priority calls
+
+Achievements
+Reduced reporting cycle time from 10 days to under 2 days in a high-volume reporting environment
+Increased data accuracy across 10+ internal systems through standardized ETL processes
+Recognized as "Top Contributor to Operational Efficiency" in 2023 by PulseMetrics leadership

@@ -1,0 +1,37 @@
+user_id: rsyn:0188
+stage: exp_2_5   (2-5 years of work)
+country: IN   (based in Hyderabad)
+target: embedded systems engineer roles involving real-time device communication, low-level firmware development, and automotive or industrial control systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_2_5/IN, seed 700187
+
+Education
+Jawaharlal Nehru Technological University, Hyderabad 2020 – 2024, B.Tech in Electrical and Electronics Engineering, 3.6 CGPA
+
+Technical Skills
+Embedded Systems: ARM Cortex-M4, ARM Cortex-M7, I2C, SPI, UART, DMA, interrupt handling
+Operating Systems: RTOS (FreeRTOS, RTX), AUTOSAR (Classic Com, Bootloader, MCAL)
+Hardware Interfaces: ADC, DAC, GPIO, PWM, CAN (basic), ADC conversion timing optimization
+Development Tools: Keil MDK, IAR Embedded Workbench, J-Link, JTAG, STM32CubeMX
+Software Practices: C programming, memory optimization, static analysis, code reviews, unit testing
+
+Experience
+SensoryEdge Technologies, Hyderabad, India – Jan 2024 – Present
+Embedded Firmware Engineer
+- Developed device driver stack for 12+ sensor modules (temperature, humidity, motion) on STM32F4 series, reducing sensor initialization time from 1.2s to 400ms under load
+- Implemented I2C and SPI bus arbitration logic in FreeRTOS, improving multi-sensor data throughput by 35% in industrial monitoring nodes
+- Wrote AUTOSAR MCAL layer for a CAN-based motor control unit, enabling 100% compliance with ASIL-B safety requirements in prototype testing
+- Reduced firmware memory footprint by 18% through optimized data structures and static buffer allocation in real-time control loop
+
+NexaCore Systems, Secunderabad, India – Jun 2022 – Dec 2023
+Junior Embedded Engineer
+- Built UART-based communication protocol for a handheld diagnostic tool, achieving 99.7% packet integrity over 100m copper lines
+- Integrated ADC sampling with interrupt-driven PWM control on STM32F103, enabling real-time motor speed feedback with <5ms latency
+- Debugged power-up sequence issues in a battery-powered node, reducing boot failures from 15% to <2% in field testing
+
+Projects
+Smart Agriculture Sensor Node | STM32F4, I2C, FreeRTOS, ADC, UART
+- Designed a low-power sensor node that collects soil moisture, temperature, and pH data from 4 sensors, transmitting data every 30 seconds via UART to a central hub
+
+Achievements
+Delivered 3 product iterations for industrial IoT devices with zero critical bugs in production deployment
+Reduced sensor data latency by 40% in high-frequency monitoring applications through optimized interrupt handling

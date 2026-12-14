@@ -1,0 +1,32 @@
+user_id: rsyn:0259
+stage: year_1   (1st-2nd year student)
+country: NL   (based in Utrecht)
+target: Java developer roles, especially in mid-sized startups or tech-driven companies that use backend systems with microservices and cloud infrastructure
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_1/NL, seed 700258
+
+Education
+Utrecht University, Utrecht, NL  Sep 2022 – Jun 2026, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Backend Development: Django, Python, Java (Spring Boot), C#/.NET, REST APIs
+Databases: PostgreSQL, Kafka, MongoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Git, CI/CD (GitHub Actions)
+Tools & Systems: Linux, Git, Postman, JIRA, Swagger
+Languages: Python, Java, C#, SQL
+
+Experience
+Freelance Developer, Remote  Jan 2024 – Present
+- Built a real-time notification service for a Dutch e-commerce startup using Kafka for event streaming and PostgreSQL for message persistence, reducing message latency by 40% and handling 500+ messages per second during peak hours
+- Developed a modular inventory management system in Python with Django, later refactored into Java Spring Boot for scalability, cutting API response time from 2.1s to 1.3s under load of 100 concurrent users
+- Implemented automated deployment pipelines using GitHub Actions and Docker, reducing deployment time from 45 minutes to 12 minutes
+
+Projects
+Smart Parking System | Python, Django, PostgreSQL, AWS EC2
+- Designed a web-based parking availability tracker that aggregates data from 12 city sensors and displays real-time availability on a map, improving user search efficiency by 30% and reducing average parking time by 18 minutes during peak hours
+
+E-Commerce Order Processing | Java, Spring Boot, Kafka, PostgreSQL
+- Developed a distributed order processing pipeline where Kafka handles order events and Spring Boot services process them in parallel, successfully processing 1,200 orders per hour with zero data loss during testing
+
+Achievements
+Completed two hackathons in Utrecht (2023, 2025) with teams that won awards for best use of real-time data
+Selected as top student in the Utrecht University Software Engineering Challenge 2025 for a well-structured REST API design

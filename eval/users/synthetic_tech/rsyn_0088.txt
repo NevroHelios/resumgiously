@@ -1,0 +1,36 @@
+user_id: rsyn:0088
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Atlanta)
+target: UI engineer roles focused on building scalable, component-driven interfaces using modern frontend frameworks and design systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700087
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2019 – May 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend Development: Angular, TypeScript, HTML5, CSS3, Sass, Responsive Design
+State Management: Redux, NgRx, RxJS
+Design Systems: Figma, Storybook, Design Tokens, Component Libraries
+Testing: Jest, Cypress, Unit & Integration Testing
+Tools & Platforms: Git, Webpack, Docker, CI/CD pipelines, Jira, Confluence
+
+Experience
+UrbanFlow Inc., Senior UI Engineer, Remote (Atlanta-based) Nov 2023 – Present
+- Led the redesign of the onboarding flow for a B2B SaaS platform, reducing user drop-off by 42% in the first quarter through improved form validation and step-by-step guidance
+- Built and maintained a reusable component library in Angular with TypeScript, enabling 30% faster component development across product teams and reducing duplicate code by 65%
+- Integrated Redux with NgRx to manage user authentication state across 8+ micro-frontend modules, cutting state-related bugs by 50% and improving app performance by 18%
+- Collaborated with UX designers to implement a design system in Figma with auto-generated tokens and component variants, reducing design-to-development time by 35%
+
+CodeCraft Labs, Frontend Engineer, Atlanta, GA Jun 2021 – Oct 2023
+- Developed a dynamic dashboard for a logistics tracking platform using Angular and TypeScript, supporting 50k+ daily active users with real-time updates and filtering
+- Implemented responsive grid systems and accessible navigation patterns that increased screen reader compatibility by 90% and improved mobile usability scores from 62 to 91 on WCAG 2.1 audits
+- Wrote and maintained over 120 unit and integration tests using Jest and Cypress, reducing regression bugs by 38% and cutting QA cycle time by 25%
+
+Projects
+TaskFlow UI | Angular, TypeScript, Redux, Storybook
+- Built a modular task management interface with drag-and-drop functionality, reusable form components, and real-time syncing, used by 15+ internal teams and adopted as a reference for new product features
+
+Achievements
+Reduced frontend development time by 30% through reusable design system components
+Achieved 95% test coverage across core Angular modules
+Received internal innovation award for improving accessibility in 2023

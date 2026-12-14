@@ -1,0 +1,40 @@
+user_id: rsyn:0322
+stage: exp_5_10   (5-10 years of work)
+country: UK   (based in Leeds)
+target: Android developer roles focusing on scalable, performant apps with offline-first capabilities and modern Kotlin development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_5_10/UK, seed 700321
+
+Education
+University of Leeds, Leeds, UK  Sep 2017 – Jun 2021, BSc Computer Science, 2:1
+
+Technical Skills
+Android Development: Kotlin, Jetpack Compose, Room, WorkManager, ViewModel, Navigation, Lifecycle
+iOS Development: Swift, SwiftUI, Combine, Core Data
+Mobile Infrastructure: CI/CD (Jenkins, GitHub Actions), mobile testing (Espresso, XCTest), analytics (Firebase, Mixpanel)
+Offline & Data Sync: Coroutines, Flow, Conflict resolution, SQLite, Firebase Sync Engine, local caching strategies
+Tools & Platforms: Android Studio, Git, Gradle, Figma, Jira, Sentry
+
+Experience
+TechFlow Ltd, Senior Android Engineer, Leeds, UK  Mar 2023 – Present
+- Led the refactoring of a 1.2M active-user app using Jetpack Compose, reducing UI rendering time by 40% and cutting memory leaks by 35%
+- Implemented end-to-end offline sync for financial transactions using Coroutines and SQLite with conflict resolution, enabling 99.7% data consistency across 100k+ daily users
+- Automated 80% of Android build and test workflows using GitHub Actions, reducing deployment cycle from 45 to 12 minutes
+- Built a reusable state management library in Kotlin with Flow and ViewModel, adopted across 12 modules, improving team onboarding time by 30%
+
+FlowSight Inc, Android Engineer, Manchester, UK  Jun 2020 – Feb 2023
+- Developed a real-time task management app with offline-first capabilities using Kotlin, Room, and WorkManager, supporting 50k+ daily active users with up to 30 minutes of local data retention
+- Integrated Firebase Analytics and Crashlytics to reduce crash rate by 50% over 12 months, improving app stability in production
+- Collaborated with iOS team to unify data models and sync logic between Android and iOS, reducing duplication by 40% and cutting release bugs by 25%
+
+Nexa Mobile Solutions, Android Developer, Remote  Sep 2018 – May 2020
+- Built a health tracking app with offline data sync and periodic sync to cloud, achieving 98% user retention after 30 days
+- Introduced automated test coverage (95%+ unit and UI tests) using Espresso and mock data, reducing regression bugs by 60%
+
+Projects
+TaskFlow | Kotlin, Jetpack Compose, WorkManager, Room
+- Designed and implemented a modular task scheduling system with offline persistence and conflict resolution, supporting up to 1000 tasks per user and syncing in background with 95% success rate
+
+Achievements
+Reduced app crash rate by 50% across multiple products through systematic testing and error monitoring
+Built and shipped three major Android features with zero critical production bugs in 2023
+Recognized as team lead for the most impactful performance improvement in Q3 2023

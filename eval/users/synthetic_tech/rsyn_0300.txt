@@ -1,0 +1,38 @@
+user_id: rsyn:0300
+stage: year_1   (1st-2nd year student)
+country: US   (based in Chicago)
+target: frontend development roles involving modern JavaScript frameworks, performance optimization, and responsive UIs
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_1/US, seed 700299
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2024 – May 2029, Bachelor of Science in Computer Science, GPA: 3.65
+
+Technical Skills
+Frontend Frameworks: Next.js, Angular, Vue.js
+Testing: Jest, Playwright
+Styling: CSS, Tailwind CSS, SCSS
+Performance: Lighthouse optimization, critical rendering path, image loading strategies
+Tools: Git, VS Code, Figma, Webpack, Vite
+
+Experience
+CodeFlix Labs, Chicago, IL Remote Jun 2026 – Aug 2026
+- Built a real-time dashboard for a student wellness app using Angular and WebSocket connections, reducing load time by 40% on average for mobile users
+- Integrated Playwright for automated UI testing, achieving 95% test coverage for core navigation flows
+
+Projects
+TaskFlow | Next.js, Tailwind CSS, React, Zustand
+- Developed a task management app with drag-and-drop functionality and dark mode, improving user interaction time by 30% in usability testing with 25 users
+- Optimized bundle size from 1.8MB to 1.2MB using code splitting and image compression, reducing initial load time by 28%
+
+TaskTracker | Angular, TypeScript, REST API
+- Created a responsive task tracker with real-time updates using Angular’s change detection and RxJS, supporting 100+ concurrent users in local testing
+- Implemented a performance audit using Lighthouse, improving page speed score from 52 to 81
+
+Portfolio Gallery | Vue.js, CSS, Vite
+- Built a responsive portfolio viewer with lazy loading and infinite scroll, reducing initial page load time by 35% and improving mobile experience
+- Integrated responsive grid layout with Tailwind, enabling consistent display across devices (iPhone to desktop)
+
+Achievements
+Received the Dean’s List twice during the 2025–2026 academic year
+Finalist in the Chicago University Hackathon 2026 for best student-built web app
+Served as lead frontend developer for the campus tech club’s digital event platform, supporting 500+ attendees in a single online event

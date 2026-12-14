@@ -1,0 +1,40 @@
+user_id: rsyn:0121
+stage: new_grad   (graduated 2026)
+country: US   (based in Atlanta)
+target: Seeking full-time roles as an SDET or backend engineer, with a focus on test automation and backend systems, in Atlanta, GA
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/new_grad/US, seed 700120
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2024 – May 2026, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Programming: Python, JavaScript, Bash
+Testing Tools: Postman, Playwright, Selenium, pytest, JMeter
+Version Control: Git, GitHub
+Databases: SQLite, PostgreSQL
+Infrastructure: Docker, GitHub Actions, REST APIs
+
+Experience
+CodeFlow Inc., QA Intern, Remote  Jan 2026 – May 2026
+- Automated 20+ API endpoints for user authentication using Playwright and pytest, reducing manual test execution time by 60%
+- Built a regression test suite for a user profile module using Selenium, catching 12 critical bugs before deployment to staging
+- Integrated Postman collections with GitHub Actions to trigger automated test runs on code commits, improving CI/CD feedback cycle from 4 hours to 15 minutes
+
+Capstone Project, Georgia Tech – Software Engineering Capstone  Mar 2026
+- Developed a task management API in Flask with authentication and real-time updates using WebSocket, supporting up to 500 concurrent users in local testing
+- Implemented automated end-to-end tests using Playwright and pytest, achieving 95% test coverage and reducing regression failures by 30%
+- Used Postman to validate API contracts and JMeter to simulate load, identifying a memory leak under high traffic (1000+ requests/minute)
+
+Projects
+TaskFlow API | Python, Flask, PostgreSQL, Playwright, pytest
+- Designed and built a RESTful backend for task scheduling with user roles, supporting CRUD operations and real-time updates via WebSockets
+- Automated 35 test cases for API endpoints, including edge cases like invalid authentication and rate-limiting, improving reliability of production builds
+
+E-Commerce Checkout Automation | Python, Selenium, Postman, JMeter
+- Automated end-to-end checkout flow across 3 browser types (Chrome, Firefox, Edge) using Playwright, reducing test setup time by 75%
+- Validated 120+ API calls during checkout using Postman and JMeter, identifying inconsistent responses under high load (1000 concurrent users)
+
+Achievements
+Completed 100% of required capstone deliverables with zero critical defects
+Ranked in top 10% of class in the university’s software engineering course
+Built two fully functional backend systems with automated testing and deployment pipelines

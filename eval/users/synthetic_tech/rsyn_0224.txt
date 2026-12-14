@@ -1,0 +1,35 @@
+user_id: rsyn:0224
+stage: exp_2_5   (2-5 years of work)
+country: UK   (based in Bristol)
+target: Data roles focused on forecasting, model development, and statistical analysis using R and machine learning — particularly in retail, supply chain, or operational analytics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/UK, seed 700223
+
+Education
+University of Bristol, Bristol UK  Sep 2019 – Jun 2023, MSc in Data Science, 2:1
+
+Technical Skills
+Statistics: hypothesis testing, confidence intervals, regression analysis, A/B testing
+Programming: R, Python (Pandas, NumPy), SQL
+Machine Learning: XGBoost, time series forecasting (ARIMA, Prophet), feature engineering
+Data Visualization: ggplot2, Shiny, Tableau
+Tools: Git, Jupyter, Docker (basic), Linux shell
+
+Experience
+Sustainalytics Ltd, Data Analyst, Bristol UK  Mar 2023 – Aug 2024
+- Built a weekly demand forecasting model using XGBoost on 18 months of sales data from 12 product lines, improving forecast accuracy by 14% (MAE reduction from 8.3 to 7.2 units) and reducing overstock costs by £12,000 per quarter.
+- Developed a Shiny dashboard to visualize regional demand trends and model performance, adopted by operations team for weekly planning.
+- Conducted A/B testing on two customer retention campaigns using logistic regression, identifying a 9% improvement in conversion for targeted email sequences.
+
+TechFlow Solutions, Junior Data Scientist, Bath UK  Sep 2020 – Feb 2023
+- Created a monthly sales trend prediction system in R using ARIMA and Prophet models, deployed to a central Excel-based reporting tool used by 8 regional managers.
+- Improved model runtime by 30% through feature selection and data preprocessing, reducing data load time from 12 to 8 minutes.
+- Collaborated with product teams to validate assumptions using statistical tests, leading to a 20% reduction in feature drift in the model over 6 months.
+
+Projects
+Retail Demand Forecasting | R, XGBoost, ggplot2, SQL
+- Built a time-series model using historical sales and external factors (weather, holidays), achieving a 12% lower MAPE than baseline model across 15 stores in the South West region.
+
+Achievements
+Improved forecast accuracy by 14% at Sustainalytics through XGBoost model optimization
+Reduced operational waste by £12k annually through better demand planning
+Completed a one-year career break for family health reasons, during which I focused on personal development and mental well-being, returning to work with stronger data literacy and time management skills

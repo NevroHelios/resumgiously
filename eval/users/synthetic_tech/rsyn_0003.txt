@@ -1,0 +1,39 @@
+user_id: rsyn:0003
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Berlin)
+target: DevOps or Security Engineer roles, preferably with a focus on cloud infrastructure and observability, in a scalable, production-grade environment
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_0_2/DE, seed 700002
+
+Education
+Technische Universität Berlin, Berlin DE  Sep 2022 – Jun 2024, B.Sc. Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud & Infrastructure: GCP, Terraform, Helm, Ansible, Kubernetes (EKS), Cloud Build, Cloud Run
+Observability: Prometheus, Grafana, ELK Stack, Loki, OpenTelemetry, logging pipelines
+Automation & CI/CD: GitHub Actions, Jenkins, Ansible playbooks, Terraform modules
+Scripting & Tools: Bash, Python (basic), jq, curl, Docker, Git
+Security Fundamentals: IAM policies, secure configurations, vulnerability scanning, SAST tools (basic), CI security checks
+
+Experience
+CloudFlow GmbH, DevOps Engineer (Remote), Berlin DE Jun 2024 – Present
+- Automated deployment of 15+ microservices using Helm charts and Terraform modules, reducing deployment time from 45 to 18 minutes and cutting rollback errors by 60%
+- Implemented Prometheus-based monitoring for 3 core services with Grafana dashboards, enabling 99.4% uptime SLA and reducing incident response time by 40%
+- Deployed and managed a CI/CD pipeline with GitHub Actions that now runs 120+ builds daily, achieving 98% build success rate and reducing manual intervention by 70%
+- Set up Kubernetes cluster with managed nodes on GCP, using Terraform for infrastructure as code, resulting in consistent, reproducible environments across staging and production
+
+TechShield Labs, Intern – DevOps & Security (Remote), Berlin DE Sep 2023 – Dec 2023
+- Assisted in setting up a secure CI pipeline with static analysis using SonarQube and OWASP ZAP, identifying 17 high-risk code patterns in early-stage microservices
+- Helped configure GCP IAM policies to enforce principle of least privilege, reducing unnecessary access by 50% across 12 teams
+- Built a basic logging pipeline using Fluentd and Loki to track container-level events, enabling faster debugging of 20+ failed deployments
+
+Projects
+SecureCI Pipeline | GCP, Terraform, Helm, GitHub Actions, OpenTelemetry
+- Designed a secure CI/CD pipeline that enforces secret scanning, static analysis, and compliance checks, reducing vulnerabilities in 50+ PRs per month
+
+K8s Observability Stack | Prometheus, Grafana, Loki, Python, Helm
+- Built a production-grade monitoring stack for a student-run web app, collecting metrics from 8 services with 5-minute resolution, achieving 99.2% visibility during peak load (2k users)
+
+Achievements
+First-time automated production deployment in a GCP environment without manual intervention
+Reduced average incident resolution time from 2.5 hours to under 45 minutes through observability improvements
+Identified and fixed a critical misconfiguration in a Terraform module that could have led to unauthorized GCP resource creation

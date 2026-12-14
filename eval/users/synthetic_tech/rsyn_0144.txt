@@ -1,0 +1,31 @@
+user_id: rsyn:0144
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: AI engineer roles focused on building intelligent agents and scalable model systems using LLMs and tool calling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/new_grad/US, seed 700143
+
+Education
+North Carolina State University, Raleigh NC  Jan 2023 – May 2026, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Agents & Tool Calling: LangChain, AutoGPT, LlamaIndex, tool orchestration, function calling, prompt engineering
+Deep Learning & Transformers: Hugging Face Transformers, BERT, Llama 3, prompt tuning, LoRA, model fine-tuning
+CUDA & GPU Computing: PyTorch with CUDA, tensor operations, memory optimization, GPU profiling
+Vector Databases: Pinecone, Weaviate, FAISS, similarity search, retrieval-augmented generation
+Model Evaluation: BLEU, ROUGE, perplexity, accuracy, F1, human evaluation, benchmarking pipelines
+
+Experience
+RaleighAI Labs, AI Research Intern, Raleigh, NC  Jun 2025 – Aug 2025
+- Built a tool-calling agent using LangChain and Llama 3 8B that retrieved and executed 15+ external tools (e.g., weather API, calendar sync) with 89% success rate in task completion during internal testing
+- Designed a retrieval pipeline using Weaviate to store 120,000 document embeddings, reducing average retrieval latency from 1.8s to 0.4s via optimized query filtering and index partitioning
+- Implemented a model evaluation script that scored 100 test cases across 5 domains (medical, technical, financial) using BLEU and ROUGE, identifying a 12% gap in factual accuracy for complex queries
+
+Capstone Project | AI-Powered Personal Assistant Agent
+- Developed a self-contained agent using Hugging Face Transformers, LangChain, and CUDA-accelerated inference that processes user requests, retrieves relevant context from a vector database (Pinecone), and calls tools to complete tasks
+- Integrated 7 tools including email, calendar, and search APIs, achieving 74% task success in a 30-day test with 100+ user simulations
+- Profiled GPU memory usage using Nsight, reducing peak memory consumption by 22% through batch size optimization and tensor caching
+
+Achievements
+Built a fully functional agent that completes real-world tasks without human prompts
+Contributed to 4 open-source repositories on GitHub with 120+ commits focused on tool calling and model evaluation
+Ranked in top 10% of CS capstone projects at NC State based on innovation and technical depth

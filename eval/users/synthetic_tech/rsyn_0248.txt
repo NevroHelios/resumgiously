@@ -1,0 +1,33 @@
+user_id: rsyn:0248
+stage: year_1   (1st-2nd year student)
+country: IN   (based in Ahmedabad)
+target: software engineering roles involving backend development, API design, and cloud infrastructure using Python and AWS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_1/IN, seed 700247
+
+Education
+Indian Institute of Information Technology, Ahmedabad (IIIT-A), Ahmedabad, IN  Jan 2024 – May 2028, B.Tech in Computer Science and Engineering, CGPA: 3.62
+
+Technical Skills
+Programming: Python, Java, SQL
+Backend Frameworks: FastAPI, Spring Boot, gRPC
+Databases: PostgreSQL, MongoDB
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda), Docker, Git
+Tools: Linux, Postman, Jira, VS Code
+
+Experience
+CodeNest Labs, Ahmedabad, IN  Jun 2026 – Aug 2026
+- Built a microservice-based inventory tracking system using FastAPI and gRPC to sync stock data between warehouse and sales teams, reducing manual entry errors by 40% and improving data freshness from 15 to 30 minutes
+- Implemented authentication and rate limiting using JWT and AWS API Gateway, supporting up to 1,000 concurrent requests per minute without performance degradation
+
+Projects
+Smart Campus API | Python, FastAPI, PostgreSQL, AWS
+- Developed a RESTful API to manage campus resource bookings (labs, classrooms) with real-time availability updates, serving 50+ users during peak hours with an average response time of under 200ms
+- Designed PostgreSQL schema with proper indexing and transaction handling, reducing query latency by 35% compared to earlier versions
+
+Campus Event Scheduler | Java, Spring Boot, gRPC, PostgreSQL
+- Created a backend service to handle event creation, RSVPs, and notifications using Spring Boot and gRPC for inter-service communication, supporting up to 200 event submissions per day
+- Integrated with a lightweight email service to send automated confirmations, improving user engagement by 25%
+
+Achievements
+Ranked 3rd in the 2026 National Student Hackathon (India) for best scalable backend solution
+Recipient of the IIIT-A Innovation Award for the Smart Campus API project

@@ -1,0 +1,40 @@
+user_id: rsyn:0203
+stage: new_grad   (graduated 2026)
+country: PK   (based in Lahore; remote-only market)
+target: Looking for my first full-time remote role as a frontend developer, ideally with a focus on React or full-stack engineering, where I can grow into a broader technical role while working from Lahore, Pakistan
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/new_grad/remote, seed 700202
+
+Education
+National University of Sciences & Technology, Lahore  June 2024 – June 2026, B.Sc. Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Frontend: Vue.js, React, TypeScript, GraphQL, Tailwind CSS, Redux, HTML5, CSS3
+State Management: Vuex, React Context, Redux Toolkit
+Accessibility: ARIA, semantic HTML, screen reader testing, keyboard navigation
+Dev Tools: Git, VS Code, Postman, Chrome DevTools
+Build Tools: Vite, Webpack
+Testing: Jest, Cypress (basic)
+
+Experience
+Lahore Tech Labs, Frontend Intern, Remote  July 2025 – September 2025
+- Built a dynamic student event dashboard using Vue.js and GraphQL, reducing data load time by 40% through query optimization and caching
+- Implemented responsive layouts with Tailwind CSS that improved mobile usability by 30% in user testing with 200+ students
+- Integrated accessibility features including ARIA labels and contrast checks, resulting in a 100% pass rate on automated accessibility audits
+
+Lahore Startup Hub, Capstone Project Intern, Remote  January 2025 – May 2025
+- Developed a task management app with real-time updates using Vue 3, Vuex, and GraphQL, supporting 50+ concurrent users in local demo environments
+- Used TypeScript to enforce type safety across 120+ components, reducing runtime errors by 60% during internal testing
+
+Projects
+TaskFlow | Vue.js, TypeScript, GraphQL, Tailwind CSS, Vuex
+- Built a full-featured task manager with drag-and-drop, due-date reminders, and team collaboration, used by 15+ students in campus groups
+- Implemented dark mode toggle with smooth transitions and accessible labels, improving user satisfaction in internal feedback surveys
+
+EventSync | React, TypeScript, REST API, Tailwind CSS
+- Created a calendar-based event planner with real-time sync, allowing users to view and edit events across devices
+- Added keyboard navigation and screen reader support, achieving 95% accessibility compliance in WAVE tool scans
+
+Achievements
+Completed a university-level accessibility-focused capstone project with a 4.2/5.0 student rating
+Received recognition from NUST’s Innovation Lab for building a scalable, accessible Vue-based student tool
+Built two personal projects with production-grade code practices including type safety, clean architecture, and responsive design

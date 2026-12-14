@@ -1,0 +1,33 @@
+user_id: rsyn:0341
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Austin)
+target: remote or hybrid backend roles involving scalable services, microservices, or data pipelines using C#, Django, or gRPC — especially those with strong PostgreSQL or service-to-service communication needs
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_2_5/US, seed 700340
+
+Education
+Texas Tech University, Lubbock – Sep 2019 – Jun 2023, Bachelor of Science in Computer Science, GPA 3.65
+
+Technical Skills
+Backend Development: C#, Python, Django, gRPC, REST APIs, ASP.NET Core, Flask
+Databases: PostgreSQL, Redis, MongoDB, SQL optimization, indexing, query planning
+DevOps & Infrastructure: Docker, Kubernetes, GitHub Actions, AWS (EC2, S3, RDS), monitoring with Prometheus and Grafana
+Systems Design: Microservices architecture, service discovery, API gateways, circuit breakers, request logging
+Tools & Practices: Postman, Swagger, Jira, Git, CI/CD pipelines, unit and integration testing
+
+Experience
+DataFlow Systems, Austin, Remote – Jan 2023 – Present
+- Built and maintained a gRPC-based microservice for real-time analytics, handling 10k+ concurrent requests per second with 99.7% uptime over 18 months, reducing latency by 40% through endpoint batching and caching.
+- Designed and implemented a PostgreSQL-based data ingestion pipeline that processes 500k+ daily events from IoT devices, reducing data loss by 95% with improved indexing and partitioning strategies.
+- Refactored legacy monolith into 8 microservices using C# and ASP.NET Core, cutting deployment time from 45 minutes to under 10 minutes via automated Dockerized deployments.
+
+UrbanEdge Tech, Austin – Jun 2021 – Dec 2022
+- Developed a Django-based user management system supporting 20k+ active users with role-based access and audit logging, reducing password reset requests by 35% through improved session management and email workflows.
+- Integrated Redis for caching frequently accessed user data, improving API response times by 50% and reducing database load by 60% during peak hours.
+
+Projects
+OrderSync API | C#, gRPC, PostgreSQL, ASP.NET Core
+- Built a gRPC service to synchronize order statuses across 3 backend systems in a retail SaaS platform, reducing order sync latency from 8 seconds to under 300ms and improving end-to-end order processing accuracy by 99.9%.
+
+Achievements
+Reduced backend service deployment time by 70% through containerization and CI/CD automation
+Received internal “Engineering Innovation” award for optimizing PostgreSQL query performance in a high-volume reporting system, cutting report generation time from 12 minutes to under 45 seconds

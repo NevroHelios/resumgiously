@@ -1,0 +1,37 @@
+user_id: rsyn:0126
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in Leeds)
+target: platform engineering roles focused on scalable backend services and microservices architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/UK, seed 700125
+
+Education
+University of Leeds, Leeds, UK  Sep 2022 – Sep 2027, BSc Computer Science, First Class Honours (expected)
+
+Technical Skills
+Backend Development: FastAPI, gRPC, Python, Docker, RESTful APIs
+Databases: PostgreSQL, Redis, MongoDB
+DevOps & Deployment: Kubernetes, GitHub Actions, Terraform, AWS (EC2, S3, RDS)
+Monitoring & Observability: Prometheus, Grafana, ELK Stack
+Cloud & Infrastructure: AWS, Docker Compose, CI/CD pipelines
+
+Experience
+LeedsTech Solutions, Intern – Backend Developer, Leeds, UK  Jun 2024 – Aug 2024
+- Built a microservice for user session management using FastAPI and Redis, reducing login latency by 40% and handling up to 5,000 concurrent sessions during peak load.
+- Implemented gRPC endpoints to enable efficient communication between authentication and profile services, cutting inter-service response time from 280ms to 110ms.
+- Automated deployment workflows with GitHub Actions, reducing deployment time from 15 minutes to under 3 minutes.
+
+Project
+Real-Time Analytics Dashboard | FastAPI, PostgreSQL, gRPC, React, Redis
+- Designed and deployed a real-time data aggregation system that processes 10,000+ events per hour from IoT sensors, storing and streaming data to PostgreSQL with Redis for caching recent metrics.
+- Implemented gRPC to serve low-latency query endpoints to a frontend dashboard, reducing data retrieval time from 800ms to 120ms.
+- Used Docker to containerize the backend services, enabling consistent local and cloud deployment across dev and staging environments.
+
+Project
+University Event Booking Platform | FastAPI, PostgreSQL, PostgreSQL JSONB, Kubernetes
+- Developed a scalable event booking microservice supporting 200+ concurrent users during peak registration periods, with 99.6% uptime during testing.
+- Used PostgreSQL with JSONB fields to store dynamic event metadata, reducing schema changes by 60% compared to a flat table design.
+- Containerized and deployed services on a local Kubernetes cluster, enabling automatic scaling during peak usage (up to 100% CPU load).
+
+Achievements
+Recognized as Top Student in the University’s Backend Programming Challenge 2024
+Ranked in top 10% for full-stack project performance in the Leeds University Engineering Competition 2025

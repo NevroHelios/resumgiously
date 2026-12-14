@@ -1,0 +1,32 @@
+user_id: rsyn:0129
+stage: exp_0_2   (0-2 years of work)
+country: FR   (based in Lyon)
+target: analytics engineer roles focused on building scalable data pipelines and transforming raw event data into actionable business insights
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/FR, seed 700128
+
+Education
+École Centrale de Lyon, Lyon, FR 2022 – 2024, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Data Pipelines: Apache Kafka, Airflow, Python (Pandas, PySpark), ETL, orchestration
+Data Warehousing: BigQuery, Snowflake, schema design, partitioning, columnar storage
+Programming: Python, SQL, Bash, Git
+Cloud & Infrastructure: Google Cloud Platform (GCP), Cloud Storage, GCP Pub/Sub
+Analytics: Data modeling, metrics tracking, dashboarding with Looker Studio
+
+Experience
+DataFlow Solutions, Lyon, FR Jun 2024 – Present
+Data Engineer Intern (contract to full-time)
+- Built a real-time ingestion pipeline using Apache Kafka and Python consumers to process 500k+ daily user events from mobile app logs, reducing data latency from 15 minutes to under 2 minutes
+- Designed and implemented an ETL workflow in Airflow to load structured user behavior data into Snowflake, processing ~100GB/month with 99.8% success rate across 12 tables
+- Collaborated with product analysts to define key metrics (session duration, feature usage) and created daily reports in Looker Studio, enabling faster product iteration decisions
+- Optimized BigQuery queries by redesigning partitioning strategies, improving query performance by 40% for top 5 analytics dashboards
+
+Projects
+Real-Time User Engagement Pipeline | Kafka, Python, Snowflake, BigQuery
+- Developed a streaming pipeline that ingests user interactions from a mobile app via Kafka, processes them in real time using Python, and stores them in Snowflake for downstream analytics
+- Achieved 99.5% message delivery rate over 30 days and reduced data duplication by implementing schema validation and deduplication logic
+
+Achievements
+Improved data pipeline reliability by 30% through better error handling and retry mechanisms
+Recognized as top performer in the GCP Data Engineering bootcamp at Lyon Tech Hub in 2024

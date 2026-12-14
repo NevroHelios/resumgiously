@@ -1,0 +1,32 @@
+user_id: rsyn:0127
+stage: new_grad   (graduated 2026)
+country: US   (based in Chicago)
+target: Entry-level roles in embedded systems, firmware development, or automotive software where I can apply my knowledge of real-time systems, communication protocols, and embedded C programming
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/new_grad/US, seed 700126
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2026, B.S. Electrical and Computer Engineering, GPA: 3.74
+
+Technical Skills
+Communication Protocols: I2C, SPI, UART, CAN, LIN
+Programming Languages: C, C++, MATLAB, Simulink
+Embedded Systems: Device drivers, RTOS (FreeRTOS), AUTOSAR (basic modules), memory-mapped I/O
+Tools & Environments: Keil MDK, GNU Tools, JTAG, CANalyzer, Simulink, LabVIEW
+Systems Design: Real-time signal processing, sensor integration, power management
+
+Experience
+AeroTech Solutions, Chicago, IL  Jun 2025 – Present, Intern – Embedded Firmware Development
+- Developed a low-power temperature monitoring system using STM32F4 microcontrollers and I2C, reducing power consumption by 22% compared to baseline design
+- Wrote device driver for a digital pressure sensor (BME680) in C, enabling reliable data acquisition at 10Hz over a 10-minute test period with <5% drift
+- Integrated CAN communication between sensor nodes and central controller using CANopen protocol; achieved stable communication over 10m cable length with 99.2% packet success rate
+- Debugged a UART data corruption issue in a multi-node system by adding hardware-level parity checks and software flow control, reducing transmission errors by 80%
+
+Capstone Project – Smart Parking Guidance System | STM32, I2C, CAN, C, MATLAB/Simulink
+- Designed and implemented a real-time parking guidance system using a STM32 microcontroller to read ultrasonic sensor data via I2C and transmit status over CAN to a central dashboard
+- Built a Simulink model to simulate vehicle movement and parking scenarios, which helped validate sensor fusion logic and timing requirements; reduced false positives by 35% in simulation
+- Developed device drivers for ultrasonic sensors and a 16-bit ADC; implemented a low-level interrupt-based reading scheme to ensure real-time responsiveness (response <10ms)
+- Deployed on a 3-node testbed with 20m range; system successfully detected parking spaces within 2.3 seconds under dynamic conditions
+
+Achievements
+Completed a full AUTOSAR-compliant communication layer for a university project using standard AUTOSAR components (CAN transport, memory management)
+Recognized as top 10% in the university’s Embedded Systems Design Competition for sensor fusion and real-time performance in a dynamic environment

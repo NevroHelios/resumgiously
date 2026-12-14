@@ -1,0 +1,36 @@
+user_id: rsyn:0266
+stage: new_grad   (graduated 2026)
+country: US   (based in Boston)
+target: software engineer (backend) roles focused on scalable systems and API design
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/US, seed 700265
+
+Education
+Massachusetts Institute of Technology, Cambridge 2024 – 2026, Bachelor of Science in Computer Science, GPA: 3.78
+
+Technical Skills
+Backend Development: Node.js, Java, REST API design, microservices, Kafka
+Data & Caching: Redis, PostgreSQL, JSON schema validation
+DevOps & Tools: Docker, Git, Jenkins, Linux bash scripting
+Databases: MySQL, MongoDB, schema design, indexing strategies
+Testing & Security: JUnit, Swagger/OpenAPI, basic authentication
+
+Experience
+CodeStream Labs, Intern – Backend Developer, Boston, Remote, June 2025 – August 2025
+- Built a real-time user activity tracking service using Node.js and Redis, reducing latency by 40% in user session monitoring and enabling sub-100ms response times for session updates
+- Designed and implemented a Kafka-based event pipeline to route user login events to analytics and audit services, processing over 15,000 events per minute during peak hours
+- Wrote and maintained 80+ API endpoints using OpenAPI specifications, improving documentation clarity and reducing onboarding time for new team members by 30%
+
+Project
+Microservice Inventory Tracker | Node.js, Java, Redis, PostgreSQL, Kafka
+- Developed a distributed inventory system with independent microservices for stock updates, order processing, and real-time stock alerts, handling up to 1,000 concurrent requests per minute during testing
+- Implemented Redis for caching product inventory data, reducing database load by 60% and cutting average response time from 350ms to 80ms
+- Designed a Kafka consumer group to synchronize inventory changes across services, ensuring data consistency during high-volume updates
+
+Project
+Student Performance Dashboard | Java, Spring Boot, REST, MySQL
+- Built a REST API to serve real-time academic performance data from a university database, supporting 100+ concurrent users with average response times under 200ms
+- Added role-based access control using JWT tokens, ensuring only authorized faculty and administrators could view sensitive records
+
+Achievements
+Completed MIT’s Advanced Distributed Systems capstone with a project on real-time monitoring of IoT devices
+Ranked in the top 15% of students in the MIT Software Engineering Lab for system design and performance optimization

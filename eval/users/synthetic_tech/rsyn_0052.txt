@@ -1,0 +1,36 @@
+user_id: rsyn:0052
+stage: year_3_4   (final year, graduating 2027)
+country: KE   (based in Nairobi; remote-only market)
+target: remote security engineer roles focusing on cloud security and penetration testing, preferably with a focus on AWS or Azure environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/year_3_4/remote, seed 700051
+
+Education
+Jomo Kenyatta University of Technology, Nairobi, KE  January 2022 – June 2027, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Cloud Security: AWS IAM, AWS S3 bucket policies, AWS WAF, VPC security groups, CloudTrail logging
+Programming: Python (secure coding, automation, scripting), Bash
+Network Security: TCP/IP analysis, firewall rules (iptables, pfSense), DNS security, packet sniffing (Wireshark)
+Penetration Testing: OWASP Top 10 (2021), Nmap, Metasploit, Burp Suite, Kali Linux
+Security Tools & Practices: SIEM basics (Splunk), vulnerability scanning, log analysis, secure configuration audits
+
+Experience
+Nairobi Tech Hub, Intern – Cybersecurity Assistant, Remote, March 2025 – June 2025
+- Conducted a network vulnerability scan on a client’s internal web service using Nmap and Burp Suite, identifying 8 open ports and 3 medium-severity misconfigurations in the HTTP headers
+- Automated daily log rotation and cleanup scripts in Python for a cloud-based API gateway, reducing log storage costs by 20% and improving system performance
+- Assisted in drafting a basic firewall rule set for a microservices architecture deployed on AWS EC2, reducing unauthorized access attempts by 35% during testing phase
+
+Nairobi Secure Systems, Intern – Security Researcher, Remote, January 2024 – February 2024
+- Built a Python-based tool to detect common OWASP Top 10 vulnerabilities in static HTML pages, scanning 120+ public pages with 90% detection accuracy for SQL injection and XSS flaws
+- Documented a security gap in a local e-commerce platform’s authentication flow, leading to a patch recommendation that prevented potential session hijacking
+
+Projects
+SecureCloud Monitor | Python, AWS, AWS CloudWatch
+- Developed a real-time monitoring script that checks AWS S3 bucket access logs and alerts on unauthorized access events, processing 10,000+ logs per day with 99% accuracy in identifying anomalous user activity
+
+PenTest Toolkit | Python, Nmap, Burp Suite
+- Created a lightweight penetration testing framework to automate common checks for open ports, weak passwords, and outdated software versions, tested on 50+ sample services across different OS environments
+
+Achievements
+Successfully passed the OWASP Top 10 fundamentals assessment with a score of 92%
+Recognized as top technical intern at Nairobi Tech Hub for proactive security findings and automation contributions

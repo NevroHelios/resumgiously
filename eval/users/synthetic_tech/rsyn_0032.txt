@@ -1,0 +1,32 @@
+user_id: rsyn:0032
+stage: year_1   (1st-2nd year student)
+country: NG   (based in Lagos; remote-only market)
+target: remote data analyst roles that focus on customer behavior and operational metrics, with flexible hours and no on-site requirements
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/remote, seed 700031
+
+Education
+Lagos State University, Lagos 2024 – 2029, Bachelor of Science in Data Science, GPA: 3.6/4.0
+
+Technical Skills
+Data Querying: SQL, Pandas, Python (pandas, numpy)
+Data Visualization: Power BI, Tableau
+Data Cleaning & Processing: Python (pandas, openpyxl), Excel (VLOOKUP, pivot tables)
+Statistical Analysis: Descriptive statistics, basic regression, hypothesis testing
+Tools: Git, Jupyter Notebook, Google Colab, Microsoft Excel
+
+Experience
+NexaFlow Solutions, Data Analyst Intern, Remote, March 2026 – June 2026
+- Built a customer churn prediction dashboard in Power BI using SQL to extract monthly subscription data from a PostgreSQL database, reducing the time to generate reports by 40% for the sales team
+- Automated a weekly data cleaning pipeline using Python (pandas) to process raw transaction logs from 200+ daily records, improving data accuracy by 25% and reducing manual errors
+- Created a sales performance dashboard in Tableau that tracked monthly revenue, customer acquisition cost, and conversion rates across 3 key product lines, helping the team identify underperforming channels
+
+Projects
+Customer Retention Insights | SQL, Python (pandas), Power BI
+- Analyzed 18 months of subscription data from 12,000 users to identify key churn drivers using SQL to extract event logs and Python to compute retention rates by region and service tier, resulting in a 15% improvement in retention for the highest-risk user segment
+
+Operational Efficiency Dashboard | Tableau, Excel, Power BI
+- Developed a real-time dashboard to monitor warehouse inventory and delivery delays using data from 30+ daily delivery logs, enabling the operations team to reduce stockouts by 10% in the first month of deployment
+
+Achievements
+Recognized as a top student in the university’s Data Analytics Challenge 2026
+Won first place in the Lagos Hackathon 2026 for the most impactful data-driven solution for local SMEs

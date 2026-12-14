@@ -1,0 +1,35 @@
+user_id: rsyn:0337
+stage: exp_2_5   (2-5 years of work)
+country: UA   (based in Kyiv; remote-only market)
+target: remote backend software engineer roles focusing on scalable microservices and performance-critical systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_2_5/remote, seed 700336
+
+Education
+National University of Science and Technology, Kyiv 2021 – 2023, PhD in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Microservices: Docker, Kubernetes, API gateways, service discovery, circuit breakers
+Languages: Rust, Python, Java, Go
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, ECS, CloudWatch), CI/CD (GitHub Actions, Jenkins)
+Databases: PostgreSQL, Redis, Cassandra
+Tools: Git, Terraform, Prometheus, Grafana, OpenTelemetry
+
+Experience
+NexaFlow Systems, Senior Backend Engineer, Remote 2023 – Present
+- Architected and deployed a distributed task queue using Rust-based workers and AWS ECS, reducing job processing latency by 40% and handling 12K+ concurrent tasks per day during peak loads
+- Migrated legacy monolith to a 12-service microservices architecture using Kubernetes and API gateways; reduced deployment downtime from 30 minutes to under 5 minutes via improved CI/CD pipelines
+- Implemented rate-limiting and retry logic in Python services, cutting API error rates by 65% and improving system stability during traffic spikes
+- Led the redesign of user session management using Redis with TTL-based invalidation, reducing session lookup time from 170ms to 25ms and decreasing memory usage by 30%
+
+SprintCore Ltd, Backend Developer, Kyiv 2021 – 2023
+- Built a real-time analytics backend in Python and Java to process 500K events/day from IoT devices, using AWS Kinesis and S3; reduced data processing latency from 4 seconds to under 200ms
+- Developed a REST API for user profiles with OAuth2 and JWT authentication, handling 20K+ requests per hour with 99.8% uptime over six months
+- Implemented automated health checks and monitoring with Prometheus and Grafana, reducing incident response time by 50% and enabling proactive scaling decisions
+
+Projects
+TaskSync Engine | Rust, AWS Lambda, PostgreSQL, Redis
+- Built a high-throughput task coordination service with Rust to manage distributed workflows; achieved 10K+ tasks processed per second under load with sub-50ms response times
+
+Achievements
+Reduced backend service latency by 35% across multiple platforms through Rust-based performance optimization
+Achieved zero critical production incidents in 12 months at NexaFlow Systems after implementing comprehensive observability and resilience patterns

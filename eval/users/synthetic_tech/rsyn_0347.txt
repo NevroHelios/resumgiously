@@ -1,0 +1,39 @@
+user_id: rsyn:0347
+stage: year_3_4   (final year, graduating 2027)
+country: PT   (based in Lisbon; remote-only market)
+target: Remote Android developer roles with focus on offline-first apps and cross-platform solutions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_3_4/remote, seed 700346
+
+Education
+University of Lisbon, Lisbon, PT  Sep 2022 – Sep 2027, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Mobile Development: Kotlin, Swift, Flutter, Jetpack Compose, SwiftUI
+Offline & Data Management: Room, SQLite, Coroutines, offline sync with Firebase, data caching strategies
+UI/UX Tools: Figma, Android Studio, Xcode
+Version Control: Git, GitHub
+Testing: Unit tests, UI tests, Espresso, Flutter Driver
+DevOps & Tools: Gradle, Android Gradle Plugin, Firebase Crashlytics
+
+Experience
+Lisbon Mobile Labs, Android Intern, Remote, Jan 2025 – Jun 2025
+- Developed a task management app using Jetpack Compose and Room database, enabling offline sync of up to 10,000 tasks with 98% data integrity during network loss scenarios
+- Implemented a background sync scheduler using WorkManager to re-sync user data every 15 minutes when connectivity resumed, reducing data loss by 40% during outages
+- Collaborated with a 3-person team to refactor legacy code in Kotlin, improving app startup time from 3.2s to 1.8s on average across 5 device models
+
+Project
+HealthTracker | Flutter + Firebase + Kotlin
+- Built a health monitoring app that logs daily steps, heart rate, and sleep patterns, storing all data locally via Flutter’s Hive and syncing changes to Firebase in real time
+- Implemented a smart offline mode that caches daily data and auto-uploads when network is restored, ensuring users retain access to all entries even during extended outages
+- Added a data validation layer using custom validators in Flutter to prevent incorrect entries, reducing user-reported errors by 30% during beta testing
+
+Project
+WeatherApp | SwiftUI + Core Data + Combine
+- Created a weather app for iOS that fetches current conditions and forecasts using a real API and caches responses locally using Core Data
+- Designed a reactive architecture using Combine to update UI in real time when data changed, with 100% responsiveness even during slow network conditions
+- Enabled offline mode where users could view last 7-day forecasts until network reconnection, improving usability in rural areas with spotty connectivity
+
+Achievements
+Completed 3 full-cycle Android apps with offline-first features and tested them on 10+ real devices
+Recognized as top intern for performance in remote project delivery at Lisbon Mobile Labs
+Received a university innovation grant to support the HealthTracker project development

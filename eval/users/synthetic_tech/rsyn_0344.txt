@@ -1,0 +1,30 @@
+user_id: rsyn:0344
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in Bristol)
+target: software engineer (backend) roles focusing on scalable, cloud-native systems using Java and microservices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/UK, seed 700343
+
+Education
+University of Bristol, Bristol UK  Sep 2022 – Jun 2024, BSc Computer Science, Second Class Upper Division
+
+Technical Skills
+Java: Spring Boot, Hibernate, REST APIs, Spring Security
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, CloudWatch), Docker, Jenkins, GitHub Actions
+Messaging & Streaming: Apache Kafka, Kafka Streams
+Databases: PostgreSQL, MySQL, Redis
+Tools: Git, Maven, IntelliJ IDEA, Postman, Prometheus, Grafana
+
+Experience
+TechFlow Ltd, Backend Engineer, Bristol UK  Jan 2024 – Present
+- Built and deployed a payment processing microservice in Spring Boot, handling 15k+ transactions per hour with 99.95% uptime on AWS EC2 and RDS, reducing latency from 450ms to 180ms via query optimization and caching with Redis
+- Integrated Kafka to decouple order and inventory services, reducing message loss to <0.01% during peak loads (10k messages/sec) and enabling real-time inventory updates across 12 stores
+- Implemented automated CI/CD pipelines using Jenkins and GitHub Actions, cutting deployment time from 45 minutes to 12 minutes and reducing production outages by 60%
+- Designed and maintained API contracts using OpenAPI, improving team onboarding time by 30% and reducing documentation errors by 40%
+
+Projects
+OrderSync Service | Java, Spring Boot, Kafka, PostgreSQL
+- Developed a real-time order synchronization system that mirrors order status between frontend and warehouse systems, processing 2k messages per minute with zero data duplication and 99.8% message delivery rate
+
+Achievements
+Improved backend response times by 50% through service refactoring and caching strategies
+Achieved 100% test coverage for core payment and order services in production environments

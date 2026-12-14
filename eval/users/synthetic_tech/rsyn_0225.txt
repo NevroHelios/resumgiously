@@ -1,0 +1,35 @@
+user_id: rsyn:0225
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in San Francisco)
+target: web developer roles focusing on modern frontend frameworks, performance optimization, and scalable UIs
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/US, seed 700224
+
+Education
+Stanford University, Stanford, CA  Sep 2022 – May 2026, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Frontend Frameworks: Next.js, React, TypeScript
+Styling: Tailwind CSS, CSS-in-JS, Responsive Design
+Testing: Jest, Playwright, Cypress
+Performance: Lighthouse, Web Vitals, Critical Rendering Path, Image Optimization
+Tools: Git, Vite, Figma, Webpack, ESLint
+
+Experience
+UrbanBloom Inc., Frontend Developer, San Francisco, CA Jan 2025 – Present
+- Built a dynamic product catalog with Next.js SSR and client-side routing, reducing initial load time by 45% (from 3.2s to 1.7s) on mobile devices using code-splitting and image optimization
+- Implemented a reusable component library with Tailwind and TypeScript, cutting development time for new pages by 30% and improving team consistency across 12+ team members
+- Wrote and maintained end-to-end tests using Playwright, increasing test coverage from 60% to 89% and reducing regression bugs by 50% in the first quarter of 2025
+- Optimized a high-traffic dashboard page by deferring non-critical JS and implementing lazy loading, improving first contentful paint by 38% and reducing CPU usage by 22%
+
+TechStart, Frontend Intern, San Jose, CA Jun 2024 – Aug 2024
+- Developed a lightweight scheduling tool using React and Tailwind, supporting 200+ users during peak events with a stable 99.4% uptime
+- Collaborated with UX designers to implement responsive layouts that maintained usability across mobile and desktop devices
+- Set up Jest testing suite for core components, achieving 75% test coverage and reducing manual QA time by 25%
+
+Projects
+TaskFlow | Next.js, TypeScript, Tailwind CSS, Firebase
+- Built a task management app with real-time updates, drag-and-drop functionality, and offline support using React Query and IndexedDB, achieving 98% user retention in testing phase
+
+Achievements
+Received internal "Innovation in Performance" award for optimizing a key user journey in 2025
+Top 10% performer in Stanford’s Software Engineering Capstone course, earning a project recognized for scalability and clean architecture

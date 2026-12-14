@@ -1,0 +1,36 @@
+user_id: rsyn:0376
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Stuttgart)
+target: Android developer roles focusing on mobile app development with offline-first capabilities and real-time sync features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/DE, seed 700375
+
+Education
+University of Stuttgart, Stuttgart, DE  Sep 2022 – Jun 2026, B.Sc. Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Mobile Development: React Native, Jetpack Compose, SwiftUI, Kotlin, Android Jetpack
+Backend & Data: Firebase (Firestore, Firebase Auth, Cloud Functions), REST APIs, GraphQL
+Offline & Sync: Offline-first architecture, Room Database, Conflict resolution strategies, FCM
+Tools & DevOps: Git, Android Studio, Gradle, Firebase Crashlytics, Firebase Analytics
+
+Experience
+TechFlow GmbH, Mobile Engineer (Android), Stuttgart, DE Sep 2024 – Present
+- Built a task management app using Jetpack Compose and Kotlin with offline-first functionality, enabling users to access data even without internet, supporting up to 10,000 local tasks stored in Room Database with automatic sync upon reconnection
+- Implemented Firebase Realtime Database with conflict resolution logic, reducing data inconsistencies by 40% during network fluctuations and improving user retention by 15% in internal A/B tests
+- Integrated Firebase Cloud Functions to handle background sync and notifications, reducing manual app refreshes by 60% and cutting server load by 30% during peak usage hours
+- Collaborated with UX designers to implement a responsive task scheduling UI using Compose, resulting in a 25% increase in feature engagement among beta users
+
+InnovateX Labs, Mobile Intern, Berlin, DE Jun 2023 – Aug 2023
+- Assisted in developing a health tracking app using React Native for iOS and Android, focusing on offline data storage and syncing via Firestore; managed local storage for 500+ user profiles during offline sessions
+- Wrote unit and integration tests for core sync logic, improving test coverage from 60% to 85% and reducing crashes by 20% in staging
+
+Projects
+TaskFlow | React Native, Firebase, Room, Kotlin
+- Developed a cross-platform task manager with offline-first support, allowing users to add, edit, and delete tasks locally with automatic conflict detection and resolution when syncing back to the cloud
+
+HealthSync | SwiftUI, Firebase, Core Data
+- Created a personal health tracker that saves daily steps and sleep data locally, syncing with Firebase when online; tested on 150+ users with a 98% sync success rate after 24-hour offline sessions
+
+Achievements
+Improved offline data reliability by 40% through smart conflict resolution in sync logic
+Reduced app crashes by 20% by refining error handling in background sync operations

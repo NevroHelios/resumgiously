@@ -1,0 +1,33 @@
+user_id: rsyn:0064
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Atlanta)
+target: looking for data scientist or LLM engineer roles with a focus on NLP and computer vision, ideally remote or hybrid, to build scalable models and apply them to real-world problems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700063
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Natural Language Processing: Transformers, BERT, Hugging Face, spaCy, text classification, sentiment analysis
+Machine Learning & Deep Learning: TensorFlow, PyTorch, scikit-learn, model evaluation, hyperparameter tuning
+Computer Vision: CNNs, OpenCV, image classification, object detection, dataset preprocessing
+LLM & Prompt Engineering: LangChain, LangGraph, prompt design, RAG pipelines, chain optimization
+Data & Tools: Pandas, NumPy, SQL, Jupyter, Git, Docker, Google Colab
+
+Experience
+CodeCraft AI, Remote Intern, Jan 2025 – Apr 2025
+- Built a document summarization pipeline using LangChain and a fine-tuned BERT model, reducing summary generation time by 40% compared to baseline LLM methods
+- Implemented a retrieval-augmented generation (RAG) system for legal document queries, improving factual accuracy by 28% in internal testing (measured via BLEU and exact match)
+- Designed a schema-based prompt template system that reduced prompt engineering effort by 35% across 50+ query types
+
+Project: Urban Scene Classification | TensorFlow, OpenCV, Keras
+- Developed a CNN-based model to classify urban scenes (e.g., parking, traffic, sidewalks) from smartphone images, achieving 92% accuracy on a 10,000-image dataset (80% train, 20% test)
+- Added data augmentation using random rotations and flips, improving model robustness and reducing overfitting by 15%
+
+Project: Customer Sentiment Analyzer | Hugging Face, spaCy, Python
+- Built a multiclass sentiment classifier using a fine-tuned RoBERTa model on 15,000 social media posts, achieving 94% F1 score and 89% precision
+- Integrated the model into a Flask API, enabling real-time sentiment analysis with response times under 200ms for 100+ concurrent requests
+
+Achievements
+Ranked in top 10% of the Georgia Tech AI Hackathon 2024 for best use of LLMs in real-time applications
+Selected for the AI for Social Good Fellowship at Georgia Tech’s Center for Innovation in 2025

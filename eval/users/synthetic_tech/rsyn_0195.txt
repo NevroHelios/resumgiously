@@ -1,0 +1,41 @@
+user_id: rsyn:0195
+stage: year_3_4   (final year, graduating 2027)
+country: PL   (based in Gdansk)
+target: UI engineer roles focusing on accessible, performant web experiences with modern frameworks like Next.js and Tailwind
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/PL, seed 700194
+
+Education
+Gdansk University of Technology, Gdansk, PL  Sep 2022 – Jun 2027, BSc in Computer Science and Software Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Frontend Development: HTML5, CSS3, Tailwind CSS, Next.js, Angular, React, TypeScript
+UI/UX & Accessibility: WCAG 2.1 AA compliance, ARIA roles, screen reader testing, keyboard navigation, contrast checks
+Performance: Lighthouse scores >90, image optimization, lazy loading, critical rendering path analysis
+Tools & Platforms: Git, VS Code, Figma, Chrome DevTools, Web Vitals monitoring
+Testing & DevOps: Jest, Cypress, CI/CD pipelines (GitHub Actions)
+
+Experience
+TechFlow Solutions, Gdansk, PL – Jan 2025 – Jun 2025
+Junior Frontend Developer Intern
+- Refactored the company’s internal task management dashboard using Tailwind and Next.js, reducing initial load time from 2.8s to 1.4s (measured via Lighthouse)
+- Implemented accessibility improvements across 12 key pages, resulting in 100% pass rate on automated WCAG 2.1 AA checks and positive feedback from internal users with visual impairments
+- Collaborated with UX designers to create responsive layouts using a component library, improving mobile usability by 30% in user testing sessions
+
+Startup Lab, Gdansk, PL – Jun 2024 – Dec 2024
+Frontend Intern
+- Built a real-time inventory tracking prototype for a local retail client using Angular and WebSockets, achieving 120ms average response time during load testing
+- Designed and developed a dark mode toggle with smooth transitions and keyboard-accessible navigation, increasing user satisfaction in usability tests by 25%
+
+Projects
+Weather Tracker | Next.js, Tailwind CSS, TypeScript, React Query
+- Developed a responsive weather app that displays real-time forecasts with accessibility-compliant UI elements, including screen reader-friendly labels and dynamic focus indicators
+- Optimized image loading with lazy loading and responsive breakpoints, reducing bundle size by 18% and improving first contentful paint by 220ms
+
+E-Learning Platform UI Kit | Figma, Tailwind, HTML/CSS
+- Created a reusable component library with 40+ accessible UI elements (buttons, cards, modals) following design system best practices
+- Conducted accessibility audits using axe and Lighthouse, achieving 98% compliance across all tested pages
+
+Achievements
+Top 10% in university’s frontend development course with project-based evaluation
+Received internship performance award at TechFlow Solutions for accessibility and performance improvements
+Completed a full-stack web accessibility certification through the Polish Institute of Digital Inclusion

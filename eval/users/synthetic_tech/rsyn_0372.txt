@@ -1,0 +1,36 @@
+user_id: rsyn:0372
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Hyderabad)
+target: embedded systems engineer roles focusing on real-time control systems, automotive electronics, and firmware development for sensor-driven applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_5_10/IN, seed 700371
+
+Education
+Jawaharlal Nehru Technological University, Hyderabad 2018 – 2022, B.Tech in Electronics and Communication Engineering, 3.7 GPA
+
+Technical Skills
+Embedded C: real-time programming, memory optimization, interrupt handling
+Communication Protocols: I2C, SPI, UART, CAN, LIN, USB
+Real-Time Systems: AUTOSAR Classic, RTE, BSW modules, scheduler tuning
+Operating Systems: Embedded Linux (Yocto, uBoot), device drivers, process management
+Development Tools: Keil, IAR, J-Link, Git, JTAG, GDB
+Hardware Interfaces: ADC, DAC, timers, PWM, GPIO, sensor integration
+
+Experience
+Tata Motors Electronics Division, Senior Firmware Engineer, Hyderabad, Jan 2023 – Present
+- Developed real-time firmware for vehicle stability control module, reducing sensor latency by 35% and improving response time from 180ms to 115ms under dynamic road conditions
+- Integrated CAN and LIN bus communication for engine and chassis data fusion, enabling 10% improvement in brake-by-wire system efficiency
+- Designed and optimized low-level driver stack for 8-channel ADC in a 64-bit microcontroller, reducing power consumption by 14% in idle state
+- Led migration of legacy codebase to AUTOSAR Classic, improving code reusability by 40% and reducing bug rate by 28% in production builds
+
+Aurora Systems Pvt Ltd, Firmware Engineer, Hyderabad, Jun 2020 – Dec 2022
+- Built a real-time firmware stack for smart battery management system (BMS) in electric scooters, achieving 99.2% reliability in 12-month field testing
+- Implemented I2C-based sensor fusion using MPU6050 and temperature sensors, improving accuracy of tilt detection by 22%
+- Ported Linux-based node firmware to embedded ARM Cortex-M4, enabling local processing of sensor data with 40ms average latency
+
+Projects
+Smart Parking Sensor System | I2C, STM32, Embedded Linux, CAN
+- Designed a low-cost parking aid using I2C-connected ultrasonic sensors and a Linux-based edge node to detect vehicle presence and send alerts via CAN to central system
+
+Achievements
+Reduced firmware bug incidence by 30% through systematic code reviews and static analysis in production vehicles
+Led a team of 3 junior engineers in delivering a fully autonomous braking module under strict safety compliance standards

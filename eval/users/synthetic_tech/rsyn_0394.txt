@@ -1,0 +1,39 @@
+user_id: rsyn:0394
+stage: new_grad   (graduated 2026)
+country: TR   (based in Istanbul; remote-only market)
+target: Full-time DevOps or SRE roles in cloud infrastructure, automation, or CI/CD pipelines — remote, with flexible hours and clear onboarding — focusing on AWS or Azure environments with containerization and configuration management
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/new_grad/remote, seed 700393
+
+Education
+Istanbul Technical University, Istanbul TR 09 2024 – 06 2026, B.Sc. Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Cloud Platforms: AWS (EC2, S3, RDS, IAM), Azure (VMs, Blob Storage, AKS, AD)
+Containerization & Orchestration: Kubernetes (kubectl, Helm charts, pod autoscaling), Docker
+Automation & Configuration: Ansible (playbooks, role-based setup), Terraform (basic IaC)
+CI/CD: GitHub Actions (pipeline setup, automated testing, deployment), Jenkins (basic pipeline scripting)
+Monitoring & Logging: Prometheus (basic metrics), Grafana (dashboards), ELK stack (basic log aggregation)
+
+Experience
+TechFlow Solutions, Intern – Remote, 04 2025 – 08 2025
+- Automated deployment of a microservice container via Helm charts, reducing deployment time from 45 minutes to 12 minutes
+- Configured AWS S3 lifecycle policies and IAM roles to manage access for 3 backend services, cutting unnecessary costs by 18%
+- Set up a basic CI/CD pipeline using GitHub Actions to trigger builds and deploy to a staging Kubernetes cluster (EKS) with 3 microservices
+
+EduTech Lab, Capstone Project – Remote, 01 2025 – 06 2025
+- Built a scalable student portal using Docker, Kubernetes, and Helm for deployment across 5 environments (dev, staging, prod, test, demo)
+- Automated server provisioning with Ansible playbooks across 12 virtual machines in AWS, reducing setup time from 2 hours to 15 minutes per machine
+- Implemented monitoring with Prometheus and Grafana to track API latency and service uptime, achieving 99.3% availability during peak usage
+
+Projects
+Cloud-Native Blog Platform | AWS, Kubernetes, Helm, Docker, GitHub Actions
+- Deployed a static blog with dynamic content using a Node.js backend, containerized with Docker and orchestrated on EKS with Helm
+- Automated weekly backups of blog data using AWS S3 and scheduled cron jobs, with 99.9% success rate over 3 months
+
+Automated DevOps Workflow for a Small SaaS Tool | Ansible, Terraform, Azure, GitHub Actions
+- Created a complete infrastructure-as-code workflow using Terraform for Azure VMs and Ansible for configuration, reducing environment setup time from 3 days to under 1 hour
+
+Achievements
+Successfully delivered a fully automated CI/CD pipeline from code commit to production deployment in under 4 weeks
+Achieved consistent service uptime of 99.2% during stress testing of a 10-user load scenario in a capstone project
+Completed a 1-year career gap due to family health needs, during which time focused on self-study and hands-on cloud labs to maintain technical continuity

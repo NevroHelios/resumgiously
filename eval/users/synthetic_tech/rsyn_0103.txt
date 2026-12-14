@@ -1,0 +1,39 @@
+user_id: rsyn:0103
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Boston)
+target: business intelligence analyst roles focused on building scalable dashboards and reporting systems to drive data-informed decisions in mid-to-large sized organizations
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_10_plus/US, seed 700102
+
+Education
+Massachusetts Institute of Technology, Cambridge 2008 – 2012, Bachelor of Science in Electrical Engineering and Computer Science, GPA: 3.8
+
+Technical Skills
+Data Visualization: Power BI, Tableau, Excel (Advanced), Google Analytics, Qlik Sense
+Data Analysis & Statistics: Regression modeling, hypothesis testing, time-series forecasting, A/B testing, descriptive and predictive analytics
+Data Tools & ETL: SQL, Python (Pandas, NumPy), Microsoft Power Query, Google Data Studio, Apache Airflow
+Database Systems: SQL Server, Snowflake, Google BigQuery, PostgreSQL
+Reporting & Governance: KPI tracking, dashboard design, data governance frameworks, stakeholder communication
+
+Experience
+TechForward Analytics, Boston, Remote 2022 – Present
+Senior Business Intelligence Manager
+- Led the redesign of enterprise reporting infrastructure, migrating 120+ legacy Excel models to Power BI, reducing report generation time by 65% and improving data accuracy by 40% across sales, marketing, and operations teams
+- Built a centralized BI platform in Power BI with 15+ interconnected dashboards tracking key metrics including customer acquisition cost, lifetime value, and funnel drop-off, enabling real-time decision-making for 80+ departmental users
+- Partnered with product and marketing to implement A/B testing frameworks using Google Analytics and Python scripts, identifying two high-impact campaigns that increased conversion rates by 12% and reduced bounce rates by 18%
+- Automated data refresh pipelines using Power Query and scheduled jobs, cutting manual refresh effort by 70% and reducing data latency from 12 hours to under 15 minutes
+
+DataSynapse Solutions, Cambridge, MA 2016 – 2022
+Lead Data Analyst
+- Developed a predictive churn model using logistic regression and customer transaction data from 2.3 million records, improving retention forecasts accuracy by 28% and helping reduce churn by 14% over 18 months
+- Created dynamic Tableau dashboards for executive leadership, tracking KPIs such as revenue per user, regional performance, and inventory turnover, adopted by 100% of senior management teams
+- Integrated Google Analytics 4 with internal CRM data to build a unified customer journey map, enabling cross-functional analysis of user behavior and campaign effectiveness
+
+Innovation Labs Inc., Boston, MA 2012 – 2016
+Data Analyst
+- Automated weekly sales performance reports using Excel VBA and Power Query, reducing report preparation time from 8 hours to 45 minutes for 15 regional offices
+- Conducted a comprehensive analysis of marketing spend vs. ROI using regression models, identifying underperforming channels and recommending a reallocation that saved $210K annually
+
+Achievements
+Reduced enterprise reporting time by over 60% through platform migration and automation
+Improved cross-functional data visibility across 10+ departments via scalable dashboard rollouts
+Pioneered use of A/B testing in marketing campaigns with measurable revenue impact

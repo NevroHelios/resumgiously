@@ -1,0 +1,36 @@
+user_id: rsyn:0321
+stage: exp_2_5   (2-5 years of work)
+country: PK   (based in Lahore; remote-only market)
+target: remote data engineer roles with opportunities to transition into ML/AI engineering, preferably in scalable, cloud-based environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_2_5/remote, seed 700320
+
+Education
+National University of Computer and Emerging Sciences, Lahore 2020 – 2024, B.Sc. Computer Science, GPA: 3.75
+
+Technical Skills
+Data Platforms: Databricks, Apache Kafka, AWS S3, Glue, Delta Lake
+Data Engineering & Modeling: Star schema, dimensional modeling, data partitioning, ETL pipelines
+Workflow & Orchestration: Apache Airflow, DAG scheduling, error handling, retries
+Programming & Scripting: Python (Pandas, NumPy), SQL, Bash, Scala
+Machine Learning Foundation: Scikit-learn, PyTorch, TensorFlow (basic), data preprocessing
+
+Experience
+DataFlow Solutions Pvt. Ltd., Lahore, Remote 2023 – 2025
+- Built a real-time fraud detection pipeline using Kafka and Databricks, processing 500K+ events per hour from payment systems, reducing false positives by 32% and cutting latency from 12s to under 3s
+- Designed a scalable data model for customer transaction history using star schema, improving query performance by 45% and enabling faster reporting for business analysts
+- Automated data validation and quality checks using Airflow, reducing manual oversight by 60% and improving data reliability across 12+ downstream reports
+
+TechNest Labs, Lahore, Remote 2021 – 2023
+- Developed an ETL pipeline to ingest and transform data from 8+ legacy systems into a centralized data warehouse, reducing data duplication by 40% and enabling unified reporting
+- Implemented partitioning and bucketing strategies in Databricks to optimize query performance, reducing average run time for large reports from 18 minutes to 4 minutes
+
+Projects
+Real-Time Anomaly Detection in IoT Sensor Data | Python, Kafka, Databricks, Pandas
+- Processed 10K+ sensor readings per minute using Kafka streams and Spark in Databricks, detecting anomalies with 92% accuracy using rolling statistical thresholds and outlier detection
+
+Customer Behavior Clustering | Python, Scikit-learn, Pandas
+- Clustered 250K+ user interactions into 5 distinct behavioral segments using K-means and feature engineering on session duration, click patterns, and navigation paths
+
+Achievements
+Solved 40+ competitive programming problems on CodeChef and LeetCode in 2023, including 10 medium-level problems in Python and SQL
+Ranked in top 10% in the annual National Coding Competition for undergraduates in 2022

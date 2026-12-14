@@ -1,0 +1,40 @@
+user_id: rsyn:0310
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Raleigh)
+target: transitioning into ML/AI engineering roles with a strong data foundation, while remaining open to senior data engineering positions that support AI/ML pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_10_plus/US, seed 700309
+
+Education
+North Carolina State University, Raleigh, NC 2013 – 2017, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+Data Platforms: Snowflake, Apache Flink, Delta Lake, Databricks, AWS Glue
+Languages: Python, SQL, Scala, Bash
+Data Modeling: dimensional modeling, factless fact tables, star schemas, schema evolution
+Machine Learning: scikit-learn, PyTorch, TensorFlow, feature engineering, model validation
+Data Engineering Tools: Apache Airflow, Kafka, Docker, Git, Jenkins, AWS S3, CloudWatch
+
+Experience
+Data Engineering Lead, NovaScale Analytics, Raleigh, NC 2021 – Present
+- Architected and deployed a real-time fraud detection pipeline using Apache Flink on AWS, processing 15M+ transactions/day with sub-second latency, reducing false positives by 40% and improving detection accuracy by 28%
+- Built a scalable data model in Snowflake to unify customer, transaction, and device data across 12 data sources, enabling faster reporting and reducing ETL runtime by 60%
+- Led a team of 4 engineers to implement automated data quality checks using Python scripts and Airflow, cutting data pipeline failure rate from 18% to 3% over 12 months
+- Designed and deployed a data lakehouse solution with Delta Lake and Snowflake, reducing storage costs by 32% through optimized partitioning and compression
+
+Senior Data Engineer, VeriFlow Systems, Raleigh, NC 2018 – 2021
+- Developed a core data platform for a SaaS product serving 200K+ users, handling 50GB/day of event data via Kafka and Flink, supporting real-time dashboards with 99.9% uptime
+- Created a normalized data model that reduced redundancy by 45% and improved query performance by 55% in Snowflake, cutting report generation time from 10 minutes to under 2 minutes
+- Implemented Python-based data validation and transformation pipelines that reduced data anomalies by 70% and improved data governance compliance
+
+Early-Stage Data Engineer, SparkLeap Inc., Raleigh, NC 2015 – 2018
+- Built foundational data architecture for a startup focused on user behavior analytics, integrating 15+ sources into a Snowflake data warehouse, enabling real-time cohort analysis
+- Automated data ingestion and ETL processes using Python and Airflow, reducing manual effort by 80% and enabling faster iteration on product features
+
+Projects
+TimeSeries Forecasting Model | Python, PyTorch, Snowflake, Pandas
+- Developed a time-series forecasting model for retail demand using ARIMA and LSTM networks, achieving 92% accuracy on out-of-sample validation, reducing stock oversupply by 22% in pilot stores
+
+Achievements
+Reduced ETL pipeline runtime by 60% across multiple data platforms
+Led successful migration from a monolithic data stack to a cloud-native, scalable data architecture
+Pioneered automated monitoring and alerting for data pipelines, improving team response time by 50%

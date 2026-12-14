@@ -1,0 +1,37 @@
+user_id: rsyn:0047
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in New York)
+target: full-stack software roles involving React, Node.js, and backend APIs, especially those with data integration or real-time features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700046
+
+Education
+New York University, New York, NY 2021 – 2023, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+Frontend: React, Next.js, TypeScript, Tailwind CSS, Zustand
+Backend: Node.js, Express, GraphQL, REST APIs
+Databases: MongoDB, PostgreSQL, MongoDB Atlas
+DevOps & Tools: Docker, Git, AWS (S3, Lambda), GitHub Actions
+Testing & Debugging: Jest, Mocha, Postman, Swagger
+
+Experience
+CodeFlow Labs, Full-Stack Engineer, Remote 2023 – Present
+- Built a real-time collaborative document editor using React, GraphQL, and Socket.IO, enabling 50+ users to edit a shared document simultaneously with instant sync, reducing editing latency by 60% compared to legacy version controls
+- Integrated MongoDB with a GraphQL API to power a dynamic dashboard for product analytics, improving data query performance by 40% and reducing API response time from 800ms to 250ms on average
+- Refactored legacy Node.js services into a modular microservice architecture with clear separation of concerns, cutting deployment times from 15 minutes to under 3 minutes using Docker and CI/CD pipelines
+
+DataNest Inc., Junior Full-Stack Developer, Brooklyn, NY 2022 – 2023
+- Developed a customer onboarding flow using Next.js and Node.js that reduced form abandonment by 35% and increased new user conversion by 22% within the first three months of launch
+- Designed and implemented a data pipeline that ingested and processed user behavior logs from 500+ daily active users, using MongoDB for storage and Node.js for transformation, reducing data latency from 12 hours to under 10 minutes
+
+Projects
+TaskSync | React, Next.js, Node.js, MongoDB, GraphQL
+- Built a task management app with drag-and-drop interface and real-time updates using GraphQL subscriptions and Socket.IO, allowing 10+ users to collaborate on the same project with sub-second sync accuracy
+
+OpenSourceHub, Contributor, GitHub 2022 – Present
+- Maintained a React component library used by over 1,200 developers across 80+ open-source projects, contributing 45+ pull requests and resolving 30+ critical bugs related to accessibility and performance
+
+Achievements
+Delivered a scalable full-stack MVP with zero downtime during peak usage in Q3 2023
+Improved API performance by 50% through query optimization and caching strategies
+Received positive feedback from 12+ internal teams for code quality and maintainability

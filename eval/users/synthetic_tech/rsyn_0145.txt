@@ -1,0 +1,31 @@
+user_id: rsyn:0145
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: DevOps or SRE roles in cloud-based systems, focusing on Kubernetes clusters, monitoring, and infrastructure automation — ideally in mid-sized tech companies or data-driven startups in the Raleigh area
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/new_grad/US, seed 700144
+
+Education
+North Carolina State University, Raleigh 2024 – 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, GCP Compute Engine, GCP Kubernetes Engine (GKE)
+Containerization & Orchestration: Docker, Kubernetes (K8s), Helm, kubectl
+Infrastructure & Systems: Linux (Ubuntu, CentOS), shell scripting (Bash), systemd
+Monitoring & Observability: Prometheus, Grafana, logging (ELK stack), alerting
+CI/CD: GitHub Actions, GitLab CI, Terraform (basic), Ansible (intro)
+
+Experience
+Raleigh Tech Solutions, Intern – DevOps Support, Raleigh, Remote, Jan 2026 – Present
+- Built and configured a Kubernetes cluster on GKE with 10+ containerized microservices, reducing deployment time from 45 minutes to under 10 minutes via automated Helm charts and pre-defined configurations
+- Set up Prometheus and Grafana dashboards to monitor CPU, memory, and request latency across 3 backend services, achieving 98% visibility into service health and reducing incident response time by 30%
+- Automated daily system health checks and log collection using Bash scripts, reducing manual monitoring overhead by 70% and catching 12+ configuration drifts in the first month
+- Collaborated with backend engineers to containerize a legacy REST API, achieving 40% faster startup times and reducing memory usage by 15% through proper resource limits and liveness probes
+
+Projects
+University of North Carolina Health Data Pipeline | Python, Docker, GKE, Prometheus
+- Containerized a data ingestion pipeline that processes 200,000+ daily patient records from legacy systems into a structured format, running on a GKE cluster with automated scaling based on load
+- Implemented Prometheus alerts for data ingestion failures and latency spikes, reducing pipeline downtime by 50% and enabling real-time visibility into processing bottlenecks
+
+Achievements
+Recognized as a top student in the university’s Cloud Systems Capstone Project with a score of 92%
+Won the Raleigh Startup Week DevOps Challenge for best automation in a student-built monitoring setup

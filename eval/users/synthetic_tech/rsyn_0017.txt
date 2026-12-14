@@ -1,0 +1,39 @@
+user_id: rsyn:0017
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Austin)
+target: backend engineer roles with a focus on machine learning integration, or transitioning into AI/ML engineering with a strong backend foundation
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700016
+
+Education
+Texas Tech University, Lubbock – Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Backend Development: Java, C#, .NET, FastAPI, Node.js
+Cloud & DevOps: Kubernetes, Docker, AWS (EC2, S3, Lambda), GitHub Actions
+Databases: PostgreSQL, MongoDB, Redis
+AI/ML Tools: Python, scikit-learn, PyTorch, TensorFlow, Pandas, NumPy
+System Design: Microservices, REST APIs, gRPC, CI/CD pipelines
+
+Experience
+CodeCraft Labs, Austin – Remote – Jan 2025 – Present
+- Built a scalable microservices backend for a real-time analytics dashboard using Java and Spring Boot, reducing API response time by 40% through caching with Redis and optimizing database queries
+- Containerized and deployed the backend on Kubernetes in AWS EKS, improving deployment speed by 30% and reducing downtime during updates to under 5 minutes
+- Integrated a lightweight ML model for anomaly detection using scikit-learn into the monitoring pipeline, flagging 92% of abnormal user behaviors with 85% precision
+
+Freelance Developer – Austin – Apr 2024 – Dec 2025
+- Developed a RESTful API in C#/.NET for a local fitness app that tracks user workouts, serving 10,000+ monthly active users with 99.5% uptime
+- Designed a PostgreSQL schema with indexing and partitioning to handle 50k+ daily user session records, cutting query latency by 50%
+- Implemented background job processing with Hangfire to handle batch data processing, reducing peak load by 60%
+
+Projects
+SmartCrop Recommendation Engine | Python, FastAPI, Scikit-learn, PostgreSQL
+- Built a model that predicts crop yield based on soil data and weather patterns using a random forest classifier, achieving 87% accuracy on a dataset of 10,000+ samples from Texas farms
+- Exposed the model as a REST API with FastAPI, enabling real-time predictions with <200ms latency for 100+ concurrent users
+
+IoT Device Monitor | C#, .NET, Azure IoT Hub, PostgreSQL
+- Created a backend system to collect and store sensor data from 150+ IoT devices in a smart agriculture pilot, with data ingestion at 100 events per second
+- Implemented automated alerting using Azure Functions triggered by threshold breaches, reducing manual response time from 30 minutes to under 5 minutes
+
+Achievements
+Successfully deployed a production-grade backend in Kubernetes with zero critical outages over 3 months
+Completed a personal ML project that won first place in a university AI challenge for predictive modeling in agriculture

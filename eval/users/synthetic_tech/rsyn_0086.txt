@@ -1,0 +1,40 @@
+user_id: rsyn:0086
+stage: exp_10_plus   (10+ years of work)
+country: ES   (based in Barcelona)
+target: Backend systems with high availability and low-latency processing, particularly in distributed, real-time data pipelines using gRPC and Kafka, in both cloud-native and hybrid environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/ES, seed 700085
+
+Education
+Universitat Politècnica de Catalunya, Barcelona, ES 2008 – 2012, BSc in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Cloud & Infrastructure: Kubernetes, AWS (EC2, S3, Lambda), Docker, Terraform, GCP Cloud Run
+Languages: Go, Python, Java, TypeScript
+Protocols & Messaging: gRPC, Kafka, MQTT, HTTP/2, WebSockets
+Databases: PostgreSQL, Cassandra, Redis, MongoDB
+Tools: Git, Prometheus, Grafana, ELK Stack, Jaeger, ArgoCD
+
+Experience
+DataFlow Systems, Barcelona, ES Lead Backend Engineer, Mar 2021 – Present
+- Architected a gRPC-based microservice layer serving 12M+ daily API requests across 30+ services with <50ms 99th percentile latency; reduced client-side timeouts by 40% via better circuit-breaking and retry strategies
+- Led migration of legacy Java systems to Go using gRPC, cutting service startup time from 8s to 1.2s and improving deployment frequency by 3x through CI/CD automation
+- Built a Kafka-based event streaming pipeline that processes 2.4M events per second from IoT sensors and financial transaction logs, reducing downstream processing latency by 60%
+- Implemented observability framework using Prometheus and Grafana, achieving 99.95% service visibility across all backend systems with real-time alerting on 90% of errors
+
+NextGen Analytics, Barcelona, ES Senior Backend Engineer, Nov 2017 – Feb 2021
+- Developed a real-time data ingestion system using Kafka and FastAPI, processing 1.5M events per minute with <100ms latency; improved data pipeline reliability from 92% to 99.8%
+- Designed a scalable Go service for financial risk modeling that reduced inference time from 1.8s to 300ms, enabling real-time fraud detection in high-volume transactions
+- Integrated Redis and PostgreSQL with a write-ahead log strategy to achieve 99.9% data durability during peak loads (up to 500K transactions/hour)
+
+SensoryLink Technologies, Remote, ES Principal Engineer, Jun 2014 – Oct 2017
+- Led full-stack rebuild of a legacy data platform using Go and Kafka, reducing operational costs by 30% and improving system uptime from 95% to 99.99%
+- Built a gRPC-based API mesh with service discovery and load balancing, reducing inter-service call latency by 50% and improving fault isolation
+
+Projects
+RealTime Analytics Hub | Go, gRPC, Kafka, FastAPI, PostgreSQL
+- Engineered a real-time analytics platform that ingests sensor data from 500+ devices, processes it via Kafka streams, and delivers aggregated insights via gRPC endpoints to mobile and web clients in under 300ms
+
+Achievements
+Reduced backend service latency by 60% across 4 major product lines through optimized gRPC and caching strategies
+Achieved 99.99% system availability for a financial data platform handling 2M+ daily transactions
+Mentored 12 junior engineers in Go best practices and distributed systems design

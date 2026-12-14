@@ -1,0 +1,32 @@
+user_id: hypo:gb_ai_safety_fieldbuilder
+stage: exp_2_5   (3 years of full-time work)
+country: GB   (based in London)
+target: Operations generalist / program manager / field-building roles at AI-safety and other mission-driven organisations; remote or London
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+University of Bristol, Bristol, 2018 – 2021, BSc in Philosophy and Economics, First Class Honours
+Languages: English (native), Spanish (conversational)
+
+Skills
+Operations: project management, event planning, process improvement, hiring, budgeting, vendor management
+Community: community building, facilitation, public speaking, mentoring, partnerships
+Growth: growth marketing, email marketing, a/b testing, analytics, content
+Tools: Notion, Airtable, Google Workspace, Slack, Discord, HubSpot, Zapier, SQL (basic)
+
+Experience
+Northlight Learning (AI-safety education nonprofit), Product & Growth Lead, Remote, Jan 2024 – Present
+- Ran growth for an online AI-safety course: grew applications from 1,800 to 6,500 a cohort through partnerships with 40 university groups and a referral program
+- Owned the course product end to end: application flow, facilitator matching in Airtable, cohort scheduling, and the feedback survey that drives each redesign
+- Hired and onboarded 60 volunteer facilitators per cohort; wrote the facilitator handbook and ran the training calls
+
+Guardrail Labs (AI-deployment-safety startup), Co-founder, Operations & Partnerships, London, Mar 2022 – Dec 2023
+- Co-founded a startup that audited LLM deployments for misuse risks; set up the company, finances, contracts and hiring (team of 6)
+- Ran pilots with 5 customers and organised two 80-person AI-deployment-safety workshops with a research lab partner
+- Built the operating rhythm (OKRs, weekly metrics, board updates) and the hiring pipeline for the first engineers
+
+University of Bristol AI Safety Society, Organiser (volunteer), Bristol, Sep 2020 – Jun 2021
+- Started the university AI-safety group; ran a 12-week reading group for 45 students and a career event with 3 AI-safety orgs
+
+Projects
+Regional AI-safety retreat | organised a 3-day retreat for 50 group organisers, budget £20k, venue, travel grants and programme

@@ -1,0 +1,33 @@
+user_id: rsyn:0362
+stage: year_1   (1st-2nd year student)
+country: AR   (based in Buenos Aires; remote-only market)
+target: remote applied scientist roles focused on LLM fine-tuning, retrieval-augmented generation, or small-scale AI systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/remote, seed 700361
+
+Education
+Universidad de Buenos Aires, Buenos Aires, AR  May 2024 – May 2028, B.Sc. in Computer Science, GPA: 8.6/10
+
+Technical Skills
+Machine Learning: TensorFlow, PyTorch, LLMs (LLaMA, Mistral), fine-tuning, prompt engineering, evaluation metrics
+Deep Learning: CNNs, RNNs, attention mechanisms, transformer architectures
+Hardware & Optimization: CUDA, GPU memory management, tensor operations, profiling
+Data & Systems: FAISS, Chroma, Pinecone, Elasticsearch, local vector stores, document indexing
+Tools & Platforms: Git, Jupyter, Docker, GitHub Actions, Colab, Linux CLI
+
+Experience
+Neural Labs Argentina, Research Intern, Remote, Sep 2026 – Oct 2026
+- Built a lightweight prompt-optimization pipeline using TensorFlow and CUDA to reduce LLaMA-3 base model token generation latency by 18% on a single NVIDIA A100, with 92% of prompts processed under 200ms
+- Designed a local vector database (Chroma) integration for storing and retrieving medical text snippets; achieved 94% recall at top-5 retrieval on a 12,000-document dataset from a public health corpus
+
+Projects
+NeuralSearch | TensorFlow, FAISS, Python, CUDA
+- Developed a retrieval-augmented generation system for legal document query answering, indexing 3500 court rulings in FAISS; achieved 89% accuracy in QA tasks using BLEU-4 and ROUGE-L scoring
+- Implemented CUDA-optimized text embedding encoding, reducing per-embedding computation time from 1.2s to 0.3s on 16GB GPU, enabling real-time search on mobile-scale datasets
+
+LLM Micro-Tuning | PyTorch, LLaMA, Hugging Face, LoRA
+- Fine-tuned a 7B parameter LLaMA model with LoRA for financial sentiment analysis on 14,000 stock news articles; improved sentiment classification F1-score from 0.62 to 0.83 using a custom dataset with labeled market trends
+- Evaluated model robustness across 10 synthetic adversarial inputs; reduced hallucination rate by 35% compared to baseline
+
+Achievements
+Ranked in top 10% of the 2026 Buenos Aires AI Hackathon for scalable LLM applications
+Awarded Best Technical Proposal at the University of Buenos Aires Machine Learning Symposium for vector database optimization in low-resource settings

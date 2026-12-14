@@ -1,0 +1,43 @@
+user_id: rsyn:0118
+stage: exp_10_plus   (10+ years of work)
+country: UK   (based in Leeds)
+target: Data analyst roles focusing on building scalable reporting systems, driving data-driven decisions through stakeholder-facing dashboards, and supporting business operations with actionable insights using Python and Looker
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_10_plus/UK, seed 700117
+
+Education
+University of Leeds, Leeds 2008 – 2012, BSc in Mathematics and Computer Science, 2:1
+
+Technical Skills
+Data Analysis: Python, SQL, Pandas, NumPy, Matplotlib, Seaborn
+Reporting & Visualization: Looker, Tableau, Power BI, Excel (advanced)
+Statistics & Modeling: Regression analysis, A/B testing, hypothesis testing, time series forecasting
+Data Engineering: ETL pipelines, data validation, schema design, cloud data storage (GCP BigQuery)
+Project Management: Agile, Jira, sprint planning, cross-functional collaboration
+
+Experience
+Data Insights Group, Leeds 2022 – Present
+Lead Data Analyst
+- Built and deployed a Looker-based dashboard for sales performance across 12 regions, reducing reporting time from 7 days to under 1 hour and enabling real-time tracking of KPIs such as conversion rate, churn, and average order value
+- Developed automated Python scripts to clean and validate daily transaction data from 1.2M records, reducing data errors by 40% and improving downstream analysis accuracy
+- Led a cross-functional team to redesign monthly stakeholder reports, incorporating interactive filters and drill-down capabilities, resulting in a 30% increase in user engagement and a 15% reduction in follow-up queries
+- Collaborated with product and marketing teams to analyze campaign performance, identifying a 9% lift in customer acquisition cost (CAC) reduction through targeted email segmentation
+
+DataEdge Solutions, York 2018 – 2022
+Senior Data Analyst
+- Engineered a Python-driven ETL pipeline that processed 500M+ records monthly from multiple sources into a centralized analytics database, improving data availability by 50% and reducing latency from 24 hours to under 4 hours
+- Designed and maintained a statistical model to forecast demand for product lines, achieving 88% accuracy in 3-month predictions and directly supporting inventory optimization decisions
+- Created automated monthly performance reports for senior executives, including trend analysis, anomaly detection, and comparative benchmarks across regions
+
+TechPoint Analytics, Manchester 2014 – 2018
+Data Analyst
+- Developed Looker dashboards to track customer journey metrics across 8 digital touchpoints, enabling marketing teams to refine funnel strategies and improve conversion by 12%
+- Performed regression analysis on user engagement data to identify key drivers of churn, informing retention initiatives that reduced churn by 8% over 18 months
+
+Projects
+Customer Retention Forecasting Model | Python, Scikit-learn, Pandas, Looker
+- Trained a logistic regression model on 3 years of user interaction data to predict churn risk with 87% accuracy, deployed as a real-time alert system in Looker
+
+Achievements
+Reduced end-to-end reporting cycle time by 65% across key business units
+Recognized with internal innovation award for dashboard redesign that improved stakeholder satisfaction scores by 40%
+Led migration from manual reporting to automated, scalable analytics infrastructure in 2021

@@ -1,0 +1,31 @@
+user_id: rsyn:0317
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Chicago)
+target: Java developer roles focused on scalable backend services with strong integration and real-time data processing
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700316
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.67
+
+Technical Skills
+Languages: Java, Node.js, Python, SQL
+Frameworks & Libraries: Spring Boot, Django, gRPC, Express.js
+Databases: PostgreSQL, MongoDB, Redis
+Messaging & Integration: Apache Kafka, RabbitMQ
+DevOps & Tools: Docker, Jenkins, Git, AWS (EC2, S3), Linux
+
+Experience
+TechFlow Inc., Backend Engineer, Chicago, IL Jun 2024 – Present
+- Built a real-time analytics pipeline using Java and Kafka that processes 1.2M events per hour from IoT devices, reducing latency by 40% and enabling near-instant dashboard updates
+- Developed a microservice with Spring Boot and gRPC to synchronize user data across 3 internal services, cutting data duplication by 35% and improving service consistency
+- Implemented a retry and circuit-breaking mechanism using Resilience4j in a high-traffic order service, reducing failed requests by 28% during peak usage hours
+- Collaborated with frontend and DevOps teams to deploy a Java-based API gateway using Docker and Kubernetes, reducing deployment times from 45 minutes to 12 minutes
+
+Project
+OrderSync API | Java, Spring Boot, Kafka, PostgreSQL
+- Designed and developed a service that syncs order status between warehouse and customer-facing systems, handling up to 500 orders per minute with 99.9% uptime during testing
+- Used Kafka for event-driven updates, ensuring message delivery within 200ms and handling 10K+ messages per day without loss or duplication
+
+Achievements
+Improved service reliability by 30% through better error handling and monitoring in production
+Received team recognition for building a reusable configuration service adopted across 4 internal teams

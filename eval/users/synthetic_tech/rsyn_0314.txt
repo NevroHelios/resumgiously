@@ -1,0 +1,42 @@
+user_id: rsyn:0314
+stage: exp_5_10   (5-10 years of work)
+country: ES   (based in Madrid)
+target: UI engineer roles focused on scalable, component-driven interfaces with strong testing and state management practices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_5_10/ES, seed 700313
+
+Education
+University of Madrid, Madrid ES 2018 – 2022, BSc in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Frontend Frameworks: React, Vue.js, TypeScript
+Testing: Jest, Playwright, Cypress
+State Management: Redux, Vuex, Zustand
+Styling: CSS, Tailwind CSS, SCSS
+Backend Integration: GraphQL, REST APIs
+Tools: Git, Vite, Webpack, Figma, Storybook, GitHub Actions
+
+Experience
+Lumina Solutions, Senior Frontend Engineer, Madrid ES 2023 – Present
+- Led redesign of the customer onboarding flow using React and TypeScript, reducing form completion time by 40% and increasing conversion by 22% in the first quarter
+- Implemented end-to-end testing with Playwright and Jest across 120+ components, cutting regression bugs by 65% and enabling faster release cycles
+- Built a reusable component library in Storybook with 300+ components, adopted across 8 internal products, improving development speed by 35%
+- Integrated GraphQL with Apollo Client to optimize data fetching for real-time dashboards, reducing API calls by 30% and improving load time from 2.1s to 1.1s
+
+NexaTech, Senior UI Engineer, Barcelona ES 2020 – 2023
+- Developed a Vue.js-based admin panel for a logistics platform serving 12,000+ active users, improving dashboard responsiveness by 50% and reducing page load times from 3.8s to 1.9s
+- Implemented responsive design with Tailwind CSS, achieving 98% mobile compatibility and a 15% increase in user retention on mobile devices
+- Automated UI regression testing with Cypress and Jest, reducing manual QA time by 40% and cutting release delays by 2 weeks per sprint
+- Collaborated with product teams to define component accessibility standards, achieving 100% WCAG 2.1 AA compliance across core UI modules
+
+Futura Labs, Frontend Engineer, Madrid ES 2019 – 2020
+- Built a real-time collaboration tool using React and WebSockets, enabling 100+ users to edit documents simultaneously with sub-100ms latency
+- Migrated legacy CSS to Tailwind, reducing codebase size by 45% and cutting styling bugs by 30%
+
+Projects
+TaskFlow Dashboard | React, TypeScript, Tailwind CSS, GraphQL
+- Developed a task management dashboard with drag-and-drop reordering and real-time updates, supporting up to 50,000 tasks across 100+ teams
+
+Achievements
+Achieved 100% test coverage on core user flows during a major product launch
+Reduced average feature delivery time from 3 weeks to 1.8 weeks through component reuse and testing automation
+Received internal innovation award for building a shared design system that improved cross-team onboarding by 40%

@@ -1,0 +1,38 @@
+user_id: rsyn:0297
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Chicago)
+target: DevOps engineer roles focusing on cloud infrastructure, container orchestration, and CI/CD pipelines in mid-sized tech companies
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/US, seed 700296
+
+Education
+Purdue University, West Lafayette, IN  Sep 2022 – May 2027, B.S. Computer Science, GPA 3.78
+
+Technical Skills
+Cloud Platforms: AWS, Google Cloud Platform, Microsoft Azure, Kubernetes, Docker
+Languages: Go, Bash, Python, YAML
+Infrastructure & Automation: Terraform, Ansible, GitHub Actions, Jenkins
+Monitoring & Observability: Prometheus, Grafana, ELK Stack
+Networking: TCP/IP, DNS, load balancing, VPCs
+
+Experience
+CloudFlow Inc., DevOps Intern, Chicago, IL Sep 2024 – Dec 2024
+- Automated deployment pipeline for a microservices-based API gateway using GitHub Actions and Kubernetes, reducing deployment time from 45 minutes to 12 minutes and increasing deployment success rate from 72% to 98%
+- Configured AWS EKS clusters with auto-scaling policies based on CPU and request metrics, achieving 30% reduction in idle node costs during off-peak hours
+- Deployed and monitored a logging pipeline using Fluentd and Elasticsearch, reducing incident detection time by 40% and enabling faster root cause analysis for production issues
+
+CodeSphere Labs, SRE Intern, Remote Jun 2025 – Aug 2025
+- Built a self-healing Kubernetes pod deployment system using Liveness and Readiness probes, reducing pod restarts by 65% in a 50-node cluster running a high-traffic web service
+- Implemented Terraform modules for AWS S3 and RDS with versioned state locking, improving infrastructure consistency across 8 teams and reducing configuration drift by 90%
+- Integrated Go-based health check scripts into a CI/CD pipeline, cutting down service startup failures by 50% during automated testing cycles
+
+Projects
+AutoScale-Go | Go, Kubernetes, AWS, Terraform
+- Developed a Go-based autoscaling service that monitors CPU load on AWS EC2 instances and triggers Kubernetes node scaling, achieving a 95% average scaling response time and maintaining 99.9% uptime during peak traffic periods (10k+ concurrent users)
+
+MicroAPI Gateway | Go, Docker, Kubernetes, AWS, NGINX
+- Engineered a lightweight API gateway in Go with dynamic routing and rate limiting, deployed on Kubernetes with horizontal pod autoscaling, handling 5k+ API requests per second with <100ms latency and 99.4% request success rate
+
+Achievements
+Ranked in top 10% in the ACM-ICPC regional programming contest twice
+Solved 300+ competitive programming problems on LeetCode and CodeForces with a focus on algorithms and system design
+Recognized as "Most Improved" in the Purdue DevOps Student Challenge 2024

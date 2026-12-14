@@ -1,0 +1,40 @@
+user_id: rsyn:0361
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Bengaluru)
+target: full-stack developer roles with opportunities to work on AI/ML features, or transitioning into ML/AI engineering roles with a strong foundation in backend and frontend systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_0_2/IN, seed 700360
+
+Education
+Indian Institute of Technology Bangalore, Bangalore, IN  Jan 2022 – Jan 2024, PhD in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Backend: Node.js, Express, REST APIs, PostgreSQL, MongoDB
+Frontend: React, TypeScript, Tailwind CSS, Redux, Axios
+DevOps & CI/CD: GitHub Actions, Docker, AWS EC2, AWS S3, Jenkins
+Data & ML: Pandas, NumPy, scikit-learn, TensorFlow Lite, Jupyter Notebooks
+Other: Git, Linux, Agile, TDD, Firebase
+
+Experience
+Neuron Labs, Bengaluru, IN  Apr 2024 – Present
+Full-Stack Developer
+- Built a real-time dashboard for IoT sensor data using React and Node.js, enabling engineers to monitor temperature and humidity across 150+ devices in a warehouse, reducing manual reporting time by 60%
+- Containerized the data processing pipeline using Docker and deployed it on AWS EC2, cutting deployment time from 4 hours to under 15 minutes and improving system uptime to 99.8%
+- Integrated TypeScript with React components to reduce runtime errors by 35% and improved code maintainability across 4 major modules
+- Developed a CI/CD workflow using GitHub Actions that automatically runs unit and integration tests on every push, reducing regression bugs by 40%
+
+Aether Solutions, Bengaluru, IN  Jun 2023 – Mar 2024
+Software Intern (Full-Stack)
+- Collaborated on a customer onboarding platform using React and Node.js, which reduced onboarding time from 48 hours to 18 hours by streamlining form validation and auto-filling logic
+- Implemented a caching layer using Redis to reduce database load by 45% during peak user hours (10 AM to 2 PM)
+- Wrote unit tests for 80% of backend endpoints using Jest, improving test coverage and reducing critical bugs in production
+
+Projects
+Smart Crop Predictor | React, TypeScript, Node.js, TensorFlow.js
+- Built a web app that uses local camera images and weather data to predict crop health via a lightweight ML model trained on 10,000+ labeled images, achieving 88% accuracy on test data
+
+Urban Mobility Tracker | React, Node.js, PostgreSQL, Google Maps API
+- Created a real-time traffic monitoring tool for city planners, aggregating GPS data from 500+ public transit vehicles and visualizing congestion patterns with interactive maps
+
+Achievements
+Completed PhD program in Computer Science with focus on AI-driven systems, though left after two years to pursue practical engineering opportunities
+Developed and deployed a self-contained ML model for edge device use, demonstrating early interest in on-device AI applications

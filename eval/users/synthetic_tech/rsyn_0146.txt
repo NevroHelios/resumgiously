@@ -1,0 +1,37 @@
+user_id: rsyn:0146
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Boston)
+target: React developer roles focused on building scalable web applications with strong performance and modern frontend architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/US, seed 700145
+
+Education
+Massachusetts Institute of Technology, Cambridge 2022 – 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Frontend Development: React, TypeScript, Vue.js, GraphQL, HTML5, CSS3
+Testing & Quality: Jest, Playwright, Cypress
+Performance & Optimization: Lighthouse, Web Vitals, code splitting, lazy loading, image optimization
+Dev Tools & Infrastructure: Git, Docker, Vite, Webpack, Firebase, AWS S3
+Design Systems: Figma (basic), component libraries, accessibility (a11y)
+
+Experience
+CodeCraft Labs, Boston, Remote, Jan 2025 – Present
+Frontend Intern, React & TypeScript
+- Built a real-time task management dashboard using React and GraphQL, reducing initial load time by 40% via code splitting and server-side rendering with Next.js
+- Implemented automated testing with Playwright, increasing test coverage from 30% to 75% across core user flows
+- Collaborated with a team of 4 to refactor legacy components into reusable, accessible React components, cutting component duplication by 60%
+
+Project
+TaskFlow | React, TypeScript, GraphQL, Tailwind CSS
+- Developed a full-featured task management app with drag-and-drop functionality, user authentication, and real-time updates using Apollo Client
+- Achieved 95% Lighthouse score on initial load by optimizing image delivery and implementing efficient state management with React Context and Redux Toolkit
+- Integrated Playwright for end-to-end testing, reducing regression bugs by 50% during sprint cycles
+
+Project
+WeatherMap Dashboard | React, TypeScript, Leaflet.js, OpenWeatherMap API
+- Created a responsive weather visualization tool that displays real-time data across 50+ U.S. cities with smooth animations and interactive filtering
+- Improved performance by implementing memoization and virtualized lists, reducing render time from 3.2s to 0.6s on large datasets
+
+Achievements
+First-place winner in MIT’s 2025 Frontend Innovation Challenge
+Recognized for performance optimization in the Boston Student Tech Showcase 2025

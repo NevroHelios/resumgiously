@@ -1,0 +1,41 @@
+user_id: rsyn:0342
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Denver)
+target: Java developer roles with remote or hybrid work options, preferably in fintech or SaaS domains
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/US, seed 700341
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2017 – Jun 2021, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Languages: Python, Rust, Java, Go, SQL
+Databases: PostgreSQL, MongoDB, Redis
+Messaging & Streaming: Apache Kafka, RabbitMQ
+APIs & Networking: gRPC, REST, OAuth 2.0
+DevOps & Tools: Docker, Kubernetes, Terraform, Jenkins, Prometheus, Grafana
+Cloud: AWS (EC2, S3, Lambda), GCP (Cloud Run, Cloud Storage)
+
+Experience
+ScaleFintech, Senior Backend Engineer, Denver, CO  Jan 2023 – Present
+- Led development of a real-time transaction settlement engine handling 50K+ transactions per second, reducing latency from 180ms to 45ms via Kafka-based event streaming and Rust-powered core logic
+- Refactored legacy Java monolith into microservices using Spring Boot and gRPC, improving system uptime from 94% to 99.9% and cutting deployment time from 45 to 12 minutes
+- Designed and implemented a distributed cache layer using Redis with consistent hashing, reducing read latency by 60% and improving peak request handling during high-volume settlement windows
+- Integrated automated security scanning (Snyk, Checkmarx) into CI/CD pipeline, reducing critical vulnerabilities by 85% over 12 months
+
+Nexora Solutions, Backend Engineer, Denver, CO  Jun 2020 – Dec 2022
+- Built a scalable user profile service in Python and PostgreSQL serving 2M+ active users, achieving 99.5% availability with sub-50ms response times under peak load
+- Engineered a Kafka-based audit logging pipeline that processed 10M events daily, enabling real-time compliance reporting with 98% data accuracy
+- Developed a gRPC service for internal user sync between mobile and web apps, cutting API call overhead by 40% and reducing data transfer by 35%
+
+Aether Labs, Backend Developer, Boulder, CO  Aug 2018 – May 2020
+- Created a modular event processing system in Rust and PostgreSQL that handled 20K+ events per minute with zero memory leaks during stress testing
+- Implemented role-based access control using JWT and OAuth 2.0, reducing unauthorized access incidents by 90% in production
+
+Projects
+Real-Time Financial Sync Engine | Python, Rust, PostgreSQL, Kafka, gRPC
+- Built a high-throughput sync service that processes financial data from 50+ institutions, achieving 99.9% reliability with <100ms latency on 50K+ transactions per day
+
+Achievements
+Reduced service latency by 70% across key microservices through optimized gRPC and Rust-based processing
+Achieved 100% compliance with audit logging requirements through a fully traceable, Kafka-driven pipeline
+Received internal innovation award for building a reusable service mesh framework for Java and Python services

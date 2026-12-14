@@ -1,0 +1,40 @@
+user_id: rsyn:0075
+stage: exp_10_plus   (10+ years of work)
+country: PL   (based in Gdansk)
+target: Full-stack engineer roles with a focus on scalable mobile and web systems, or senior Flutter developer positions—remote or hybrid preferred
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_10_plus/PL, seed 700074
+
+Education
+Gdansk University of Technology, Gdansk, PL 2012 – 2016, Bachelor of Science in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Mobile Development: React Native, SwiftUI, Flutter, Swift, Kotlin, Android, React, Redux, Navigation
+Backend & APIs: Node.js, Express, Firebase, REST, GraphQL, AWS (S3, Lambda), PostgreSQL, MongoDB
+DevOps & Tools: Git, Docker, CI/CD (GitHub Actions, Jenkins), Firebase Cloud Functions, Fastlane, Xcode, Android Studio
+Testing & Quality: Jest, XCTest, Unit & Integration Testing, App Store/Play Store review processes
+Architecture: Microservices, MVVM, Clean Architecture, State Management (Redux, Provider, Riverpod)
+
+Experience
+Zylo Solutions, Senior Mobile Lead, Remote, Jan 2022 – Present
+- Led the redesign of a flagship e-commerce app using React Native, improving load times by 40% and reducing crash rate from 12% to 2.3% across 5 million monthly active users
+- Architected a shared state management layer across iOS and Android platforms using Redux and Riverpod, cutting duplication by 35% and enabling faster feature rollouts
+- Mentored 5 junior engineers in best practices for performance optimization, resulting in a 25% reduction in memory usage during peak usage hours
+- Integrated Firebase Analytics and Crashlytics into the app stack, increasing diagnostic data visibility and enabling 15% faster bug resolution cycles
+
+TechWave Polska, Lead Mobile Engineer, Gdansk, Mar 2018 – Dec 2021
+- Built a cross-platform ride-sharing app using Flutter and Kotlin, achieving 98% user retention in the first 3 months post-launch and handling 500K active trips/month
+- Reduced app startup time from 4.2s to 1.8s by optimizing image loading and caching strategies, improving user satisfaction scores by 22% in user surveys
+- Collaborated with backend teams to implement real-time location tracking via WebSocket, reducing latency to under 200ms in field testing
+
+Freelance Mobile Developer, Remote, Jun 2015 – Feb 2018
+- Developed and maintained 8+ apps for local startups and SMEs in healthcare and logistics, ranging from 50K to 1.2M monthly active users
+- Delivered a logistics tracking app using SwiftUI and Core Data that reduced delivery time reporting errors by 30% through improved GPS and UI feedback
+
+Projects
+HealthSync | Flutter, Firebase, REST, Dart
+- Built a HIPAA-compliant patient tracking app for clinics, supporting 200+ users with real-time updates and offline sync, achieving 99.9% data consistency
+
+Achievements
+Reduced crash rate by 80% across 3 major apps through proactive memory and threading optimization
+Recognized as “Top Mobile Engineer” by Gdansk Tech Council in 2023 for contributions to open-source mobile performance tools
+First team to deploy a Flutter-based app with full offline support and auto-sync, used by 120+ regional clinics

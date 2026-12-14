@@ -1,0 +1,32 @@
+user_id: rsyn:0092
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Ahmedabad)
+target: UI engineer roles focusing on accessible, performant web interfaces with modern frameworks like Angular and GraphQL
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/IN, seed 700091
+
+Education
+Indian Institute of Technology Madras, Chennai 2022 – 2026, B.Tech in Computer Science and Engineering, CGPA 3.67
+
+Technical Skills
+Frontend Development: Angular, GraphQL, HTML5, CSS3, TypeScript, Responsive Design
+Testing: Jest, Playwright, Unit & Integration Testing
+Accessibility: ARIA, WCAG 2.1, screen reader testing, keyboard navigation
+Tools & Platforms: Git, Webpack, VS Code, Figma, Chrome DevTools
+Performance: Lighthouse, bundle size optimization, lazy loading
+
+Experience
+NexaWave Solutions, UI Developer, Ahmedabad, Jan 2025 – Present
+- Built a patient intake form for a telemedicine platform using Angular 16 and GraphQL, reducing form load time by 40% and improving screen reader navigation accessibility by 100% through proper ARIA labeling and dynamic focus management
+- Integrated Jest for unit testing and Playwright for end-to-end testing of form interactions, achieving 92% test coverage and cutting regression bugs by 35% in the first quarter
+- Collaborated with product and UX teams to implement responsive layouts that support mobile-first design, increasing mobile device usage by 60% in the platform’s dashboard
+- Refactored legacy Angular components using reactive forms and lazy loading, reducing initial bundle size from 5.2MB to 3.1MB and improving first-contentful-paint by 28%
+
+Startup Project: HealthSync – Health Tracker App | Angular, GraphQL, RxJS, Tailwind CSS
+- Developed a personal health dashboard with real-time data syncing via GraphQL, enabling users to track activity, sleep, and nutrition with sub-second updates
+- Implemented accessibility features such as high-contrast mode, skip navigation links, and screen reader-friendly labels, which passed WCAG 2.1 AA compliance checks during internal audits
+- Used Jest to write unit tests for data transformation logic and Playwright to simulate user flows, reducing manual testing effort by 50%
+
+Achievements
+Improved accessibility compliance in a production application from baseline to WCAG 2.1 AA
+Reduced frontend bundle size by 40% through code splitting and optimization in Angular
+Achieved 92% test coverage in core user flows using Jest and Playwright within six months of onboarding

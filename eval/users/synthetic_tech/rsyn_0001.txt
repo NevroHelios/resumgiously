@@ -1,0 +1,31 @@
+user_id: rsyn:0001
+stage: new_grad   (graduated 2026)
+country: DE   (based in Berlin)
+target: Java developer roles with a focus on scalable backend systems and microservices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/DE, seed 700000
+
+Education
+Humboldt-Universität zu Berlin, Berlin, DE  March 2024 – September 2026, Bachelor of Science in Computer Science, GPA: 3.4/4.0
+
+Technical Skills
+Core Languages: Python, Java, Rust, Kotlin
+Backend & APIs: gRPC, REST, Spring Boot, Hibernate
+Databases & Storage: PostgreSQL, Redis, MongoDB
+Messaging & Streaming: Apache Kafka, RabbitMQ
+DevOps & Tools: Docker, Git, Jenkins, Linux (Ubuntu), Swagger
+
+Experience
+Nexora Labs, Berlin, DE  June 2025 – August 2025 (Intern)
+- Built a real-time user activity monitoring service using Java and gRPC, processing up to 15k events per second from mobile app sessions, reducing latency by 40% compared to the legacy polling system
+- Implemented a Redis-backed cache layer for user session data, cutting redundant database queries by 60% and reducing average response time from 280ms to 80ms
+- Designed and deployed a Kafka-based event pipeline to ingest user behavior logs, enabling near-real-time analytics with 99.2% message delivery success rate
+
+Capstone Project
+Real-Time Inventory Sync System | Java, Spring Boot, gRPC, Kafka, Redis
+- Developed a distributed inventory synchronization system connecting 3 warehouse nodes and 2 e-commerce platforms using gRPC for low-latency communication between services
+- Used Kafka to handle over 10k inventory updates per hour, ensuring message durability and end-to-end traceability with 5-second message latency
+- Implemented Redis to cache inventory states, reducing database load by 70% during peak order processing times
+
+Achievements
+Completed a capstone project that was selected for presentation at the Berlin Startup Tech Forum in October 2025
+Received top score in the university’s distributed systems lab course for designing a fault-tolerant service with minimal downtime

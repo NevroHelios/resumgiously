@@ -1,0 +1,35 @@
+user_id: rsyn:0230
+stage: new_grad   (graduated 2026)
+country: US   (based in Boston)
+target: Backend developer roles focused on scalable microservices, real-time data processing, or high-performance systems using Rust, C#, and cloud-native architectures
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/US, seed 700229
+
+Education
+Massachusetts Institute of Technology, Cambridge 2024 – 2026, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Databases: PostgreSQL, Redis, MongoDB
+Messaging & Streaming: Apache Kafka, RabbitMQ
+Languages: Rust, C#, Go, Python
+APIs & Protocols: gRPC, REST, HTTP/2
+Systems & Architecture: Microservices, Docker, Kubernetes, AWS Lambda, event-driven design
+DevOps & Tools: Git, CI/CD pipelines (GitHub Actions), Prometheus, Grafana, Terraform
+
+Experience
+NeuralFlow Labs, Boston, Remote, Jan 2026 – Present
+Intern, Backend Systems Engineer
+- Designed and implemented a real-time analytics pipeline using Kafka and gRPC to process 50k+ sensor events per minute from IoT devices, reducing data latency by 40% compared to the legacy system
+- Built a stateful caching layer using Redis to store session data for a user-facing dashboard, cutting API response times from 800ms to 120ms under peak load (10k concurrent users)
+- Authenticated microservices using JWT and gRPC interceptors, improving security compliance and reducing unauthorized access attempts by 90% in testing
+
+MIT Capstone Project, Boston, Jan 2026 – May 2026
+High-Performance Order Processing System | Rust, PostgreSQL, gRPC, Redis, Docker
+- Developed a distributed order routing system in Rust that handles 10k+ orders per minute with sub-100ms processing latency, achieving 99.95% throughput stability during load tests
+- Integrated Kafka for event-driven order updates, reducing failed order submissions by 75% compared to polling-based methods
+- Implemented a retry and circuit breaker pattern in gRPC services to improve system resilience during transient failures
+
+Achievements
+Recognized as MIT’s top capstone project in distributed systems for performance and scalability
+Selected as a finalist in the Boston Startup Innovation Challenge for technical innovation in real-time data processing
+
+Additional note: Currently working on a side project to build a real-time financial data feed using C#/.NET and WebSocket streaming, aiming to process 10k+ market updates per second with low jitter.

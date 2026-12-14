@@ -1,0 +1,38 @@
+user_id: rsyn:0210
+stage: exp_10_plus   (10+ years of work)
+country: IN   (based in Pune)
+target: transitioning into ML/AI engineering roles with a strong foundation in data engineering, while remaining open to senior data engineering positions—preferring remote or hybrid work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_10_plus/IN, seed 700209
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2011 – 2015, B.Tech in Computer Science and Engineering, First Class
+
+Technical Skills
+Data Modeling: Star Schema, Snowflake, Dimensional Modeling, Data Lineage
+ETL & Data Pipelines: AWS Glue, Apache Airflow, AWS Lambda, S3, DynamoDB, Kafka
+Data Transformation & Quality: dbt, SQL, PySpark, Data Profiling, Data Validation
+Cloud & DevOps: AWS (S3, Redshift, EC2, IAM, CloudWatch), Docker, Git, CI/CD
+Machine Learning: Python (scikit-learn, pandas, NumPy), TensorFlow, PyTorch, MLflow, Feature Engineering
+
+Experience
+Data Engineering Lead, ScaleUp Analytics Pvt. Ltd., Pune, Remote 2023 – Present
+- Built a real-time ETL pipeline using AWS Glue and Airflow that processes 15TB of transactional data daily from 120+ sources, reducing data ingestion latency by 60% and improving downstream model training time by 40%
+- Designed a scalable star schema for customer analytics, enabling faster query performance with sub-second response times for 50+ dashboards used by business stakeholders
+- Implemented dbt models for data validation and transformation, reducing data anomalies by 85% and cutting manual QA effort by 30% across 20+ data pipelines
+
+Senior Data Engineer, CloudSync Technologies, Pune 2019 – 2023
+- Developed and maintained ETL workflows for a multi-tenant SaaS platform handling 5M+ monthly user events, using AWS Glue and Airflow with automated error recovery and monitoring
+- Led migration of legacy data warehouse to Redshift with partitioned tables and columnar storage, reducing query costs by 35% and enabling 10x faster report generation
+- Collaborated with ML teams to build feature stores using PySpark and AWS S3, enabling consistent feature delivery to 3 ML models with 99.2% feature accuracy
+
+Data Engineer, Nexora Solutions, Pune 2015 – 2019
+- Built a data lake architecture on S3 using Glue and Kinesis, processing 2TB of event logs monthly from mobile apps and web services
+- Automated data validation and schema enforcement using dbt, reducing data ingestion failures by 70% over 18 months
+
+Projects
+Fraud Detection Pipeline | Python, Airflow, AWS Glue, Spark, scikit-learn
+- Engineered a real-time fraud detection system that processes 10K transactions per minute, flagging anomalies with 94% precision using statistical modeling and rule-based triggers
+
+Achievements
+Reduced data pipeline downtime by 90% through proactive monitoring and automated recovery
+Delivered a scalable data infrastructure supporting 3 major product launches across 2023 and 2024

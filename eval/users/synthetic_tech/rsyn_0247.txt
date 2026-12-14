@@ -1,0 +1,38 @@
+user_id: rsyn:0247
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in San Francisco)
+target: Full-stack developer roles involving backend services, API development, and database design — especially in systems that handle real-time user data or scalable web applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/US, seed 700246
+
+Education
+Stanford University, Stanford, CA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Backend Development: Node.js, PHP, Laravel, Express.js, GraphQL, REST APIs
+Databases: MongoDB, PostgreSQL, MySQL, Redis
+Frontend Tools: React, HTML5, CSS3, Tailwind CSS
+DevOps & Tools: Git, Docker, AWS (EC2, S3), npm, Linux shell
+Testing & Security: Jest, Postman, OWASP Top 10 awareness
+
+Experience
+CodeLift Labs, Software Intern, San Francisco, CA  Jan 2025 – Apr 2025
+- Built a real-time messaging API using Node.js and Socket.IO, supporting up to 5,000 concurrent users with <50ms latency during peak hours
+- Integrated MongoDB with GraphQL to serve user profiles and chat history, reducing API response time by 35% compared to REST endpoints
+- Wrote unit and integration tests using Jest, achieving 90% test coverage for core message flow logic
+
+Project
+TaskFlow Manager | Node.js, MongoDB, React, GraphQL
+- Developed a task management application with role-based access control and drag-and-drop interface, used by 120+ students in the campus student group
+- Implemented a GraphQL schema to serve task data, reducing data fetches from 4 endpoints to 1, improving frontend performance by 40%
+- Used MongoDB’s aggregation pipeline to generate weekly progress reports, enabling users to visualize task completion rates
+
+Project
+EcoTrack | Laravel, PHP, MySQL, Redis
+- Built a web app that tracks user carbon footprint through daily activity inputs (transport, meals, shopping), storing and analyzing data in MySQL
+- Used Redis to cache user session data, reducing login latency by 60% and handling 1,000+ daily logins during high-traffic events
+- Added a mobile-friendly dashboard with charts using Chart.js, allowing users to compare monthly emissions and set reduction goals
+
+Achievements
+Ranked in top 10% of Stanford’s annual software engineering competition in 2024
+Received Dean’s List for three consecutive semesters
+Led a team of three in a hackathon that won third place in the “Sustainable Tech” category

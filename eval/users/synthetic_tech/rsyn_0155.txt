@@ -1,0 +1,40 @@
+user_id: rsyn:0155
+stage: new_grad   (graduated 2026)
+country: US   (based in New York)
+target: First full-time iOS engineer role focused on building scalable mobile apps with strong offline capabilities and cross-platform features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/new_grad/US, seed 700154
+
+Education
+New York University, New York, NY  Sep 2022 – May 2026, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Mobile Development: Swift, SwiftUI, Kotlin, Flutter, Android SDK, iOS SDK
+Offline & Data Persistence: Room, Core Data, SQLite, Firebase Offline, local caching strategies
+Tools & Platforms: Xcode, Git, GitHub, Android Studio, Firebase, Figma
+Systems & Testing: XCTest, UI Testing, unit testing frameworks, CI/CD pipelines
+Problem Solving: state management (Combine, Redux), async workflows, error handling, performance optimization
+
+Experience
+MobileFlow Inc., iOS Intern, Remote, Jan 2025 – Apr 2025
+- Built a task management app using SwiftUI and Combine that reduced app crash rate by 35% through improved error handling and memory management
+- Implemented offline sync for user tasks using Core Data and Firebase, enabling 80% of users to access data when offline with <1s latency on sync resume
+- Collaborated with backend team to define API contracts for user authentication and data sync, reducing onboarding time by 20% through clearer data models
+
+TechHub Lab, Capstone Project, NYU, May 2026
+- Developed a fitness tracker app in Flutter with Swift-based iOS native modules, enabling seamless data sync across devices and offline workout logging
+- Designed a local database schema using Hive and SQLite to store user activity, achieving 99% data integrity during offline sessions and reducing app restarts by 40%
+- Integrated push notifications and real-time updates via Firebase, improving user engagement by 30% in user testing (n=60)
+
+Projects
+HealthSync | Swift, SwiftUI, Core Data, Firebase
+- Built a personal health tracker with offline-first design that stores daily steps, heart rate, and sleep patterns locally and syncs when network is available
+- Implemented background refresh and incremental sync to reduce battery drain by 25% and improve user retention during poor connectivity
+
+FitnessLog | Flutter, Firebase, REST APIs
+- Created a cross-platform app that logs workouts and tracks progress, supporting offline mode with local storage and auto-sync when connectivity resumes
+- Achieved 95% user satisfaction in usability testing by minimizing data loss during network drops and ensuring smooth UX during offline use
+
+Achievements
+Recognized as Top Capstone Project in NYU’s Mobile Systems Course
+Selected for participation in NYU’s Startup Weekend 2026 as a mobile development team lead
+Received a certificate for “Best Offline Data Handling” in the university’s app innovation challenge

@@ -1,0 +1,37 @@
+user_id: rsyn:0265
+stage: exp_5_10   (5-10 years of work)
+country: FR   (based in Grenoble)
+target: site reliability engineer roles focused on cloud-native, Kubernetes-driven systems with strong observability and CI/CD pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_5_10/FR, seed 700264
+
+Education
+Grenoble Institute of Technology, Grenoble, FR 2018 – 2021, Master of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+CI/CD: GitHub Actions, GitLab CI, Jenkins, Docker pipelines
+Cloud & Infrastructure: AWS (ECS, EKS, S3, RDS, IAM, Lambda), Terraform, CloudWatch
+Containerization & Orchestration: Kubernetes (EKS), Helm, Kustomize, PodDisruptionBudgets
+Observability: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), Datadog, OpenTelemetry
+Scripting & Automation: Bash, Python, Ansible, Shell scripting
+
+Experience
+NexaCloud Solutions, Senior Site Reliability Engineer, Grenoble, FR 2022 – 2024
+- Built and maintained a CI/CD pipeline using GitHub Actions that reduced deployment time from 45 minutes to 12 minutes, improving release frequency from once per week to four times per week
+- Operated a Kubernetes cluster on AWS EKS supporting 12 microservices handling 1.2M monthly active users, achieving 99.95% uptime through automated health checks and rolling updates
+- Implemented centralized logging and monitoring with Prometheus and Grafana, reducing incident response time by 40% and cutting mean time to resolution (MTTR) from 145 to 82 minutes
+- Automated 80% of routine maintenance tasks via Ansible scripts, reducing operational overhead and improving team capacity for incident response
+
+CloudFlow Inc., Site Reliability Engineer, Lyon, FR 2019 – 2022
+- Designed and deployed a containerized microservices architecture on Kubernetes with 50+ pods across 3 namespaces, scaling from 200 to 12,000 requests per minute during peak events
+- Integrated Datadog and OpenTelemetry into the monitoring stack, enabling real-time error tracing and performance alerts that prevented 3 major outages in Q3 2021
+- Set up automated rollbacks and canary deployments via Jenkins pipelines, reducing service degradation incidents by 65% over 14 months
+- Migrated legacy on-premises applications to AWS using Terraform, reducing infrastructure costs by 23% and improving deployment consistency
+
+Projects
+K8s-Health-Check | Kubernetes, Prometheus, Node Exporter, Alertmanager
+- Developed a custom health-check operator that monitors liveness and readiness probes across 40+ pods, reducing false alerts by 70% and improving cluster stability during traffic surges
+
+Achievements
+Reduced incident frequency by 60% in a 12-month period at NexaCloud
+Achieved 99.95% system uptime on a production Kubernetes cluster handling 1.2M monthly users
+Automated 80% of infrastructure provisioning and patching processes using Terraform and Ansible

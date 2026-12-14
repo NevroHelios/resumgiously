@@ -1,0 +1,157 @@
+{
+ "run_at": "2026-12-08 01:02:29",
+ "users_file": "users/synthetic_load_users_1000000.parquet",
+ "users": 100000,
+ "matcher": "ml.slices.evaluate.mock_matcher:match_group",
+ "machine": "AMD64 Family 25 Model 80 Stepping 0, AuthenticAMD, 12 logical cores",
+ "group_stats": {
+  "arch1|level": {
+   "groups": 981,
+   "users_per_group_mean": 101.9,
+   "p50": 27,
+   "p90": 215,
+   "max": 4375,
+   "share_users_in_groups_under_10": 0.013
+  },
+  "arch1|level|region": {
+   "groups": 2596,
+   "users_per_group_mean": 38.5,
+   "p50": 8,
+   "p90": 78,
+   "max": 3252,
+   "share_users_in_groups_under_10": 0.0527
+  },
+  "arch1|level|country": {
+   "groups": 14315,
+   "users_per_group_mean": 7.0,
+   "p50": 2,
+   "p90": 13,
+   "max": 800,
+   "share_users_in_groups_under_10": 0.2964
+  }
+ },
+ "timing": [
+  {
+   "key": "arch1|level",
+   "groups_total": 981,
+   "groups_timed": 981,
+   "workers": 8,
+   "executor": "thread",
+   "users_timed": 100000,
+   "users_per_group": {
+    "mean": 101.9,
+    "p50": 27,
+    "max": 4375
+   },
+   "seconds_per_group": {
+    "mean": 0.03884828073392332,
+    "p50": 0.029252299980726093,
+    "p95": 0.09238839999306947,
+    "max": 0.3082636999897659
+   },
+   "fit_seconds": {
+    "a_per_group": 0.03165330342733568,
+    "b_per_user": 7.058272737762426e-05
+   },
+   "worker_seconds_timed": 38.110163399978774,
+   "wall_seconds_timed": 5.877719200012507,
+   "process_cpu_seconds_timed": 24.390625,
+   "worker_seconds_all_groups_est": 38.110163399978774,
+   "wall_seconds_all_groups_est": 5.877719200012507,
+   "share_users_with_3_matches": 0.99983,
+   "matches_rows": 299982
+  }
+ ],
+ "projection_key": "arch1|level",
+ "projection_note": "a = 0.03165 s/group, b = 7.06e-05 s/user (least-squares fit on timed groups).",
+ "projections": [
+  {
+   "users": 100000,
+   "model": "A_1_group_per_1000",
+   "groups": 100,
+   "users_per_group": 1000.0,
+   "worker_hours": 0.0028398897445822205,
+   "wall_hours_at_cores": 4.4373277259097195e-05,
+   "usd": 0.00011359558978328882,
+   "usd_per_1000_users": 1.1359558978328881e-06
+  },
+  {
+   "users": 100000,
+   "model": "B_this_key",
+   "groups": 968,
+   "users_per_group": 103.3,
+   "worker_hours": 0.010472984998157422,
+   "wall_hours_at_cores": 0.00016364039059620973,
+   "usd": 0.0004189193999262969,
+   "usd_per_1000_users": 4.1891939992629686e-06
+  },
+  {
+   "users": 1000000,
+   "model": "A_1_group_per_1000",
+   "groups": 1000,
+   "users_per_group": 1000.0,
+   "worker_hours": 0.02839889744582221,
+   "wall_hours_at_cores": 0.000443732772590972,
+   "usd": 0.0011359558978328885,
+   "usd_per_1000_users": 1.1359558978328886e-06
+  },
+  {
+   "users": 1000000,
+   "model": "B_this_key",
+   "groups": 981,
+   "users_per_group": 1019.4,
+   "worker_hours": 0.02823183115892706,
+   "wall_hours_at_cores": 0.00044112236185823533,
+   "usd": 0.0011292732463570824,
+   "usd_per_1000_users": 1.1292732463570823e-06
+  },
+  {
+   "users": 100000000,
+   "model": "A_1_group_per_1000",
+   "groups": 100000,
+   "users_per_group": 1000.0,
+   "worker_hours": 2.8398897445822207,
+   "wall_hours_at_cores": 0.0443732772590972,
+   "usd": 0.11359558978328883,
+   "usd_per_1000_users": 1.1359558978328884e-06
+  },
+  {
+   "users": 100000000,
+   "model": "B_this_key",
+   "groups": 981,
+   "users_per_group": 101936.8,
+   "worker_hours": 1.9692568412290674,
+   "wall_hours_at_cores": 0.03076963814420418,
+   "usd": 0.0787702736491627,
+   "usd_per_1000_users": 7.87702736491627e-07
+  },
+  {
+   "users": 1000000000,
+   "model": "A_1_group_per_1000",
+   "groups": 1000000,
+   "users_per_group": 1000.0,
+   "worker_hours": 28.398897445822207,
+   "wall_hours_at_cores": 0.443732772590972,
+   "usd": 1.1359558978328883,
+   "usd_per_1000_users": 1.1359558978328884e-06
+  },
+  {
+   "users": 1000000000,
+   "model": "B_this_key",
+   "groups": 981,
+   "users_per_group": 1019368.0,
+   "worker_hours": 19.614938685635135,
+   "wall_hours_at_cores": 0.306483416963049,
+   "usd": 0.7845975474254054,
+   "usd_per_1000_users": 7.845975474254054e-07
+  }
+ ],
+ "notes": [
+  "Assumption A (ML_COMPONENTS): ~1 group per 1000 users. Measured on 100,000 users with key arch1|level: 981 groups = 1 group per 102 users.",
+  "Key arch1|level has bounded cardinality, so model B saturates: at 1e8-1e9 users the group count stays near the key's cardinality and per-user work (coefficient b; in the mock: filters + jitter + top 3 over the group's 1000) dominates. This is a property of the cost model, extrapolated, not measured above 1e6.",
+  "Mock matcher: random 117k x 64 job matrix, Polars top_k(1000) per group, numpy per-user filters and top 3. It validates plumbing and gives an order of magnitude; it has no BM25/ANN index, ranker features or I/O. Swap in the real C9/C11 with --matcher module:function.",
+  "Times are elapsed seconds per group measured with all workers running at once (contention included). 'sum of group s' adds them up; 'process CPU s' is the measured CPU time of the whole run (all threads, including BLAS/Polars helper threads). Projections use the fitted elapsed times as worker-seconds.",
+  "Cost: 0.04 USD per worker-hour, assuming 1 worker = 1 vCPU (on-demand compute, no storage/network); wall time assumes 64 workers with perfect scaling. Only the measured user count (100,000) is real; other scales are extrapolated.",
+  "Per-group time with threads includes contention from other workers; use --workers 1 for clean per-group latency."
+ ]
+}

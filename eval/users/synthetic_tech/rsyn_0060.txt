@@ -1,0 +1,37 @@
+user_id: rsyn:0060
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in San Francisco)
+target: Full-stack software roles involving backend services, API development, and cloud infrastructure, especially with GraphQL, AWS, and Node.js or Python, in scalable systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700059
+
+Education
+Stanford University, Stanford, CA  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Backend Development: Node.js, Python, GraphQL, REST APIs, Express, FastAPI
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, CloudWatch), Docker, Kubernetes (basic), CI/CD (GitHub Actions)
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, Linux, Bash, Postman, AWS CLI, Swagger
+Frontend Integration: React, Apollo Client, WebSockets
+
+Experience
+CodeFlow Labs, Senior Full-Stack Engineer, San Francisco, CA  Jun 2024 – Present
+- Built a real-time analytics dashboard using GraphQL and AWS Lambda, reducing API latency by 40% and enabling 15k+ daily active users to query data in under 500ms
+- Containerized and deployed a user profile microservice with Docker and AWS ECS, cutting deployment time from 30 minutes to 5 minutes and improving service uptime to 99.95%
+- Integrated Redis caching with a Python-based search engine, reducing average query response time from 800ms to 180ms and increasing user engagement by 22%
+- Led migration of legacy Node.js services to a Python-based backend with FastAPI, improving request throughput by 35% and reducing memory leaks by 60%
+
+UrbanData Inc, Full-Stack Engineer, San Francisco, CA  Sep 2022 – May 2024
+- Developed a scalable data ingestion pipeline using AWS S3, Lambda, and Python, processing 10M+ daily user events with 99.8% success rate and zero data loss
+- Implemented GraphQL schema with Apollo Server to unify data across 4 internal services, reducing frontend API calls by 30% and cutting redundant data fetching by 25%
+- Designed and deployed a monitoring system with CloudWatch and Prometheus to track service health, reducing incident response time from 4 hours to under 15 minutes
+- Built a Dockerized test environment that automated end-to-end testing for 80% of critical features, reducing regression bugs by 38%
+
+Projects
+Real-Time Chat App | Node.js, GraphQL, WebSockets, AWS S3, Docker
+- Implemented a secure, low-latency chat service with real-time updates using WebSockets and GraphQL subscriptions, supporting 500 concurrent users with <300ms message latency
+
+Achievements
+Improved API response times by 40% across internal services
+Reduced deployment cycle from 30 to 5 minutes through containerization
+Successfully led migration of legacy systems to modern Python backend with zero downtime

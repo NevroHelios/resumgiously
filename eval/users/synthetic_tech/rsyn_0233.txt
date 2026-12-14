@@ -1,0 +1,37 @@
+user_id: rsyn:0233
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: Backend engineer roles with a focus on systems that support machine learning pipelines, or transitioning into AI/ML engineering with a strong foundation in scalable backend services
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700232
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2027, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Backend Frameworks: Spring Boot, Go, FastAPI, Rust
+Databases: PostgreSQL, Redis, MongoDB
+APIs & Services: REST, gRPC, OpenAPI, GraphQL
+DevOps & Tools: Docker, Kubernetes (basic), Git, Jenkins
+ML & Data: PyTorch, scikit-learn, TensorFlow Lite, Pandas, NumPy
+
+Experience
+LocalTech Solutions, Seattle WA Remote Jul 2024 – Aug 2024
+- Built a microservice in Go to manage user authentication and session state, reducing login latency by 40% and handling 10k+ concurrent users during peak hours
+- Implemented Redis caching layer to store session tokens, cutting database load by 35% and reducing response time from 180ms to 60ms on average
+
+UrbanData Labs, Seattle WA Remote Jun 2024 – Aug 2024
+- Developed a REST API using FastAPI to serve real-time traffic data for city planning, with 99.2% uptime over 3 months and handling up to 500 requests per second
+- Designed a rate-limiting layer using Redis and IP-based throttling, preventing 15% of invalid requests from reaching backend processing
+
+Projects
+Weather Prediction API | Go, FastAPI, Redis, PostgreSQL
+- Built a scalable API that aggregates and serves daily weather forecasts from multiple sources, supporting 500+ concurrent users with sub-second response times
+- Implemented caching with Redis to store recent forecasts, reducing database queries by 60% and lowering API latency from 220ms to 80ms
+
+ML Model Serving Backend | Python, Flask, REST, Redis, PyTorch
+- Created a lightweight backend in Python to serve a trained time-series forecasting model for retail sales prediction, with 90% accuracy on test data
+- Used Redis to cache model inference results, reducing compute time by 45% and enabling 100+ inference requests per second with minimal latency
+
+Achievements
+Ranked in top 10% of the university’s AI systems competition with a real-time anomaly detection project
+Received the Dean’s List for three consecutive semesters and completed two capstone projects related to scalable backend systems and AI integration

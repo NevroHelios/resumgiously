@@ -1,0 +1,28 @@
+user_id: hypo:us_frontend_remote
+stage: exp_5_10   (5 years of full-time work)
+country: US   (based in Columbus, Ohio; wants fully remote within the US)
+target: Senior frontend engineer / React engineer roles (React, TypeScript, Next.js, design systems); remote US only
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+Ohio State University, 2016 – 2020, Bachelor of Science in Computer Science and Engineering
+
+Technical Skills
+Languages: TypeScript, JavaScript, HTML, CSS, GraphQL
+Frontend: React, Next.js, Redux Toolkit, React Query, Tailwind CSS, Storybook, Webpack, Vite
+Testing & Quality: Jest, React Testing Library, Playwright, accessibility (WCAG 2.1), web performance (Core Web Vitals)
+Other: Node.js, REST APIs, Figma, GitHub Actions, Vercel
+
+Experience
+Brightleaf Health, Senior Frontend Engineer, Remote, Mar 2023 – Present
+- Lead frontend engineer on the patient scheduling app in React, TypeScript and Next.js used by 400 clinics
+- Built and own a Storybook design system of 70 accessible components adopted by four product teams
+- Cut largest contentful paint from 4.1 s to 1.6 s with code splitting, server components and image optimisation
+
+Parcelpath Logistics, Frontend Engineer, Columbus, Jul 2020 – Feb 2023
+- Developed React and Redux dashboards for shipment tracking with real-time updates over WebSockets
+- Introduced Playwright end-to-end tests and React Testing Library unit tests, reducing UI regressions in releases
+
+Projects
+Open-source React data table | React, TypeScript, Vite
+- Maintain a headless, virtualised data table component with 1,500 GitHub stars

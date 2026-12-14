@@ -1,0 +1,26 @@
+user_id: hypo:us_it_director
+stage: exp_10_plus   (14 years of full-time work)
+country: US   (based in Columbus, Ohio)
+target: IT director / head of IT / IT manager roles at mid-size companies; Columbus or remote US
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+Ohio State University, Columbus, 2008 – 2012, BS in Information Systems
+
+Skills
+IT leadership: IT strategy, budgeting, vendor management, IT governance, team leadership, ITIL, service management
+Infrastructure: Microsoft 365, Azure, Active Directory, Intune, VMware, Cisco networking, backup and disaster recovery
+Security: endpoint security, identity and access management, security awareness, SOC 2 audits
+
+Experience
+Brookfield Medical Supply, IT Director, Columbus, Apr 2020 – Present
+- Run a 12-person IT team (service desk, infrastructure, business applications) and a $3.1M annual budget
+- Moved 900 users from on-premises Exchange and file servers to Microsoft 365 and Azure; closed two data centres
+- Rolled out Intune and conditional access; passed the first SOC 2 Type II audit
+
+Brookfield Medical Supply, IT Manager, Columbus, Jan 2016 – Mar 2020
+- Managed the service desk and infrastructure teams; introduced ITIL incident and change management
+- Negotiated the managed-print, network and telecom contracts (18% savings)
+
+Keystone Freight, Systems Administrator, Columbus, Jun 2012 – Dec 2015
+- Windows Server, VMware and Cisco switching for 4 sites; backups and disaster-recovery tests

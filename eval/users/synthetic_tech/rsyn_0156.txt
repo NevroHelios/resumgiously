@@ -1,0 +1,37 @@
+user_id: rsyn:0156
+stage: year_3_4   (final year, graduating 2027)
+country: VN   (based in Ho Chi Minh City; remote-only market)
+target: remote data analyst roles focusing on business insights and dashboarding using Tableau or Power BI
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_3_4/remote, seed 700155
+
+Education
+Vietnam National University, Hanoi – September 2022 – Expected June 2027, Bachelor of Science in Data Science, GPA 3.6/4.0
+
+Technical Skills
+Data Visualization: Tableau, Power BI, Looker, Excel (pivot tables, VLOOKUP, data validation)
+Statistics & Modeling: Descriptive statistics, regression analysis, hypothesis testing, confidence intervals
+Data Processing: Python (Pandas, NumPy), SQL (basic queries, joins, aggregations), Excel Power Query
+Data Tools: Git, GitHub, Google Sheets, Google Data Studio
+Reporting & Automation: Dashboard design, automated reports, KPI tracking
+
+Experience
+TechFlow Solutions, Remote Intern – March 2025 – June 2025
+- Built a sales performance dashboard in Tableau for 15 regional branches, reducing weekly reporting time by 40% for the sales operations team
+- Conducted a customer churn analysis using logistic regression on 8,000 customer records, identifying two key predictors (billing frequency and support response time) with 78% accuracy
+- Automated monthly product performance reports using Power Query and Excel, cutting manual effort from 6 hours to 1.5 hours per month
+
+Urban Insights Lab, Remote Intern – September 2024 – December 2024
+- Developed a monthly traffic pattern visualization in Looker using 3 months of public transport data from Ho Chi Minh City’s transit authority, enabling city planners to identify peak congestion zones
+- Cleaned and standardized 12,000 daily mobility logs using Python, improving data reliability for downstream analytics by 35%
+
+Projects
+SmartRide Analytics | Tableau, Python, SQL
+- Created a real-time bike-sharing usage dashboard for a student mobility app, tracking daily ridership, peak hours, and station utilization; the dashboard is used by 10+ campus administrators to optimize bike placement
+
+FoodDelivery Scorecard | Power BI, Excel, SQL
+- Analyzed delivery performance data from 600+ orders across 50 delivery zones, identifying regional delivery delays and average order times; built a dynamic Power BI report used by operations to improve route planning
+
+Achievements
+Contributed to 3 open-source data analysis scripts on GitHub, including a reusable Python module for time-series data cleaning
+Received Dean’s List twice during undergraduate studies for academic excellence in data analytics courses
+Completed a Kaggle competition on customer retention prediction with a score of 84% accuracy, placing in the top 15% of participants

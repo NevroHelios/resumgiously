@@ -1,0 +1,35 @@
+user_id: rsyn:0334
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in Cambridge)
+target: Embedded systems and firmware roles, especially those involving real-time operation, device driver development, or hardware-software integration—open to remote or hybrid work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/year_3_4/UK, seed 700333
+
+Education
+University of Cambridge, Cambridge UK  Sep 2022 – Sep 2027, BEng in Electrical and Electronic Engineering, 2:1
+
+Technical Skills
+Real-Time Systems: RTOS (FreeRTOS, Zephyr), embedded Linux (uboot, systemd), task scheduling, interrupt handling
+Hardware Interfaces: I2C, SPI, UART, GPIO, ADC, PWM, DMA
+Microcontrollers: ARM Cortex-M0+, Cortex-M4, Cortex-M7, STM32, NXP LPC
+Software Tools: MATLAB / Simulink (model-based design, signal processing, code generation), Git, Make, C/C++, Python (scripting, automation)
+Debugging & Testing: JTAG, SWD, oscilloscope, logic analyzer, unit testing (unit tests in C), system integration testing
+
+Experience
+Cambridge Embedded Systems Lab, Research Intern, Cambridge UK  Jan 2026 – Mar 2026
+- Developed a low-power sensor interface using FreeRTOS on STM32F4, reducing wake-up time by 35% and extending battery life in a wearable prototype from 18 to 25 hours
+- Designed and implemented a custom I2C driver for a MEMS accelerometer, improving sensor read reliability from 72% to 98% in noisy environments
+- Integrated a Simulink model with a C-generated firmware module, achieving 90% functional match between simulation and real-time hardware behavior
+
+Project: Smart Environmental Monitor | STM32F4, FreeRTOS, I2C, UART, Python
+- Built a multi-sensor node that measures temperature, humidity, and light levels, communicating via UART to a Raspberry Pi for data logging
+- Implemented a task scheduler in FreeRTOS to manage sensor polling and data transmission, reducing CPU load by 40% compared to polling-based design
+- Used MATLAB/Simulink to model sensor noise and power consumption, optimizing sampling intervals to reduce power usage by 22% without losing data accuracy
+
+Project: Low-Level Audio Interface | ARM Cortex-M7, I2C, SPI, C, Python
+- Designed and tested a digital audio interface using SPI to connect a DAC to a microcontroller, achieving 192kHz sampling rate with less than 1% distortion
+- Wrote device drivers for I2C-based audio chips, enabling seamless integration with a custom audio playback system on a development board
+- Validated timing and data integrity using oscilloscope and logic analyzer, achieving 99.8% packet transmission success rate over 10,000 test cycles
+
+Achievements
+Recognized as top student in the Cambridge Embedded Systems Workshop (2025)
+Awarded a Cambridge Engineering Innovation Grant for the Smart Environmental Monitor project (2025)

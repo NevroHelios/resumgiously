@@ -1,0 +1,32 @@
+user_id: rsyn:0253
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Frankfurt)
+target: Data Engineer roles focused on building scalable data pipelines and improving data quality in cloud environments, especially using BigQuery and AWS services
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/DE, seed 700252
+
+Education
+Technische Universität München, Munich, DE  Sep 2022 – Jun 2026, Master of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Cloud & Platforms: AWS Glue, AWS S3, AWS Lambda, AWS CloudWatch, AWS IAM
+Data Processing: Python (Pandas, PySpark), SQL (standard & window functions), Apache Kafka
+Data Modeling: Dimensional modeling (star/snowflake), ER diagrams, data lineage
+Tools & DevOps: Git, Docker, Jenkins, Bash scripting, Airflow (basic)
+Data Quality & Monitoring: Data validation rules, schema enforcement, error logging
+
+Experience
+DataFlow GmbH, Frankfurt, DE Jun 2024 – Present
+Data Engineer (Early-Career)
+- Built a real-time user activity pipeline using Kafka and AWS Glue, processing 15M+ events per day from mobile app logs, reducing data latency by 40% and improving downstream analytics response time from 12 minutes to under 3 minutes
+- Designed and implemented a normalized data model in BigQuery for user engagement metrics, reducing redundant data storage by 30% and enabling faster query performance (avg. query time dropped from 18s to 5s)
+- Automated data validation checks using Python scripts in Airflow, catching 95% of schema and data quality issues before ingestion, reducing manual audits by 70%
+- Integrated AWS S3 and Glue with BigQuery to enable seamless ETL from raw logs to curated tables, cutting data ingestion time from 4 hours to 28 minutes
+
+Project
+Real-Time Fraud Detection Pipeline | Python, Kafka, BigQuery, AWS Glue
+- Developed a streaming pipeline that ingests transaction logs from Kafka, processes them using PySpark in AWS Glue, and inserts cleaned data into BigQuery for real-time fraud scoring
+- Achieved 98% data completeness and 92% accuracy in fraud flagging during a 30-day pilot with 1.2M daily transactions
+
+Achievements
+Successfully delivered first full data pipeline from raw logs to BI-ready tables within 8 weeks of onboarding
+Recognized as top performer in team’s Q3 data quality challenge for identifying and fixing 14 critical data inconsistencies

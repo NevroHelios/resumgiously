@@ -1,0 +1,40 @@
+user_id: rsyn:0010
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: Frontend developer roles involving React-based applications, state management with Redux, and API integrations using GraphQL — especially in scalable web platforms or design system-driven products
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/US, seed 700009
+
+Education
+North Carolina State University, Raleigh NC 2023 – 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Frontend Development: React, Next.js, Tailwind CSS, Redux, HTML5, CSS3
+State & Data: GraphQL, React Query, Context API
+Design Systems: Figma, Storybook, component libraries
+Tools & DevOps: Git, VS Code, Postman, Docker
+Testing & Quality: Jest, Cypress (basic)
+
+Experience
+Raleigh Tech Labs, Frontend Intern, Raleigh, NC May 2026 – Aug 2026
+- Built a reusable UI component library for internal team tools using Tailwind and React, reducing design-to-development time by 40%
+- Integrated GraphQL endpoints to fetch real-time project data, cutting API latency by 30% compared to previous REST-based calls
+- Collaborated with UX designers to implement a responsive dashboard with dynamic filtering, improving usability scores by 25% in user testing
+
+Raleigh Startup Inc., Frontend Developer Intern, Raleigh, NC Jan 2026 – Apr 2026
+- Developed a student event booking system using Next.js and Tailwind, enabling 500+ users to register and view events with 99.2% uptime
+- Designed and implemented a Redux-based state manager to track user session data and event preferences, reducing frontend re-renders by 35%
+- Migrated legacy static pages to dynamic React components, improving page load times from 2.8s to 1.1s on average
+
+Projects
+E-Commerce UI Kit | React, Tailwind CSS, Figma, Storybook
+- Created a modular component library with 60+ reusable UI elements (buttons, cards, forms) that were adopted across three internal product teams
+- Documented component usage patterns and accessibility standards, reducing onboarding time for new developers by 30%
+
+Task Management Dashboard | Next.js, GraphQL, Redux, Tailwind
+- Built a real-time task tracking app with user roles, drag-and-drop features, and team-wide filtering using GraphQL queries
+- Implemented Redux slices for user authentication and task state, enabling seamless data flow across 12+ pages with no data loss
+
+Achievements
+Ranked top 10% in the university’s software engineering capstone competition for innovation in frontend architecture
+Received a Dean’s List award for academic performance and technical project contributions
+Selected for the university’s Startup Engineering Fellowship in Fall 2026

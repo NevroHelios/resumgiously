@@ -1,0 +1,35 @@
+user_id: rsyn:0187
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in San Francisco)
+target: DevOps and SRE roles focused on cloud-native infrastructure, containerized applications, and monitoring in AWS environments — especially those involving Kubernetes, Helm, and observability tools like Prometheus and Grafana
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_0_2/US, seed 700186
+
+Education
+Stanford University, Stanford, CA  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, EKS, IAM, VPC), Kubernetes (EKS), Helm, Terraform
+Monitoring & Observability: Prometheus, Grafana, Loki, Fluentd
+Scripting & Automation: Bash, Python, Ansible
+CI/CD: GitHub Actions, ArgoCD
+Networking: DNS, Load Balancers, TLS/SSL
+
+Experience
+CloudScale Inc., Junior DevOps Engineer, San Francisco, CA Sep 2024 – Present
+- Deployed and managed 5+ microservices on AWS EKS using Helm charts, reducing deployment time from 30 minutes to 12 minutes through optimized chart templates and pre-built image caching
+- Configured Prometheus and Grafana dashboards to monitor pod health, CPU usage, and error rates across 120+ containers; reduced incident detection time by 40% and improved mean time to resolution by 25%
+- Automated infrastructure provisioning and scaling policies using Terraform and GitHub Actions, cutting manual setup efforts by 60% and improving environment consistency across staging and production
+- Set up CI/CD pipelines for 4 core services, achieving 99.4% deployment success rate over 3 months with zero rollbacks due to pipeline failures
+
+OpenStack Labs, Summer Intern, Remote Jun 2024 – Aug 2024
+- Assisted in setting up a test cluster on AWS EKS with 3-node control plane and 10-node worker nodes; monitored cluster performance using Prometheus and Grafana to identify and resolve memory pressure issues
+- Wrote a Python script to automate log collection from containerized services using Fluentd, reducing manual log gathering time by 75%
+
+Projects
+Dynamic Monitoring Stack | Kubernetes, Helm, Prometheus, Grafana, Node Exporter
+- Built a self-contained monitoring stack for a microservice app with 10+ containers, including custom Prometheus rules and Grafana dashboards that track latency, error rates, and request volume; deployed on EKS with Helm and verified stability across 30+ hours of load testing
+
+Achievements
+Achieved 99.2% uptime for production services during Q3 2024
+Reduced deployment cycle time by 50% through automation and tooling improvements
+Received internal recognition for improving observability and reducing alert fatigue

@@ -1,0 +1,33 @@
+user_id: rsyn:0271
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: LLM engineer roles focused on building and optimizing agent-based systems using LLMs and tool calling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700270
+
+Education
+New York University, New York, NY  Sep 2022 – May 2027, B.S. Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Machine Learning: MLflow, Hugging Face Transformers, PyTorch, scikit-learn, hyperparameter tuning
+Deep Learning: CUDA, attention mechanisms, sequence modeling, fine-tuning, prompt engineering
+Development: Python, Git, Docker, Jupyter, FastAPI
+Tools & Platforms: LangChain, OpenAI API, AWS SageMaker, Google Colab
+Agentic Systems: Tool calling, function calling, state management, LLM agents with memory
+
+Experience
+CogniFlow Labs, New York, NY Remote  Jun 2024 – Aug 2024
+- Built a prompt-engineering pipeline using Hugging Face Transformers and MLflow to track prompt performance across 15+ tasks, reducing inference latency by 18% in pilot tests with 10k+ prompt samples
+- Implemented a tool-calling agent using LangChain and Llama-3 8B, enabling the agent to select and execute 35+ external tools (e.g., file search, API calls) with 82% success rate in a simulated customer support workflow
+- Designed a simple memory system using Redis to track agent interactions, improving contextual recall by 25% in multi-step tasks
+
+Projects
+Efficient Agent Router | PyTorch, CUDA, Hugging Face, LangChain
+- Developed a routing agent that selects between 4 LLMs (Llama-3, Mistral, Qwen, Phi-3) based on task type using a lightweight classifier trained on 12,000 labeled prompts, reducing cost by 30% and improving accuracy from 68% to 89%
+- Integrated function calling with real-world tools (e.g., calendar access, weather API) and achieved 91% tool execution accuracy in a 50-task test suite
+
+Prompt Optimization Framework | MLflow, OpenAI API, Python
+- Created a pipeline to log, compare, and analyze 200+ prompt variants across 5 tasks, identifying top-performing prompts that improved response relevance by 22% and reduced hallucination rate from 14% to 5%
+
+Achievements
+First student to build a full LLM agent with tool calling and memory using only open-source models at NYU
+Recognized as top innovator in the Spring 2024 AI Student Challenge with a project on agent-based code generation

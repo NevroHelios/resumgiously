@@ -1,0 +1,36 @@
+user_id: rsyn:0399
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: full-stack developer roles, preferably remote or hybrid, focusing on scalable web applications with backend services and frontend interactivity
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/US, seed 700398
+
+Education
+New York University, New York, NY  Sep 2022 – May 2027, B.S. Computer Science, GPA: 3.75
+
+Technical Skills
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda), Docker, Terraform, Jenkins, GitHub Actions
+Frontend: React, TypeScript, Tailwind CSS, Redux, HTML5, CSS3
+Backend: Node.js, Express, RESTful APIs, MongoDB, PostgreSQL
+Testing & CI/CD: Jest, Supertest, Unit & Integration Testing, GitHub Actions pipelines
+Version Control: Git, Git branching strategies, pull requests, code reviews
+
+Experience
+CodeFlow Inc., Remote Intern, Dec 2024 – Jan 2025
+- Built a real-time collaboration tool using Socket.IO and Express, enabling 50+ concurrent users to edit documents simultaneously with 98% uptime during peak hours
+- Implemented automated CI/CD pipelines with GitHub Actions that reduced deployment time from 45 minutes to 12 minutes, cutting manual errors by 70%
+- Migrated a legacy monolith API to a microservices architecture using Node.js and Docker, improving response time by 40% for high-frequency operations
+
+Project
+TaskFlow Dashboard | React, TypeScript, Node.js, MongoDB
+- Developed a task management dashboard with drag-and-drop functionality and real-time updates, used by 15+ team members across 3 departments to improve task visibility and reduce project planning time by 30%
+- Integrated JWT-based authentication and role-based access control, enabling secure onboarding of new users without compromising data integrity
+
+Project
+EcoTrack – Climate Impact Tracker | Next.js, TypeScript, AWS S3, PostgreSQL
+- Designed and deployed a web app that tracks individual carbon footprints using user inputs and geolocation data; served 2,000+ monthly active users with an average session duration of 8 minutes
+- Implemented a scalable backend using AWS Lambda and RDS to process environmental data, reducing server costs by 35% compared to a traditional server setup
+
+Achievements
+Top 10% in university’s software engineering capstone competition
+Recognized for innovative use of AWS Lambda in a scalable microservice project
+Selected as a finalist for the NYU Hackathon 2024 for best use of real-time data processing

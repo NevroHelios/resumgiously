@@ -1,0 +1,35 @@
+user_id: rsyn:0069
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: AI engineer roles, preferably remote or hybrid, focused on computer vision or NLP applications with a strong emphasis on model deployment and pipeline reliability
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700068
+
+Education
+North Carolina State University, Raleigh, NC  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.75
+
+Technical Skills
+CUDA Programming: PyTorch with GPU-accelerated training, cuDNN optimizations, batch processing on 16GB+ GPUs
+Computer Vision: OpenCV, YOLOv8, CNN architectures, real-time object detection on mobile and edge devices
+NLP & LLMs: Hugging Face Transformers, BERT-based fine-tuning, prompt engineering, RAG pipelines
+MLOps: MLflow for experiment tracking, Docker, Kubernetes (minimal), CI/CD with GitHub Actions
+Python: NumPy, Pandas, Scikit-learn, PyTorch, TensorFlow, Jupyter notebooks
+
+Experience
+Innovatech AI Labs, Raleigh, Remote  Jun 2024 – Aug 2024
+- Built a real-time facial expression detection system using YOLOv8 and OpenCV, achieving 92% accuracy on a 10,000-image dataset with 30fps inference speed on an RTX 3060
+- Containerized the model using Docker and deployed it via AWS EC2 with MLflow for logging hyperparameters and training metrics
+- Reduced model inference latency by 22% through kernel-level CUDA memory optimization in PyTorch
+
+Project: Real-Time Sign Language Recognition | PyTorch, OpenCV, CUDA, TorchVision
+- Developed a CNN-based model to detect sign language gestures from video streams, trained on 12,000 frames from diverse demographic backgrounds
+- Achieved 89% accuracy on a test set of 3,000 frames with a 15-second processing window per video clip
+- Integrated model into a lightweight edge pipeline using TensorFlow Lite, enabling on-device processing on Raspberry Pi 4
+
+Project: Legal Document Summarization with LLMs | Hugging Face, LangChain, Python
+- Fine-tuned a BART-based model on 10,000 legal contracts to generate concise summaries, reducing document review time by 40% in prototype testing
+- Implemented RAG with a private vector database to improve factual accuracy, achieving 85% precision in key clause extraction
+- Tracked experiments using MLflow, logging 120+ runs with hyperparameter sweeps and performance metrics
+
+Achievements
+Ranked in top 10% of the university’s AI capstone competition for innovation in edge deployment
+Selected for the NC State AI Research Internship Program in summer 2024 for work on computer vision in low-light environments

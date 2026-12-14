@@ -1,0 +1,37 @@
+user_id: rsyn:0107
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: machine learning scientist roles focused on scalable model development and A/B testing in real-world product environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_3_4/US, seed 700106
+
+Education
+North Carolina State University, Raleigh, NC – Aug 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Data Analysis & Visualization: SQL, R, pandas, matplotlib, seaborn
+Machine Learning: scikit-learn, TensorFlow, PyTorch, cross-validation, hyperparameter tuning
+Statistical Methods: A/B testing, experimental design, hypothesis testing, confidence intervals
+Cloud & Tools: AWS (S3, EC2, Sagemaker), Git, Jupyter Notebooks, Docker
+Data Engineering: ETL pipelines, data cleaning, feature engineering
+
+Experience
+Raleigh Analytics Inc., Data Science Intern, Raleigh, NC – Jan 2025 – Apr 2025
+- Designed and implemented a user retention experiment using SQL and R, identifying key behavioral thresholds that reduced churn by 12% in the first 30 days of the test cohort
+- Built a feature pipeline in pandas to clean and transform 2 million user session logs, reducing data processing time by 40% compared to legacy scripts
+- Developed a baseline model using logistic regression to predict app drop-off, achieving 84% accuracy on held-out validation data with 90% sensitivity
+
+Raleigh Analytics Inc., Summer Data Science Project, Raleigh, NC – Jun 2024 – Aug 2024
+- Created a time-series forecasting model in Python using Prophet to predict monthly app engagement, achieving RMSE of 12.3 and a 95% confidence interval on forecast accuracy
+- Conducted a multivariate A/B test on a new onboarding flow using R and SQL to analyze 15,000 user sessions, resulting in a 10% increase in feature adoption within the first week
+
+Projects
+User Behavior Prediction Model | Python, pandas, scikit-learn, SQL
+- Engineered 30+ features from user session logs and built a gradient boosting model that achieved 87% accuracy in predicting first-time feature usage within 24 hours
+- Evaluated model performance across multiple splits and found consistent AUC of 0.89 across test sets, with low overfitting due to careful cross-validation
+
+SmartDrive Analytics | ML Prototype – Traffic Prediction | TensorFlow, pandas, Google Colab
+- Developed a simple neural network to predict traffic flow in downtown Raleigh using historical GPS data, achieving 91% accuracy on training data and 85% on a hold-out test set
+
+Achievements
+Ranked in top 10% of the university’s data science capstone competition for innovation in real-world model deployment
+Recipient of the NC State Undergraduate Research Award for work on experimental design in user behavior analysis

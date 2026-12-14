@@ -1,0 +1,36 @@
+user_id: rsyn:0116
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in San Francisco)
+target: SOC analyst roles focused on threat detection, incident response, and SIEM operations with a strong foundation in security automation and vulnerability analysis
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/exp_5_10/US, seed 700115
+
+Education
+Stanford University, Stanford, CA  Sep 2017 – Jun 2021, Bachelor of Science in Computer Science, GPA: 3.82
+
+Technical Skills
+Identity and Access Management: AWS IAM, Azure AD, Okta, Privileged Access Management (PAM)
+SIEM and Log Analytics: Splunk Enterprise, Splunk Cloud, log correlation rules, custom dashboards
+Penetration Testing: Nmap, Metasploit, Burp Suite, OWASP ZAP, custom exploit development
+Threat Modeling: STRIDE, DREAD, attack surface analysis, Microsoft Threat Modeling Tool
+SOC Operations: incident triage, detection rule development, mean time to detect (MTTD), mean time to respond (MTTR), SIEM tuning, playbooks
+Programming and Scripting: Python (PyShark, PyYAML), Bash, Go, competitive programming (LeetCode, Codeforces, Hackerrank)
+
+Experience
+CyberShield Technologies, Senior Security Engineer, San Francisco, CA Jul 2023 – Present
+- Led the design and implementation of a centralized IAM policy framework across 12 cloud environments, reducing role overprovisioning by 40% and cutting unauthorized access incidents by 65% over 18 months
+- Built and deployed 15+ Splunk-based detection rules for suspicious lateral movement, reducing false positives by 35% and improving MTTR from 12 hours to under 45 minutes
+- Conducted quarterly penetration tests on customer-facing microservices, identifying 14 critical vulnerabilities, including 3 zero-day misconfigurations in AWS S3 buckets, all resolved before production deployment
+- Collaborated with SOC team to develop automated playbooks using Python and Splunk, cutting routine incident response time by 30%
+
+SecureFlow Inc., Security Engineer, San Francisco, CA Mar 2020 – Jun 2023
+- Implemented threat modeling for a high-traffic API gateway, identifying and mitigating 5 critical data exposure risks, including a path traversal flaw that could have exposed user data
+- Automated daily log analysis for 20+ services using Splunk scripts, reducing manual review time by 70% and increasing detection coverage by 40%
+- Participated in SOC shift handovers and incident triage for 120+ alerts per month, achieving a 95% resolution rate within SLA timeframes
+
+Projects
+SecureAuth Engine | Python, Splunk, AWS IAM, Terraform
+- Built a real-time IAM compliance monitoring tool that scans AWS and Azure IAM policies daily, flags misconfigurations, and generates audit reports with 99% accuracy across 200+ accounts
+
+Achievements
+Reduced average incident response time by 40% through automation and rule optimization
+Ranked top 2% in competitive programming on Codeforces for 3 consecutive years with a focus on algorithmic problem-solving in security contexts

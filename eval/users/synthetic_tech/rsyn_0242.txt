@@ -1,0 +1,30 @@
+user_id: rsyn:0242
+stage: new_grad   (graduated 2026)
+country: MX   (based in Guadalajara; remote-only market)
+target: application security engineer roles, fully remote, with focus on cloud-native and web application security
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/new_grad/remote, seed 700241
+
+Education
+Instituto Tecnológico de Guadalajara, Guadalajara, MX  Jan 2022 – Jun 2026, Bachelor of Science in Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Threat Modeling: STRIDE, DREAD, OWASP ASVS, attack surface analysis
+Penetration Testing: Kali Linux, Burp Suite Pro, Nmap, Metasploit, manual web app testing
+SOC Operations: SIEM (Splunk), log analysis, alert triage, playbooks (basic)
+Incident Response: MITRE ATT&CK mapping, RCA, containment procedures, post-mortem documentation
+Cloud & DevOps: AWS (EC2, S3, IAM), Docker, GitHub Actions, CI/CD pipelines
+
+Experience
+CyberGuard Solutions (Freelance), Remote, Jan 2025 – Present
+- Conducted vulnerability assessments on a React-based internal dashboard used by 200+ employees; identified 12 critical issues including insecure direct object references and weak authentication flows; reduced high-risk alerts by 40% through patching and configuration updates
+- Built a simple threat modeling template using STRIDE for a small e-commerce startup’s checkout flow; reduced identified risks from 8 to 3 via structured analysis and stakeholder input
+- Performed a basic penetration test on a client’s Node.js API (using Express) serving 10K+ monthly users; discovered 5 exploitable misconfigurations in rate limiting and CORS policies; reported findings with remediation steps and timelines
+
+ThreatShield Capstone Project | AWS, React, Node.js, OWASP ZAP
+- Designed and implemented a threat modeling framework for a student-built student portal with 10,000+ simulated users; applied STRIDE to identify 9 high-risk attack vectors including session fixation and injection flaws
+- Built a basic automated alerting system in Splunk to monitor API error logs and flag suspicious access patterns; reduced false positives by 35% through rule tuning and correlation logic
+
+Achievements
+First-time penetration test completed on a production-like web application with no access to source code
+Recognized as top student in cybersecurity module at ITG for practical threat modeling and vulnerability analysis
+Received mentorship from a lead security engineer at a local startup during a university security hackathon

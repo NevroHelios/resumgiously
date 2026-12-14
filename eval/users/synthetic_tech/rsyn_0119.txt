@@ -1,0 +1,36 @@
+user_id: rsyn:0119
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Austin)
+target: React developer roles, preferably remote or hybrid, focusing on scalable, accessible web applications with strong design system integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700118
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend Development: React, Vue.js, Redux, TypeScript, HTML5, CSS3, Tailwind CSS
+Testing & Automation: Jest, Playwright, Cypress
+Accessibility: WCAG 2.1 AA, a11y audits, screen reader testing, keyboard navigation
+Design Systems: Figma, Storybook, component libraries, design token management
+DevOps & Tooling: Git, GitHub Actions, Vercel, Webpack, ESLint, Prettier
+
+Experience
+Nexora Solutions, Austin, TX Remote  Jan 2023 – Present
+- Led development of a real-time inventory dashboard for 12 retail partners, built with React and Redux, reducing data refresh latency by 40% and improving UI responsiveness by 35%
+- Implemented a modular design system using Figma and Storybook, enabling consistent UI across 10+ product modules and cutting design-to-code time by 50%
+- Integrated automated accessibility testing with Playwright into CI/CD, achieving 99.2% pass rate on a11y checks across all feature pages
+- Collaborated with UX designers to build a component library with 85+ reusable UI elements, reducing frontend duplication by 60% and improving onboarding for new developers
+
+PixelFlow Labs, Austin, TX Hybrid  Jun 2021 – Dec 2022
+- Developed a customer onboarding flow using Vue.js and Redux, increasing user completion rate from 42% to 78% within three months
+- Conducted end-to-end testing with Jest and Playwright on 12 key user journeys, reducing critical bugs in production by 65%
+- Implemented responsive design patterns using CSS Grid and Flexbox, ensuring 100% mobile compatibility across 5 major device types
+
+Projects
+TaskFlow App | React, Redux, TypeScript, Storybook, Jest
+- Built a task management tool with drag-and-drop reordering, real-time sync, and accessibility compliance (WCAG 2.1 AA), used by 150+ team members across 4 departments
+
+Achievements
+Reduced frontend bug rate by 45% through systematic testing and code review practices
+Achieved full accessibility compliance across all major product features within 6 months of implementation
+Led a successful design system migration from custom components to reusable, documented patterns, adopted by 8 internal teams

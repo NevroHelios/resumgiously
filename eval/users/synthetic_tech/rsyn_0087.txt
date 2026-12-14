@@ -1,0 +1,36 @@
+user_id: rsyn:0087
+stage: year_3_4   (final year, graduating 2027)
+country: AR   (based in Buenos Aires; remote-only market)
+target: Remote data engineering roles focused on building scalable data pipelines and improving data quality in cloud-based environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/remote, seed 700086
+
+Education
+Universidad de Buenos Aires, Buenos Aires, AR 2023 – 2027, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Data Platforms: Snowflake, BigQuery, AWS S3, Google Cloud Storage
+Programming: Python (Pandas, PySpark), SQL (standard and advanced queries), Bash
+Data Engineering: Data modeling (star schema, dimensional modeling), ETL pipelines, data validation
+Stream Processing: Apache Flink (real-time processing), Kafka (basic ingestion)
+Tools & DevOps: Git, Docker, Airflow (basic workflows), AWS IAM, Terraform (basic setup)
+
+Experience
+DataFlow Labs, Remote Intern, Dec 2025 – Jan 2026
+- Developed a daily ETL pipeline in Python that ingests 500MB of raw sales data from CSV files and loads it into Snowflake, reducing data processing time by 40% compared to the previous manual process
+- Designed a dimensional model for sales data with 12 fact and dimension tables, improving query performance by 30% for reporting dashboards used by marketing and finance teams
+- Automated data validation checks using Python scripts that caught 95% of data anomalies in the ingestion flow, reducing manual review effort by 70%
+
+Data Analytics Team, Universidad de Buenos Aires, Remote Project, Jun 2025 – Sep 2025
+- Built a real-time fraud detection pipeline using Apache Flink and Kafka, processing 10,000 transactions per minute with 99.2% accuracy in anomaly detection during testing
+- Created a scalable data warehouse schema in BigQuery to store and organize student performance data from 30+ courses, enabling faster reporting and trend analysis for academic planning
+
+Projects
+Real-Time Analytics Pipeline | Python, Flink, Kafka, BigQuery
+- Designed and deployed a streaming pipeline that processes user activity logs from a university app, with a throughput of 15,000 events per second, delivering real-time insights to faculty dashboards within 2 seconds of ingestion
+
+Data Modeling for E-commerce | Snowflake, SQL, Power BI
+- Mapped an e-commerce dataset with 200K+ records into a star schema with 5 fact and 8 dimension tables, reducing query execution time from 18 seconds to under 3 seconds in reporting tools
+
+Achievements
+Ranked in top 10% of the university’s data engineering capstone competition for innovation and scalability
+Completed 15+ hands-on data engineering labs in Snowflake and Flink during the academic year

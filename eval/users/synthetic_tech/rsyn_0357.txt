@@ -1,0 +1,40 @@
+user_id: rsyn:0357
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: Full-stack developer roles with opportunities to grow into ML/AI engineering, especially in scalable SaaS or data-driven products
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_0_2/US, seed 700356
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Frontend: React, Next.js, Tailwind CSS, TypeScript
+Backend: Node.js, Express, GraphQL, REST APIs
+Databases: MongoDB, PostgreSQL, Redis
+DevOps & Infrastructure: Docker, Kubernetes (basic), GitHub Actions, CI/CD pipelines
+Machine Learning: Python, scikit-learn, TensorFlow Lite, PyTorch (side projects), Pandas, NumPy
+Tools: Git, Postman, Figma, VS Code, Jupyter Notebooks
+
+Experience
+DataFlow Labs, Austin, TX Remote Sep 2024 – Present
+Full-Stack Developer
+- Built a real-time analytics dashboard using Next.js and GraphQL to pull performance metrics from MongoDB, reducing frontend load time by 40% and enabling faster data refreshes for 10K+ monthly active users
+- Containerized backend services using Docker and deployed them via GitHub Actions to CI/CD pipeline, cutting deployment time from 20 minutes to under 5 minutes and improving environment consistency
+- Designed and implemented a user authentication flow using JWT and OAuth2, reducing login failures by 35% and improving user onboarding completion rate by 22%
+- Integrated MongoDB with a geospatial index to power location-based recommendations, improving feature engagement by 18% in the beta phase
+
+TechBridge Solutions, Austin, TX Remote Jun 2023 – Aug 2024
+Software Engineering Intern
+- Developed a task management module in Node.js and React, supporting 500+ concurrent users via optimized API responses and caching with Redis, reducing average response time from 800ms to 250ms
+- Collaborated with UX designers to implement responsive forms in Next.js, improving form completion rates by 15% and reducing user drop-off in onboarding flow
+
+Projects
+WeatherPredictor AI | Python, TensorFlow Lite, Flask, MongoDB
+- Built a lightweight mobile-ready weather prediction model using historical city data and LSTM networks, achieving 82% accuracy on test data and deployed as a side project to predict short-term rainfall in Austin neighborhoods
+
+PlantHealth Monitor | React, Next.js, Python, scikit-learn
+- Created a web app that analyzes plant images using a trained convolutional neural network to detect disease, with 88% detection accuracy on a dataset of 12,000 labeled images from local gardens
+
+Achievements
+Successfully deployed a full-stack app with zero downtime during peak traffic in Q3 2024
+Completed a personal ML project that used Python to analyze real-time traffic data and generated actionable insights for urban planning

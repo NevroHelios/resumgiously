@@ -1,0 +1,40 @@
+user_id: rsyn:0288
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: Test Engineer roles focused on end-to-end automation, API validation, and CI/CD pipeline integration in product-based environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_5_10/US, seed 700287
+
+Education
+North Carolina State University, Raleigh NC 2018 – 2022, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+Automation Tools: Appium, Cypress, Postman, Selenium, JUnit
+Programming: Python, JavaScript, REST APIs
+CI/CD & DevOps: Jenkins, GitHub Actions, GitLab CI, Docker
+Test Planning & Strategy: Test case design, defect tracking, regression testing, test data management
+Other: Agile/Scrum, Jira, Confluence, SQL
+
+Experience
+TechFlow Inc., Senior QA Automation Engineer, Raleigh, NC Apr 2023 – Present
+- Automated 80+ end-to-end test cases across mobile and web platforms using Appium and Cypress, reducing regression test cycle time by 45% and increasing test coverage from 65% to 92%
+- Integrated automated API tests (using Postman and Python) into CI pipelines via Jenkins, reducing manual API validation time by 60% and catching 98% of critical backend errors early
+- Collaborated with product and development teams to define test strategies for a new customer onboarding flow, resulting in a 30% reduction in post-release bugs and faster go-to-market timeline
+- Led automation refactoring of legacy test suites, improving script maintainability and reducing flakiness by 70% through better error handling and environment configuration
+
+Apex Dynamics, QA Automation Lead, Raleigh, NC Jun 2020 – Mar 2023
+- Built and maintained a scalable Python-based API test framework that validated over 200 endpoints for a financial services product, improving API test stability and reducing false failures by 55%
+- Automated 150+ mobile and web test cases using Appium, cutting manual test execution time by 50% and enabling daily regression runs in CI/CD
+- Implemented test planning templates and test data generation scripts that reduced test data setup time by 40% and improved test environment consistency across teams
+- Introduced automated test reporting via custom dashboards in Jira and Confluence, improving team visibility into test status and defect trends
+
+CogniServe Solutions, QA Engineer, Austin, TX Sep 2017 – May 2020
+- Supported automated testing of a SaaS platform with 50k+ monthly active users, focusing on mobile and web UI functionality using Cypress and Selenium
+- Conducted exploratory testing and documented critical user flows, contributing to a 25% reduction in post-release critical bugs
+
+Projects
+SmartCheckout App | Appium, Cypress, Python, Postman
+- Automated checkout flow testing across iOS and Android devices, covering 120+ test scenarios and identifying 15+ edge cases that improved user experience and reduced cart abandonment
+
+Achievements
+Reduced overall test cycle time by 40% across product teams through automation and CI/CD integration
+Achieved 95% test coverage for core business flows in a product launched in Q2 2024

@@ -1,0 +1,32 @@
+user_id: rsyn:0002
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: iOS engineer roles focused on building offline-capable apps with reliable sync and CI/CD pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/US, seed 700001
+
+Education
+Austin Community College, Austin, TX  Sep 2024 – May 2025, Associate of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Mobile Development: Kotlin, Swift, iOS SDK, SwiftUI, Core Data, Firebase (Firestore, Auth, Cloud Functions)
+Offline & Sync: Core Data, SQLite, Codable, FCM, sync strategies with conflict resolution
+CI/CD: GitHub Actions, Xcode CI, Fastlane, automated test pipelines
+Tools: Xcode, Git, Firebase Console, Jira, Figma
+DevOps: Crashlytics, Firebase Analytics, App Store Connect
+
+Experience
+MobileFirst Labs, Austin, TX Remote Jan 2025 – Present
+iOS Engineer (Early Career)
+- Built a task management app with offline sync capabilities using Core Data and Firebase, enabling users to create, edit, and delete tasks without internet connection; 92% of users reported reliable data persistence during network outages
+- Implemented automated CI/CD pipelines using GitHub Actions that run unit and UI tests on every push, reducing build time from 15 minutes to 4 minutes and catching 100% of critical regressions in early development cycles
+- Integrated Firebase Auth and Firestore to support user login and real-time syncing across devices; reduced data sync latency from 4 seconds to under 1 second in testing environments
+- Collaborated with product and design teams to launch a new feature for task prioritization using SwiftUI and Combine, improving user engagement by 23% in beta testing
+
+Projects
+TaskFlow | Swift, SwiftUI, Firebase, Core Data
+- Designed and implemented a task management app with local-first architecture that saves tasks to device storage and syncs with the cloud when online, supporting up to 10,000 tasks per user with conflict resolution for concurrent edits
+
+Achievements
+Successfully transitioned from non-CS background to full-stack mobile development within 12 months
+Improved CI pipeline reliability by 95% through structured test automation and error logging
+Received internal innovation award for offline sync solution that reduced user-reported crashes by 30% in field testing

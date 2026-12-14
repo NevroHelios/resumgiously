@@ -1,0 +1,33 @@
+user_id: rsyn:0367
+stage: year_1   (1st-2nd year student)
+country: US   (based in Boston)
+target: business intelligence analyst roles that involve analyzing customer behavior and building interactive dashboards to track sales performance and user engagement
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/US, seed 700366
+
+Education
+Boston University, Boston, MA  September 2024 – May 2028, Bachelor of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Statistics: hypothesis testing, regression analysis, descriptive statistics, confidence intervals
+Dashboarding: Tableau, Power BI, data visualization best practices
+Data Tools: Excel (advanced functions), SQL (basic querying), Python (pandas, data cleaning)
+Data Sources: Google Analytics, CRM datasets, public datasets (e.g., Boston Open Data)
+Business Metrics: customer lifetime value, conversion rate, average order value, monthly active users
+
+Experience
+Boston Urban Analytics Lab, Summer Research Intern, Boston, MA June 2026 – August 2026
+- Built a Tableau dashboard to visualize public transit ridership patterns in downtown Boston using 2024-2025 monthly dataset, identifying peak travel times and weekday differences with 15% higher ridership on weekday mornings compared to evenings
+- Automated a monthly data refresh process using Excel macros and SQL queries, reducing manual effort by 4 hours per month and improving data consistency across team reports
+
+Projects
+Customer Behavior Insights | Tableau, SQL, Google Analytics
+- Analyzed 6 months of e-commerce user data from a Boston-based local retail startup, identifying key conversion drop-offs at checkout with a 22% decrease in completed purchases after a new mobile redesign; presented findings in a 5-page report to the product team
+- Developed a Power BI dashboard tracking daily sales by region and product category, enabling the team to monitor regional performance and detect a 10% decline in Northeast sales, leading to a targeted marketing campaign
+
+Projects
+University Parking Demand Forecast | Python, Excel, Power BI
+- Created a predictive model using historical parking data from BU’s campus, forecasting daily demand with 80% accuracy using regression analysis; visualized results in a Power BI dashboard used by campus operations for staffing decisions
+
+Achievements
+Ranked in top 10% of the Data Science Undergraduate Research Symposium at BU for project innovation
+Selected as a finalist in the Boston Tech Hackathon 2026 for a data-driven solution to reduce campus food waste

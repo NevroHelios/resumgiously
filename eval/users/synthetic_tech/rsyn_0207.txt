@@ -1,0 +1,38 @@
+user_id: rsyn:0207
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in Leeds)
+target: Full-stack engineer roles with a focus on scalable web applications, or frontend engineering positions that allow growth into full-stack development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/UK, seed 700206
+
+Education
+University of Leeds, Leeds, UK  September 2022 – September 2027, BSc Computer Science, First Class Honours (predicted)
+
+Technical Skills
+Frontend: Angular, Vue.js, Next.js, TypeScript, HTML5, CSS3, Storybook, React (basic)
+Testing: Jest, Playwright, Cypress
+DevOps & Tools: Git, Docker, npm, VS Code, Webpack
+Backend Concepts: REST APIs, GraphQL, Node.js (introductory), Express
+UI/UX: Figma (basic), responsive design principles
+
+Experience
+Leeds Tech Startups, Frontend Intern, Leeds, UK  June 2024 – August 2024
+- Built a responsive task management dashboard in Angular with TypeScript, improving user interface responsiveness by 30% in load times through lazy loading and component optimization
+- Wrote end-to-end test suites using Playwright for 85% of key user flows, reducing regression bugs by 40% during sprint releases
+- Integrated Storybook for component documentation, enabling faster onboarding for new team members and cutting design-to-code iteration time by 25%
+
+Leeds Digital Labs, Frontend Developer (Project-Based), Leeds, UK  March 2024 – May 2024
+- Developed a real-time voting app using Vue.js and Socket.IO, supporting up to 500 concurrent users with <100ms latency during peak load testing
+- Implemented authentication with JWT and secured the frontend with role-based access, reducing unauthorized access incidents by 90%
+
+Projects
+EcoTrack | Angular + TypeScript + Node.js + PostgreSQL
+- Created a climate impact tracker for individuals, allowing users to log daily activities and calculate carbon footprint; used reactive forms and Angular services to manage state across 12+ user-facing screens
+- Integrated a weather API to provide location-based recommendations, improving user engagement by 35% in A/B tests
+
+TaskFlow | Next.js + TypeScript + Tailwind CSS + Firebase
+- Built a collaborative task manager with real-time updates and drag-and-drop functionality; deployed on Vercel with CI/CD via GitHub Actions
+- Implemented dark mode and accessibility features (ARIA tags, keyboard navigation), achieving 95% accessibility compliance in automated audits
+
+Achievements
+Ranked top 10% in university’s software engineering design challenge with a scalable task scheduler app
+Received internship excellence award at Leeds Tech Startups for performance and collaboration

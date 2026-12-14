@@ -1,0 +1,39 @@
+user_id: rsyn:0158
+stage: new_grad   (graduated 2026)
+country: PL   (based in Poznan)
+target: Full-time backend roles, ideally in Go or with a path toward ML/AI engineering, with a focus on scalable, production-ready systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/PL, seed 700157
+
+Education
+Wroclaw University of Science and Technology, Wrocław 01/2023 – 06/2026, B.Sc. in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Backend Frameworks: FastAPI, Node.js, Spring Boot, Go (golang)
+Databases: PostgreSQL, MongoDB, Redis (cache & pub/sub)
+DevOps & Tools: Docker, Git, GitHub Actions, AWS (S3, EC2, Lambda)
+ML & Data: Python (scikit-learn, pandas), TensorFlow, PyTorch (side projects), Jupyter
+APIs & Architecture: REST, GraphQL, gRPC, microservices, event-driven design
+
+Experience
+Poznan Startup Lab, Backend Intern, Poznan 04/2025 – 06/2025
+- Built a real-time inventory tracking system using FastAPI and Redis pub/sub, reducing latency from 800ms to under 150ms during peak load (simulated 10k concurrent updates)
+- Designed a service to sync product data across 3 microservices using REST and event queues, cutting data inconsistency incidents by 60%
+- Implemented rate limiting and authentication via JWT, reducing unauthorized access attempts by 75% in staging environment
+
+Polish Logistics Network (PLN), Capstone Project Intern, Remote 01/2025 – 03/2025
+- Developed a logistics routing optimizer using Python and Flask, processing over 1000 routes per day with path cost improvements of 12% on average
+- Integrated GPS data from 100+ vehicles into a time-series database, enabling real-time delivery ETA updates with 99.3% accuracy
+
+Projects
+Smart Crop Planner | Python, FastAPI, Redis, ML (scikit-learn)
+- Built a model predicting optimal planting times using weather and soil data, achieving 82% accuracy on test data (cross-validated) and reducing crop failure risk by 25% in simulation
+- Stored and retrieved historical data in Redis with TTL-based expiry, enabling sub-second access during peak forecasting hours
+
+Weather Alert System | Node.js, Express, MongoDB, AWS S3
+- Created a real-time alert service that processes 500+ weather sensor updates per minute, triggering notifications via email and SMS within 1.2 seconds
+- Used MongoDB indexing to reduce query response time from 400ms to 80ms on average
+
+Achievements
+Received top student project award at Wroclaw University’s AI & Systems Competition
+Ranked in top 10% for final-year capstone project in scalability and performance metrics
+First student to implement ML pipeline in a university-backed project with real-world data ingestion

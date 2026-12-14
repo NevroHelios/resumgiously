@@ -1,0 +1,38 @@
+user_id: rsyn:0113
+stage: exp_0_2   (0-2 years of work)
+country: VN   (based in Ho Chi Minh City; remote-only market)
+target: Remote LLM engineer roles focused on model evaluation, RAG systems, and agent-based applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/remote, seed 700112
+
+Education
+Vietnam National University, Hanoi – Jan 2022 – Dec 2024, PhD in Natural Language Processing, GPA 3.6/4.0
+
+Technical Skills
+LLM Frameworks: Hugging Face Transformers, PyTorch, Llama.cpp
+Model Evaluation: BLEU, ROUGE, perplexity, human evaluation (5-point scale), A/B testing
+RAG & Retrieval: FAISS, Chroma, retrieval-augmented generation pipelines
+Agents & Tool Calling: LangChain, AutoGPT, tool orchestration with prompt engineering
+MLOps: MLflow, Docker, GitHub Actions, AWS S3, EKS, CI/CD pipelines
+Languages: Python, SQL, Bash
+
+Experience
+NexaAI Solutions, Remote LLM Engineer, Dec 2024 – Present
+- Built a RAG pipeline for Vietnamese customer support using FAISS and BERT-based encoders, reducing response latency by 35% and improving factual accuracy by 28% (measured via human evaluation of 500 queries)
+- Designed a tool-calling agent for automated bug triage using LangChain and PyTorch-based NLP models, reducing mean time to resolution by 40% in internal testing (500+ tickets processed)
+- Implemented model evaluation scripts in PyTorch for a fine-tuned Vietnamese summarization model, achieving 12% improvement in ROUGE-L and 18% lower perplexity than baseline on 10k document samples
+- Containerized and deployed a model serving pipeline on AWS EKS with MLflow tracking, reducing deployment time by 50% and enabling reproducible experiments
+
+AI Research Lab (Intern), Ho Chi Minh City, Jun 2023 – Aug 2023
+- Developed a lightweight LLM agent for code generation using tool calling, trained on 30k GitHub code snippets; achieved 62% code correctness in unit test cases (measured via automated testing suite)
+- Evaluated multiple retrieval strategies in a RAG setup for technical documentation, identifying a hybrid approach that increased retrieval relevance by 30% (measured via precision@10)
+
+Projects
+Vietnamese RAG Assistant | Hugging Face Transformers, FAISS, LangChain, PyTorch
+- Built a retrieval-augmented system for Vietnamese legal documents with 92% document relevance and 4.2/5 average human evaluation score on 800 queries
+
+Agent-Based Task Planner | LangChain, PyTorch, Python
+- Created a workflow agent that plans and executes multi-step tasks (e.g., data cleaning, analysis) using tool calls, achieving 78% success rate in 200 test cases
+
+Achievements
+Completed PhD in NLP after two years, focusing on low-resource LLMs in Southeast Asian languages
+Led the internal RAG evaluation framework at NexaAI, adopted across three product teams

@@ -1,0 +1,37 @@
+user_id: rsyn:0089
+stage: exp_0_2   (0-2 years of work)
+country: CA   (based in Toronto; remote-only market)
+target: machine learning scientist roles that are fully remote, focusing on scalable A/B testing and model deployment in real-world product environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/remote, seed 700088
+
+Education
+University of Toronto, Toronto, ON  Sep 2022 – May 2026, BSc in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Machine Learning: XGBoost, scikit-learn, random forests, logistic regression, gradient boosting
+Programming: Python, R, SQL, Bash
+Data & Analytics: A/B testing frameworks, experiment design, statistical hypothesis testing, data validation
+Tools & Platforms: Git, Jupyter, Google Colab, AWS S3, AWS EC2, Google Cloud Platform
+Statistical Methods: confidence intervals, p-values, power analysis, funnel analysis
+
+Experience
+ScaleAI Inc., Data Scientist Intern, Remote, Jun 2024 – Aug 2024
+- Designed and executed an A/B test to evaluate the impact of a new onboarding flow on user activation, increasing conversion by 12% (from 38% to 42%) across 5000 active users in 4 weeks
+- Built a monitoring dashboard in Python and R to track experiment performance and model drift, reducing manual review time by 30% for the product team
+- Conducted a power analysis to determine sample size for future experiments, resulting in more efficient testing cycles with 20% fewer users needed per test
+
+Data Analytics Lab, Data Science Assistant, Toronto, ON, Sep 2023 – May 2024
+- Developed a feature engineering pipeline in Python using scikit-learn to predict user churn for a SaaS product, improving model accuracy by 15 points (from 72% to 87%) on a test dataset of 20,000 records
+- Wrote SQL queries to extract and clean user behavior data from a PostgreSQL database, enabling faster access to downstream analytics used by product managers
+- Collaborated with UX designers to translate usability insights into measurable A/B test hypotheses, leading to three successful experiments focused on form simplification
+
+Projects
+User Retention Prediction Model | Python, scikit-learn, SQL, Pandas
+- Built a XGBoost model to predict 30-day churn risk using 15 user behavior features from a dataset of 50,000 accounts, achieving an AUC of 0.84 and reducing false negatives by 25% compared to baseline
+
+A/B Testing Framework | R, SQL, Git, Shiny
+- Created a reusable R package to automate experiment setup, data collection, and statistical analysis for small teams; used in three internal product tests with consistent results and 50% faster execution time
+
+Achievements
+Successfully led the first end-to-end A/B test from hypothesis to deployment in a remote-first startup environment
+Received recognition for the most impactful experiment in the Data Analytics Lab’s summer internship program

@@ -1,0 +1,37 @@
+user_id: rsyn:0354
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Austin)
+target: data engineering roles involving ETL pipelines, data modeling, and cloud-based data warehousing, especially on AWS and BigQuery
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_2_5/US, seed 700353
+
+Education
+Texas State University, San Marcos, TX  Sep 2022 – May 2024, Bachelor of Science in Psychology, GPA 3.4
+
+Technical Skills
+Cloud & Platforms: AWS Glue, AWS S3, AWS IAM, BigQuery, Google Cloud Storage
+Languages: Python, SQL, Bash
+Data & Modeling: Data modeling (star schema, dimensional design), ETL pipeline development, data quality validation
+Tools: Apache Airflow, AWS Lambda, AWS CloudWatch, Git, Jupyter Notebooks
+DevOps & CI/CD: Terraform (basic), Docker (containerization), CI/CD workflows
+
+Experience
+UrbanFlow Analytics, Austin, TX  Jan 2024 – Present
+Data Engineer
+- Built and maintained an ETL pipeline in AWS Glue that ingests 500M+ daily user interactions from mobile app logs, reducing data processing time by 40% and enabling real-time dashboard reporting for product teams
+- Designed a star schema data model for user behavior data, improving query performance by 60% in BigQuery and reducing report generation time from 15 to 5 minutes
+- Automated data validation checks using Python scripts in Airflow, catching 95% of data anomalies before they reached production analytics
+- Collaborated with data scientists to standardize data formats across 10+ source systems, reducing data ingestion errors by 70%
+
+DataSage Inc., Austin, TX  Jun 2023 – Dec 2023 (contract)
+Junior Data Engineer
+- Developed a Python-based ETL script to migrate legacy CSV data to BigQuery, processing 10M+ records with 99.9% accuracy and zero data loss
+- Implemented AWS Lambda functions to trigger daily data syncs between S3 and BigQuery, cutting manual processing time from 8 hours to under 15 minutes
+- Documented data lineage and transformation logic in Confluence, improving team onboarding time by 30%
+
+Projects
+Real-Time User Engagement Pipeline | Python, AWS Glue, BigQuery, S3
+- Processed 10M+ daily app events from JSON logs, extracted key metrics (session duration, feature usage), and stored them in BigQuery with partitioning by date and region
+
+Achievements
+Reduced data pipeline failure rate from 12% to under 2% over 6 months
+Achieved 100% data completeness for user activity tables after redesigning schema and validation logic

@@ -1,0 +1,32 @@
+user_id: rsyn:0136
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Berlin)
+target: computer vision engineer roles focusing on model fine-tuning and deployment in real-world applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/DE, seed 700135
+
+Education
+Technical University of Berlin, Berlin, DE  Sep 2023 – Jun 2025, MSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Machine Learning: PyTorch, Hugging Face Transformers, LoRA fine-tuning, MLOps, model evaluation, data augmentation
+Computer Vision: CNNs, object detection, image classification, segmentation, YOLOv8, OpenCV
+Tools & Platforms: Git, Docker, Kubernetes, AWS S3, SageMaker, GitHub Actions, MLflow
+Languages: Python, Bash, SQL
+DevOps: CI/CD pipelines, logging, monitoring, automated testing
+
+Experience
+VisionAI GmbH, Berlin, DE  Jan 2025 – Present
+ML Engineer (Junior), Berlin, DE
+- Built a fine-tuned YOLOv8 model using LoRA on a custom dataset of 12,000 industrial defect images, achieving 94.2%  and reducing false positives by 28% compared to the base model
+- Deployed the model via a MLOps pipeline on AWS SageMaker with Docker and GitHub Actions, enabling real-time inference on edge devices with <150ms latency
+- Automated data pipeline using PyTorch Lightning and MLflow for logging metrics and model versions, reducing manual checks by 40% and improving reproducibility
+- Collaborated with product team to implement a feedback loop where human annotations were used to refine the model, increasing annotation accuracy by 18% over 3 months
+
+Project
+UrbanTrafficDetector | PyTorch, Hugging Face, OpenCV, Pandas
+- Developed a real-time traffic sign detection system using a fine-tuned ResNet-50 model trained on 4,000 annotated urban images, achieving 91.3% accuracy on a test set of 1,000 images
+- Applied data augmentation with random rotation and brightness shifts to improve model robustness, reducing overfitting by 22%
+
+Achievements
+Improved model inference speed by 30% through quantization and optimized model loading in production
+First junior engineer at VisionAI GmbH to independently deploy a fine-tuned vision model in production using full MLOps lifecycle

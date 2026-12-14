@@ -1,0 +1,26 @@
+user_id: hypo:gb_security_senior
+stage: exp_5_10   (7 years of full-time work)
+country: GB   (based in London; British citizen)
+target: Senior security engineer / application security / cloud security roles (AppSec, threat modelling, AWS security, detection engineering); senior level; London hybrid or remote UK
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+University of Manchester, 2015 – 2019, Master of Engineering in Computer Science
+Languages: English (native)
+Certifications: OSCP, AWS Certified Security – Specialty
+
+Technical Skills
+Security: application security, secure code review, threat modelling (STRIDE), penetration testing, SAST/DAST (Semgrep, Burp Suite), detection engineering (Sigma, Splunk), incident response
+Cloud: AWS (IAM, GuardDuty, Security Hub, KMS), Terraform, Kubernetes security, container scanning
+Programming: Python, Go, TypeScript (reading/review), Bash
+
+Experience
+Fernpay Ltd, Senior Security Engineer, London, Mar 2023 – Present
+- Lead the AppSec programme for 25 engineering teams: threat models for new services, Semgrep rules in CI and a security champions group
+- Built AWS guardrails (SCPs, IAM Access Analyzer, GuardDuty to Splunk detections) across 80 accounts
+- Led incident response for two credential-leak incidents with full post-incident reviews
+
+Orbitel Telecom, Security Engineer, London, Sep 2019 – Feb 2023
+- Performed web and API penetration tests and secure code reviews; triaged the bug bounty programme
+- Wrote Python tooling to automate vulnerability scanning of 1,200 hosts and report findings to owners

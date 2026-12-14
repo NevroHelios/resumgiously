@@ -1,0 +1,36 @@
+user_id: rsyn:0267
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in San Francisco)
+target: Looking for opportunities in ML/AI engineering or backend systems with strong scalability and data pipelines, especially in cloud-native environments using gRPC and Kubernetes
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/US, seed 700266
+
+Education
+Stanford University, Stanford, CA  Sep 2017 – Jun 2021, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Cloud & Infrastructure: Kubernetes, Docker, AWS (ECS, S3, Lambda), GCP (Cloud Run, BigQuery), Terraform
+Backend & APIs: gRPC, REST, Node.js, Python, Go, Redis
+Databases: PostgreSQL, Cassandra, MongoDB
+DevOps & Tooling: CI/CD (GitLab CI, GitHub Actions), Prometheus, Grafana, Helm, ArgoCD
+ML & Data: PyTorch, scikit-learn, TensorFlow, Pandas, NumPy, Spark (basic), feature engineering
+
+Experience
+ScaleAI Inc., Senior Backend Engineer, San Francisco, CA  Jan 2022 – Present
+- Built and deployed a microservices-based recommendation engine using gRPC and Kubernetes, reducing API latency by 40% and improving user engagement by 18% across 12 million monthly active users
+- Led migration of legacy monolith to 14 microservices on Kubernetes, achieving 99.95% service availability and cutting deployment times from 45 minutes to under 5 minutes
+- Designed a PostgreSQL-based analytics layer with partitioning and indexing optimizations that reduced query times from 8 seconds to under 200ms for real-time user behavior reporting
+- Implemented service mesh with Istio to manage traffic routing, authentication, and observability, improving error rate visibility by 70% and reducing incident response time by 60%
+
+Nexora Systems, Backend Engineer, Remote  Jun 2019 – Dec 2021
+- Engineered a real-time data ingestion pipeline using Python and gRPC that processed 1.2 million events per minute from IoT devices, reducing data loss to <0.01%
+- Developed a scalable authentication service using JWT and OAuth2, supporting 500K+ active users with <50ms average login latency
+- Integrated PostgreSQL with TimescaleDB for time-series analytics, enabling hourly trend reporting with sub-second query performance
+
+Projects
+ML-Predictive-Log-Analyzer | Python, PyTorch, PostgreSQL, gRPC
+- Built a model to predict server log anomalies using LSTM networks trained on 3 years of system logs, achieving 89% accuracy in detecting out-of-bounds behavior and reducing alert fatigue by 40%
+
+Achievements
+Reduced backend service downtime by 60% over 3 years through proactive monitoring and service health automation
+Recognized as "Top Contributor to System Scalability" at ScaleAI in 2024
+Published a case study on Kubernetes resource optimization for high-traffic gRPC services in the DevOps Journal (2023)

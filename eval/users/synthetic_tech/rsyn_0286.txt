@@ -1,0 +1,31 @@
+user_id: rsyn:0286
+stage: exp_0_2   (0-2 years of work)
+country: ES   (based in Madrid)
+target: Data Engineer roles with opportunities to work on machine learning pipelines, or transitioning into ML/AI engineering with data infrastructure experience
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/ES, seed 700285
+
+Education
+University of Madrid, Madrid ES 2022 – 2024, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+ETL & Data Pipelines: AWS Glue, Apache Airflow, Apache Spark, SQL (PostgreSQL, BigQuery), AWS S3, AWS IAM, AWS Lambda
+Data Storage & Warehousing: BigQuery, Redshift, Delta Lake
+Scripting & Automation: Python (Pandas, PySpark), Bash, Git
+Monitoring & Orchestration: Airflow DAGs, CloudWatch, Sentry (error tracking)
+ML Integration: Scikit-learn, TensorFlow Lite (side projects), PyTorch (exploratory)
+
+Experience
+DataFlow Solutions, Madrid ES Remote 2024 – Present
+Data Engineer (Junior)
+- Built an end-to-end ETL pipeline using AWS Glue and Airflow to ingest 10M+ daily user session logs from mobile apps, reducing data processing time by 40% and lowering compute costs by 25% through optimized partitioning and job scheduling.
+- Developed a Spark-based daily batch job that processes 500M rows of transactional data from S3 to BigQuery, improving query performance by 35% with partitioning and column pruning.
+- Automated data quality checks using Python scripts and Airflow triggers, reducing manual validation effort by 60% and catching 95% of data anomalies before ingestion.
+- Collaborated with ML engineers to prepare feature sets from user behavior data, enabling a downstream model to achieve 12% higher accuracy in user churn prediction.
+
+Projects
+SmartCity Analytics Pipeline | Python, PySpark, Airflow, BigQuery
+- Processed 1.2M daily sensor readings from Madrid’s public transport network using PySpark, storing data in partitioned Delta tables and enabling real-time query performance of up to 2 seconds for top 100 queries.
+
+Achievements
+Successfully delivered a scalable data pipeline that supports daily ingestion of over 10 million events with 99.8% reliability.
+Completed two personal ML side projects involving time-series forecasting and customer segmentation using real-world retail data.

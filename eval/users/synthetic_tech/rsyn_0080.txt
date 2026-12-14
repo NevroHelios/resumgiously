@@ -1,0 +1,35 @@
+user_id: rsyn:0080
+stage: year_1   (1st-2nd year student)
+country: US   (based in Atlanta)
+target: SOC analyst roles focused on network and cloud security monitoring, incident detection, and threat analysis using real-time log data and automated response tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/year_1/US, seed 700079
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2024 – Expected May 2029, Bachelor of Science in Computer Science, GPA: 3.74
+
+Technical Skills
+Network Security: TCP/IP, DNS, DHCP, firewall rules, packet analysis, Nmap, Wireshark
+Cloud Security: AWS (VPC, IAM, S3, CloudTrail), Azure Security Center, cloud access security brokers
+Threat Intelligence & Compliance: OWASP Top 10, MITRE ATT&CK, CIS Controls, NIST SP 800-53
+Incident Response: SIEM (Splunk, ELK), log correlation, threat hunting, playbooks, RCA documentation
+Scripting & Automation: Python (Pandas, logging), Bash, PowerShell, basic automation for log parsing
+
+Experience
+Atlanta CyberStart, Intern, Remote, Jan 2026 – Mar 2026
+- Analyzed 200+ daily logs from AWS VPC and EC2 instances using Splunk, identifying 3 anomalous login patterns that matched OWASP Top 10 authentication flaws
+- Automated daily vulnerability scan reports by parsing Nmap output in Python, reducing report generation time from 4 hours to 15 minutes
+- Assisted in drafting a preliminary incident response playbook for misconfigured S3 buckets, which was later used by the team during a real incident in May 2026
+
+Projects
+SecureFlow Network Monitor | Python, Splunk, AWS VPC, ICMP, TCP
+- Built a lightweight network monitoring tool that tracks packet loss and latency between 5 internal subnets in a simulated campus network; reduced false positives in detection by 30% through rule tuning
+- Integrated real-time alerts with Splunk, achieving 95% detection rate for port scans within 2 minutes of occurrence
+
+CloudShield – AWS Security Audit Tool | AWS, Python, CloudTrail, IAM
+- Developed a script to parse CloudTrail logs and flag unauthorized API calls (e.g., S3 object deletion or EC2 instance termination) across 3 AWS accounts; detected 12 high-risk actions over a 30-day test period
+- Added rate-limiting checks to prevent false alarms from repeated API calls, improving signal-to-noise ratio by 40%
+
+Achievements
+Recognized as top student in Georgia Tech’s Cybersecurity Coursework Symposium 2026
+Received Dean’s List for two consecutive semesters in computer science and cybersecurity electives
+Led a team of 4 in a hackathon where the team won second place for a cloud-based incident detection system using open-source tools

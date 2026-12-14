@@ -1,0 +1,36 @@
+user_id: rsyn:0071
+stage: new_grad   (graduated 2026)
+country: US   (based in Austin)
+target: Entry-level data analyst roles focusing on data visualization, statistical analysis, and business insights using Tableau and Power BI, ideally in a growing tech or analytics-driven company in Austin or remote with U.S. operations
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/new_grad/US, seed 700070
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2022 – May 2026, Bachelor of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Data Visualization: Tableau, Power BI, matplotlib, seaborn
+Programming: Python (pandas, numpy, scikit-learn, requests), SQL (PostgreSQL, SQLite)
+Statistics & Analytics: hypothesis testing, regression analysis, descriptive statistics, A/B testing fundamentals
+Data Wrangling & ETL: pandas, Excel (advanced), Unix shell basics
+Tools & Platforms: Google Colab, Jupyter Notebooks, Git, Microsoft 365
+
+Experience
+Austin Data Insights Inc., Intern Data Analyst, Austin, TX Sep 2024 – Dec 2024
+- Built a Tableau dashboard tracking monthly sales performance across three regional branches, reducing manual reporting time by 40% for the sales team
+- Conducted a statistical analysis of customer churn using logistic regression, identifying two key predictors (customer tenure and support ticket frequency) with 82% accuracy in prediction
+- Created automated Python scripts to clean and standardize 500+ customer records from CSV files, improving data consistency and reducing errors by 30%
+
+Capstone Project, University of Texas at Austin, May 2026
+- Designed a Power BI dashboard for a fictional local nonprofit tracking volunteer engagement and program impact, enabling real-time monitoring of participation trends and event success rates
+- Analyzed 12 months of volunteer sign-up data using Python and statistical modeling to identify peak engagement times and demographic patterns, resulting in a 15% increase in targeted outreach efficiency
+
+Personal Projects
+Retail Sales Forecasting | Python, pandas, statsmodels, Jupyter
+- Developed a simple time-series forecasting model using ARIMA on 18 months of monthly store sales data, achieving a 12% accuracy in predicting next-month sales for a mid-sized retail chain
+
+Student Analytics Club, UT Austin, 2024–2026
+- Led a team of 5 students in building a data-driven pitch deck for a student-run food truck startup, using Tableau to visualize foot traffic and revenue trends from campus events
+
+Achievements
+Recognized as Top Performer in the UT Austin Data Science Capstone Competition
+Recipient of the Austin Student Innovation Grant for a student-led data project on local public transit usage

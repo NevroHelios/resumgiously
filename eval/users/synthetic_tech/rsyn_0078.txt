@@ -1,0 +1,36 @@
+user_id: rsyn:0078
+stage: exp_5_10   (5-10 years of work)
+country: KE   (based in Nairobi; remote-only market)
+target: remote software engineer roles focused on full-stack development with scalable backend systems and real-time frontend experiences
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_5_10/remote, seed 700077
+
+Education
+Jomo Kenyatta University of Agriculture and Technology, Nairobi 2018 – 2022, Bachelor of Science in Computer Science, Cumulative GPA: 3.7/4.0
+
+Technical Skills
+Frontend: TypeScript, React, Next.js, Tailwind CSS, Redux, Zustand
+Backend: Node.js, Express, GraphQL, Apollo Server, REST APIs
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, CloudFront, ECS), Docker, Kubernetes (basic), CI/CD (GitHub Actions)
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, Jest, Cypress, Postman, Swagger, Figma
+Competitive Programming: LeetCode (700+ problems), Codeforces (350+ contests), HackerRank (consistent top 10% in algorithm challenges)
+
+Experience
+TechNex Solutions, Senior Full-Stack Engineer, Remote 2023 – Present
+- Architected a real-time inventory tracking system using React and GraphQL, reducing frontend data load time by 60% and improving dashboard responsiveness from 4.2s to 1.1s under 10k concurrent users
+- Led migration of a monolithic Node.js backend to microservices on AWS ECS, cutting service downtime by 90% and reducing deployment time from 45 minutes to 8 minutes
+- Implemented a GraphQL schema with caching layer using Redis, reducing API response latency by 55% and decreasing database load by 40% during peak sales periods
+- Built a role-based access control system with JWT and role policies, improving security compliance by 100% in internal audits
+
+Aurora Labs, Full-Stack Engineer, Nairobi 2020 – 2023
+- Developed a customer onboarding platform with React and TypeScript that reduced form completion time by 35% and increased conversion from 3.2% to 5.1%
+- Integrated AWS S3 and CloudFront for media storage and delivery, cutting image load times by 70% and reducing bandwidth costs by $12k annually
+- Designed and deployed a scalable backend with PostgreSQL and Express, supporting 50k monthly active users with 99.9% uptime
+
+Projects
+E-Commerce Analytics Dashboard | React, TypeScript, GraphQL, PostgreSQL, D3.js
+- Built a real-time analytics dashboard for retail clients, visualizing sales trends and inventory metrics with sub-second refreshes using WebSocket streaming
+
+Competitive Programming Achievements
+Ranked in top 10% on Codeforces for 3 consecutive years, solving 300+ problems in algorithms, data structures, and dynamic programming
+Won the East Africa Regional Programming Contest 2022 with a time-based solution for a graph traversal problem that processed 1 million nodes in under 10 seconds

@@ -1,0 +1,30 @@
+user_id: rsyn:0269
+stage: new_grad   (graduated 2026)
+country: ES   (based in Seville)
+target: product analyst roles, preferably remote or hybrid, focused on consumer behavior and product performance metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/new_grad/ES, seed 700268
+
+Education
+Universidad de Sevilla, Seville, ES  September 2024 – June 2026, Bachelor of Science in Economics, GPA 3.6/4.0
+
+Technical Skills
+Data Visualization: Tableau, Looker, Power BI
+Data Analysis & Statistics: SQL, descriptive statistics, regression analysis, hypothesis testing
+Data Manipulation & Cleaning: Excel (VLOOKUP, pivot tables, macros), Python (pandas, basic data wrangling)
+Data Modeling: relational databases, SQL schema design, entity-relationship diagrams
+Project Management & Collaboration: Jira, Confluence, GitHub (for documentation and version control)
+
+Experience
+Data Analytics Intern, StartUpLab Solutions, Remote  June 2025 – August 2025
+- Built a monthly product usage dashboard in Looker to track user engagement by feature, reducing reporting time from 4 days to 1 day for product managers
+- Analyzed funnel drop-off data across three user flows using SQL and basic statistics, identifying a 22% drop in conversion at step 3, leading to a redesigned onboarding flow tested in beta
+- Created a pivot table in Excel to compare feature adoption by region, which helped prioritize localization efforts for the Spanish market
+- Collaborated with product team to define KPIs for a new app feature, aligning on 4 core metrics: active users, session duration, feature completion rate, and retention at 7 days
+
+Thesis Project | Consumer Behavior in Mobile Apps
+- Conducted a case study on mobile app retention in Spain using a dataset of 10,000 user sessions; used SQL to extract and clean daily activity logs, then applied descriptive statistics to identify key behavioral patterns
+- Developed a Tableau dashboard showing retention trends by age group, device type, and app usage frequency, which was presented to faculty and used in a student workshop on product analytics
+
+Achievements
+Completed a full data-to-dashboard project from raw data collection to stakeholder presentation in under 6 weeks
+Earned top 10% in a university-led data analytics bootcamp focused on product analytics and user behavior

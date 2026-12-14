@@ -1,0 +1,30 @@
+user_id: rsyn:0022
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Seattle)
+target: looking for data scientist or computer vision engineer roles, preferably remote or hybrid, with a focus on applied ML and real-world model deployment
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/US, seed 700021
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2025, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Machine Learning: PyTorch, Hugging Face Transformers, RAG, model evaluation (precision, recall, F1, AUC), cross-validation, hyperparameter tuning
+MLOps: MLflow, Docker, GitHub Actions, Kubernetes (basic), ONNX model conversion and optimization
+Data & Tools: Pandas, NumPy, Scikit-learn, SQL, Jupyter, Git, Linux
+Computer Vision: OpenCV, image preprocessing, object detection pipelines, dataset augmentation
+Cloud & Infrastructure: AWS (S3, EC2, SageMaker), Google Cloud (AI Platform), remote GPU access
+
+Experience
+NeuralEdge AI, Seattle, Remote, Jan 2024 – Present
+- Built a RAG pipeline using Hugging Face Transformers and FAISS for customer support query answering, reducing response time by 40% and increasing user satisfaction scores from 3.2 to 4.5/5 in internal testing
+- Containerized a PyTorch-based image classification model using Docker and ONNX for deployment on AWS SageMaker, achieving 92% inference speed improvement and reducing memory usage by 18%
+- Designed and executed A/B tests to evaluate model performance on a dataset of 20k labeled images, identifying a 12% improvement in detection accuracy through hyperparameter optimization using Optuna
+- Integrated automated model monitoring via MLflow to track drift and performance degradation, alerting team to data shifts within 15 minutes of detection
+
+Side Project: Wildlife Detection in Urban Areas | PyTorch, OpenCV, Hugging Face, YOLOv8, Google Colab
+- Developed a computer vision model to detect rare bird species in urban camera trap images, trained on 12,000 annotated images from public datasets and local parks, achieving 89% mAP on test set with 95% precision on target species
+- Implemented data augmentation and transfer learning from pre-trained models, reducing training time by 30% and improving model robustness to lighting variation
+
+Achievements
+Completed 3 successful end-to-end ML projects from data collection to deployment with measurable performance gains
+Recognized as top contributor in internal AI hackathon for innovative RAG use case in customer service automation

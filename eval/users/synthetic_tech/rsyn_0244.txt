@@ -1,0 +1,36 @@
+user_id: rsyn:0244
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in Bristol)
+target: Machine learning scientist roles focusing on scalable model development and real-world data analysis
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_3_4/UK, seed 700243
+
+Education
+University of Bristol, Bristol, UK  Sep 2022 – Sep 2027, BSc in Computer Science, First Class Honours (predicted)
+
+Technical Skills
+Machine Learning: PyTorch, scikit-learn, XGBoost, hyperparameter tuning, model evaluation (AUC, F1, RMSE)
+Programming: Python (Pandas, NumPy, Matplotlib, Seaborn), SQL (advanced queries, joins, window functions)
+Data & Systems: Git, Jupyter Notebooks, AWS S3, Docker, cloud computing basics
+Statistics: Bayesian inference, regression analysis, hypothesis testing, confidence intervals
+Tools: Google Colab, VS Code, Google Analytics, Tableau (basic)
+
+Experience
+Bristol Data Lab, Intern – Data Science, Bristol, UK  Jun 2026 – Aug 2026
+- Built a PyTorch-based time-series forecasting model for retail demand using 18 months of sales data, achieving 92% accuracy on test sets and reducing inventory overstock by 14% compared to baseline models.
+- Developed a SQL query pipeline that extracted and cleaned data from 5 internal tables, reducing data processing time by 30% and enabling faster model iteration.
+- Implemented a model monitoring script in Python that logs prediction drift and alert thresholds, improving team response time to data shifts by 50%.
+
+UrbanSense Ltd, Project Intern – ML Development, Remote  Jan 2026 – Apr 2026
+- Designed and trained a convolutional neural network (CNN) to classify urban noise patterns from audio recordings, achieving 89% accuracy on a dataset of 12,000 labeled samples.
+- Integrated model outputs into a dashboard using Tableau, enabling field engineers to identify noise hotspots with a 25% improvement in response planning.
+
+Projects
+Urban Noise Classifier | PyTorch, Python, SQL, Audio Processing
+- Collected and preprocessed 12,000 audio clips from public parks and streets, annotated for noise type (traffic, construction, birdsong), and trained a CNN using transfer learning from ResNet50, reducing false positives by 22% over baseline.
+
+Retail Demand Forecasting | PyTorch, Pandas, SQL, Time Series Analysis
+- Engineered a monthly demand forecasting model using LSTM networks on 18 months of store-level sales data from 30 UK retail locations, achieving a 91% R² on out-of-sample validation and improving forecast precision by 18% over simple ARIMA models.
+
+Achievements
+Ranked top 10% in the University of Bristol’s annual data science competition for model robustness and interpretability
+Led a team of three undergraduates to develop a winning prototype for a smart city traffic prediction tool at the regional hackathon in 2025

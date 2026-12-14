@@ -1,0 +1,38 @@
+user_id: rsyn:0395
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Austin)
+target: moving into ML/AI engineering roles with a focus on scalable predictive systems, while remaining open to impactful software engineering positions in remote or hybrid settings
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700394
+
+Education
+Texas A&M University, College Station 2020 – 2024, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: TypeScript, PHP, Laravel, Node.js, Express
+Frontend Development: Next.js, React, Tailwind CSS
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, ECS), Docker, Kubernetes, CI/CD (GitHub Actions, Jenkins)
+Data & AI: Pandas, NumPy, scikit-learn, PyTorch, Jupyter, SQL, Git
+Tools & Practices: REST APIs, GraphQL, Git, Agile, Postman, Firebase
+
+Experience
+DataFlow Inc., Senior Full-Stack Engineer, Austin, Remote 2023 – Present
+- Built a real-time analytics dashboard using Next.js and TypeScript that reduced report generation time from 15 minutes to under 30 seconds for 200+ active users
+- Containerized and deployed a Laravel microservice on AWS ECS that processed 50,000+ API requests per day with 99.4% uptime and 40% lower latency than the legacy system
+- Automated deployment pipelines with GitHub Actions, reducing release cycle from 4 days to 12 hours and cutting deployment errors by 70%
+- Integrated AWS S3 with Laravel to store and serve large user-uploaded files, handling 10TB of data with a 98% retrieval success rate
+
+NexaTech Solutions, Full-Stack Engineer, Austin, Remote 2021 – 2023
+- Developed a PHP-based e-commerce platform using Laravel with Stripe integration, increasing average order value by 18% and reducing checkout abandonment to 2.1%
+- Migrated legacy monolith to modular services using Next.js and Node.js, cutting frontend load time by 35% and improving mobile performance by 40%
+- Implemented automated testing and CI/CD workflows, reducing bug detection time by 50% and increasing test coverage from 60% to 89%
+
+Projects
+SmartCrop Predictor | Python, PyTorch, Pandas, AWS S3
+- Trained a convolutional neural network on 15,000 labeled crop images to predict yield with 89% accuracy, reducing manual inspection time by 70% in a pilot farm case
+
+Customer Churn Analyzer | Python, scikit-learn, PostgreSQL, Matplotlib
+- Built a classification model using logistic regression and random forests to predict churn with 84% precision, helping a SaaS client reduce churn by 12% in 3 months
+
+Achievements
+Reduced deployment cycle time by 75% through automation and infrastructure improvements
+Received internal innovation award for the SmartCrop Predictor project in 2024

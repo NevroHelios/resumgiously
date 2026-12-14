@@ -1,0 +1,39 @@
+user_id: rsyn:0190
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Chicago)
+target: embedded software engineer roles focusing on automotive or industrial IoT systems with real-time requirements and low-level hardware integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_2_5/US, seed 700189
+
+Education
+University of Strasbourg, Strasbourg, France  May 2021 – May 2023, Master of Science in Electrical Engineering, GPA 3.7/4.0
+
+Technical Skills
+Microcontrollers: ARM Cortex-M4, Cortex-M7, Cortex-M0+
+Communication Interfaces: I2C, SPI, UART, CAN, LIN
+Real-Time Systems: FreeRTOS, Zephyr, RTXC, RTOS task scheduling, priority inheritance
+Hardware Abstraction: Device drivers, peripheral configuration, interrupt handling, DMA
+FPGA & Hardware Design: Verilog, FPGA-based signal conditioning, state machine implementation
+AUTOSAR: RTE, BSW modules, MCAL, CAN driver integration, ECUs
+Tools: Keil MDK, IAR Embedded Workbench, VS Code, Git, JTAG, Logic Analyzer
+
+Experience
+AeroSense Technologies, Chicago, IL  June 2023 – Present
+Embedded Software Engineer
+- Developed low-level device drivers for ARM Cortex-M7-based ECU units, reducing boot time by 42% and improving sensor read consistency from 88% to 99.3% under load
+- Integrated SPI-based sensor arrays into a real-time monitoring system for industrial motors, enabling sub-5ms response times and reducing false alarms by 60%
+- Collaborated with FPGA team to implement a state machine in Verilog for signal filtering, improving data throughput by 28% and reducing jitter in motor feedback by 18%
+- Ported legacy FreeRTOS application to Zephyr, achieving 95% compatibility with existing modules and cutting memory footprint by 14%
+
+NexaCom Systems, Chicago, IL  March 2022 – May 2023
+Junior Embedded Engineer
+- Built a UART-based communication layer for a temperature and humidity monitoring system deployed in 120+ warehouse units, improving data reliability from 72% to 96%
+- Implemented I2C bus arbitration logic to handle multiple sensors on shared buses, reducing conflicts by 35% and increasing system uptime to 99.2%
+- Supported AUTOSAR MCAL integration for a dashboard module, enabling dynamic configuration of CAN messages and reducing message overhead by 22%
+
+Projects
+Smart Motor Feedback System | ARM Cortex-M7, FreeRTOS, I2C, Verilog
+- Designed a real-time feedback loop using a sensor array and FPGA-based signal conditioning to detect vibration anomalies in DC motors, achieving 97% anomaly detection accuracy in lab trials
+
+Achievements
+Successfully delivered a real-time motor monitoring system used in 10+ industrial facilities across Midwest manufacturing zones
+Reduced sensor data latency from 12ms to under 3ms in high-traffic environments through optimized interrupt handling and DMA usage

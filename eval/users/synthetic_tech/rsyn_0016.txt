@@ -1,0 +1,32 @@
+user_id: rsyn:0016
+stage: new_grad   (graduated 2026)
+country: US   (based in Boston)
+target: applied scientist roles focused on building scalable NLP and recommender systems with real-world performance metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/new_grad/US, seed 700015
+
+Education
+Massachusetts Institute of Technology, Cambridge, MA  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.82
+
+Technical Skills
+Natural Language Processing: BERT, RoBERTa, sentence-transformers, spaCy, fine-tuning, zero-shot classification
+Recommender Systems: collaborative filtering, matrix factorization, hybrid ranking, A/B testing frameworks
+Vector Databases: Pinecone, Weaviate, FAISS, similarity search optimization
+Model Evaluation: precision, recall, F1, AUC-ROC, mean average precision (MAP), calibration, bias detection
+Computer Vision: ResNet, EfficientNet, object detection, image classification pipelines
+
+Experience
+NeuralFlow Inc., Boston, MA Remote, Jan 2025 – May 2025
+- Built a real-time recommendation engine for e-commerce products using a hybrid collaborative filtering and content-based model, improving click-through rate by 18% and reducing latency to under 200ms at scale of 1.2M user sessions per day
+- Implemented a model evaluation pipeline using custom metrics (MAP@10, precision@k) to track ranking quality, identifying and fixing top 3 bias sources in product category recommendations, reducing demographic imbalance by 32%
+
+Project: Personalized News Aggregation System | Python, PyTorch, Sentence-BERT, FAISS, PostgreSQL
+- Developed a personalized news feed using sentence embeddings to match user interests, achieving 89% mean average precision at k=10 across 100,000 user profiles with <500ms query response times
+- Stored and indexed 15M news articles in a vector database using FAISS with hierarchical clustering to reduce memory usage by 40% and enable fast semantic search
+
+Project: Anomaly Detection in Medical Imaging | Python, PyTorch, ResNet-50, OpenCV
+- Trained a CNN model on 12,000 chest X-rays to detect pneumonia, achieving 94% sensitivity and 91% specificity on a held-out test set; deployed in a local hospital pilot with 90% user acceptance
+- Integrated preprocessing pipeline with automated data augmentation to reduce overfitting and improve robustness across diverse imaging conditions
+
+Achievements
+Ranked top 10% in MIT’s AI Ethics and Fairness Challenge with a bias-aware NLP model for customer service chatbots
+Recipient of the MIT Undergraduate Research Fellowship in Applied Machine Learning

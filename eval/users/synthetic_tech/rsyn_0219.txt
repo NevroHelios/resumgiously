@@ -1,0 +1,40 @@
+user_id: rsyn:0219
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in San Francisco)
+target: Product engineer roles focused on building scalable backend services with modern APIs and full-stack capabilities, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700218
+
+Education
+Stanford University, Stanford, CA  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: Ruby on Rails, Python (Django, FastAPI), GraphQL, REST APIs
+DevOps & Infrastructure: Docker, Kubernetes (basic), GitHub Actions, AWS (EC2, S3, RDS)
+Databases: PostgreSQL, MongoDB, Redis
+Tooling: Git, Postman, Jira, Figma, Linux command line
+Testing & Monitoring: Jest, PyTest, Sentry, Prometheus (basic exposure)
+
+Experience
+Luminous Labs, Senior Full-Stack Engineer, Remote  Jan 2024 – Present
+- Built a real-time analytics dashboard using GraphQL and Python FastAPI that reduced data latency by 40% and improved frontend performance by 35% for 20K+ monthly active users
+- Containerized the legacy Rails service with Docker and Kubernetes, cutting deployment times from 45 minutes to under 8 minutes and reducing instance cost by 22%
+- Collaborated with product and UX teams to implement a user feedback ingestion pipeline that increased feature adoption by 18% within three months
+- Migrated 3 core APIs from Ruby on Rails to Python with improved scalability and reduced memory usage by 30%, supporting 5x higher concurrent requests
+
+Nexa Solutions, Full-Stack Engineer, San Francisco, CA  Jun 2022 – Dec 2023
+- Developed a subscription billing engine in Ruby on Rails with PostgreSQL and Redis, handling 100K+ monthly transactions with <0.5% error rate and 99.9% uptime
+- Integrated Stripe and payment webhooks using GraphQL to expose billing events to the frontend, reducing manual reconciliation time by 60%
+- Implemented automated testing and CI/CD pipelines with GitHub Actions, reducing bug escapes to production by 50% and increasing release frequency from 1/month to 2/month
+- Led the redesign of a legacy user profile service using Dockerized microservices, improving service response time from 800ms to 180ms for 500K+ users
+
+Projects
+Real-Time Notification Engine | Ruby on Rails, GraphQL, Redis, Docker
+- Created a scalable notification system using Redis for message queues and GraphQL for client-side filtering, delivering 100K+ notifications per day with <50ms latency
+
+API Gateway with Rate Limiting | Python (FastAPI), PostgreSQL, Redis
+- Designed a rate-limited API gateway that reduced abusive requests by 90% and prevented 150+ failed requests per day during peak traffic
+
+Achievements
+Reduced backend deployment cycle from 2 days to under 1 hour
+Improved API response time by 40% across three major services
+Built a monitoring system that reduced production incidents by 30% in Q2 2024

@@ -1,0 +1,35 @@
+user_id: rsyn:0316
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: AI research and software engineering roles involving LLMs, RAG systems, or computer vision pipelines—especially in scalable, real-world applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700315
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.78
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, RAG, LangChain, LangGraph, prompt engineering, fine-tuning, evaluation metrics
+Computer Vision: OpenCV, PyTorch, CNNs, object detection, image segmentation, dataset augmentation
+Low-Level Optimization: CUDA, PyTorch CUDA kernels, memory profiling, GPU utilization
+Systems & Infrastructure: Docker, Kubernetes (basic), Git, CI/CD pipelines, AWS EC2, S3
+Programming: Python, C++, Julia (for prototyping), bash scripting
+
+Experience
+Nexa AI Labs, Boulder, CO Remote  Jan 2024 – Jun 2024
+- Built a RAG pipeline for a legal document retrieval system using LangChain and a fine-tuned Llama 3-8B model, reducing average query latency from 8.2s to 1.3s with 92% retrieval accuracy on 100k+ legal cases
+- Designed a GPU-accelerated image preprocessing module using CUDA kernels in PyTorch, improving preprocessing throughput by 4.1x on 4K medical image batches
+- Integrated LangGraph to manage stateful query workflows, cutting redundant processing steps by 30% and reducing memory usage by 18%
+
+Project: Real-Time Anomaly Detection in Industrial Cameras | PyTorch, OpenCV, CUDA, Hugging Face
+- Developed a computer vision pipeline that detects equipment malfunctions in manufacturing lines using CNNs trained on 20,000 labeled video frames, achieving 94% F1-score on a test set of 5,000 frames
+- Implemented CUDA-optimized inference for real-time processing on NVIDIA RTX 4090 GPUs, enabling 45 FPS performance at 1080p resolution with <100ms latency per frame
+- Used Hugging Face Transformers to fine-tune a sentiment-aware model that flags abnormal behavior patterns in operator logs, improving early warning detection by 22%
+
+Project: Knowledge-Enhanced QA Assistant for Medical Students | LangChain, Llama 3, RAG, Pinecone
+- Engineered a RAG-based Q&A system that retrieves relevant medical literature from PubMed and institutional databases, achieving 89% factual accuracy in 10,000 test queries
+- Built a query routing system using LangGraph to prioritize patient-specific symptoms, reducing irrelevant search results by 60% and improving response relevance by 35%
+- Deployed the system on AWS with Docker and a simple web interface, serving 150+ daily requests with <2s average response time
+
+Achievements
+Ranked top 5% in the CU Boulder AI Competition for LLM-based code generation
+Selected for the Boulder AI Research Fellowship for student-led RAG innovation projects

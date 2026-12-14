@@ -1,0 +1,34 @@
+user_id: rsyn:0135
+stage: year_1   (1st-2nd year student)
+country: UK   (based in Leeds)
+target: software engineer roles, preferably in full-stack development with a focus on web applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_1/UK, seed 700134
+
+Education
+University of Leeds, Leeds, UK  Sep 2024 – Sep 2028, BEng in Computer Science, Second Class Upper Division (2:1)
+
+Technical Skills
+Frontend: Next.js, React, Tailwind CSS, TypeScript
+Backend: Node.js, Express, REST APIs
+DevOps & Cloud: Docker, AWS (EC2, S3, Lambda), GitHub Actions
+Databases: PostgreSQL, MongoDB
+Tools: Git, VS Code, Figma (for UI prototyping), Postman
+
+Experience
+Leeds Tech Startup Inc., Junior Developer, Leeds, UK  Jan 2026 – Mar 2026
+- Built a real-time dashboard for tracking energy consumption using Next.js and Node.js, reducing load time by 40% compared to the initial prototype
+- Containerized the backend API using Docker, enabling consistent local and cloud deployment across three development teams
+- Integrated AWS S3 for storing user-uploaded sensor data, handling 150+ daily uploads with 99.5% uptime during testing
+
+Projects
+Weather Forecast App | Next.js, Node.js, PostgreSQL, Tailwind CSS
+- Developed a responsive weather app that fetches real-time data from a public API and displays forecasts with interactive maps, serving 100+ users in the Leeds student community during a university hackathon
+- Implemented caching using Redis to reduce API calls by 60%, improving response time from 2.1s to 0.4s
+
+Smart Home Monitor | Node.js, Express, Docker, AWS Lambda
+- Built a lightweight home automation monitor that collects device status via MQTT and sends alerts via email or SMS using a simple webhook system
+- Containerized the service and deployed it to AWS Lambda, cutting infrastructure costs by 30% compared to a traditional server setup
+
+Achievements
+Ranked third in the 2025 Leeds University Hackathon for best student-led full-stack product
+Won the "Innovation in Sustainability" award at the University of Leeds Engineering Students' Society tech fair

@@ -1,0 +1,38 @@
+user_id: rsyn:0101
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: Looking for data scientist or machine learning engineer roles with a focus on scalable model deployment and real-world problem solving, open to both research-driven and applied ML environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700100
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.78
+
+Technical Skills
+MLOps: Docker, Kubernetes, MLflow, GitLab CI/CD, AWS SageMaker, GitHub Actions
+Deep Learning Frameworks: PyTorch, TensorFlow, ONNX
+Natural Language Processing: RAG, Hugging Face Transformers, LangChain, BERT, fine-tuning
+Data & Pipelines: Pandas, NumPy, SQL, Python, scikit-learn, Airflow
+Cloud & DevOps: AWS (S3, EC2, Lambda), Linux, bash scripting, environment configuration
+
+Experience
+QuantumLeap AI, Seattle WA, Intern – ML Pipeline Engineer, Jan 2025 – Apr 2025
+- Designed and deployed a PyTorch-based anomaly detection model for time-series sensor data using ONNX for cross-platform inference, reducing latency by 32% on edge devices
+- Built a CI/CD pipeline with GitHub Actions and MLflow to automate model training, evaluation, and versioning, cutting manual deployment time by 40%
+- Integrated RAG components into a customer support chatbot prototype using FAISS and BERT-based embeddings, improving query accuracy from 68% to 84% in testing
+
+Pine Ridge Analytics, Seattle WA, Project Lead – Fraud Detection System, Sep 2024 – Dec 2024
+- Developed a fraud detection model using TensorFlow and a streaming pipeline with Apache Kafka and Airflow, achieving 92% F1-score on a dataset of 1.2M transactions
+- Implemented model monitoring using MLflow and Prometheus to track drift and performance degradation in real time, alerting on anomalies every 15 minutes
+- Containerized the model using Docker and deployed it on AWS Lambda, enabling sub-second inference for 50k+ monthly requests
+
+Projects
+SentimentAnalyzer | PyTorch, Hugging Face, RAG, LangChain, SQL
+- Built a fine-tuned BERT model to classify customer reviews with 91% accuracy, using RAG to augment context from a knowledge base, reducing false positives by 25% in edge cases
+
+TimeSeriesPredictor | TensorFlow, ONNX, Pandas, Airflow
+- Developed a seasonal ARIMA + LSTM hybrid model to forecast retail sales with 89% MAE on 3 years of historical data, deployed as an ONNX model for low-latency inference in production
+
+Achievements
+Ranked in top 10% of UW CS department for capstone project innovation
+Received Dean’s List for three consecutive semesters
+Won UW AI Challenge 2024 for most impactful student ML project

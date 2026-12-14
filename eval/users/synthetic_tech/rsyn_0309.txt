@@ -1,0 +1,39 @@
+user_id: rsyn:0309
+stage: exp_2_5   (2-5 years of work)
+country: IN   (based in Kolkata)
+target: full-stack developer roles with focus on backend services and scalable frontend applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/IN, seed 700308
+
+Education
+Indian Institute of Technology Kharagpur, Kharagpur, IN 2022 – 2026, B.Tech in Computer Science and Engineering, GPA: 3.65
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, RDS, Lambda, CloudWatch), Docker, Kubernetes (basic), Terraform
+Backend: Ruby on Rails, PHP, Laravel, RESTful APIs, GraphQL
+Frontend: React, Redux, Tailwind CSS, Axios
+DevOps & CI/CD: GitHub Actions, Jenkins, Git, Docker Compose, environment configurations
+Databases: PostgreSQL, MySQL, Redis
+Tools: Postman, VS Code, Git, Jira, Swagger
+
+Experience
+TechFlow Solutions, Kolkata, IN Remote 2024 – Present
+- Built a real-time inventory management system in Ruby on Rails with React frontend, reducing order processing time by 40% and improving stock accuracy to 99.2% across 120+ stores in West Bengal
+- Containerized the legacy PHP-based order processing service using Docker and deployed it on AWS EC2 with automated CI/CD via GitHub Actions, cutting deployment time from 45 minutes to 12 minutes
+- Integrated Redis caching to reduce API latency from 580ms to 180ms during peak hours, improving user session response times by 65%
+- Collaborated with product teams to implement role-based access control, reducing unauthorized access incidents by 70%
+
+NexaWeb Labs, Kolkata, IN 2022 – 2024
+- Developed a customer feedback platform using Laravel and React, handling 15,000+ monthly form submissions with 99.8% uptime; reduced response time from 10 days to under 24 hours via optimized database queries
+- Led the migration of a monolithic PHP app to microservices using Docker and AWS ECS, improving service scalability during traffic spikes by 3x
+- Implemented automated testing suite with PHPUnit and Jest, reducing regression bugs by 35% and increasing deployment reliability
+
+Projects
+E-Commerce Analytics Dashboard | React, Node.js, PostgreSQL, Chart.js
+- Built a real-time sales dashboard for small retailers, displaying daily conversion rates and regional performance with data updated every 30 seconds
+
+TaskFlow Manager | Ruby on Rails, React, Redis
+- Designed a task tracking app with drag-and-drop interface and team collaboration features, supporting 200+ concurrent users during peak usage
+
+Achievements
+Improved deployment speed by 60% through automation of build and test pipelines
+Reduced database query load by 45% using indexed fields and query optimization in production systems

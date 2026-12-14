@@ -1,0 +1,40 @@
+user_id: rsyn:0026
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: Frontend developer roles focused on building scalable UIs with modern frameworks, especially those involving design systems and component libraries
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/US, seed 700025
+
+Education
+University of Washington, Seattle WA  Sep 2022 – Expected May 2027, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+UI Frameworks: React, Next.js, Angular, Storybook
+Styling: Tailwind CSS, CSS-in-JS, SCSS
+State & Data: Redux, React Query, GraphQL, Apollo Client
+Tools & Systems: Git, Figma, Jira, GitHub Actions, Webpack
+Design Systems: Component libraries, accessibility (a11y), responsive design
+
+Experience
+CodeBridge Labs, Seattle WA Remote Aug 2024 – Present
+Junior Frontend Developer
+- Built a reusable design system for internal tools using Storybook, reducing UI development time by 30% across 12 teams
+- Refactored legacy Angular components into React with Tailwind, improving component consistency and reducing CSS duplication by 40%
+- Integrated GraphQL with Apollo to fetch real-time user data for a dashboard, reducing API load time by 25% and improving load speed from 4.2s to 3.1s
+- Collaborated with UX designers to implement a responsive component library used by 5+ product teams, increasing onboarding efficiency by 20%
+
+Project
+EcoTrack Dashboard | React, Next.js, Tailwind CSS, GraphQL, Figma
+- Designed and implemented a responsive dashboard that visualizes user energy consumption data, supporting 10K+ monthly unique users
+- Developed modular components using Storybook for consistent UI across mobile and desktop, reducing frontend bugs by 35% during QA
+- Integrated real-time data via GraphQL subscriptions to update user dashboards instantly, cutting refresh latency from 5s to under 1s
+
+Project
+HealthSync Calendar App | Angular, TypeScript, Tailwind, REST API
+- Built a calendar interface for medical scheduling with drag-and-drop functionality, used by 200+ internal staff during a pilot phase
+- Implemented accessibility features including keyboard navigation and screen reader support, achieving 100% a11y compliance in testing
+- Optimized rendering performance using React.memo and memoized state, reducing re-renders by 50% and improving load times from 1.8s to 1.2s
+
+Achievements
+Selected for University of Washington’s Frontend Innovation Fellowship in Fall 2025
+Recipient of the Seattle Tech Student Hackathon 2024 for best UI/UX implementation
+Recognized for clean, scalable component architecture in internal design system review 2025

@@ -1,0 +1,37 @@
+user_id: rsyn:0393
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Chicago)
+target: embedded systems engineer roles focusing on automotive or industrial control systems with experience in real-time firmware, CAN bus, and AUTOSAR
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_2_5/US, seed 700392
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2020 – Jun 2024, B.S. Electrical Engineering, GPA: 3.6
+
+Technical Skills
+Embedded Systems: C++, C, device drivers, real-time operating systems (RTOS), CAN bus, I2C, SPI, UART
+Software Tools: MATLAB / Simulink, Simulink Coder, Keil uVision, JTAG debugging, Git
+Development Frameworks: AUTOSAR Classic, CANoe, Vector CANalyzer
+Hardware Platforms: STM32, TI TMS320F280049, NXP S32K144
+Testing & Validation: unit testing, in-circuit debugging, functional validation, cycle time optimization
+
+Experience
+DriveTech Solutions, Chicago, IL  Jan 2024 – Present
+Senior Embedded Software Engineer
+- Developed and maintained device drivers for CAN and UART interfaces in an automotive sensor module, reducing data packet latency by 18% and improving system responsiveness in real-time monitoring applications
+- Implemented AUTOSAR-compliant communication layers for a vehicle diagnostic system targeting 100+ ECUs, enabling consistent data exchange across platforms and reducing ECU boot time by 22%
+- Integrated a custom SPI-based sensor interface into a power management module, improving sensor reading accuracy by 9% and reducing power consumption by 7% under load
+
+CogniSys Inc., Chicago, IL  Jun 2022 – Dec 2023
+Embedded Software Engineer
+- Designed and deployed firmware for a motor control system using STM32 microcontrollers, supporting 3-phase AC drives with I2C-based feedback loops; system achieved 99.2% uptime over 6 months of field testing
+- Built and tested a MATLAB/Simulink model for a CAN-based telemetry system, which was translated to C++ code using Simulink Coder; reduced simulation-to-hardware mapping time by 40% and improved error detection during validation
+- Collaborated with hardware teams to debug a UART communication failure in a production-grade HVAC control unit, identifying a timing mismatch in baud rate configuration that caused intermittent data loss
+
+Projects
+SmartCAN Bus Monitor | STM32F4, CANoe, AUTOSAR, C++
+- Developed a real-time CAN message monitoring tool to track vehicle fault codes and diagnostic events, supporting 20+ CAN channels and alerting on abnormal message frequencies (e.g., >30 messages/sec)
+
+Achievements
+Reduced CAN communication errors in production by 35% through improved driver synchronization and message scheduling
+First engineer at CogniSys to deliver a fully AUTOSAR-compliant motor control firmware in under 90 days
+Recognized for cross-functional collaboration in a critical field update that improved product reliability by 20%

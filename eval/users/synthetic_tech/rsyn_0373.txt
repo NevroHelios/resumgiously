@@ -1,0 +1,39 @@
+user_id: rsyn:0373
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in San Francisco)
+target: full-stack developer roles with a focus on building scalable web applications using modern stacks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/US, seed 700372
+
+Education
+San Francisco State University, San Francisco, CA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Backend: PHP, Laravel, TypeScript, PostgreSQL, REST APIs
+Frontend: HTML5, CSS3, React, Tailwind CSS
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda), Docker, GitHub Actions
+Databases: PostgreSQL (query optimization, indexing), Redis (caching)
+Tools: Git, Postman, VS Code, Figma
+
+Experience
+TechNova Inc., Full-Stack Developer Intern, San Francisco, CA Jun 2024 – Aug 2024
+- Built a real-time inventory tracking dashboard using React and Laravel, reducing manual data entry errors by 40% across warehouse operations
+- Integrated PostgreSQL with a caching layer using Redis, cutting average API response time from 800ms to 220ms during peak hours
+- Deployed a Laravel-based order management system to AWS EC2 with automated scaling via Lambda, handling up to 1,200 concurrent users during weekly sales events
+
+UrbanGarden Co., Full-Stack Developer Intern, Remote Jun 2023 – Aug 2023
+- Developed a user-facing plant care tracker with React and TypeScript, enabling 15,000+ users to log growth metrics and receive personalized care alerts
+- Implemented a PostgreSQL migration system with automated tests, reducing database downtime by 60% during system updates
+- Collaborated on a CI/CD pipeline using GitHub Actions to deploy changes to staging and production, cutting deployment time from 45 minutes to 12 minutes
+
+Projects
+EcoTrack | React, TypeScript, Laravel, PostgreSQL
+- Created a full-stack application for tracking environmental impact, allowing users to log daily carbon footprints and generate personalized sustainability reports
+- Designed a PostgreSQL schema with normalized tables and indexes, improving query performance by 35% and supporting up to 10,000 records per user
+
+FarmSync | Laravel, PHP, AWS S3, Docker
+- Built a farm management tool for small agribusinesses to track crop yields, weather patterns, and supply chain logistics
+- Containerized the application using Docker and deployed it on AWS EC2 with S3 for image storage, enabling seamless access across mobile and desktop devices
+
+Achievements
+Recognized as Top Intern in the 2024 SFSU Software Engineering Symposium
+Received a Dean’s List award for academic and technical performance in 2023 and 2024

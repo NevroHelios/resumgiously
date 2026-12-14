@@ -1,0 +1,35 @@
+user_id: rsyn:0097
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: moving toward ML/AI engineer roles with a focus on scalable data pipelines, while remaining open to platform engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700096
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2022 – Jun 2026, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Backend Development: Spring Boot, Python, FastAPI, Django, gRPC
+Cloud & DevOps: AWS (EC2, S3, Lambda, ECS, CloudWatch), Docker, Kubernetes (EKS), CI/CD with GitHub Actions
+Databases: PostgreSQL, Redis, MongoDB
+Data & ML: Pandas, NumPy, scikit-learn, TensorFlow, PyTorch, MLflow
+Tools: Git, Bash, REST, GraphQL, logging, monitoring
+
+Experience
+CodeCraft Labs, Backend Engineer, Austin, TX Sep 2024 – Present
+- Built a scalable user authentication service using Spring Boot and JWT with over 100K active users, reducing login latency by 40% through caching with Redis
+- Developed a gRPC-based microservice to sync user profiles across services, cutting inter-service call latency from 250ms to 80ms and improving system reliability by 30%
+- Implemented a Python-based data ingestion pipeline using FastAPI and AWS Lambda to process 500K daily events from mobile app logs, reducing data processing time by 60%
+- Migrated legacy Django code to FastAPI for a customer-facing API, improving request throughput from 50 to 180 requests per second under peak load
+
+Side Projects
+Weather Forecasting Model | Python, FastAPI, TensorFlow, AWS S3
+- Built a lightweight ML model to predict local Austin weather trends using historical data and sensor feeds, achieving 82% accuracy on 3-month test data
+- Deployed the model as a REST API with FastAPI, serving 10K+ requests per month via AWS EC2 and CloudWatch monitoring
+
+Data Pipeline for Retail Analytics | Python, Pandas, PostgreSQL, AWS
+- Automated daily ETL of sales data from CSV files to PostgreSQL, processing 5M+ rows with zero data loss and reducing manual effort by 70%
+- Designed a dashboard to visualize trends using Plotly and Flask, used by product managers to inform inventory decisions
+
+Achievements
+Improved API response times by 40% through service optimization and caching
+Contributed to a feature that reduced operational costs by 15% via infrastructure automation

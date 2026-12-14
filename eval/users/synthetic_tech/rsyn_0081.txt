@@ -1,0 +1,33 @@
+user_id: rsyn:0081
+stage: year_1   (1st-2nd year student)
+country: US   (based in Chicago)
+target: embedded systems roles involving real-time software, firmware development on ARM Cortex-M platforms, or any project using RTOS and AUTOSAR in automotive or IoT applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/year_1/US, seed 700080
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2027, B.S. Electrical and Computer Engineering, GPA: 3.68
+
+Technical Skills
+RTOS: FreeRTOS, Zephyr, RTX
+Microcontrollers: ARM Cortex-M0+, Cortex-M4, Cortex-M7
+C: Embedded C, memory optimization, bit manipulation
+AUTOSAR: Basic component modeling, COM communication, pre-compilation
+Development Tools: Keil MDK, STM32CubeIDE, J-Link, QEMU
+
+Experience
+MicroDrive Labs, Chicago, IL  Jan 2024 – Apr 2024
+- Built a real-time temperature monitoring system for a battery management prototype using FreeRTOS on an STM32F407 microcontroller, reducing sensor data latency by 40% compared to a non-RTOS baseline
+- Implemented task scheduling with priority inheritance to handle sensor readings and communication, achieving 98% task completion within 10ms deadline in 10,000-cycle test loop
+
+Projects
+Smart Parking Sensor | ARM Cortex-M4, FreeRTOS, C, STM32F407, I2C, UART
+- Designed and deployed a low-power parking detection system that monitors vehicle presence via infrared sensors, transmitting data to a central hub every 5 seconds using FreeRTOS task scheduling
+- Reduced power consumption by 30% through dynamic sleep mode management and optimized interrupt handling, achieving 30-hour operational life on a 2000mAh battery
+
+IoT Health Monitor | Zephyr RTOS, Cortex-M0+, C, BLE, ADC
+- Developed a wearable prototype to monitor heart rate and temperature using an STM32L433, enabling BLE data transmission to a smartphone app via Zephyr OS
+- Achieved stable 90% data packet delivery rate over 30 minutes of continuous use, with <50ms end-to-end latency in data transmission
+
+Achievements
+Won the 2023 Chicago University Hackathon in Embedded Systems with a real-time water quality monitoring prototype
+Selected as a top 10 finalist in the 2024 Illinois Engineering Student Design Competition for a motor control project using AUTOSAR basics and C-based signal processing

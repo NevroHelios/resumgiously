@@ -1,0 +1,37 @@
+user_id: rsyn:0388
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: full-stack engineer roles with a focus on scalable web applications, or React developer roles with opportunities to grow into full-stack work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/US, seed 700387
+
+Education
+Nanyang Technological University, Singapore  Sep 2022 – May 2026, Master of Science in Computer Science, GPA: 3.78/4.0
+
+Technical Skills
+Frontend: React, TypeScript, Next.js, Tailwind CSS, CSS Modules, Responsive Design
+Testing: Jest, Playwright, Unit & Integration Testing
+Performance: Lighthouse optimization, bundle splitting, image optimization, critical rendering path analysis
+Backend & Tools: Node.js, REST APIs, Git, Docker (basic), GitHub Actions
+DevOps & Infrastructure: Vercel, Netlify, Cloudflare (CDN setup)
+
+Experience
+Raleigh Tech Labs, Junior Frontend Developer, Raleigh, NC  Jun 2025 – Present
+- Refactored the home page of a B2B SaaS dashboard using React and TypeScript, reducing initial load time from 3.2s to 1.4s (Lighthouse score improved from 62 to 94)
+- Implemented automated testing with Jest and Playwright for 85% of core UI components, reducing regression bugs by 40% in QA cycles
+- Collaborated with a backend team to optimize API response times by introducing caching strategies; reduced average latency from 850ms to 320ms
+- Built a dynamic data table component in Next.js with server-side rendering and pagination, improving user experience for 10K+ monthly active users
+
+Raleigh Startup Hub, Intern, Raleigh, NC  May 2024 – Aug 2024
+- Developed a real-time inventory tracker for a retail startup using React and WebSockets, supporting up to 500 concurrent users with <50ms latency
+- Created a responsive admin panel using Tailwind and TypeScript, cutting design-to-deployment time by 30% compared to previous hand-coded solutions
+
+Projects
+TaskFlow | React, TypeScript, Next.js, Tailwind, Zustand
+- Built a task management app with drag-and-drop functionality and real-time sync, supporting 100+ daily active users; reduced component re-renders by 35% through memoization and efficient state updates
+
+EcoTrack Dashboard | React, TypeScript, Chart.js, Framer Motion
+- Designed a performance analytics dashboard for environmental data with interactive visualizations; improved load speed by 45% using image lazy loading and code splitting
+
+Achievements
+Ranked in top 10% of the university’s software engineering capstone competition
+Received the “Innovation in Web Performance” award during the 2025 student tech showcase

@@ -1,0 +1,37 @@
+user_id: rsyn:0059
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Denver)
+target: Full-stack or frontend roles involving component-driven development, accessibility standards, and modern JavaScript frameworks — especially in scalable web applications with strong testing and user experience focus
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700058
+
+Education
+University of Colorado Boulder, Boulder 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend Development: TypeScript, Angular, Vue.js, Storybook, HTML5, CSS3, responsive design
+Testing: Jest, Playwright, unit and integration testing, CI/CD pipelines
+Accessibility: WCAG 2.1 AA compliance, a11y audits, screen reader testing, keyboard navigation
+Tools: Git, GitHub Actions, VS Code, Webpack, ESLint, Prettier
+DevOps & Infrastructure: Docker, Vercel, Cloudflare, basic CI/CD setup
+
+Experience
+Nexora Solutions, Frontend Engineer, Denver, CO 2023 – 2024
+- Led the rebuild of the customer onboarding flow in Angular, reducing form errors by 40% and improving completion rate from 58% to 83% over 3 months
+- Built and maintained a Storybook component library with over 120 reusable UI primitives, enabling a 30% reduction in development time for new feature teams
+- Implemented automated accessibility testing using Playwright, catching 92% of high-risk a11y issues before production release
+
+Veridian Labs, Junior Frontend Developer, Boulder, CO 2021 – 2023
+- Developed a Vue.js-based dashboard for real-time analytics, supporting 10k+ daily active users with a 99.2% uptime and <2s load time on average
+- Integrated Jest for unit tests and Playwright for end-to-end testing, reducing regression bugs by 55% and cutting QA cycle time by 35%
+- Collaborated with UX designers to implement keyboard-only navigation and screen reader compatibility, achieving 100% WCAG 2.1 AA compliance in the core product
+
+Projects
+Accessibility Audit Tool | TypeScript, Vue.js, Storybook
+- Built a self-service tool that allows product teams to scan their components for accessibility issues, with built-in examples and fixes; used by 4 teams across the company
+
+Dynamic Form Builder | Angular, TypeScript, Jest
+- Created a reusable form component library with dynamic validation and schema-driven configuration; reduced form development time by 50% for 5+ internal teams
+
+Achievements
+Improved accessibility compliance across all internal products from 60% to 100% in under 12 months
+Reduced frontend build times by 40% through optimized Storybook configuration and lazy loading

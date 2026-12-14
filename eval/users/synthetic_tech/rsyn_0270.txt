@@ -1,0 +1,36 @@
+user_id: rsyn:0270
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: Remote or hybrid data engineering roles focused on building scalable data pipelines and transforming raw data into actionable insights using cloud-native tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_5_10/US, seed 700269
+
+Education
+North Carolina State University, Raleigh NC 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Data Pipeline Tools: Apache Flink, AWS Glue, Databricks, dbt, Airflow
+Data Warehousing & SQL: Snowflake, PostgreSQL, Redshift, complex window functions, CTEs, performance tuning
+Cloud & DevOps: AWS (S3, Glue, Lambda, IAM, CloudWatch), Docker, Kubernetes, Terraform
+Data Modeling: star schema, fact tables, dimensional modeling, data quality rules
+Scripting & ETL: Python (Pandas, PySpark), Bash, JSON processing
+
+Experience
+VeriFlow Analytics, Senior Data Engineer, Raleigh, NC 2022 – Present
+- Architected a real-time fraud detection pipeline using Flink processing 10M+ events/day from payment logs, reducing false positives by 35% and cutting latency to under 100ms
+- Built and deployed 15+ dbt models in Snowflake to standardize and validate financial transaction data, improving data accuracy from 82% to 99% across key business KPIs
+- Migrated legacy ETL jobs from AWS EMR to Databricks using PySpark, reducing processing time by 40% and cutting operational costs by $180K annually
+- Designed a data catalog with metadata tagging and lineage tracking in Databricks, enabling 20% faster onboarding for new analysts and reducing data discovery time by 50%
+
+Nexora Solutions, Data Engineer, Raleigh, NC 2019 – 2022
+- Developed AWS Glue ETL workflows processing 500M+ rows monthly from multiple SaaS platforms, improving data availability from 85% to 99%
+- Implemented data validation rules in dbt to catch and flag data anomalies in customer behavior datasets, reducing downstream errors by 60%
+- Collaborated with BI teams to build a unified fact table in Snowflake for customer lifetime value analysis, used by product teams to optimize retention strategies
+
+Projects
+Real-Time Clickstream Analytics | Flink, Databricks, Snowflake, Kafka
+- Processed 100M+ user events per day from web tracking sources, streaming to Databricks for near-real-time analysis with sub-second latency
+
+Achievements
+Reduced ETL job runtime by 40% through Flink optimization and Databricks clustering improvements
+Achieved 99.9% data pipeline uptime across 3 critical systems over 12 months
+Automated data quality monitoring with dbt, reducing manual QA effort by 70%

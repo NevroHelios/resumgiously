@@ -1,0 +1,40 @@
+user_id: rsyn:0283
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Austin)
+target: DevOps or Security Engineer roles with a focus on cloud infrastructure, automation, and system security—open to both paths
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/US, seed 700282
+
+Education
+Austin University, Austin, TX  Sep 2022 – May 2027, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, AWS (basic)
+Containerization & Orchestration: Kubernetes, Docker, Helm
+Infrastructure Automation: Ansible, Terraform, Shell scripting
+CI/CD: GitHub Actions, Jenkins (basic)
+Security: OWASP Top 10, SSH key management, audit logging, container runtime security
+Networking: TCP/IP, DNS, firewall rules
+
+Experience
+CodeFlow Labs, Austin, TX Remote, Jan 2025 – Present
+DevOps Intern – Cloud & Automation
+- Automated deployment of 5 microservices on GCP using Helm charts and Kubernetes, reducing deployment time from 45 minutes to 12 minutes
+- Configured Ansible playbooks to deploy and scale a web application on GCP Compute Engine with 30% lower configuration drift over 4 weeks
+- Set up CI/CD pipeline with GitHub Actions that runs unit tests and static analysis before pushing to staging, reducing critical bugs by 30%
+- Implemented Kubernetes security policies including network policies and RBAC, limiting pod-to-pod communication to only required services
+
+Project
+SecureCI Pipeline | GCP, Kubernetes, Helm, GitHub Actions, Terraform
+- Built a CI/CD pipeline for a fintech demo app that enforces secure code scanning (SonarQube), secret scanning, and signed artifacts using GitHub Actions
+- Deployed the app to a GCP GKE cluster with network policies, pod security policies, and immutable images, achieving zero unauthorized access attempts in 100 test runs
+- Used Helm to manage configuration and versioning across environments (dev/staging/prod), reducing configuration errors by 40%
+
+Project
+SecureDNS Checker | Python, Bash, GCP, DNS monitoring
+- Developed a script that monitors public DNS resolution latency and response times for 15 critical domains, alerting on spikes over 100ms using GCP Cloud Functions
+- Integrated with GCP Logging and Cloud Monitoring to generate real-time dashboards showing uptime, latency, and failure rates (average 99.8% uptime over 30 days)
+
+Achievements
+Improved deployment reliability by 35% through better automation and monitoring in internship projects
+Received Dean’s List in 2024 and 2025 for academic performance and technical engagement
+Identified and fixed a critical misconfiguration in a container security policy that could have exposed 100+ services to unauthorized access

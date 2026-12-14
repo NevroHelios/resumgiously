@@ -1,0 +1,39 @@
+user_id: rsyn:0218
+stage: exp_2_5   (2-5 years of work)
+country: UA   (based in Kyiv; remote-only market)
+target: remote AI engineering roles with a focus on building scalable language and vision models, or transitioning into data science with a strong foundation in ML pipelines and evaluation
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/remote, seed 700217
+
+Education
+National University of Ukraine, Kyiv  Sep 2020 – Jun 2024, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, LangChain, LangGraph, prompt engineering, model evaluation metrics (F1, precision, recall, BLEU)
+Computer Vision: OpenCV, PyTorch Vision, object detection, image classification, data augmentation
+Model Fine-tuning: LoRA, full-parameter fine-tuning, quantization, dataset preprocessing
+Data & Systems: Pandas, NumPy, SQL, Git, Docker, Linux, MLflow
+Tools & Platforms: Jupyter, Weights & Biases, GitHub Actions, AWS S3, GCP Cloud Storage
+
+Experience
+AI Solutions Lab, Kyiv Remote Sep 2024 – Present
+AI Engineer
+- Built a LangGraph-based agent for automated customer support routing, reducing average response time by 38% and increasing first-contact resolution rate from 62% to 81% across 12,000 monthly queries
+- Implemented a LoRA-based fine-tuning pipeline for a BERT-based sentiment classifier on 50k customer reviews, achieving 94% accuracy (vs. 87% baseline) with 4x lower compute cost and 1.2GB memory footprint
+- Developed a model evaluation framework using custom metrics and human-in-the-loop validation, reducing false positives by 22% in customer feedback classification
+
+VisionFlow Tech, Kyiv Remote Jan 2023 – Aug 2024
+ML Engineer (Remote)
+- Designed a computer vision pipeline for product image classification in retail inventory, achieving 91% accuracy on test data using transfer learning with ResNet50 and data augmentation; deployed to track 10,000+ images daily
+- Built a lightweight inference service using Hugging Face Transformers and ONNX to run vision models on edge devices, reducing latency from 450ms to 120ms on Raspberry Pi 4
+- Automated model monitoring with MLflow, detecting drift in 18% of datasets monthly and triggering retraining alerts, reducing retraining cost by 30%
+
+Projects
+Image-Text Retrieval System | LangChain, Hugging Face, PyTorch, OpenCV
+- Built a retrieval-augmented generation system that matches product images with textual descriptions using CLIP embeddings, achieving 89% retrieval precision on a 10k-item dataset
+
+Sentiment-Driven Customer Feedback Analyzer | LoRA, Transformers, Pandas, SQL
+- Fine-tuned a distilled BERT model on 25k customer service messages using LoRA, improving sentiment classification accuracy by 15% over a baseline model with 5x fewer training hours
+
+Achievements
+Improved model deployment efficiency by 40% through optimized pipeline design
+Reduced inference costs for vision models by 35% via edge-aware model compression and quantization

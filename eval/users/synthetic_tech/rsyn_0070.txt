@@ -1,0 +1,40 @@
+user_id: rsyn:0070
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Atlanta)
+target: transitioning into ML/AI engineering roles with a focus on scalable data pipelines and model integration, while remaining open to full-stack software engineering opportunities in Atlanta
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700069
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2020 – Jun 2024, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: Ruby on Rails, PHP/Laravel, Python (Django, FastAPI), Node.js
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, ECS), Docker, Git, CI/CD (GitHub Actions)
+Databases: PostgreSQL, MySQL, MongoDB
+Data & ML: Pandas, NumPy, Scikit-learn, TensorFlow, PyTorch, SQL, data wrangling
+Tools: Linux, Bash, REST APIs, GraphQL, Firebase, Redis
+
+Experience
+UrbanStream, Atlanta, GA  Jun 2023 – Present
+Senior Full-Stack Engineer
+- Built a real-time analytics dashboard using Ruby on Rails and AWS Lambda, processing 50k+ daily user events with 99.2% uptime and reducing report generation time from 10 minutes to under 30 seconds
+- Integrated Laravel-based admin panel with Python microservices to automate user onboarding workflows, cutting manual effort by 40% and increasing new user sign-up conversion by 15%
+- Led migration of legacy PHP applications to Node.js and React, improving API response time by 60% and reducing server costs by 22% through optimized AWS instance sizing
+
+DataPulse Inc., Atlanta, GA  Sep 2021 – May 2023
+Full-Stack Engineer (Remote)
+- Developed a customer behavior prediction engine in Python using scikit-learn on PostgreSQL-backed historical data, improving churn prediction accuracy from 72% to 84% in pilot testing
+- Implemented a scalable data ingestion pipeline with AWS S3, Kinesis, and Lambda, handling 10M+ events monthly with 99.8% data reliability
+- Collaborated with product team to deploy a feature flag system using Redis and Rails, reducing feature rollouts by 35% and enabling faster A/B testing
+
+Projects
+Weather Forecast Optimizer | Python, Flask, AWS S3, Pandas, Scikit-learn
+- Built a local weather prediction model using historical climate data to forecast 7-day trends, achieving 87% accuracy on test data and reducing manual planning time for event organizers by 40%
+
+Auto-Tagger for E-commerce | Python, TensorFlow, FastAPI, MongoDB
+- Created a machine learning model to auto-tag product images using CNNs, achieving 91% precision in tagging apparel items and reducing manual tagging time by 65%
+
+Achievements
+Reduced backend infrastructure costs by 22% through cloud optimization and efficient service scaling
+Piloted a machine learning feature that improved user retention by 15% in a high-volume SaaS product
+Successfully deployed 3 ML models in production environments with minimal drift and monitoring setup

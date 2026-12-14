@@ -1,0 +1,37 @@
+user_id: rsyn:0282
+stage: exp_5_10   (5-10 years of work)
+country: DE   (based in Munich)
+target: Remote or Munich-based roles in cloud infrastructure, automated deployment pipelines, or system reliability for SaaS or data-intensive applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_5_10/DE, seed 700281
+
+Education
+Technische Universität München, Munich, DE 2018 – 2022, B.Sc. Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud Platforms: AWS, Azure, GCP (limited exposure)
+Scripting & Automation: Bash, Python, Go, Terraform, Ansible
+Languages: Go, Bash, Python, Shell, JSON
+Infrastructure & CI/CD: Docker, Kubernetes, Jenkins, GitLab CI, Prometheus, Grafana
+Monitoring & Observability: ELK Stack, Datadog, Prometheus, Alertmanager
+Networking: TCP/IP, DNS, load balancing, VPCs
+
+Experience
+CloudOps GmbH, Senior DevOps Engineer, Munich, DE May 2022 – Present
+- Built and maintained a zero-downtime deployment pipeline for a microservices-based SaaS platform serving 1.2M monthly active users, reducing deployment time from 45 to 12 minutes via Go-based preflight checks and parallel rollout scripts.
+- Automated 85% of infrastructure provisioning using Terraform with AWS EC2 and S3, cutting onboarding time for new services from 3 days to under 4 hours.
+- Implemented a monitoring stack with Prometheus and Grafana covering 30+ services across 4 regions; reduced incident response time by 60% and achieved 99.95% uptime in Q3 2024.
+- Led migration of legacy monolith to Kubernetes on AWS EKS, reducing container restarts by 70% and improving autoscaling efficiency by 40% through custom metrics and custom health probes.
+
+NexaData Solutions, SRE Engineer, Hamburg, DE Jan 2019 – Apr 2022
+- Designed and deployed a failover system for a real-time data processing pipeline handling 5TB/day of raw logs; reduced data loss incidents from 2 per month to 0.1 after implementing automated health checks and circuit breakers.
+- Automated incident detection and root cause analysis using Bash and Python scripts, cutting mean time to detect (MTTD) from 45 to 18 minutes.
+- Integrated AWS CloudWatch and Azure Monitor into a unified alerting system, reducing false positives by 35% and enabling faster triage.
+
+Projects
+AutoScale-Go | Go, Kubernetes, AWS, Prometheus
+- Developed a lightweight Go-based autoscaler that monitors CPU and memory metrics and dynamically adjusts pod counts in Kubernetes clusters; tested in a production environment with 500+ containers, achieving 90% load balance accuracy and 99.9% stability under peak loads.
+
+Achievements
+Reduced operational costs by 18% through infrastructure automation and spot instance optimization in 2024
+Achieved 99.99% system availability for a core data pipeline during Q4 2025 peak season
+Recognized as “Top Contributor to Reliability” at CloudOps GmbH in 2024

@@ -1,0 +1,36 @@
+user_id: rsyn:0335
+stage: exp_2_5   (2-5 years of work)
+country: DE   (based in Cologne)
+target: DevOps engineer roles focusing on cloud infrastructure, automation, and incident response in medium-scale SaaS or e-commerce environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_2_5/DE, seed 700334
+
+Education
+TU Dortmund University, Dortmund, DE 2019 – 2023, B.Sc. Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud Platforms: AWS (EC2, S3, RDS, Lambda, ECS, CloudWatch)
+Infrastructure as Code: Terraform, Helm, Ansible
+CI/CD: GitHub Actions, GitLab CI, Jenkins
+Observability: Prometheus, Grafana, ELK Stack, Datadog, Loki
+Automation & Scripting: Bash, Python, PowerShell, YAML
+Incident Management: Incident response playbooks, postmortems, SLA tracking
+
+Experience
+NexaCloud GmbH, DevOps Engineer, Cologne, DE Jan 2023 – Present
+- Automated deployment pipeline for a microservices-based e-commerce platform using GitHub Actions and Helm, reducing deployment time from 45 to 12 minutes and improving rollback success rate from 60% to 98%
+- Implemented Terraform modules to manage AWS infrastructure for 12+ services, enabling consistent environments across staging and production with 99.9% provisioning success rate
+- Built real-time observability dashboards in Grafana using Prometheus and custom metrics, cutting mean time to detect (MTTD) for critical outages from 42 to 18 minutes
+- Led incident response for two major outages in Q3 2023, resolving both within 30 minutes via automated alerts and pre-defined playbooks, reducing service impact by 70%
+
+ApexFlow AG, DevOps Associate, Frankfurt, DE Jun 2021 – Dec 2022
+- Set up Jenkins pipelines for CI/CD of a Java-based backend service, reducing build failures from 18% to 3% over 6 months
+- Provisioned AWS EC2 and RDS instances using Terraform, managing 120+ instances across 4 environments with automated scaling policies that reduced idle costs by 22%
+- Integrated logging into ELK Stack for application logs, improving log visibility and enabling faster debugging during performance issues
+
+Projects
+Automated Kubernetes Cluster Setup | AWS + Terraform + Helm + K8s
+- Created a reusable Terraform and Helm stack to deploy a Kubernetes cluster on AWS EKS with auto-scaling, enabling deployment of a 20-node microservice setup in under 15 minutes
+
+Achievements
+Reduced deployment cycle time by 70% at NexaCloud through pipeline automation
+Achieved 99.95% uptime for production services via proactive monitoring and incident response improvements

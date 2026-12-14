@@ -1,0 +1,38 @@
+user_id: rsyn:0236
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Seattle)
+target: full-stack engineer roles with a focus on scalable web applications, or transitioning into a more well-rounded web developer position with ongoing side projects
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700235
+
+Education
+University of Washington, Seattle WA  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend: Next.js, React, TypeScript, Redux, Tailwind CSS, HTML5, CSS3
+Backend: Node.js, Express, REST APIs, GraphQL
+Tools: Git, Docker, Vite, Webpack, ESLint, Cypress
+Databases: PostgreSQL, MongoDB
+DevOps: AWS (S3, EC2), GitHub Actions
+
+Experience
+Nexora Tech, Frontend Engineer, Seattle WA  Apr 2024 – Present
+- Built a real-time inventory dashboard for 50+ retail locations using Next.js and Redux, reducing front-end load time by 40% and improving data refresh speed from 3.2 to 1.8 seconds
+- Refactored a legacy React component library with TypeScript and Tailwind, cutting component duplication by 60% and improving team onboarding time by 3 days per new hire
+- Integrated form validation and dynamic routing using React Hook Form and Next.js App Router, reducing form submission errors by 35% across 12 high-traffic pages
+- Collaborated with backend engineers to implement GraphQL schema stitching, reducing API calls from 14 to 7 per user session and improving page load times by 22%
+
+PixelFlow Labs, Junior Frontend Developer, Remote  Sep 2022 – Mar 2024
+- Developed a team collaboration tool with drag-and-drop interface using React and Tailwind, increasing user engagement by 45% in the first quarter of launch
+- Implemented responsive design for mobile-first workflows, achieving 98% mobile compatibility and reducing bounce rate from 58% to 32%
+- Used Redux Toolkit to manage state across 10+ micro-features, reducing state mutation errors by 50% and enabling smoother feature updates
+
+Projects
+TaskFlow Sync | Next.js, TypeScript, Tailwind CSS, Zustand, Firebase
+- Built a personal task manager with real-time sync across devices, supporting up to 500 concurrent users with sub-200ms latency via Firebase Realtime DB
+
+WeatherWatch | React, TypeScript, OpenWeatherMap API, CSS Grid
+- Created a responsive weather dashboard with customizable regions, showing accurate forecasts for 200+ cities with 99% data accuracy
+
+Achievements
+Received internal “Most Impactful Frontend Contribution” award in Q1 2024 for reducing component re-render times
+Improved code maintainability by introducing standardized TypeScript interfaces and component patterns across 8 major features

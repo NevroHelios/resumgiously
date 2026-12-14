@@ -1,0 +1,37 @@
+user_id: rsyn:0324
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Ahmedabad)
+target: Backend developer roles focused on scalable REST APIs, microservices, and cloud-native systems in Python or Java
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/IN, seed 700323
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2022 – 2027, B.Tech in Computer Science and Engineering, CGPA 3.72
+
+Technical Skills
+Programming: Python, Java, SQL, Bash
+Web & APIs: REST API design, Spring Boot, Flask, Swagger/OpenAPI
+Cloud & DevOps: Kubernetes, Docker, AWS EC2, AWS S3, GitHub Actions
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, Jenkins, Prometheus, Grafana
+
+Experience
+TechNest Solutions, Ahmedabad, Remote Intern, Jan 2026 – Mar 2026
+- Designed and deployed a REST API in Python using Flask to manage user authentication and profile data, handling up to 1,200 concurrent requests per minute with 98% uptime via Dockerized service
+- Integrated Redis for session caching, reducing database load by 40% and improving response time from 350ms to 120ms during peak usage hours
+- Configured GitHub Actions to automate testing and deployment workflows, cutting manual deployment time from 45 minutes to 10 minutes
+
+Project
+E-Inventory System | Python, Flask, PostgreSQL, Redis, REST APIs
+- Built a microservice-based inventory management system with real-time stock tracking and low-level inventory alerts, serving 100+ simulated users in local testing with sub-200ms response times
+- Implemented role-based access control using JWT tokens and secured endpoints with OAuth 2.0 flow, reducing unauthorized access attempts by 90% in penetration tests
+- Containerized the backend using Docker and deployed on a local Kubernetes cluster with 3-node setup, achieving 95% service availability during simulated load spikes
+
+Project
+Student Performance Tracker | Java, Spring Boot, MySQL, REST APIs
+- Developed a REST API in Spring Boot to aggregate and visualize student grades from semester records, processing over 5,000 entries from 300 students with zero data loss
+- Designed a modular architecture with separate services for grade ingestion, calculation, and reporting, reducing query response time from 1.5s to 300ms under load
+- Implemented automated daily report generation using cron jobs and sent via email, increasing report accessibility for 150+ users in the university portal
+
+Achievements
+Ranked in top 10% in the university’s annual software design challenge
+Won the 'Best Microservice Architecture' award at the regional tech hackathon in 2025

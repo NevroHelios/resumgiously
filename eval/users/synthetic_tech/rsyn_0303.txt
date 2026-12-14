@@ -1,0 +1,39 @@
+user_id: rsyn:0303
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: Full-stack developer roles involving backend services, API development, or data-driven applications using Ruby on Rails, PHP, or GraphQL
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/US, seed 700302
+
+Education
+North Carolina State University, Raleigh, NC – Aug 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: Ruby on Rails, PHP, Laravel, GraphQL, REST APIs
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Git, Docker, GitHub Actions, Jenkins, AWS (EC2, S3), CircleCI
+Frontend: HTML5, CSS3, JavaScript, React
+Testing & Debugging: RSpec, PHPUnit, Postman, Sentry
+
+Experience
+Raleigh Tech Labs, Junior Full-Stack Developer, Raleigh, NC – Jan 2025 – Apr 2025
+- Built a student event calendar API in Ruby on Rails that reduced event booking latency by 40% and handled 1,200+ concurrent requests during peak semester periods
+- Integrated MongoDB with PostgreSQL for hybrid data storage, improving data retrieval speed by 30% for real-time event filtering
+- Automated deployment pipeline using GitHub Actions, cutting deployment time from 45 minutes to under 10 minutes and reducing human error by 80%
+- Collaborated with UX team to implement GraphQL endpoints that reduced API call count by 50% for frontend event search features
+
+Raleigh Startup Hub, Full-Stack Intern, Raleigh, NC – Jun 2024 – Aug 2024
+- Developed a PHP-based inventory tracking system using Laravel that processed 2,500+ daily transactions with 99.6% uptime
+- Designed and implemented a PostgreSQL schema to track product lifecycle data, enabling 30% faster reporting for warehouse managers
+- Set up CI/CD with Jenkins to automate testing and deployment, reducing bug escapes to production by 60%
+
+Projects
+TaskFlow | Ruby on Rails, PostgreSQL, React, GraphQL
+- Built a team task management app with real-time updates via GraphQL, allowing 50+ users to sync tasks and comments with sub-second latency
+- Implemented role-based access control with PostgreSQL views, ensuring data privacy and reducing unauthorized access by 90%
+
+DataSync | PHP, Laravel, MongoDB, AWS S3
+- Developed a data synchronization tool that pulled customer records from multiple sources into a centralized MongoDB database, reducing manual data entry by 70% and improving data accuracy to 99.2%
+
+Achievements
+Selected for NC State’s Software Engineering Innovation Fellowship in 2024
+Top 10% in the university’s full-stack development capstone competition (2025)

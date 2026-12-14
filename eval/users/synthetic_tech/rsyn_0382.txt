@@ -1,0 +1,37 @@
+user_id: rsyn:0382
+stage: exp_2_5   (2-5 years of work)
+country: UA   (based in Kyiv; remote-only market)
+target: Remote React developer roles focused on scalable, accessible web applications with strong performance and design system integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/remote, seed 700381
+
+Education
+National University of Kyiv-Mohyla Academy, Kyiv, UA  Sep 2019 – Jun 2023, B.S. Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Frontend Frameworks: React, Next.js, Vue.js
+State Management: Redux, Redux Toolkit, Zustand
+API & Data: GraphQL, REST, Apollo Client
+Type Safety & Tooling: TypeScript, Flow, ESLint, Prettier
+Performance & Accessibility: Lighthouse, Web Vitals, a11y audits, WCAG 2.1, screen reader testing
+Design Systems: Figma, Storybook, component libraries, design token management
+
+Experience
+TechSoul Solutions, Senior Frontend Engineer, Remote  Mar 2023 – Present
+- Led the migration of a legacy React app to a modern TypeScript + React + GraphQL stack, improving page load times by 45% and reducing bundle size from 12MB to 4.8MB via code splitting and lazy loading
+- Built and maintained a reusable component library in Storybook with 92% component reusability across 12 internal teams, reducing redundant development time by 30%
+- Implemented automated accessibility checks using axe-core and Lighthouse in CI/CD, achieving 98% a11y compliance across all public-facing pages
+- Optimized image loading and font rendering for a dashboard with 50K+ monthly users, reducing average First Contentful Paint from 3.2s to 1.4s
+
+InnovateX Labs, Frontend Developer, Kyiv  Jun 2021 – Feb 2023
+- Developed a real-time analytics dashboard using React, Redux, and GraphQL, enabling users to filter and visualize data with sub-second response times across 10K+ daily active sessions
+- Collaborated with UX to create a design system with consistent theming, spacing, and typography, adopted across 8 internal products and reducing design-to-code time by 40%
+- Improved mobile responsiveness and reduced rendering artifacts by implementing proper viewport handling and CSS will-change optimizations
+
+Projects
+TaskFlow UI Kit | React, TypeScript, Figma, Storybook
+- Created a modular, accessible task management UI with reusable form components, dropdowns, and modals that were adopted by 3 internal teams and used in 20+ product flows
+
+Achievements
+Achieved 99.2% test coverage for core UI components during a major platform update
+Reduced frontend CI/CD time from 12 minutes to 4 minutes by optimizing build scripts and caching dependencies
+Maintained 100% accessibility compliance across all public-facing products during a major audit in 2024

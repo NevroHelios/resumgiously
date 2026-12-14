@@ -1,0 +1,34 @@
+user_id: rsyn:0200
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in New York)
+target: iOS engineer roles focused on building scalable, user-focused mobile apps with strong performance and reliability
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_2_5/US, seed 700199
+
+Education
+New York University, New York, NY  Sep 2020 – Jun 2024, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+iOS Development: Swift, UIKit, SwiftUI, Core Data, Combine, ARKit, HealthKit
+Android Development: Kotlin, Jetpack Compose, Room, Firebase
+Cross-Platform: React Native, Flutter, Expo
+Mobile CI/CD: GitHub Actions, Fastlane, CircleCI, Xcode Build Tools
+Tools & Platforms: Firebase Analytics, App Store Connect, TestFlight, Xcode, Android Studio, Git, Jira, Figma
+
+Experience
+UrbanSync Inc., Senior Mobile Engineer, New York, NY  Apr 2024 – Present
+- Led the redesign of the UrbanSync fitness app’s iOS interface using SwiftUI, improving onboarding completion by 32% and reducing crash rate from 5.2% to 1.8% in 6 months
+- Implemented automated CI/CD pipelines with Fastlane and GitHub Actions that reduced release time from 3 days to under 4 hours for internal beta versions
+- Built a location-aware workout tracking system using Core Location and MapKit that increased active user engagement by 28% over three months
+
+PixelWave LLC, Mobile Engineer, Remote (New York area)  Oct 2022 – Mar 2024
+- Developed and maintained a React Native-based cross-platform messaging app with 500K+ monthly active users, reducing Android crash reports by 40% through better state management and error handling
+- Integrated Firebase authentication and analytics, increasing user retention by 15% in the first quarter post-launch
+- Collaborated with UX designers to implement dark mode and accessibility features in iOS and Android, resulting in a 22% increase in user satisfaction scores (based on internal surveys)
+
+Projects
+FitPulse | iOS (SwiftUI), CoreMotion, Combine, HealthKit
+- Built a real-time heart rate and step counter app that syncs with Apple Watch and tracks daily activity trends, achieving 98% data accuracy in field testing
+
+Achievements
+Reduced iOS app crash rate by 40% across three major internal apps through better memory management and error logging
+Received internal “Innovation Award” for implementing a background fetch optimization that improved app responsiveness by 30%

@@ -1,0 +1,37 @@
+user_id: rsyn:0082
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Denver)
+target: UI engineer roles focused on building accessible, component-driven interfaces with strong design system integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/US, seed 700081
+
+Education
+University of Colorado Boulder, Boulder 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Frontend Frameworks: Angular, Vue.js, React (light exposure)
+UI Tooling: Storybook, Figma, Webflow
+Testing: Jest, Playwright, Cypress
+Accessibility: WCAG 2.1, a11y audit tools, screen reader validation
+Design Systems: Figma-based design systems, component libraries, tokenization
+Dev Tools: Git, Vercel, GitHub Actions, Webpack
+
+Experience
+Nexora Labs, Senior UI Engineer, Denver, CO 2023 – Present
+- Built and maintained a reusable design system in Storybook with over 500 components, reducing component development time by 40% across 3 major product teams
+- Led accessibility improvements for a customer-facing dashboard, increasing screen reader compatibility by 90% and reducing a11y audit failures from 18 to 2 per release
+- Integrated Playwright into CI/CD pipelines to automate end-to-end testing for 12 critical user flows, cutting regression bugs by 35% in the first quarter post-implementation
+- Collaborated with product and UX teams to launch a new onboarding flow using Angular and a modular component library, improving user completion rates by 22%
+
+Aether Solutions, UI Engineer, Denver, CO 2021 – 2023
+- Developed a Vue.js-based internal admin tool for 100+ team members, improving data entry speed by 25% through optimized forms and real-time validation
+- Created reusable UI components with consistent theming and responsive behavior, adopted by 8 departments and reducing duplication of UI work by 30%
+- Wrote Jest unit tests for 90% of component logic, achieving 95% test coverage and reducing critical bugs in production by 40%
+
+Projects
+Accessibility Toolkit v2 | Angular + Storybook + A11y Landmarks
+- Designed a modular accessibility component library with built-in keyboard navigation, contrast checks, and screen reader support, adopted by 3 internal teams
+
+Achievements
+Improved cross-browser compatibility for a high-traffic dashboard by 30% through targeted CSS and polyfill work
+Reduced UI development time per feature from 12 to 8 days by standardizing reusable components and design tokens
+Received internal recognition for delivering a zero-a11y-defect release in Q3 2023

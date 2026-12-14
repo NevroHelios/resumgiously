@@ -1,0 +1,37 @@
+user_id: rsyn:0308
+stage: new_grad   (graduated 2026)
+country: UK   (based in London)
+target: Looking for my first full-time role as a frontend engineer, ideally with opportunities to grow into full-stack engineering while remaining open to UI-focused positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/new_grad/UK, seed 700307
+
+Education
+University of Westminster, London UK  September 2024 – June 2026, BSc Computer Science, Upper Second Class (2:1)
+
+Technical Skills
+Frontend: React, TypeScript, Redux, HTML5, CSS3, Tailwind CSS, Responsive Design
+Testing: Jest, Playwright, Cypress
+Backend & APIs: GraphQL, RESTful APIs, Node.js (basic), Express
+Tools & DevOps: Git, Vite, Webpack, Docker (intro), GitHub Actions
+Design & UX: Figma, UX research basics
+
+Experience
+CodeCraft Labs, London UK  June 2025 – August 2025, Frontend Intern
+- Built a real-time collaborative note-taking app using React and Socket.IO, enabling 50+ concurrent users to edit documents simultaneously with live sync and conflict resolution
+- Implemented unit and integration tests using Jest, reducing critical bugs in production builds by 40% and improving test coverage to 85%
+- Refactored legacy component structure using TypeScript and Redux, improving code maintainability and reducing duplication by 30%
+- Contributed to a shared design system in Figma and implemented consistent UI components across 12+ pages
+
+Project Portfolio
+TaskFlow Dashboard | React, TypeScript, Redux, Tailwind CSS, GraphQL
+- Developed a task management interface with drag-and-drop reordering, real-time updates via GraphQL, and user authentication using JWT
+- Integrated form validation and error handling with TypeScript interfaces, reducing form submission errors by 60%
+- Built a responsive layout that works across desktop and mobile, with performance optimized to load in under 1.2s on average
+
+Project: Weather Tracker | React, TypeScript, OpenWeatherMap API, Playwright
+- Created a weather dashboard that fetches and displays current conditions, forecasts, and location-based data using the OpenWeatherMap API
+- Automated browser testing with Playwright to validate UI behavior across 10+ screen sizes and edge cases, catching 9 out of 10 visual regressions
+
+Achievements
+Completed a capstone project on scalable UI architectures with a focus on performance and accessibility
+Received top score in university’s software engineering practicals for clean code and test coverage
+Volunteered as a peer mentor for two junior students in a campus coding club, helping with React and Git fundamentals

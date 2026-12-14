@@ -1,0 +1,32 @@
+user_id: rsyn:0112
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: quantitative analyst roles focusing on A/B testing, experiment design, and predictive modeling in consumer behavior and product optimization
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_3_4/US, seed 700111
+
+Education
+Seattle University, Seattle, WA  Sep 2022 – May 2027, Bachelor of Science in Data Science, GPA 3.72
+
+Technical Skills
+Statistical Analysis: A/B testing, hypothesis testing, confidence intervals, experiment design, power analysis
+Programming: R, Python (Pandas, NumPy), SQL
+Machine Learning: XGBoost, random forest, logistic regression, cross-validation
+Data Visualization: ggplot2, Tableau, plotly
+Data Engineering: ETL pipelines, data wrangling, database design
+
+Experience
+Freelance Data Analyst & Consultant, Remote  Jan 2024 – Present
+- Built an A/B testing framework in R to evaluate two email campaign variants for a SaaS startup, reducing opt-out rates by 18% and increasing conversion by 12% over 4 weeks using a 10,000-user sample with 95% confidence.
+- Designed a randomized experiment to test feature placement on a mobile app dashboard, identifying a top-performing layout that improved user retention by 9% (measured over 30 days) with a 10% drop in session abandonment.
+- Developed a Python script to automate experiment tracking and dashboard updates in Tableau, cutting manual reporting time by 3 hours per week for a client with 20+ active experiments.
+
+Projects
+User Retention Model | R, XGBoost, SQL, ggplot2
+- Built a predictive model using historical user engagement data (22,000 rows, 12 features) to forecast 30-day churn, achieving 84% accuracy via XGBoost and improving target group segmentation by 22% compared to baseline models.
+
+Campaign Response Optimization | R, experiment design, A/B testing
+- Designed and executed three A/B tests for a fitness app’s onboarding flow, measuring conversion rates across three variants; found a simplified flow reduced drop-off by 24% and increased first-week active users by 19% (p < 0.01).
+
+Achievements
+Recognized as top student in the university’s Data Science Capstone Challenge for innovative experiment design in a real-world retail setting
+Won first-place prize in the Seattle Data Science Hackathon for a scalable A/B testing dashboard using R and SQL

@@ -1,0 +1,34 @@
+user_id: rsyn:0381
+stage: year_1   (1st-2nd year student)
+country: NL   (based in Rotterdam)
+target: computer vision engineer roles, especially in robotics or autonomous systems with real-world deployment focus
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/NL, seed 700380
+
+Education
+Eindhoven University of Technology, Eindhoven, NL  Sep 2024 – Jun 2029, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, BERT, RoBERTa, spaCy, text classification, fine-tuning
+AI Frameworks: LangChain, LangGraph, LLM agents, tool calling, model evaluation (F1, precision, recall, BLEU)
+Programming: Python, PyTorch, TensorFlow, NumPy, Pandas
+Computer Vision: OpenCV, torchvision, image preprocessing, object detection (YOLOv5), image segmentation
+Cloud & Tools: GitHub, Jupyter, Docker, Colab, AWS S3
+
+Experience
+Netherlands AI Lab (Startup), Research Assistant, Remote, Jan 2026 – Jun 2026
+- Designed a simple agent-based pipeline using LangGraph to automate document parsing and metadata extraction from scanned receipts, improving extraction accuracy by 18% over baseline rule-based methods
+- Evaluated performance of a fine-tuned BERT model on Dutch invoice classification using F1 score and precision-recall curves, achieving 0.89 F1 on a 10,000-sample test set
+
+Projects
+Object Detection in Urban Scenes | PyTorch, OpenCV, YOLOv5, CUDA
+- Built a YOLOv5 model trained on a dataset of 8,500 urban traffic images from Rotterdam, achieving 92%  on test set with 80% detection speed under 50ms per frame on a mid-tier GPU
+- Improved model robustness by applying data augmentation techniques (rotation, brightness, noise) and fine-tuning on 3000 labeled edge cases from city surveillance footage
+
+Vision-Based Drone Navigation Prototype | Python, OpenCV, ROS 2, PyTorch
+- Developed a real-time obstacle detection system using edge detection and contour analysis on a Raspberry Pi 4, reducing collision risk by 40% in simulated environments with moving objects
+- Integrated with a lightweight ROS 2 node to enable autonomous navigation in a 10x10 meter indoor space using camera inputs and path planning
+
+Achievements
+Ranked second in the Dutch AI Hackathon 2025 for a smart parking solution using computer vision and LLMs
+Completed a full cycle of model evaluation from data collection to deployment using standardized metrics and open datasets
+Won an internal innovation award at Eindhoven University of Technology for best use of open-source vision tools in a student project

@@ -1,0 +1,32 @@
+user_id: rsyn:0392
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: React developer roles focusing on performance optimization and component-based architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_3_4/US, seed 700391
+
+Education
+University of Colorado Denver, Denver, CO  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Frontend Frameworks: React, Angular, Vue.js
+State Management: Redux, Context API
+Testing: Jest, Playwright
+Performance & UX: Web performance optimization, design systems, Lighthouse scoring, accessibility (a11y)
+Tools: Git, npm, Webpack, Vite, Figma, Chrome DevTools
+
+Experience
+CodeCraft Labs, Denver, CO Remote Jan 2024 – Apr 2024
+- Built a responsive dashboard component library using React and TypeScript, reducing component re-renders by 40% via memoization and efficient prop types
+- Integrated Jest and Playwright for end-to-end testing of form workflows, achieving 95% test coverage and cutting regression bugs by 30%
+- Collaborated with UX designers to implement a design system with reusable UI components, improving team onboarding time by 25%
+
+Personal Projects
+TaskFlow | React, TypeScript, Redux, Tailwind CSS
+- Developed a task management app with drag-and-drop functionality and real-time sync, achieving 85% Lighthouse score on first load and reducing page load time by 45% through code splitting and image optimization
+
+SimpleWeather | Vue.js, Axios, Vite
+- Created a weather dashboard with dynamic region loading and offline support, improving user engagement by 30% in beta testing and reducing API calls by 20% via caching strategy
+
+Achievements
+Improved front-end performance metrics across two projects by implementing lazy loading and code splitting
+Completed a 4-week open-source contribution to a React component library, adding accessible toggle components used by 10+ contributors

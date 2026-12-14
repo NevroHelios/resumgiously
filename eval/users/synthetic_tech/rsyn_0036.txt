@@ -1,0 +1,40 @@
+user_id: rsyn:0036
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Boston)
+target: Machine learning engineer roles focused on computer vision and scalable model deployment with real-time inference pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/US, seed 700035
+
+Education
+Massachusetts Institute of Technology, Cambridge 2020 – 2024, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Machine Learning: PyTorch, TensorFlow, ONNX, scikit-learn, Hugging Face Transformers
+Computer Vision: OpenCV, Detectron2, YOLOv8, image segmentation, object detection pipelines
+Infrastructure & Deployment: Docker, Kubernetes, AWS SageMaker, vector databases (Pinecone, Weaviate), REST APIs
+Data & Tools: NumPy, Pandas, SQL, Git, Jupyter, MLflow, TensorBoard
+Languages: Python, Bash, SQL
+
+Experience
+NeuralScale AI, Boston, Remote 2024 – Present
+Machine Learning Engineer
+- Built a real-time object detection pipeline using YOLOv8 and PyTorch, processing up to 500 images per second on edge devices with 92% mean average precision (mAP) and 85ms inference latency
+- Deployed a model to AWS SageMaker with ONNX conversion, reducing model load time by 40% and enabling seamless integration with existing backend services
+- Integrated a vector database (Pinecone) to support semantic search for product images, improving retrieval accuracy by 22% and reducing manual tagging effort by 30%
+
+Cambridge Vision Labs, Cambridge, MA 2022 – 2024
+ML Research Associate
+- Developed a fine-tuned convolutional neural network for medical image classification using Chest X-rays, achieving 94% accuracy on a validation set of 10,000 annotated scans
+- Automated dataset augmentation using image transformations in PyTorch, increasing training data diversity by 40% and reducing overfitting by 18%
+- Designed a model monitoring system with MLflow to track training metrics and alert on drift, reducing deployment errors by 25% across 12 monthly model versions
+
+Projects
+Real-Time Surveillance Analytics | PyTorch, OpenCV, ONNX, AWS EC2
+- Built a scalable surveillance system detecting unauthorized access in public spaces using real-time video streams, processing 10+ streams simultaneously with 95% detection accuracy and <100ms latency per frame
+
+Medical Image Classifier | TensorFlow, Detectron2, Pandas
+- Trained a transfer-learning model on 10,000 chest X-ray images to classify pneumonia, achieving 93% accuracy and 0.88 F1-score on a held-out test set
+
+Achievements
+Reduced inference latency by 40% through ONNX optimization in production systems
+Improved image retrieval accuracy by 22% using vector embeddings and semantic search
+Delivered a deployable, edge-optimized model that processed 500+ images per second with 85ms average latency

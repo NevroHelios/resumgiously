@@ -1,0 +1,34 @@
+user_id: rsyn:0279
+stage: year_1   (1st-2nd year student)
+country: NL   (based in Utrecht)
+target: looking to enter data science or business intelligence roles with a focus on practical data analysis, using statistical modeling and automation tools to solve real-world problems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/NL, seed 700278
+
+Education
+Utrecht University, Utrecht, NL  Sep 2024 – Jun 2028, Bachelor of Science in Psychology, GPA 3.6/4.0
+
+Technical Skills
+Statistics: hypothesis testing, regression analysis, confidence intervals, ANOVA
+Data Analysis: Excel (pivot tables, VLOOKUP, data validation), pandas (data cleaning, aggregation, time series), SQL (joins, subqueries, window functions)
+Visualization: Tableau (basic dashboards), matplotlib, seaborn
+Programming: Python (basic scripting, loops, functions), Jupyter Notebooks
+Tools: Git (basic version control), Google Workspace, Power BI (introductory)
+
+Experience
+Data & Insight Lab, Utrecht, Remote  Jan 2026 – Jun 2026
+- Built a customer churn prediction model using logistic regression on a dataset of 12,000 user records, identifying three key predictors (usage frequency, support tickets, login patterns) that improved prediction accuracy by 18% compared to baseline
+- Automated a monthly sales report using Python and SQL to pull data from two internal databases, reducing manual effort by 4 hours per month and improving report consistency
+- Created a dashboard in Tableau to visualize monthly engagement trends across three student groups, helping the team identify drop-offs during exam weeks
+
+Projects
+Student Wellbeing Trends Analysis | Python, pandas, SQL, Excel
+- Scraped and cleaned survey data from 1,200 Utrecht University students using pandas, identifying a 22% drop in mental health satisfaction between 2023 and 2024, with higher declines in first-year students
+- Built a time-series analysis to track stress levels by semester, revealing a peak in January and a dip in mid-semester, suggesting a need for early intervention strategies
+
+Campus Energy Usage Dashboard | Power BI, SQL, Excel
+- Analyzed 18 months of energy consumption data from 30 campus buildings, identifying that heating usage spiked during winter weekends by 17%
+- Designed a simple dashboard that visualized energy patterns by building and season, used by campus sustainability officers to prioritize efficiency improvements
+
+Achievements
+Selected for the Utrecht Data for Good Hackathon 2025, where my team developed a tool to track food waste in student cafeterias
+Ranked top 10 in the Dutch Data Science Bootcamp Challenge for most accurate model performance on a behavioral prediction task

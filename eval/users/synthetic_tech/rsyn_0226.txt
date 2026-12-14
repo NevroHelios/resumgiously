@@ -1,0 +1,31 @@
+user_id: rsyn:0226
+stage: new_grad   (graduated 2026)
+country: US   (based in Austin)
+target: analytics engineer roles, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/US, seed 700225
+
+Education
+Texas A&M University, College Station, TX  Sep 2023 – May 2026, Bachelor of Science in Computer Science, GPA 3.74
+
+Technical Skills
+Data Modeling: entity-relationship diagrams, dimensional modeling, star schema design
+Big Data Processing: Apache Spark, AWS Glue, Delta Lake, batch and streaming pipelines
+Data Transformation & Pipelines: dbt, SQL, data quality checks, automated testing
+Cloud & Infrastructure: AWS S3, AWS Glue, AWS Lambda, AWS IAM
+Data Platforms: Redshift, Databricks, PostgreSQL, Snowflake
+
+Experience
+Data Science Lab Inc., Austin, TX Remote Sep 2025 – Present
+- Built a scalable data pipeline using AWS Glue and Spark to extract, transform, and load 100+ GB of transactional data from legacy ERP systems into a centralized Delta Lake table, reducing data processing time by 40%
+- Designed a dimensional model for sales data using a star schema, enabling faster query performance and reducing report generation time from 15 minutes to under 2 minutes for 50+ KPIs
+- Automated data validation checks using dbt models and pytest, improving data accuracy and catching 98% of data anomalies before ingestion into the analytics warehouse
+
+Capstone Project | SmartCity Analytics Platform
+- Developed an end-to-end analytics pipeline using Spark and Delta Lake to process real-time traffic sensor data from Austin’s city network, handling up to 500,000 data points per hour with 99.9% data integrity
+- Built a reusable dbt model library with 20+ reusable SQL models for traffic flow, congestion, and average travel time metrics, used by the city’s planning team for monthly reports
+- Integrated AWS S3 for raw data storage, AWS Glue for ETL, and Databricks for analytics, reducing manual ETL effort by 70% and enabling real-time reporting on traffic bottlenecks
+
+Achievements
+Ranked top 10% in the university’s data science capstone competition for innovation and scalability
+Recognized with the Dean’s Academic Award for excellence in applied data projects
+Completed 100+ hours of AWS and Spark certification training through Coursera and AWS Educate

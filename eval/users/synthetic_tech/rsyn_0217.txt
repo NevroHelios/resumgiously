@@ -1,0 +1,37 @@
+user_id: rsyn:0217
+stage: exp_2_5   (2-5 years of work)
+country: RO   (based in Bucharest; remote-only market)
+target: remote product analyst roles focused on user behavior and conversion metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/remote, seed 700216
+
+Education
+University of Bucharest, Bucharest RO 2020 – 2024, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Statistics: hypothesis testing, regression analysis, A/B testing, descriptive and inferential statistics
+Data Tools: Excel (advanced pivot tables, VLOOKUP, macros), Power BI (DAX, data modeling, drill-down dashboards), Looker (SQL, exploration, custom queries)
+Visualization & Reporting: dashboard design, KPI tracking, funnel analysis, user journey mapping
+Data Wrangling: SQL (basic to intermediate), data cleaning, ETL pipelines, handling missing values
+Product Analytics: event tracking, cohort analysis, retention metrics, conversion funnels
+
+Experience
+DataFlow Solutions, Remote 04 2024 – Present
+Data Analyst – Product Analytics
+- Built a user retention dashboard in Power BI that tracked 30-day and 90-day retention for 12 core user segments, reducing onboarding drop-off by 18% through identifying key drop points in the first 7 days
+- Developed a funnel analysis for the app signup-to-first-use path using Looker, identifying a 32% drop at the email verification step, leading to a redesigned flow that increased completion by 24%
+- Automated monthly performance reports using Excel macros and Power Query, saving 8 hours per month in manual data processing and improving report consistency across 5 product teams
+
+TechBloom Inc., Bucharest RO 08 2022 – 03 2024
+Data Analyst (Junior)
+- Created a customer behavior dashboard in Power BI that visualized session duration, feature usage, and bounce rates across 5 product versions, enabling product managers to prioritize feature updates based on usage patterns
+- Conducted an A/B test on a new onboarding flow, comparing two versions with 1,200 test users; found a 9% increase in feature adoption after 14 days, leading to a product-wide rollout
+- Collaborated with UX designers to validate user flow hypotheses using cohort analysis and event logs, resulting in a 15% improvement in task completion rates in two high-friction flows
+
+Projects
+User Engagement Insights | Power BI, Looker, SQL
+- Analyzed 18 months of app event logs to identify peak usage times and feature engagement patterns across 12 user cohorts, revealing that 67% of active users engage between 8–10 PM, influencing scheduling of push notifications
+
+Achievements
+Reduced onboarding drop-off by 18% through targeted funnel optimization
+Improved feature adoption by 24% via data-driven flow redesign
+Automated reporting processes, saving 8 hours per month across teams

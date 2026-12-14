@@ -1,0 +1,35 @@
+user_id: rsyn:0246
+stage: new_grad   (graduated 2026)
+country: DE   (based in Cologne)
+target: First full-time role as a full-stack engineer with a focus on moving toward AI/ML or product engineering, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/DE, seed 700245
+
+Education
+Technische Universität München, Munich, DE  January 2023 – June 2026, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Frontend: React, Next.js, Tailwind CSS, TypeScript
+Backend: Ruby on Rails, Python (Django, Flask), Node.js
+Databases: MongoDB, PostgreSQL, Redis
+Cloud & DevOps: AWS (S3, EC2, Lambda, CloudWatch), Docker, GitHub Actions
+AI/ML: Scikit-learn, PyTorch, TensorFlow, basic NLP, data preprocessing
+Algorithms & Systems: Competitive programming (Codeforces, LeetCode), graph algorithms, dynamic programming
+
+Experience
+CodeCraft Labs, Remote Intern, May 2025 – August 2025
+- Built a real-time collaborative code editor using React and WebSockets, supporting 50+ concurrent users with sub-200ms latency, reducing client-side rendering time by 40% via memoization and lazy loading
+- Integrated authentication and role-based access with Firebase and JWT, improving security compliance by 100% compared to prototype using local storage
+- Deployed the application to AWS EC2 with auto-scaling and monitoring via CloudWatch, achieving 99.5% uptime during peak usage (50 users)
+
+Project: Smart Homework Helper | Python, Flask, MongoDB, React
+- Developed a student productivity tool that analyzes homework tasks using NLP to suggest optimal time blocks and prioritize by difficulty, processing 10,000+ task entries in a test dataset with 85% accuracy in task classification
+- Built a simple ML model using scikit-learn to predict task completion time based on subject, complexity, and user history, achieving R² of 0.78 on validation data
+
+Project: E-Commerce Recommendation Engine | Python, Pandas, MongoDB, Flask
+- Engineered a collaborative filtering system that recommends products based on user behavior, handling 10,000+ product-user interactions with a 20% increase in click-through rate in A/B testing
+- Implemented data pipelines to process daily user sessions using Apache Spark and stored in MongoDB, reducing data ingestion time by 35% compared to raw CSV imports
+
+Achievements
+Ranked top 5% in Codeforces in 2024 with over 1200 rated contests
+Solved 400+ LeetCode problems, including 150+ medium and hard-level problems
+Won university-wide AI hackathon in 2025 with a real-time sentiment analysis tool for social media posts

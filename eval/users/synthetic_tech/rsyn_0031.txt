@@ -1,0 +1,39 @@
+user_id: rsyn:0031
+stage: exp_5_10   (5-10 years of work)
+country: RO   (based in Bucharest; remote-only market)
+target: remote applied scientist roles focused on fine-tuning large language and vision models, with an emphasis on efficient inference and retrieval systems using vector databases
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/remote, seed 700030
+
+Education
+University of Bucharest, Bucharest, RO  Mar 2017 – Jun 2021, M.Sc. in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Machine Learning: PyTorch, LoRA, fine-tuning, transfer learning, prompt engineering, model compression
+Computer Vision: YOLOv8, Detectron2, image segmentation, object detection pipelines
+Model Deployment: ONNX, TorchScript, Docker, Kubernetes, inference optimization
+Data & Systems: vector databases (Pinecone, Weaviate), FAISS, metadata indexing, retrieval-augmented generation
+Tools & Platforms: Git, Jupyter, Hugging Face, AWS (S3, EC2, SageMaker), Google Cloud, VS Code
+
+Experience
+NexaAI Solutions, Bucharest, RO Remote  Jan 2023 – Present
+- Led the fine-tuning of a medical question-answering model using LoRA on 1.2M clinical notes, reducing inference latency by 40% and improving F1 score to 0.89 from 0.72
+- Designed and deployed a hybrid vector retrieval pipeline using Weaviate and FAISS, cutting search latency by 60% in real-time patient record queries
+- Built a model-agnostic inference service using ONNX export and TorchScript, serving 15k+ queries/day with <150ms average latency on edge devices
+- Collaborated with medical domain experts to refine prompt templates, increasing user satisfaction in clinical scenarios by 35% (measured via usability survey)
+
+Vizor Labs, Bucharest, RO Remote  Sep 2020 – Dec 2022
+- Developed a computer vision pipeline for automated defect detection in manufacturing, achieving 94% precision and 91% recall on 200k images with YOLOv8
+- Integrated model outputs into a real-time dashboard using ONNX and Flask, enabling 24/7 monitoring across 12 production lines
+- Reduced false positives by 30% through adaptive thresholding and post-processing with OpenCV, saving ~200 hours of manual review monthly
+
+OpenMind AI, Cluj-Napoca, RO Remote  Jun 2018 – Aug 2020
+- Fine-tuned a multilingual text classification model on 400k customer support tickets using LoRA and domain-specific pretraining, improving accuracy to 92%
+- Implemented a metadata tagging system using FAISS to enable efficient retrieval of similar cases, reducing average response time by 25%
+
+Projects
+MedicalBERT-LoRA | PyTorch, LoRA, Hugging Face, ONNX, Weaviate
+- Fine-tuned a BERT-based model on 1.1M medical records using LoRA with 2% of full parameter updates, achieving 89% accuracy in symptom-to-disease mapping while reducing memory usage by 45%
+
+Achievements
+Improved inference speed of vision models by 35% through ONNX optimization and quantization
+Reduced retrieval latency in a real-time document search system from 2.1s to 0.4s using hybrid vector indexing

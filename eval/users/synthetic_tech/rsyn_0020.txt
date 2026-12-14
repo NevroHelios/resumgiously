@@ -1,0 +1,40 @@
+user_id: rsyn:0020
+stage: exp_2_5   (2-5 years of work)
+country: FR   (based in Lyon)
+target: AI engineer roles focused on NLP systems, agent-based workflows, and fine-tuned language models in production environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/FR, seed 700019
+
+Education
+École Polytechnique de Lyon, Lyon, FR 2021 – 2024, Master’s in Computer Science, with distinction in AI and Machine Learning
+
+Technical Skills
+Natural Language Processing: PyTorch, Hugging Face Transformers, LoRA fine-tuning, text classification, summarization, retrieval-augmented generation
+MLOps and Deployment: MLflow, Kubernetes, Docker, GitHub Actions, AWS SageMaker, CI/CD pipelines
+Agent Systems: LangChain, LlamaIndex, tool calling, state management, task decomposition
+Model Optimization: quantization, pruning, mixed-precision training, evaluation metrics (F1, BLEU, ROUGE)
+Programming: Python, Bash, SQL, Git, Jupyter notebooks
+
+Experience
+NeuralFlow AI, Lyon, FR Oct 2024 – Present
+AI Engineer
+- Built a retrieval-augmented generation (RAG) agent using LangChain and FAISS, reducing hallucination rate by 40% in customer support queries and improving response accuracy to 89% (from 68%) on internal test data
+- Implemented LoRA fine-tuning pipeline for a French legal document summarizer, achieving 92% F1 on annotated contracts with 15% lower training cost vs. full fine-tuning
+- Deployed model via Kubernetes on AWS SageMaker with automated retraining triggered by drift detection, reducing latency by 30% and increasing system uptime to 99.7%
+
+Axiom Labs, Lyon, FR Mar 2023 – Sep 2024
+ML Engineer (AI Research & Development)
+- Developed a PyTorch-based NLP pipeline for sentiment analysis on social media data, processing 5M+ daily messages with 94% accuracy and 0.8-second inference time per query
+- Designed a tool-calling framework for a multi-agent customer service bot, enabling dynamic task routing and reducing average resolution time by 25%
+- Automated model versioning and testing using MLflow, cutting manual QA time by 40% and improving reproducibility across teams
+
+Projects
+LegalDocSum | PyTorch, Hugging Face, LoRA, SQLite
+- Fine-tuned a Llama-3 8B model using LoRA with domain-specific legal corpora, achieving 91% F1 in extracting key clauses from French civil contracts, with 10% faster inference than baseline
+
+AgentFlow | LangChain, LlamaIndex, FastAPI, Redis
+- Engineered a stateful agent system that uses tool calling to resolve user queries across 12 internal tools, reducing user wait time by 35% and improving task completion rate from 62% to 84%
+
+Achievements
+Improved NLP model accuracy by 20% through targeted LoRA tuning on domain-specific text
+Reduced model deployment time by 50% using automated CI/CD and containerization
+Led the migration of a legacy NLP service to a scalable, agent-based architecture with zero downtime

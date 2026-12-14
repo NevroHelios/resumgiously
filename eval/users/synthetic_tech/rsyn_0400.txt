@@ -1,0 +1,37 @@
+user_id: rsyn:0400
+stage: exp_2_5   (2-5 years of work)
+country: UK   (based in Leeds)
+target: full-stack developer roles, preferably remote or hybrid, with a focus on building scalable web applications using modern stacks like Ruby on Rails, TypeScript, and React
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/UK, seed 700399
+
+Education
+University of Leeds, Leeds, UK  Sep 2019 – Jun 2023, BSc Computer Science, 2:1
+
+Technical Skills
+Backend: Ruby on Rails, PostgreSQL, RESTful APIs, ActiveJob, background job processing
+Frontend: React, TypeScript, Redux, Tailwind CSS, responsive design
+DevOps & Tools: Docker, Git, GitHub Actions, AWS (EC2, S3), Linux (Ubuntu)
+Databases: PostgreSQL, Redis, schema design, indexing, query optimization
+Testing: RSpec, Jest, Cypress, unit and integration testing
+
+Experience
+CodeFlow Ltd, Senior Full-Stack Developer, Remote  Mar 2023 – Present
+- Built a customer onboarding flow for a SaaS product using Ruby on Rails and React, reducing user completion time by 35% and increasing first-month retention by 18%
+- Refactored legacy React components and introduced TypeScript for the frontend, cutting down bugs in the UI by 40% and improving code maintainability
+- Implemented real-time notifications using WebSockets and Redis, improving user engagement by 22% and reducing support tickets related to missed alerts by 30%
+- Designed and deployed a PostgreSQL-based analytics layer to track user behavior, enabling data-driven feature prioritization and reducing time to market for new features by 20%
+
+NexaTech Solutions, Full-Stack Developer, Leeds, UK  Jun 2021 – Feb 2023
+- Developed a task management system using Rails and React, supporting 500+ concurrent users with 99.5% uptime and average response time under 200ms
+- Integrated OAuth 2.0 and JWT for secure user authentication, reducing failed login attempts by 60% and improving security audit scores
+- Collaborated with UX designers to build a responsive admin dashboard in React with TypeScript, reducing form errors by 25% and improving internal team efficiency by 15%
+- Set up CI/CD pipelines using GitHub Actions and Docker, reducing deployment time from 45 minutes to 12 minutes and eliminating 30+ manual deployment errors
+
+Projects
+TaskSync App | React, TypeScript, Node.js, PostgreSQL
+- Built a real-time task collaboration tool with drag-and-drop interface and team-wide visibility, supporting 10+ users in a single workspace with zero data loss during concurrent edits
+
+Achievements
+Reduced frontend bug reports by 40% through systematic TypeScript adoption
+Led migration from legacy JavaScript to TypeScript across two core modules, improving team onboarding time by 30%
+Improved API response time from 800ms to 180ms via PostgreSQL indexing and query optimization

@@ -1,0 +1,34 @@
+user_id: rsyn:0061
+stage: year_3_4   (final year, graduating 2027)
+country: FR   (based in Toulouse)
+target: backend engineer roles focusing on scalable APIs and cloud-native systems using C# and Python
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/FR, seed 700060
+
+Education
+Université de Toulouse – INSA Toulouse, Toulouse, FR 2023 – 2027, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Backend Development: C#/.NET, Python, FastAPI, ASP.NET Core, REST, gRPC
+Cloud & DevOps: Kubernetes, Docker, AWS EC2, AWS S3, GitHub Actions
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, Postman, Swagger/OpenAPI, Linux CLI, VS Code
+
+Experience
+Freelance Developer – Remote, 2024 – 2026
+- Built a real-time inventory tracking system for a small e-commerce startup using FastAPI and PostgreSQL, reducing stock discrepancies by 40% and improving order fulfillment accuracy from 78% to 96%
+- Developed a C# microservice for automated invoice processing using .NET 8 and RabbitMQ, cutting manual processing time from 4 hours to 18 minutes per batch with 100% data integrity
+- Containerized and deployed a Python-based analytics pipeline on Kubernetes with 3 nodes, achieving 99.2% uptime and reducing processing latency by 35% compared to local execution
+
+Projects
+E-Commerce Order Pipeline | Python (FastAPI), PostgreSQL, Docker, Kubernetes
+- Designed and implemented a full-order flow pipeline handling 500+ orders per day, including validation, payment sync, and fulfillment tracking, with a 99.8% request success rate over 3 months of live use
+- Integrated Redis for caching product inventory data, reducing average query time from 180ms to 40ms and increasing system responsiveness during peak traffic
+
+Inventory Sync Microservice | C#, .NET 8, RabbitMQ, PostgreSQL
+- Built a stateful service syncing inventory across 3 regional warehouses using message queues, reducing sync failures by 60% and enabling near real-time updates with 2-second latency
+- Implemented health checks and automatic retry logic, improving service stability during network hiccups and reducing downtime by 75%
+
+Achievements
+Completed 3 capstone projects focused on cloud-native backend design and distributed systems
+Received top student award in the Toulouse University Innovation Challenge 2025 for a scalable API design solution
+Achieved proficiency in Kubernetes through hands-on deployment of 5+ microservices across AWS environments

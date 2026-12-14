@@ -1,0 +1,34 @@
+user_id: rsyn:0363
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in New York)
+target: platform engineer roles, preferably remote or hybrid, focused on scalable backend systems and cloud-native infrastructure
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700362
+
+Education
+New York University, New York, NY  Sep 2022 – May 2024, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: FastAPI, Spring Boot, Python, Java, REST APIs, GraphQL
+Cloud & DevOps: Kubernetes, Docker, AWS (EC2, S3, Lambda), Terraform
+Messaging & Data: Apache Kafka, Redis, RabbitMQ
+Databases: PostgreSQL, MongoDB, Redis (in-memory)
+Monitoring & Observability: Prometheus, Grafana, ELK Stack
+
+Experience
+NexaFlow Inc., Backend Engineer, Remote, Jan 2024 – Present
+- Built a real-time data pipeline using Kafka and FastAPI that ingests 1.2M events per hour from user activity logs, reducing data processing latency by 40% and improving downstream analytics accuracy by 25%
+- Containerized and deployed a microservice using Kubernetes on AWS EKS, achieving 99.9% uptime across 30+ instances with automated scaling based on CPU load
+- Implemented Redis caching for a high-frequency API endpoint, reducing average response time from 850ms to 120ms and cutting database load by 60% during peak hours
+- Integrated CI/CD using GitHub Actions and Terraform to automate deployment of 8 microservices, reducing release cycle time from 3 days to 12 hours
+
+DataSync Labs, Intern, Software Engineering, New York, NY, Jun 2023 – Aug 2023
+- Assisted in building a Spring Boot service to sync user data between legacy on-premise systems and cloud databases, improving data consistency across platforms and reducing sync errors by 80%
+- Wrote unit and integration tests using JUnit and Mockito, achieving 90% test coverage for core data flow components
+
+Projects
+Realtime Analytics Dashboard | FastAPI, Kafka, Redis, PostgreSQL
+- Designed and deployed a dashboard that aggregates user behavior events in real time, processing up to 500 events per second via Kafka and storing them in Redis for low-latency retrieval, enabling instant session insights
+
+Achievements
+Reduced API response times by 60% through Redis caching and optimized query design
+Automated 100% of production deployments using CI/CD pipelines with Terraform and Kubernetes

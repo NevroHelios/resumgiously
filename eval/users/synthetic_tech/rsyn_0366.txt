@@ -1,0 +1,32 @@
+user_id: rsyn:0366
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: product engineer roles focused on building scalable backend systems and improving user-facing product features in SaaS environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_0_2/US, seed 700365
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2022 – May 2026, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Development: PHP, Laravel, Python, PostgreSQL, REST APIs
+DevOps & Infrastructure: Docker, AWS (EC2, S3), GitHub Actions, CI/CD pipelines
+Databases: PostgreSQL (query optimization, indexing), Redis (caching)
+Frontend Basics: HTML, CSS, JavaScript, React (for integration)
+Tools: Git, Postman, Jira, Figma (for requirement review)
+
+Experience
+CodeFlow Solutions, Austin, TX Remote, Jan 2025 – Present
+Full-Stack Engineer
+- Built a customer onboarding flow using Laravel and PHP, reducing user drop-off by 32% within the first month of launch, with 4,200+ active users across 3 product tiers
+- Containerized the legacy user profile service using Docker and deployed it to AWS ECS, cutting service startup time from 12 seconds to under 2 seconds and improving scalability during peak sign-up periods
+- Developed a Python script to automate daily data syncs between PostgreSQL and Redis, reducing manual maintenance time by 60% and cutting data sync errors from 15% to 1%
+- Collaborated with UX designers to implement a new search feature in the product dashboard, increasing search query completion by 28% and reducing average session duration by 18%
+
+Project
+TaskFlow Manager | Laravel, PHP, PostgreSQL, Docker, JavaScript
+- Built a task management app with real-time updates using Laravel Livewire and PostgreSQL with proper indexing, enabling 500+ concurrent users to update tasks with sub-200ms latency
+- Containerized the app using Docker Compose and deployed it to a local AWS environment with automated health checks via GitHub Actions, reducing deployment errors by 40%
+
+Achievements
+First full-time role in a startup environment with a product-led growth model
+Recognized as top contributor in the team’s quarterly performance review for backend reliability improvements

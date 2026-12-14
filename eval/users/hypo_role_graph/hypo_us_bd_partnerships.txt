@@ -1,0 +1,26 @@
+user_id: hypo:us_bd_partnerships
+stage: exp_5_10   (7 years of full-time work)
+country: US   (based in Chicago, Illinois)
+target: Business development / partnerships manager roles at B2B software companies; remote US or Chicago
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+University of Illinois Urbana-Champaign, Champaign, 2014 – 2018, BS in Business Administration (Marketing)
+
+Skills
+Business development: prospecting, pipeline management, deal negotiation, proposal writing, market research
+Partnerships: partner programs, co-selling, channel enablement, joint business plans, alliance management
+Tools: Salesforce, HubSpot, LinkedIn Sales Navigator, Outreach, Gong, Google Sheets
+
+Experience
+Lumenrail Software, Senior Partnerships Manager, Remote, Mar 2023 – Present
+- Built the reseller and technology-partner program from zero to 18 partners; partner-sourced pipeline reached $6.2M in 2025
+- Negotiated co-selling agreements with two cloud marketplaces and ran quarterly joint business planning
+- Hired and managed two partner managers
+
+Lumenrail Software, Business Development Manager, Chicago, Jan 2021 – Feb 2023
+- Opened the logistics vertical: 140 qualified meetings, 21 new enterprise logos, $2.4M first-year contract value
+- Wrote proposals and RFP responses with solutions engineers; owned the deal desk for new-logo pricing
+
+Northgate Analytics, Business Development Representative, Chicago, Jul 2018 – Dec 2020
+- Booked 25+ meetings a month through outbound email and calls; promoted to senior BDR after 14 months

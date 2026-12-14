@@ -1,0 +1,35 @@
+user_id: rsyn:0138
+stage: year_1   (1st-2nd year student)
+country: DE   (based in Stuttgart)
+target: LLM engineer roles focused on prompt engineering, retrieval-augmented generation, and scalable recommender systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/DE, seed 700137
+
+Education
+University of Stuttgart, Stuttgart, DE  Sep 2024 – Jun 2029, B.Sc. Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+LLM & Prompt Engineering: LangChain, LangGraph, LlamaIndex, prompt templates, RAG pipelines
+Model Evaluation: BLEU, ROUGE, precision/recall@k, human evaluation, A/B testing
+MLOps: Docker, GitHub Actions, MLflow, Kubernetes (basic), logging, monitoring
+Recommender Systems: collaborative filtering, content-based filtering, item-item similarity, matrix factorization
+Python, SQL, Git, Jupyter Notebooks
+
+Experience
+Stuttgart AI Lab (independent research project), Remote, Jan 2026 – Jun 2026
+- Built a lightweight RAG pipeline using LangGraph to enhance a customer support chatbot, reducing hallucination rate by 40% in internal testing (n=1,200 queries)
+- Implemented a feedback loop to evaluate response quality using BLEU and human annotation (100 users), achieving 85% alignment between model output and expected responses
+- Designed a modular retrieval system with multi-source indexing using LlamaIndex and a PostgreSQL backend, enabling retrieval from 500+ documents in under 1.2 seconds
+
+Projects
+SmartMusicRec | Python, LangChain, LangGraph, Scikit-learn, SQLite
+- Developed a hybrid recommender system for music that combines user listening history (collaborative filtering) with genre and mood metadata (content-based), achieving 0.72 RMSE on a 10,000-user dataset
+- Integrated retrieval-augmented generation using LangChain to generate personalized playlist descriptions, improving user engagement by 35% in a small A/B test
+
+Projects
+CodeGuardian | Python, LangChain, OpenAI API, FastAPI
+- Engineered a prompt-based code suggestion tool that uses LangChain to retrieve relevant code snippets from a local codebase and generate context-aware suggestions, reducing average fix time by 28% in a student-facing test environment
+- Evaluated suggestions using manual comparison with 100 real-world code fixes, achieving 72% accuracy and 88% relevance in top-3 suggestions
+
+Achievements
+Ranked in top 10% of the 2026 Stuttgart AI Hackathon for a scalable RAG-based QA system
+Received award for "Most Innovative Student Project" at the University of Stuttgart AI Symposium 2026

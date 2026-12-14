@@ -1,0 +1,36 @@
+user_id: rsyn:0387
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Denver)
+target: data analyst roles focused on stakeholder reporting, business intelligence dashboards, and performance metrics in mid-sized companies, preferably in operations, marketing, or finance
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/US, seed 700386
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2021 – Jun 2024, Bachelor of Science in Data Science, GPA 3.6
+
+Technical Skills
+Data Visualization: Tableau, Power BI
+Statistical Analysis: regression, hypothesis testing, descriptive statistics, A/B testing
+Data Wrangling: SQL, Python (Pandas, NumPy), Excel (advanced pivot tables, VLOOKUP)
+Database Systems: PostgreSQL, Microsoft SQL Server
+Business Intelligence: KPI tracking, drill-down reporting, dashboard design, data governance basics
+
+Experience
+BrightPath Analytics, Denver, CO  Jan 2024 – Present
+Data Analyst
+- Built a monthly performance dashboard in Power BI for the sales operations team, reducing reporting time from 7 days to 24 hours and enabling real-time tracking of regional sales velocity and conversion rates.
+- Collaborated with product and marketing leads to identify key performance drivers using regression analysis on 12 months of customer acquisition data, leading to a 14% improvement in lead-to-customer conversion for the Colorado market.
+- Developed automated weekly reports in Tableau that aggregated data from 10+ sources including CRM, ERP, and marketing automation tools, improving team access to key KPIs like CAC, LTV, and customer churn.
+
+Nexora Solutions, Denver, CO  Jun 2022 – Dec 2023
+Junior Data Analyst
+- Created a dynamic dashboard in Tableau to track product line performance across 4 regions, enabling managers to identify underperforming SKUs and reduce inventory waste by 9% through targeted restocking decisions.
+- Cleaned and transformed 500,000+ transaction records from a legacy SQL database into a standardized format used by the finance team, reducing data errors by 30% and improving reconciliation accuracy.
+- Supported the launch of a new customer segmentation model using clustering techniques in Python, which informed a targeted email campaign that increased open rates by 22%.
+
+Projects
+Sales Performance Monitor | Power BI, SQL, Excel
+- Integrated sales data from Salesforce and a CRM database to build a live dashboard showing month-over-month trends, regional performance, and sales rep quotas, used by managers to evaluate individual performance and adjust targets.
+
+Achievements
+Received team recognition for delivering a high-impact dashboard that helped reduce meeting time spent on data review by 30%.
+Identified a data gap in the customer churn model that led to a process improvement in data collection, increasing dataset completeness from 70% to 92%.

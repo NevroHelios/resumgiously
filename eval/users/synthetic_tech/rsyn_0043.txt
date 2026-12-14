@@ -1,0 +1,39 @@
+user_id: rsyn:0043
+stage: exp_2_5   (2-5 years of work)
+country: DE   (based in Berlin)
+target: DevOps Engineer roles focused on cloud infrastructure, observability, and incident response in AWS and Azure environments, particularly in scalable SaaS platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_2_5/DE, seed 700042
+
+Education
+Technische Universität Berlin, Berlin, DE  Sep 2020 – Jun 2024, Master of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud Platforms: AWS, Azure, GCP (limited)
+Monitoring & Observability: Prometheus, Grafana, ELK Stack, Datadog (basic), Loki
+Automation & CI/CD: GitHub Actions, Jenkins, Terraform, Ansible
+Languages: Go, Bash, Python, YAML
+Containers & Orchestration: Docker, Kubernetes (EKS, AKS), Helm
+Security & Compliance: IAM, CloudTrail, SIEM integration, SAST, secret rotation
+
+Experience
+NexaCloud GmbH, Berlin, DE  Jan 2023 – Present
+DevOps Engineer
+- Built and maintained a scalable Kubernetes cluster on AWS EKS supporting 12k+ daily active users; reduced pod restarts by 65% through improved liveness and readiness probes and improved node scheduling policies
+- Implemented Prometheus-based monitoring with Grafana dashboards to track service latency, error rates, and CPU utilization; reduced mean time to detect (MTTD) for incidents by 40% and improved incident response time by 30%
+- Automated deployment pipelines using GitHub Actions and Terraform, cutting manual deployment time from 45 minutes to 12 minutes across 18 microservices with zero deployment failures in 6 months
+- Led incident response for a critical outage affecting 1.2M users in Q3 2024; coordinated cross-team triage, resolved root cause within 45 minutes, and implemented auto-scaling policies to prevent recurrence
+
+Fintech Labs, Berlin, DE  Jun 2021 – Dec 2022
+DevOps Associate
+- Deployed and managed a hybrid AWS/Azure infrastructure for a payment processing API with 15k transactions per second; achieved 99.99% uptime with automated health checks and load balancing
+- Configured Prometheus alerting with Slack and PagerDuty integrations to notify on anomalies; reduced alert fatigue by 50% through better alert thresholds and deduplication
+- Containerized legacy Java services using Docker and deployed to Kubernetes clusters; reduced service startup time by 30% and improved resource utilization by 22%
+
+Projects
+Microservice Observability Platform | Go, Kubernetes, Prometheus, Grafana, Docker
+- Built a lightweight observability dashboard in Go to collect and visualize logs, metrics, and traces from microservices running in Kubernetes; deployed in production with 50+ services, reducing debugging time by 40%
+
+Achievements
+Reduced average incident resolution time from 110 minutes to 35 minutes in 2024
+Achieved 99.99% service availability for core SaaS platform during peak usage in Q4 2024
+Automated 90% of deployment and configuration workflows using IaC and CI/CD pipelines

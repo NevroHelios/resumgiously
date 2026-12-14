@@ -1,0 +1,33 @@
+user_id: rsyn:0222
+stage: year_1   (1st-2nd year student)
+country: US   (based in San Francisco)
+target: solutions architect roles for mid-sized SaaS companies focused on cloud scalability and cost efficiency
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/year_1/US, seed 700221
+
+Education
+Stanford University, Stanford, CA  Sep 2022 – May 2026, B.S. Computer Science, GPA: 3.78
+
+Technical Skills
+Cloud Platforms: Azure, Google Cloud Platform (GCP), AWS (basic familiarity)
+Languages: Python, Bash, Terraform, SQL
+Infrastructure: Serverless (Lambda, Cloud Functions), containerisation (Docker, Kubernetes), CI/CD pipelines
+Cost & Operations: Cloud cost optimisation, auto-scaling policies, resource monitoring (CloudWatch, Stackdriver), spot instance usage
+DevOps Tools: GitHub Actions, AWS CloudFormation, ARM templates, Prometheus
+
+Experience
+San Francisco Cloud Lab, Intern, San Francisco, CA Sep 2024 – Dec 2024
+- Designed a serverless data ingestion pipeline using AWS Lambda and DynamoDB that reduced raw data processing latency by 40% for a mock fintech analytics app with 500+ daily requests
+- Implemented a cost-tracking script in Python that automatically flagged underutilised EC2 instances and recommended shutdowns, resulting in a 12% monthly cost reduction in the lab’s test environment
+
+Projects
+Weather Forecast Aggregator | Python, AWS Lambda, S3, DynamoDB, CloudWatch
+- Built a serverless API to aggregate and serve real-time weather data from 10 public sources, handling up to 1,000 concurrent API requests per minute with 99.3% uptime during peak hours
+- Used DynamoDB TTL to auto-expire outdated weather data, reducing storage costs by 25% compared to a raw S3-based approach
+
+Event-Based Notifications Service | Azure Functions, Azure Storage, Event Grid
+- Developed a serverless notification system that triggered SMS and email alerts via Azure Functions when event logs exceeded thresholds, processing 100+ events per hour with sub-second response time
+- Implemented cost optimisation by using Azure Consumption Plans and event-based triggers, cutting compute costs by 30% compared to a polling-based version
+
+Achievements
+Ranked in top 10% of the Stanford Cloud Computing Hackathon 2024
+Received the Innovation in Infrastructure Design Award at the Bay Area Student DevOps Conference 2025

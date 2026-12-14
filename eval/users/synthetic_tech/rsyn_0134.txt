@@ -1,0 +1,32 @@
+user_id: rsyn:0134
+stage: exp_0_2   (0-2 years of work)
+country: PT   (based in Lisbon; remote-only market)
+target: machine learning scientist roles focused on causal modeling and scalable ML pipelines, fully remote, with emphasis on real-world data and interpretability
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/remote, seed 700133
+
+Education
+Universidade de Lisboa, Lisbon, PT  Jul 2022 – Jun 2026, MSc in Data Science and Artificial Intelligence, GPA: 3.7/4.0
+
+Technical Skills
+Machine Learning: PyTorch, XGBoost, scikit-learn, LightGBM, Bayesian optimization
+Data Processing: Python, pandas, NumPy, SQL, data validation, feature engineering
+Causal Inference: Do-calculus, propensity score matching, inverse probability weighting, confounding adjustment
+Cloud & Tools: AWS (S3, Sagemaker, EC2), Docker, Git, Jupyter, Google Colab
+Statistics & Math: linear algebra, probability, hypothesis testing, A/B testing frameworks
+
+Experience
+Soluções Digitais, Lisbon, PT Remote Aug 2024 – Present
+- Built a PyTorch-based model to predict customer churn for a B2B SaaS platform, reducing false positives by 28% and improving retention forecast accuracy by 19% (measured via monthly cohort retention)
+- Implemented a causal inference pipeline using propensity score matching to assess the impact of onboarding email frequency on conversion rates, showing a 12% lift in activation rate after treatment adjustment
+- Automated a feature engineering workflow with pandas and scikit-learn, reducing preprocessing time from 4 hours to 15 minutes per dataset, enabling faster model iteration cycles
+- Collaborated with product teams to define key outcome metrics and validate model impact through A/B testing with 300+ user segments
+
+Project
+Causal Impact Analysis for Urban Mobility | Python, PyTorch, pandas, statsmodels
+- Developed a do-calculus model to evaluate the effect of a new public transport route on ridership, using 18 months of anonymized GPS and trip data from 220,000 users
+- Applied inverse probability weighting to correct for selection bias due to seasonal patterns and weather, achieving a 9% higher estimated causal impact than baseline models
+- Produced a dashboard using Plotly to visualize treatment effects and counterfactual outcomes, adopted by the city planning team as a decision support tool
+
+Achievements
+Improved model interpretability in a production ML pipeline by integrating SHAP values into the feedback loop for product teams
+Recognized as top contributor in the internal ML sprint for causal modeling in Q2 2025

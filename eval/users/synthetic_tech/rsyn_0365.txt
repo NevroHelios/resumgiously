@@ -1,0 +1,33 @@
+user_id: rsyn:0365
+stage: year_1   (1st-2nd year student)
+country: US   (based in Seattle)
+target: data engineer roles with a focus on scalable ETL pipelines and data platforms, or transitioning into machine learning engineering with data infrastructure experience
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_1/US, seed 700364
+
+Education
+University of Washington, Seattle WA  Sep 2024 – May 2029, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Data Processing: Apache Flink, Apache Spark, Delta Lake, Databricks, SQL, PySpark
+ETL & Data Pipelines: Airflow, AWS Glue, AWS S3, AWS Lambda, CI/CD pipelines
+Data Storage & Formats: Parquet, ORC, Delta Lake table management, schema evolution
+Languages: Python, Scala, Bash
+Cloud & DevOps: AWS (S3, Glue, EMR), Docker, GitHub Actions
+
+Experience
+Seattle Data Labs, Intern – Data Pipeline Development, Seattle WA, Jan 2026 – Mar 2026
+- Built a real-time event processing pipeline using Apache Flink to process 500K+ daily user interactions from a mobile app, reducing latency from 4.2s to under 1.3s by optimizing windowing and state management
+- Designed and implemented a Delta Lake table with schema evolution and ACID transactions to manage user session data across 3+ source systems, improving data consistency by 90% during weekly data merges
+
+Projects
+Real-Time Fraud Detection Pipeline | Flink, Databricks, PySpark, AWS S3
+- Developed a Flink stream processing pipeline that ingests 10K+ transactions per minute from a simulated retail app, detecting suspicious patterns using rolling correlation and anomaly thresholds, achieving 94% recall on synthetic fraud events
+- Integrated with Databricks for batch reconciliation, reducing false positives by 30% through feature filtering and time-window tuning
+
+Smart Sensor Data Pipeline | Airflow, Delta Lake, AWS Glue, Python
+- Automated ETL from 12 IoT sensor devices to a centralized Delta Lake table, processing 200K+ daily sensor records with 99.8% success rate and 30-minute processing time per batch
+- Implemented a monitoring dashboard in Python to alert on data quality drops, reducing data ingestion errors by 40%
+
+Achievements
+Ranked top 10 in the UW Data Engineering Hackathon 2026 for scalable pipeline design
+Won the Seattle AI & Data Innovation Challenge 2026 with a side project combining sensor data and predictive modeling using XGBoost

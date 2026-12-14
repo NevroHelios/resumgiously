@@ -1,0 +1,39 @@
+user_id: rsyn:0287
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Kolkata)
+target: looking to transition into full-stack engineering roles with a focus on scalable mobile apps, while remaining open to iOS opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/IN, seed 700286
+
+Education
+Indian Institute of Technology Kharagpur, Kolkata, IN  Jan 2022 – Jun 2026, B.Tech in Computer Science and Engineering, CGPA 3.65
+
+Technical Skills
+Mobile Development: Flutter, Kotlin, Android SDK, Jetpack Compose, Retrofit, SharedPreferences
+Backend & Systems: REST APIs, Firebase (Firestore, Cloud Functions), Room, WorkManager, SQLite
+Tools & Platforms: Git, Android Studio, IntelliJ IDEA, Firebase Analytics, Jira, Postman
+Problem Solving: Offline sync implementation, data persistence, state management, crash logging
+
+Experience
+PixelWave Tech, Kolkata, IN Jan 2024 – Present
+Mobile Engineer (Junior)
+- Built a task management app in Flutter with offline-first capabilities using Hive and WorkManager, enabling users to sync changes when online; achieved 98% offline data retention across 12,000+ daily active users
+- Integrated Firebase Authentication and Firestore for real-time collaboration, reducing onboarding time by 30% and increasing user engagement by 22% in the first month
+- Implemented background sync for pending tasks using WorkManager and scheduled refreshes, cutting missed sync incidents by 70% compared to previous versions
+- Collaborated with a backend team to design a REST API for task updates, improving response times from 2.1s to 1.3s through caching and payload optimization
+
+Internship – OpenSky Labs, Bangalore, IN Jun 2023 – Aug 2023
+Android Intern
+- Assisted in developing a location-based fitness tracking app using Kotlin and Android Jetpack, focusing on offline map data storage and GPS fallback mechanisms
+- Added offline sync for workout logs using Room database and scheduled sync via AlarmManager, ensuring 90% of users retained their progress during network outages
+- Conducted usability testing on 40+ devices, identifying 12 key UI issues that were resolved in the final release
+
+Projects
+HealthSync | Flutter, Firebase, Hive, Android
+- Developed a health monitoring app that stores user vitals locally and syncs them when network is available, supporting 15+ daily syncs per user with minimal battery drain
+
+TaskFlow Pro | Flutter, SQLite, WorkManager
+- Built a productivity tool with local task persistence and scheduled reminders; implemented offline mode to ensure functionality during no-internet conditions, used by 180+ users in a private beta
+
+Achievements
+Received recognition in the 'Best Mobile Innovation' category at IIT Kharagpur's TechFest 2024
+First mobile project with offline-first architecture to support 10,000+ users in a real-world environment

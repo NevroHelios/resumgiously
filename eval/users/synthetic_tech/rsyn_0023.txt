@@ -1,0 +1,40 @@
+user_id: rsyn:0023
+stage: exp_0_2   (0-2 years of work)
+country: FR   (based in Grenoble)
+target: transitioning into ML/AI engineering roles with a focus on data pipelines and feature engineering, while remaining open to scalable big data engineering positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/FR, seed 700022
+
+Education
+Grenoble Alpes University, Grenoble, FR  September 2023 – June 2025, Master’s in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Data Engineering: SQL, ETL pipelines, Apache Spark, Snowflake, Python (Pandas, PySpark), Airflow
+Data Warehousing: Snowflake, schema design, partitioning, materialized views
+Data Processing: CSV, JSON, Parquet, streaming ingestion, batch processing
+Machine Learning: scikit-learn, NumPy, pandas, feature engineering, model evaluation
+DevOps & Tools: Git, Docker, Bash, Jenkins (basic CI/CD), Jupyter Notebook
+
+Experience
+Lumina Data Solutions, Data Engineer Intern, Grenoble, FR June 2024 – August 2024
+- Built an ETL pipeline using PySpark to process 500M+ daily user logs from a retail app, reducing ingestion time by 40% and improving data availability for downstream analytics
+- Designed a Snowflake schema with normalized tables and partitioning on date columns, cutting query runtime by 30% for monthly sales reports
+- Automated daily data validation and error logging with Airflow, reducing manual checks by 75% and improving data quality reliability to 99.2%
+- Collaborated with a product team to build a dashboard using Power BI to track real-time user engagement metrics
+
+InnovateAI Labs, Junior Data Engineer, Grenoble, FR September 2024 – Present
+- Developed a scalable Spark-based pipeline to process 10M+ daily sensor records from a smart city pilot project, reducing latency from 18 to 6 minutes end-to-end
+- Implemented a Snowflake-based data lake architecture with staged ingestion, enabling structured data access across 5+ departments with a 95% success rate in data retrieval
+- Integrated Python scripts for outlier detection and missing value imputation into preprocessing workflows, improving downstream model accuracy by 12% in early experiments
+- Built a data quality monitoring script that flags anomalies in ingestion pipelines, reducing data errors by 22% over two months
+
+Projects
+SmartCity Sensor Pipeline | Python, PySpark, Snowflake, Airflow
+- Processed real-time environmental sensor data from 500+ IoT devices using Spark streaming, storing processed results in Snowflake with daily batch ingestion
+- Implemented a fault-tolerant pipeline with retry logic and monitoring, achieving 99.8% uptime over a 30-day trial period
+
+Personal ML Experiment: Predicting Bike Usage in Grenoble | scikit-learn, pandas, Python
+- Engineered features from weather, day-of-week, and historical usage data to build a regression model predicting daily bike rentals with R² of 0.83
+
+Achievements
+First data engineer at a French startup to implement end-to-end data pipelines in under 3 months
+Completed a machine learning course with a focus on real-world data preprocessing and model evaluation

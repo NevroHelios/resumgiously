@@ -1,0 +1,33 @@
+user_id: rsyn:0083
+stage: year_1   (1st-2nd year student)
+country: IN   (based in Chennai)
+target: DevOps Engineer roles, preferably remote or hybrid, focusing on cloud infrastructure, automation, and incident response
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_1/IN, seed 700082
+
+Education
+Indian Institute of Information Technology and Management, Chennai 2024 – 2029, B.Tech in Computer Science and Engineering, CGPA 3.72
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, RDS, ECS, IAM), Linux (Ubuntu, CentOS), Bash scripting, Helm charts, AWS CloudFormation
+Automation & Configuration: Bash, Git, Ansible (basic), CI/CD pipelines (GitHub Actions)
+Monitoring & Incident Response: Prometheus, Grafana, PagerDuty (basic), log analysis (ELK stack), root cause analysis
+Networking & Security: TCP/IP, firewalls, VPCs, SSH, TLS basics
+
+Experience
+StartupX – Junior DevOps Intern, Remote, May 2026 – Aug 2026
+- Automated deployment of a microservices-based inventory tracking app using Helm and GitHub Actions, reducing deployment time from 45 minutes to 12 minutes
+- Set up monitoring with Prometheus and Grafana for a Python-based API service running on EC2, achieving 99.3% uptime during testing phase
+- Improved incident response by creating a runbook for common AWS EC2 instance failures, reducing mean time to resolution (MTTR) by 30% in test environments
+
+Projects
+Automated CI/CD Pipeline for a Student Project Portal | AWS EC2, GitHub Actions, Helm, Bash
+- Built a lightweight deployment pipeline that deploys a static React frontend and Node.js backend to AWS EC2 using Bash scripts and Helm, reducing manual setup time by 60%
+- Implemented automated backups of RDS databases using cron jobs and S3, ensuring data retention for 30 days with 100% success rate over 14 test cycles
+
+Cloud-Based Log Aggregation System | Linux, Bash, ELK Stack, AWS S3
+- Created a script to collect and index application logs from multiple EC2 instances into an ELK stack, enabling real-time log viewing and filtering
+- Achieved log collection from 8 servers with consistent parsing, reducing troubleshooting time for application outages by 40%
+
+Achievements
+Recognized as top performer in the University Hackathon 2026 for a scalable microservices deployment solution
+Received the “Innovative Engineering Project” award at the Chennai Tech Symposium 2026 for the log aggregation system

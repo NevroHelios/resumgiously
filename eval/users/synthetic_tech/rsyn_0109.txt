@@ -1,0 +1,35 @@
+user_id: rsyn:0109
+stage: year_3_4   (final year, graduating 2027)
+country: DE   (based in Stuttgart)
+target: DevOps or SRE roles involving container orchestration, monitoring, and automation, especially in cloud environments with Kubernetes and AWS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/DE, seed 700108
+
+Education
+University of Stuttgart, Stuttgart, DE  Sep 2022 – Sep 2027, Bachelor of Science in Computer Science, GPA: 3.4/4.0
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, EKS, IAM), Kubernetes (EKS, cluster management, pod scheduling), Helm, Terraform
+Monitoring & Observability: Prometheus, Grafana, logging with ELK stack
+Automation & Scripting: Bash, Ansible, CI/CD pipelines (GitHub Actions), configuration management
+Version Control & DevOps Tools: Git, Docker, Jenkins (basic), Kubernetes manifests
+
+Experience
+TechFlow GmbH, DevOps Intern, Stuttgart, DE Sep 2024 – Dec 2024
+- Automated deployment of microservices to EKS using Helm charts, reducing deployment time from 45 minutes to 12 minutes
+- Configured Prometheus with Node Exporter and Grafana dashboards to monitor CPU, memory, and network usage across 15 production pods, achieving 99.2% uptime in monitoring coverage
+- Wrote Bash scripts to automate daily log rotation and health checks for 3 backend services, cutting manual intervention by 70%
+- Collaborated with SRE team to set up CI/CD pipeline using GitHub Actions to deploy code to staging; reduced release cycle from 3 days to 1 day
+
+OpenSource DevOps Lab, SRE Project Intern, Remote Jun 2024 – Aug 2024
+- Built a scalable Kubernetes cluster on AWS EKS with 50+ nodes to host a microservices-based student project platform, handling up to 1,000 concurrent users during peak events
+- Implemented automated scaling with Kubernetes Horizontal Pod Autoscaler based on CPU load, reducing average latency by 30% during traffic spikes
+- Set up Prometheus alerts for pod restarts and disk usage, decreasing incident response time from 45 minutes to under 10 minutes
+
+Projects
+Cloud-Native E-commerce Platform | Kubernetes, Docker, Helm, AWS EKS, Prometheus, Grafana
+- Deployed a full e-commerce microservice stack using Docker containers and Helm charts on AWS EKS, managing 8 microservices with automatic rollbacks and health checks
+- Integrated Prometheus for real-time monitoring of API latency, error rates, and queue lengths; visualized metrics in Grafana with custom dashboards for debugging
+
+Achievements
+Successfully deployed and monitored a production-grade Kubernetes cluster handling over 500 requests per second during a hackathon simulation
+Reduced deployment failures by 40% through improved Helm chart validation and pre-deployment testing scripts

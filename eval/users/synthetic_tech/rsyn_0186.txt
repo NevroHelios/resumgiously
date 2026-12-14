@@ -1,0 +1,38 @@
+user_id: rsyn:0186
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Austin)
+target: embedded systems roles involving real-time control, automotive software stacks, or edge computing platforms—especially those leveraging AUTOSAR, C/C++, or model-based design in scalable hardware environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_5_10/US, seed 700185
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2017 – Jun 2021, Bachelor of Science in Electrical Engineering, GPA: 3.7
+
+Technical Skills
+AUTOSAR: RTE, BSW modules, partitioning, memory management
+C/C++: real-time programming, low-level memory optimization, RTOS integration
+Embedded Systems: device drivers, interrupt handling, power management, sensor fusion
+Modeling & Simulation: MATLAB/Simulink, stateflow, code generation, system-level validation
+Tools: Git, JIRA, Keil, Vector CANoe, RTOS (FreeRTOS, RTXC), Linux kernel development
+
+Experience
+NexaDrive Systems, Austin, TX  Mar 2023 – Present
+Senior Firmware Engineer
+- Led development of the vehicle control stack for NexaDrive’s next-gen autonomous shuttle platform, implementing a modular AUTOSAR-based architecture that reduced boot time by 40% and improved system responsiveness by 35% under high-load conditions
+- Designed and optimized device drivers for 12+ sensor interfaces (CAN, I2C, SPI), reducing data latency from 8ms to 2.1ms and improving fault detection accuracy by 60% in field tests
+- Collaborated with safety-critical teams to implement deterministic interrupt handling across FreeRTOS and AUTOSAR, achieving 99.9% uptime in 6-month field deployment across 300+ shuttle units
+- Developed a Simulink-based model for thermal management system control, reducing hardware revision cycles by 30% and cutting first-pass validation time by 25%
+
+AutoEdge Inc., Austin, TX  Sep 2019 – Feb 2023
+Firmware Engineer (Senior)
+- Built the core firmware for AutoEdge’s edge AI gateway, integrating C++-based inference engines with real-time device drivers for 100+ IoT sensors, enabling 99.4% uptime in remote field deployments
+- Created a power-efficient driver framework for battery-operated devices, extending device runtime by 45% in low-power mode and reducing energy consumption by 30% across 500+ deployed units
+- Integrated MATLAB/Simulink models into the build pipeline, reducing design-to-prototype time by 35% and improving model-to-hardware alignment by 50%
+
+Projects
+Autonomous Parking Controller | AUTOSAR, C++, FreeRTOS, CAN, Simulink
+- Designed a real-time parking logic system using AUTOSAR RTE and sensor fusion, achieving 98.7% success rate in 1000+ simulated parking scenarios with sub-50ms response time
+
+Achievements
+Reduced firmware memory footprint by 30% across 3 major automotive platforms
+Achieved 100% code coverage in critical safety-critical modules via static analysis and unit testing
+Recognized as “Top Embedded Performer” at NexaDrive in 2024

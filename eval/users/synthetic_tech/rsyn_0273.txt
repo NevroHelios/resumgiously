@@ -1,0 +1,40 @@
+user_id: rsyn:0273
+stage: year_3_4   (final year, graduating 2027)
+country: TR   (based in Istanbul; remote-only market)
+target: remote Android developer roles with a focus on scalable mobile apps and cross-platform solutions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_3_4/remote, seed 700272
+
+Education
+Istanbul Technical University, Istanbul, TR  Sep 2022 – Sep 2026, BSc in Computer Engineering, GPA: 3.7/4.0
+
+Technical Skills
+Mobile Development: React Native, Flutter, iOS (Swift), SwiftUI, Android (Kotlin)
+Backend Integration: REST APIs, Firebase, GraphQL, AWS Amplify
+Tools & Platforms: Git, Xcode, Android Studio, Figma, Jira, Postman
+Testing & Quality: Unit testing, UI testing, Espresso, XCTest
+DevOps & Deployment: CI/CD (GitHub Actions), App Store Connect, Play Console
+
+Experience
+NexaTech Solutions, Remote Intern, Sep 2024 – Dec 2024
+- Built a task management app using React Native with Firebase backend, reducing onboarding time by 30% through optimized onboarding flows and improved form validation
+- Collaborated with UX designers to implement responsive layouts that adapted to both iOS and Android screen sizes, achieving 94% device compatibility across 15+ device models
+- Conducted end-to-end testing on Android 10–14 devices, reducing crash rate from 12% to 4% in the internal QA phase
+
+Globex Labs, Remote Intern, Jun 2023 – Aug 2023
+- Developed a location-based fitness tracking feature using Flutter and Google Maps API, enabling users to log workouts with real-time GPS tracking and offline support
+- Integrated local storage and background sync to ensure data persistence during poor network conditions, improving session reliability by 40%
+- Documented API interactions between Flutter frontend and Node.js backend, reducing onboarding time for new developers by 25%
+
+Projects
+TaskFlow | React Native, Firebase, Redux, Expo
+- Built a cross-platform task manager with drag-and-drop functionality, completed 100+ test cases, and achieved 98% test coverage with Jest and Detox
+- Implemented offline mode using AsyncStorage and automatic sync when online, allowing users to continue working without losing progress
+
+FitnessTrack | Flutter, Google Maps, Geolocation, Firebase
+- Designed a lightweight fitness app for runners with route logging and distance tracking, serving over 500 active users in beta testing
+- Added push notifications for workout reminders, increasing daily engagement by 35% in a 2-week A/B test
+
+Achievements
+Ranked in top 10% of students in mobile application development at Istanbul Technical University
+Received university scholarship for academic excellence and innovation in software projects
+Completed a 3-month remote internship in Berlin, Germany, focusing on cross-platform app performance optimization

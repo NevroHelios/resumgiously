@@ -1,0 +1,38 @@
+user_id: rsyn:0298
+stage: exp_2_5   (2-5 years of work)
+country: FR   (based in Toulouse)
+target: UI engineer roles focused on building accessible, performant web interfaces using React and TypeScript, with an emphasis on user-centered design and test-driven development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/FR, seed 700297
+
+Education
+University of Toulouse – Toulouse, FR 2020 – 2022, Master of Science in Computer Science, with distinction in user experience and web accessibility
+
+Technical Skills
+Frontend Development: React, TypeScript, Redux, GraphQL, HTML5, CSS3, Responsive Design
+Testing: Jest, Playwright, Cypress
+Accessibility: ARIA, WCAG 2.1, axe, screen reader testing
+Tools & Platforms: Vite, Webpack, Git, Figma, Storybook
+DevOps & CI/CD: GitHub Actions, Docker
+
+Experience
+Lumière Tech – Senior Frontend Developer, Toulouse, FR 2023 – 2025
+- Led the redesign of the client portal for a financial services platform, improving form accessibility and reducing user errors by 40% through better ARIA labeling and dynamic form validation
+- Built a state management layer using Redux with TypeScript, reducing component re-renders by 35% and improving app load time from 2.1s to 1.4s on average
+- Integrated GraphQL with Apollo Client to reduce API calls from 12 to 6 per user session, cutting data transfer by 30% and improving response times by 25%
+- Wrote 80+ automated tests with Jest and Playwright, achieving 95% test coverage for core user flows and reducing regression bugs by 60%
+
+Neuron Solutions – Frontend Engineer, Toulouse, FR 2021 – 2023
+- Developed a real-time dashboard for healthcare providers using React and WebSocket integration, enabling live patient data updates with <100ms latency
+- Implemented accessibility audits for all public-facing pages using axe and manual testing, achieving 100% WCAG 2.1 AA compliance across 120+ pages
+- Refactored legacy component library with TypeScript interfaces and Storybook, cutting development time for new features by 30% and reducing bugs in production by 20%
+
+Projects
+HealthTrack Dashboard | React, TypeScript, Redux, GraphQL, Tailwind CSS
+- Built a responsive patient monitoring dashboard with real-time data visualization and accessible navigation, used by 500+ healthcare staff across 3 regions
+
+EduFinder UI Kit | React, Figma, TypeScript, Storybook
+- Created a reusable UI component library with accessible patterns and TypeScript typing, adopted by 8 internal teams and reducing onboarding time for new developers by 40%
+
+Achievements
+Reduced accessibility issues in production by 90% over two years through proactive testing and code reviews
+Improved average page load time by 28% through optimized rendering and code-splitting strategies

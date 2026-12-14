@@ -1,0 +1,37 @@
+user_id: rsyn:0056
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: Cloud engineer roles focused on AWS and Azure, with an emphasis on cost optimization, infrastructure automation, and scalable cloud architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/year_3_4/US, seed 700055
+
+Education
+University of Colorado Denver, Denver, CO – August 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud Platforms: AWS, Azure, Google Cloud Platform (GCP)
+Languages: Python, Bash, Terraform, PowerShell
+DevOps Tools: Docker, GitHub Actions, AWS CloudFormation, Ansible
+Monitoring & Observability: AWS CloudWatch, Prometheus, Grafana
+Cost Optimization: AWS Cost Explorer, Reserved Instances planning, Spot Instances, auto-scaling policies
+
+Experience
+Denver Cloud Labs, Junior Cloud Intern, Denver, CO – January 2025 – April 2025
+- Automated deployment pipeline for 5 microservices using Terraform and GitHub Actions, reducing deployment time from 45 minutes to 12 minutes
+- Identified and eliminated redundant EC2 instances in a test environment, reducing monthly AWS costs by $180
+- Configured auto-scaling groups with DynamoDB backends to handle 10K+ API requests per hour during peak load, maintaining 99.5% uptime
+- Set up cost alerts in AWS Cost Explorer that triggered notifications when spending exceeded 10% of monthly budget
+
+Project: Scalable E-Commerce Backend | Python, AWS (EC2, S3, RDS, Lambda), Terraform, Docker
+- Built a full-stack backend in Python using AWS Lambda for API endpoints, S3 for media storage, and RDS for product inventory, handling up to 500 concurrent users during peak hours
+- Containerized the application using Docker and deployed it via Terraform, reducing environment setup time from 3 hours to 15 minutes
+- Implemented automated scaling rules that increased compute capacity by 50% during traffic spikes, reducing latency from 800ms to 200ms
+
+Project: Azure Cost Optimization Dashboard | Python, Azure SDK, Power BI, Azure Monitor
+- Developed a Python script to pull monthly cost data from Azure using the Azure SDK and visualize it in Power BI
+- Identified underutilized virtual machines across 3 departments, leading to 20% reduction in idle VM costs through proper shutdown scheduling
+- Created a cost alert system that notifies engineers when monthly spend exceeds $5K, improving budget adherence by 15%
+
+Achievements
+Top 10% in university’s cloud computing course with a project on multi-region disaster recovery
+Recognized as an outstanding intern for technical initiative and cost-saving contributions
+Received a university innovation grant to fund cloud automation research project

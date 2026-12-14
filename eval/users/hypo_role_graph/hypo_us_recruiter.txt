@@ -1,0 +1,26 @@
+user_id: hypo:us_recruiter
+stage: exp_2_5   (4 years of full-time work)
+country: US   (based in Austin, Texas)
+target: Talent operations / recruiting operations / technical recruiter roles at startups; remote US or Austin
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+University of Texas at Austin, Austin, 2016 – 2020, BA in Psychology
+
+Skills
+Recruiting: sourcing, interviewing, technical screening, boolean search, LinkedIn Recruiter, employer branding
+Talent operations: Greenhouse, Ashby, ATS, interview scheduling, onboarding, reporting, process improvement
+Other: Airtable, Google Sheets, Looker Studio, Notion
+
+Experience
+Fieldnote Software, Talent Operations Lead, Remote, Feb 2024 – Present
+- Moved the company from spreadsheets to Ashby; built the interview plans, scorecards and offer approval flow for 25 open roles
+- Cut time-to-schedule from 4 days to 1 with self-scheduling and an interviewer load dashboard in Looker Studio
+- Ran the early-careers program and the hiring-manager training for 40 interviewers
+
+Fieldnote Software, Technical Recruiter, Austin, Jun 2022 – Jan 2024
+- Hired 32 engineers and 6 product managers; sourced 60% of hires through boolean search and referrals
+- Partnered with engineering managers on role scoping, take-home design and closing
+
+Brightpath Staffing, Recruiting Coordinator, Austin, Aug 2020 – May 2022
+- Scheduled 150 interviews a month across 12 clients and kept the ATS (Greenhouse) clean for weekly pipeline reports

@@ -1,0 +1,36 @@
+user_id: rsyn:0338
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in San Francisco)
+target: Looking for opportunities in machine learning or AI engineering, with a strong interest in scalable models and real-world impact—open to remote or hybrid roles, still comfortable in data science if the focus is on applied analytics and model validation.
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_5_10/US, seed 700337
+
+Education
+Stanford University, Stanford, CA  Sep 2017 – May 2021, Master of Science in Statistics and Data Science, GPA 3.7
+
+Technical Skills
+Python: pandas, NumPy, scikit-learn, PyTorch, TensorFlow, joblib
+R: ggplot2, dplyr, caret, tidyr, modelr
+Data Engineering: SQL, Spark, Airflow, Dask, Parquet
+Machine Learning: A/B testing frameworks, Bayesian optimization, hyperparameter tuning, model interpretability (SHAP, LIME)
+Tools & Platforms: Git, Jupyter, Docker, Google Cloud (Vertex AI, BigQuery), AWS S3, SageMaker
+
+Experience
+NeuralFlow, San Francisco, Remote  Jan 2023 – Present
+- Built a real-time recommendation engine using collaborative filtering and deep matrix factorization, deployed on AWS SageMaker with 1.2M monthly active users, reducing churn by 18% and increasing average session duration by 22%
+- Designed and executed a full lifecycle A/B testing framework in Python using Statsmodels and Optimizely, running 42 experiments across user segments, with 94% of experiments showing statistically significant lifts (p < 0.01)
+- Developed a pipeline using Dask and Spark to process 50TB of user interaction logs daily, reducing latency by 40% and cutting downstream processing time from 8 hours to 2.3 hours
+- Implemented model drift detection using R’s caret and custom anomaly thresholds, reducing false alerts by 65% and increasing model stability in production
+
+DataBridge, San Francisco, Remote  Jun 2020 – Dec 2022
+- Engineered a predictive churn model using XGBoost and random forests on 12M customer records, achieving 89% accuracy and 76% precision, reducing customer acquisition costs by 15%
+- Built a dashboard in R Shiny to visualize key metrics, customer segments, and model performance, used by 12 cross-functional teams with a 90% adoption rate
+- Conducted root cause analysis of low model performance using feature importance and SHAP values, leading to feature redesign that increased model F1 score by 12%
+
+Project Portfolio
+Fraud Detection System | Python, pandas, scikit-learn, XGBoost, SQLite
+- Developed a fraud detection model on 1.8M transaction logs, identifying 93% of fraudulent activities with 91% recall and 7.2% false positive rate
+
+Achievements
+Reduced model deployment time by 50% through automation of pipeline steps
+Led a cross-team initiative to improve data quality, cutting missing data by 40% across key datasets
+Recognized as top contributor in internal ML innovation sprint in 2023

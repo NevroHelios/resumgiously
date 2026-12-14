@@ -1,0 +1,34 @@
+user_id: rsyn:0325
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in Cambridge)
+target: platform engineer roles focused on building and operating scalable, resilient infrastructure in cloud environments with strong observability and automation practices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_0_2/UK, seed 700324
+
+Education
+University of Cambridge, Cambridge UK  Sep 2022 – Sep 2024, PhD in Computer Science, Distinction (expected)
+
+Technical Skills
+Cloud & Infrastructure: Kubernetes, AWS (EC2, EKS, S3, RDS), Terraform, Docker, AWS CloudFormation
+Automation & Configuration: Ansible, Bash scripting, CI/CD pipelines (GitHub Actions)
+Observability: Prometheus, Grafana, ELK Stack, Datadog, logging, alerting, distributed tracing
+Systems & Networking: Linux (system administration), network monitoring, container networking
+DevOps Tools: Jenkins, Git, Helm, Argo CD, Slack integrations, PagerDuty
+
+Experience
+CloudFlow Ltd, DevOps Engineer, Cambridge UK  Jan 2024 – Present
+- Reduced incident resolution time by 40% through implementing structured incident response playbooks and automated root cause analysis using Prometheus and Grafana dashboards
+- Deployed and maintained a Kubernetes cluster on AWS EKS supporting 150+ microservices across a 200GB/day data ingestion pipeline, with 99.95% uptime over six months
+- Automated 80% of infrastructure provisioning using Ansible playbooks and Terraform modules, cutting manual setup time from 4 hours to under 15 minutes per environment
+- Set up observability stack covering logs, metrics, and traces across 12 services, achieving 100% log coverage and reducing mean time to detect (MTTD) from 18 to 4 minutes
+
+OpenSource Labs, Summer Intern, Remote  Jul 2023 – Aug 2023
+- Assisted in deploying a CI/CD pipeline for a Python-based microservice, reducing deployment failure rate from 12% to 3% through improved image scanning and health checks
+- Built a monitoring dashboard for a load-balanced Node.js service using Prometheus and Grafana, tracking key metrics like request latency (avg 120ms), error rate (<0.5%), and CPU usage (peak 65%)
+
+Projects
+Auto-Scaling Observability Suite | Kubernetes, Prometheus, Grafana, Helm
+- Created a self-healing Kubernetes deployment with dynamic scaling rules based on CPU and memory thresholds, reducing cost by 18% while maintaining 99.9% SLA for a 500-user app
+
+Achievements
+First incident response drill in a production Kubernetes cluster achieved 100% resolution within 30 minutes
+Reduced deployment time from 25 minutes to under 5 minutes through automation of environment setup and service startup

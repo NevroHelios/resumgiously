@@ -1,0 +1,40 @@
+user_id: rsyn:0039
+stage: exp_10_plus   (10+ years of work)
+country: NL   (based in Rotterdam)
+target: transitioning into ML/AI engineering roles with a strong foundation in scalable backend systems, while remaining open to senior backend engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/NL, seed 700038
+
+Education
+Eindhoven University of Technology, Eindhoven, NL 2012 – 2016, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Systems & Languages: Rust, Go, Python, C++, gRPC, SQL, TypeScript
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, ECS, EKS), Kubernetes (EKS, Helm, Operators), Terraform, Docker
+Databases: PostgreSQL, Redis, DynamoDB, Cassandra
+DevOps & Observability: Prometheus, Grafana, ELK Stack, OpenTelemetry, CI/CD pipelines (Jenkins, GitHub Actions)
+Machine Learning: PyTorch, Scikit-learn, TensorFlow, MLflow, Hugging Face, data pipelines
+
+Experience
+NexaLogix, Lead Backend Engineer, Rotterdam, NL May 2022 – Present
+- Architected and deployed a real-time log ingestion pipeline using Rust gRPC services and Kubernetes, reducing latency from 400ms to 120ms at scale (50M+ log events/day)
+- Led migration of monolithic microservices to containerized architecture on AWS EKS, achieving 30% reduction in downtime and 25% cost savings via auto-scaling and spot instances
+- Designed a fault-tolerant service mesh using Envoy and gRPC with circuit breakers, improving system availability to 99.99% across production environments
+- Integrated Prometheus and Grafana dashboards for real-time monitoring, cutting incident response time by 40% through improved observability
+
+SensoryAI, Principal Software Engineer, Amsterdam, NL Jan 2018 – Apr 2022
+- Built a Rust-based data processing engine handling 10M+ sensor events/minute from IoT devices, reducing data loss to <0.01% with zero-downtime updates
+- Engineered a scalable model training pipeline using AWS SageMaker and PyTorch, enabling 15-day model training cycles on 10TB datasets with 90% efficiency gain over legacy Python scripts
+- Designed a Kubernetes-based orchestration layer for ML workflows, reducing training job failures by 60% through better resource allocation and health checks
+
+Catalyst Labs, Senior Backend Engineer, Utrecht, NL Jun 2014 – Dec 2017
+- Developed a distributed authentication system using JWT and gRPC with Redis caching, supporting 500K+ concurrent users with sub-50ms response times
+- Implemented AWS Lambda-triggered event pipelines for data preprocessing, cutting data processing time by 35% and reducing costs by 20%
+
+Projects
+TensorFlow-Edge-Streamer | Python, PyTorch, gRPC, AWS S3
+- Built a lightweight model inference service using PyTorch models deployed via gRPC on edge devices, achieving 10ms latency on Raspberry Pi 4 and reducing cloud data transfer by 70%
+
+Achievements
+Reduced backend system latency by 70% across multiple services through Rust-based core components
+Led team in migrating 12+ microservices to Kubernetes with zero production outages
+Achieved 99.99% system availability for core services over 18 months in high-load scenarios

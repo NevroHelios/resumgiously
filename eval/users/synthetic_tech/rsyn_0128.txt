@@ -1,0 +1,31 @@
+user_id: rsyn:0128
+stage: exp_0_2   (0-2 years of work)
+country: PT   (based in Lisbon; remote-only market)
+target: remote big data engineer roles focused on scalable data pipelines and cloud-based ETL workflows
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/remote, seed 700127
+
+Education
+University of Lisbon, Lisbon, PT  Sep 2022 – Jun 2024, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Data Engineering: Apache Kafka, AWS Glue, Delta Lake, dbt, AWS S3, AWS Lambda
+Data Processing: PySpark, Scala, SQL (PostgreSQL, Redshift)
+Cloud & DevOps: AWS (S3, Glue, Lambda, IAM), Docker, GitHub Actions
+Data Modeling: Star Schema, Data Lineage, Schema Evolution
+Monitoring & Tools: Apache Airflow, Prometheus, Grafana (basic)
+
+Experience
+DataFlow Solutions, Lisbon, Remote  Jan 2024 – Present
+- Built a real-time user activity pipeline using Kafka and AWS Glue, processing 5M+ daily events from mobile apps and web logs, reducing data latency from 15 minutes to under 3 minutes via optimized partitioning and batch sizing.
+- Developed a Delta Lake-based data warehouse layer using PySpark, enabling ACID transactions and schema evolution for 30+ tables across 10+ datasets, improving query performance by 40% and reducing data inconsistencies by 90%.
+- Automated ETL workflows with dbt models and Airflow, reducing manual intervention by 70% and cutting deployment time from 2 hours to 15 minutes for monthly reports.
+- Set up AWS S3 lifecycle policies and IAM roles to manage cost and access, reducing storage costs by 18% over 6 months.
+
+Projects
+Real-Time Fraud Detection Pipeline | Kafka, AWS Glue, Delta Lake, PySpark
+- Consumed 10K+ transactions per hour from Kafka topics, processed using Spark streaming, and stored in Delta Lake with timestamp indexing, enabling sub-second fraud alert triggers.
+
+Achievements
+First full-time data engineer role in Portugal with remote-first structure
+Reduced ETL processing time by 35% through optimized partitioning in AWS Glue
+Successfully onboarded new data sources with zero downtime during migration

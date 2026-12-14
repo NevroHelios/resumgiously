@@ -1,0 +1,36 @@
+user_id: rsyn:0238
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Mumbai)
+target: product analyst roles focused on user behavior, feature adoption, and retention metrics in B2C SaaS platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_0_2/IN, seed 700237
+
+Education
+Indian Institute of Technology Bombay, Mumbai, IN 2022 – 2026, B.Tech in Computer Science and Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Data Analysis: SQL, Google Analytics 4, Power BI, stakeholder reporting, dashboarding
+Programming: Python (Pandas, NumPy, Matplotlib), data cleaning, ETL pipelines
+Product Analytics: user segmentation, cohort analysis, funnel tracking, A/B testing
+Tools: Microsoft Excel (advanced), Jira, Google Sheets, Tableau (basic)
+Methodologies: SQL-based reporting, data validation, metric definition, KPI tracking
+
+Experience
+Zylo Solutions Pvt Ltd, Mumbai, IN – Product Data Analyst Intern, Remote, Jan 2025 – Jun 2025
+- Built a weekly user engagement dashboard in Power BI that tracked daily active users, feature adoption, and session duration for 250K monthly users, reducing reporting time from 48 hours to 6 hours for product managers
+- Extracted and cleaned 15+ months of Google Analytics data using SQL, identifying a 12% drop in mobile session duration during the post-launch of a new onboarding flow, leading to a revised UX redesign
+- Created a cohort analysis report showing 18% drop in 30-day retention for users who skipped the first tutorial, prompting a targeted onboarding email campaign that increased retention by 9% in 30 days
+- Collaborated with product leads to define 10 key metrics for feature health, including feature usage rate, time to first action, and error rate, which were adopted in sprint planning
+
+Lumen Labs, Mumbai, IN – Junior Data Analyst, Full-time, Mar 2026 – Present
+- Developed a Python-powered ETL pipeline that pulls data from 30+ source tables across 4 databases, reducing data latency from 24 hours to under 1 hour for monthly product health reports
+- Built a Power BI dashboard tracking user growth, churn, and conversion funnel for a SaaS platform with 80K active users, enabling product teams to respond to drop-offs in the signup-to-activation funnel within 24 hours
+- Automated monthly performance reporting for stakeholders by creating reusable Python scripts and Power BI templates, cutting manual effort by 70%
+- Conducted a feature usage analysis using cohort and funnel metrics, identifying a 22% drop in feature engagement after a UI redesign; this insight led to a design refresh that increased usage by 14% within two months
+
+Projects
+User Retention Funnel Analysis | Python, SQL, Power BI
+- Analyzed 90 days of user activity data from a mobile app with 3.2M monthly active users, identifying key drop-off points in the onboarding flow and proposing improvements that increased 7-day retention by 8%
+
+Achievements
+Recognized as top intern for data-driven product insights at Zylo Solutions
+First junior analyst at Lumen Labs to deliver a fully automated reporting system for product leadership

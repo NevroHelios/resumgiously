@@ -1,0 +1,36 @@
+user_id: rsyn:0386
+stage: exp_5_10   (5-10 years of work)
+country: UA   (based in Kyiv; remote-only market)
+target: Remote Go engineer roles with scalable, distributed systems and microservices architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/remote, seed 700385
+
+Education
+National University of Ukraine, Kyiv  May 2017 – May 2021, Bachelor of Science in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Backend Development: Java, Python, Go, Spring Boot, gRPC, Kafka
+Cloud & DevOps: Kubernetes, Docker, Terraform, AWS (EC2, S3, RDS), Jenkins
+Databases: PostgreSQL, MongoDB, Redis
+Networking & APIs: REST, gRPC, message queues, load balancing
+Monitoring & Tooling: Prometheus, Grafana, ELK Stack, OpenTelemetry
+
+Experience
+BitStream Systems, Senior Backend Engineer, Remote  March 2022 – Present
+- Led design and deployment of a real-time analytics microservice using gRPC and Kafka, reducing data ingestion latency by 40% and handling 12M+ events/day across 15K active users
+- Architected and maintained a Kubernetes-based service mesh with Istio, improving service discovery and request routing reliability to 99.99% uptime across 28 microservices
+- Built a Python-based data pipeline that processes and enriches user behavior logs, reducing downstream processing time by 35% and enabling faster A/B testing cycles
+- Migrated legacy Java Spring Boot services to modular Go services with improved startup time (from 8s to 1.2s) and reduced memory footprint by 45%
+
+NovaLog, Backend Engineer, Kyiv  August 2019 – February 2022
+- Developed a distributed logging system using Kafka and Fluentd to aggregate logs from 300+ services, reducing log processing delays by 50% and enabling sub-second log search latency
+- Implemented retry and circuit breaker patterns in Spring Boot services, cutting service downtime during peak load by 60% during Black Friday traffic spikes
+- Integrated Prometheus and Grafana into monitoring stack, achieving 95% alerting accuracy and reducing incident response time by 30%
+
+Personal Projects
+RealTime Sync Engine | Go, gRPC, PostgreSQL, Redis
+- Built a peer-to-peer sync system enabling offline-first data updates with real-time conflict resolution, supporting 500+ concurrent users in a mobile app prototype
+
+Achievements
+Reduced backend service startup time by 60% through Go migration and optimized concurrency patterns
+Improved observability across distributed services, reducing incident mean time to resolution by 40%
+Designed and deployed a scalable Kafka-based event bus that processes 500K messages per second without message loss

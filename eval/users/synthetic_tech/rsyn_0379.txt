@@ -1,0 +1,39 @@
+user_id: rsyn:0379
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Chicago)
+target: full-stack engineer roles with a focus on scalable web applications, open to web developer positions with strong backend or systems integration potential
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/US, seed 700378
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2023 – May 2025, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Frontend Development: React, Next.js, Tailwind CSS, HTML5, CSS3, Storybook, Responsive Design
+Testing: Jest, Playwright, Unit & Integration Testing
+Design Systems & Tools: Figma, Design Tokens, Component Libraries, Accessibility (a11y)
+Backend & APIs: Node.js, REST, GraphQL, Express (basic)
+Version Control: Git, GitHub
+DevOps & CI/CD: GitHub Actions, Docker (basic)
+
+Experience
+LocalBolt, Frontend Developer, Chicago, IL Jun 2024 – Present
+- Built and maintained a dynamic event dashboard using React and Next.js that reduced load times by 40% and improved user session retention by 18% through optimized image loading and lazy rendering
+- Integrated a reusable design system with 40+ components into the product, cutting development time for new features by 25% and improving consistency across marketing and internal tools
+- Wrote and maintained 80+ test cases using Jest and Playwright, reducing production bugs by 35% and improving deployment stability
+- Collaborated with UX designers to implement accessibility standards (WCAG 2.1), resulting in a 90% pass rate on automated a11y audits
+
+TechStart Solutions, Frontend Intern, Chicago, IL Sep 2023 – Dec 2023
+- Developed a responsive portfolio website using React and Tailwind CSS for a local nonprofit, increasing engagement by 30% after launch through improved navigation and mobile usability
+- Participated in a design system audit, identifying 12 redundant components and proposing a new component library that reduced duplication by 60%
+
+Projects
+TaskFlow Pro | React, Next.js, Tailwind CSS, Zustand, Firebase
+- Built a task management app with real-time updates, drag-and-drop interface, and local persistence using Firebase, serving 500+ users in a private beta with average session duration of 8 minutes
+
+WeatherHub Dashboard | React, Chart.js, OpenWeather API, Tailwind CSS
+- Created a real-time weather dashboard that fetches and visualizes data from the OpenWeather API, with a responsive layout and local caching to reduce API calls by 50%
+
+Achievements
+Completed 100% of all required testing tasks during a sprint cycle in a high-velocity team
+Recognized as top performer in a university tech fair for a student-built design system prototype
+Received positive feedback from product managers for clean, maintainable code and documentation

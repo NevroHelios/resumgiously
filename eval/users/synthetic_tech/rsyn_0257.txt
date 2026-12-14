@@ -1,0 +1,38 @@
+user_id: rsyn:0257
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in New York)
+target: Big data engineer roles focusing on scalable data pipelines, real-time processing, and cloud-based data warehousing
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_2_5/US, seed 700256
+
+Education
+Columbia University, New York, NY  Sep 2019 – Jun 2023, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Data Engineering: Apache Kafka, Apache Airflow, Databricks, Snowflake, Delta Lake, Spark SQL, AWS S3, AWS Glue
+Data Pipelines: ETL, CDC, event streaming, batch and real-time ingestion
+Cloud Platforms: AWS (S3, Lambda, Glue, Redshift), Azure Data Factory
+Databases: PostgreSQL, Delta Lake, Snowflake, Apache Parquet
+Monitoring & DevOps: Prometheus, Grafana, Docker, Git, CI/CD pipelines
+
+Experience
+DataFlow Inc., Senior Data Engineer, New York, NY Mar 2023 – Present
+- Built a real-time ingestion pipeline using Kafka and Spark Streaming to process 1.2M events per hour from mobile app logs, reducing latency from 15 minutes to under 30 seconds with 99.95% availability
+- Designed and deployed a Delta Lake-based data lake on Databricks to store and query 50TB of structured and semi-structured data, cutting query times by 40% compared to legacy Parquet tables
+- Automated data pipeline orchestration using Airflow with 150+ DAGs, reducing manual intervention by 70% and improving reliability through automated alerts and retries
+- Integrated Snowflake as the central data warehouse for analytics, enabling 10x faster reporting for marketing and product teams with zero data loss during ETL syncs
+
+Nexora Analytics, Data Engineer, Remote Jun 2021 – Feb 2023
+- Developed a batch ETL pipeline using AWS Glue and S3 to process 100GB of daily financial transaction data, improving data freshness from 24 hours to 15 minutes
+- Implemented CDC (Change Data Capture) using Debezium on Kafka to stream updates from PostgreSQL to Databricks, reducing data reconciliation errors by 85%
+- Created a dashboard in Grafana to monitor pipeline health and error rates, which helped identify and resolve 30+ recurring failures in production
+
+Projects
+Real-Time Fraud Detection Pipeline | Kafka, Spark Streaming, Delta Lake, Airflow
+- Processed 500K transactions per hour in real time, flagging anomalies with 92% precision using feature vectors from user behavior, deployed to production in 6 weeks
+
+Scalable Data Lakehouse | Databricks, Snowflake, Delta Lake, AWS S3
+- Consolidated 3 data sources into a unified lakehouse architecture, reducing storage costs by 30% through efficient partitioning and compression
+
+Achievements
+Reduced data pipeline failure rate from 18% to under 2% over 12 months
+Delivered a real-time analytics solution used by 3 product teams to improve decision speed by 3 days

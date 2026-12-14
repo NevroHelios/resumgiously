@@ -1,0 +1,35 @@
+user_id: rsyn:0137
+stage: year_3_4   (final year, graduating 2027)
+country: FR   (based in Lyon)
+target: applied scientist roles focused on building and evaluating AI systems for information retrieval and recommendation, especially using RAG and transformer-based models
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/FR, seed 700136
+
+Education
+École Centrale de Lyon, Lyon, FR 2022 – 2027, Master’s in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, RAG pipelines, fine-tuning, prompt engineering, model evaluation (precision, recall, F1, BLEU, MRR)
+Systems & Optimization: CUDA, PyTorch, vector databases (Pinecone, Weaviate), distributed training, memory optimization
+Recommender Systems: collaborative filtering, hybrid models, session-based recommendations, A/B testing frameworks
+Data & Evaluation: evaluation metrics (MAP@K, NDCG, coverage), synthetic datasets, bias detection, model interpretability
+Tools & Platforms: Git, Docker, AWS EC2, Jupyter, MLflow, LangChain, Scikit-learn
+
+Experience
+Startups4AI, Lyon, FR Intern – Applied AI Research, Jan 2026 – Apr 2026
+- Designed and implemented a RAG pipeline for a legal document search tool using FAISS and a fine-tuned BGE model, reducing retrieval latency by 35% and improving query accuracy from 42% to 68% (MRR@10)
+- Evaluated 12 different retrieval models using synthetic legal queries, identifying BGE-Zero as optimal for dense retrieval with 9.1% higher precision at K=10 compared to baseline
+- Built a lightweight evaluation suite in Python to automate F1 and NDCG scoring across 500 test cases, reducing manual evaluation time by 70%
+
+Projects
+RecommenderNet | PyTorch, Hugging Face, Scikit-learn, AWS S3
+- Developed a hybrid session-based and content-based recommender system for a music streaming prototype, achieving 22% higher NDCG@10 than baseline using user session embeddings and collaborative signals
+- Trained a transformer-based session model on 500K user interactions, reducing cold-start issues by 40% through personalized embedding initialization
+
+Projects
+LegalRAG | LangChain, Hugging Face, Weaviate, CUDA
+- Engineered a RAG-based legal QA system with document embedding and retrieval using BGE and sentence-transformers, achieving 89% recall for relevant clauses in 500 legal texts using MRR@5
+- Optimized GPU memory usage via batched inference on CUDA, reducing inference time from 1.2s to 0.4s per query on a V100 instance
+
+Achievements
+Ranked in top 10% of the University of Lyon AI challenge for document retrieval efficiency in 2025
+Won the LIA (Lyon Innovation Award) for the most impactful student AI project in 2026

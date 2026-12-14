@@ -1,0 +1,36 @@
+user_id: rsyn:0390
+stage: year_3_4   (final year, graduating 2027)
+country: ES   (based in Malaga)
+target: computer vision engineer roles focusing on real-time object detection and image understanding in edge or embedded systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/ES, seed 700389
+
+Education
+Universidad de Málaga, Málaga, ES  September 2022 – June 2027, Bachelor of Science in Computer Science, GPA: 8.6/10
+
+Technical Skills
+Computer Vision: OpenCV, PyTorch, YOLOv8, Haar cascades, image segmentation
+Deep Learning: CNNs, transformer-based vision models, transfer learning, model pruning
+Frameworks & Tools: CUDA, ONNX, TensorFlow Lite, Hugging Face, PyTorch Lightning
+RAG & Agents: LangChain, LlamaIndex, tool calling, prompt engineering, retrieval-augmented generation
+System Development: Docker, Git, CI/CD pipelines, Linux, C++ basics
+
+Experience
+Sistemas Inteligentes S.L., AI Intern, Málaga, ES June 2026 – August 2026
+- Implemented a real-time pedestrian detection system using YOLOv8 on a Raspberry Pi 4, achieving 92% detection accuracy at 15 FPS under low-light conditions with a 320x240 input resolution
+- Optimized a PyTorch model for edge deployment using ONNX and TensorRT, reducing model size by 40% while maintaining 90%  on a public dataset of 10,000 images
+- Integrated a tool-calling pipeline using LangChain to allow a vision agent to query OpenCV functions dynamically, improving debugging efficiency by 30% in test scenarios
+
+InnovateAI Lab, Research Project Intern, Málaga, ES March 2026 – May 2026
+- Developed a RAG-based system for medical image classification using public chest X-ray datasets, achieving 89% accuracy with a 10% improvement over baseline using fine-tuned embeddings
+- Built a lightweight image segmentation model using U-Net and CUDA-accelerated convolution layers, processing 100 images per minute on a GPU with 94% IoU on validation set
+
+Projects
+Real-Time Pedestrian Tracker | PyTorch, OpenCV, CUDA, ONNX
+- Designed and deployed a real-time tracking system using YOLOv8 and SORT for pedestrian detection in urban environments, running at 18 FPS on a Jetson Nano with 91% recall and 88% precision on a dataset of 5,000 frames
+
+Edge-Optimized Visual Inspection System | TensorFlow Lite, OpenCV, Raspberry Pi
+- Created a vision system for detecting surface defects in small components, reducing false positives by 25% compared to baseline using adaptive thresholding and model quantization
+
+Achievements
+Ranked in top 10% of the university’s AI competition for computer vision applications
+Selected as a finalist in the Málaga Tech Challenge 2026 for best edge AI project

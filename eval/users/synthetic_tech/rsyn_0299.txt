@@ -1,0 +1,38 @@
+user_id: rsyn:0299
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: big data engineer roles focused on scalable ETL pipelines, cloud-based data platforms, and real-time data processing using Spark and dbt
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_5_10/US, seed 700298
+
+Education
+North Carolina State University, Raleigh NC 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Data Engineering: dbt, SQL, Apache Spark, ETL pipelines, data modeling, cloud data warehouses
+Languages: Python, Scala, Bash
+Cloud & Platforms: AWS (S3, Redshift, Glue, Lambda), Google Cloud (BigQuery, Dataflow)
+Tools & Infrastructure: Airflow, Databricks, Kubernetes, Docker, CI/CD pipelines
+Data Governance: data lineage, schema versioning, metadata tracking
+
+Experience
+DataWave Analytics, Raleigh, NC Jan 2023 – Present
+Senior Data Engineer
+- Designed and deployed end-to-end ETL pipelines using dbt and Spark on AWS Glue, reducing data ingestion latency by 40% and increasing daily processing capacity to 500M rows across 12 data sources
+- Built a modular dbt model framework with reusable macros and automated testing, improving query performance by 35% and cutting pipeline failure rate from 8% to 1.2%
+- Led migration of legacy SQL jobs to Databricks, reducing execution time by 60% and enabling parallel processing of large-scale customer transaction data
+- Integrated real-time event streams from AWS Kinesis into a central data lake using Spark Streaming, enabling near-real-time fraud detection with a 99.4% accuracy rate
+
+CloudFlow Inc., Durham, NC Jun 2020 – Dec 2022
+Data Engineer
+- Developed scalable Spark-based ETL workflows to process 10M+ daily user logs from mobile apps, delivering processed data to Redshift in under 90 minutes with 99.9% data integrity
+- Automated data quality checks and monitoring using Python scripts and Airflow, reducing manual validation time by 70% and improving incident resolution speed by 50%
+- Collaborated with data scientists to build a standardized data model for product usage metrics, resulting in consistent reporting across 8 business units
+
+Projects
+Real-Time Marketing Attribution Pipeline | Spark, dbt, AWS Kinesis, BigQuery
+- Engineered a pipeline that ingests 1.2M daily marketing events and computes user attribution within 10 minutes, used by marketing to optimize ad spend by 18%
+
+Achievements
+Reduced ETL pipeline runtime from 4 hours to under 45 minutes in a high-volume data environment
+Achieved 99.95% data consistency across all production pipelines over a 12-month period
+Led the design of a reusable data catalog with automated schema updates, reducing onboarding time for new team members by 50%

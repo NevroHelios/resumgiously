@@ -1,0 +1,41 @@
+user_id: rsyn:0085
+stage: exp_5_10   (5-10 years of work)
+country: ES   (based in Madrid)
+target: Data engineering and machine learning roles involving scalable models, real-time analytics, or A/B testing in software products or e-commerce platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_5_10/ES, seed 700084
+
+Education
+Universidad Complutense de Madrid, Madrid, ES  Jan 2018 – Jun 2022, Master of Science in Data Science, GPA 3.7/4.0
+
+Technical Skills
+Python: PyTorch, pandas, scikit-learn, NumPy, statsmodels
+Machine Learning: regression, classification, clustering, time series forecasting, model evaluation
+Data Processing: SQL, Spark, data pipelines, feature engineering
+Tools & Platforms: Git, Docker, Jupyter, AWS (S3, EC2, SageMaker), Kubernetes
+Statistics & Math: hypothesis testing, Bayesian inference, probability distributions, A/B testing
+
+Experience
+SensoryAI Solutions, Madrid, ES  Sep 2023 – Present
+Senior Data Scientist
+- Led development of a PyTorch-based deep learning model that improved product recommendation accuracy by 18% on a real-time e-commerce platform, reducing customer churn by 9% over six months with 2M+ monthly active users
+- Built a scalable feature pipeline in Spark and pandas that processed 500M+ user interactions monthly, reducing feature computation time by 40% and enabling daily model retraining in under 4 hours
+- Designed and deployed a Bayesian A/B testing framework using statsmodels and Python, reducing false positives in feature rollouts by 35% and accelerating decision cycles by 25%
+
+NeuroData Labs, Barcelona, ES  Jun 2020 – Aug 2023
+Data Scientist
+- Developed a customer segmentation model using scikit-learn and clustering algorithms that improved targeted marketing campaign ROI by 22% and reduced customer acquisition costs by 15%
+- Implemented a time-series forecasting model in PyTorch to predict demand for lab equipment, achieving a 92% accuracy on monthly forecasts and helping reduce inventory waste by 12% across 8 regional warehouses
+
+DataFlow Spain, Madrid, ES  Mar 2017 – May 2020
+Data Engineer / Analyst
+- Engineered a data ingestion system using pandas and Apache Spark to process 10M+ daily events from mobile apps, reducing data processing latency from 48 to 12 hours
+- Built automated data validation and outlier detection scripts that caught 97% of data quality issues before they impacted downstream analytics
+
+Projects
+Real-Time Anomaly Detection System | PyTorch, pandas, statsmodels, AWS SageMaker
+- Developed a real-time anomaly detection pipeline that identifies fraudulent transactions in under 2 seconds, reducing false positives by 30% and improving detection coverage from 70% to 94% in a financial app
+
+Achievements
+Improved model deployment efficiency by 30% through containerization with Docker and Kubernetes
+Reduced data pipeline failure rate from 8% to 1.2% over two years through automated monitoring and logging
+First in team to deliver a production-ready PyTorch model with full explainability using SHAP values

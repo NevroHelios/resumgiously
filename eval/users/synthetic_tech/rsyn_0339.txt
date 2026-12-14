@@ -1,0 +1,35 @@
+user_id: rsyn:0339
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in New York)
+target: Remote or hybrid ML engineering roles focused on LLMs, NLP pipelines, and scalable model deployment—especially those involving Hugging Face, PyTorch, and MLOps workflows
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/US, seed 700338
+
+Education
+Columbia University, New York, NY  Sep 2017 – Jun 2021, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, LLM fine-tuning, text generation, prompt engineering, embedding models
+Deep Learning Frameworks: PyTorch, TensorFlow, TensorFlow Serving, TorchScript
+MLOps & Model Lifecycle: MLflow, Kubernetes, Docker, GitLab CI/CD, AWS SageMaker, Airflow
+Data & Infrastructure: Pandas, NumPy, SQL, AWS S3, GCP Cloud Storage, PostgreSQL
+DevOps & Tooling: GitHub Actions, Terraform, Prometheus, Grafana, CI/CD pipelines
+
+Experience
+NeuralFlow AI, Senior ML Engineer, Remote  Jan 2023 – Present
+- Led the end-to-end deployment of a fine-tuned LLaMA-based code generation model for enterprise developers, reducing code review time by 35% across 12 product teams using custom prompt templates and RAG pipelines
+- Built a scalable MLOps pipeline using MLflow for tracking model performance across 10+ datasets, achieving 92% model version reproducibility and reducing drift detection latency by 40%
+- Integrated PyTorch Lightning with Kubernetes for distributed training of a multilingual BERT variant on 48 GPU nodes, reducing training time from 14 days to 6 days while maintaining 99.1% accuracy
+- Designed and deployed a model monitoring system using MLflow and Prometheus to detect performance degradation in real-time; reduced false alerts by 60% and improved model trust in production
+
+DataMind Labs, ML Engineer, New York, NY  Jun 2020 – Dec 2022
+- Developed a real-time sentiment analysis system using Hugging Face Transformers and PyTorch, processing 500K customer messages per day with 94% F1 score and latency under 200ms
+- Built a pipeline to automate model evaluation and hyperparameter tuning using Optuna and MLflow, reducing training iterations by 30% and improving classification accuracy by 4%
+- Collaborated with data scientists to design a data validation layer that caught 98% of data quality issues before ingestion into ML workflows
+
+Projects
+SentimentGuard | Hugging Face Transformers, PyTorch, FastAPI, PostgreSQL
+- Deployed a real-time sentiment monitoring system that analyzes social media streams, delivering alerts within 15 seconds for brand-related negative sentiment spikes
+
+Achievements
+Improved model deployment speed by 50% through containerized PyTorch models on AWS ECS
+Reduced production model drift detection time from 48 hours to under 1 hour via automated monitoring with MLflow and alerting rules

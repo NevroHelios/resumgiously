@@ -1,0 +1,32 @@
+user_id: hypo:in_ml_intern
+stage: year_3_4   (3rd year of a 4-year B.Tech, graduating 2028)
+country: IN   (based in Hyderabad)
+target: Machine learning intern / computer vision intern / AI research intern roles
+source: hypothetical applicant (not a real person), written 2026-12-08 for matcher evaluation. Pronouns they/them.
+
+Education
+Jawaharlal Nehru Technological University Hyderabad, Hyderabad, 2024 – 2028, Bachelor of Technology in Computer Science and Engineering (AI & ML), CGPA 8.6/10
+
+Technical Skills
+Languages: Python, C++, SQL
+ML & CV: PyTorch, TensorFlow, scikit-learn, OpenCV, YOLO, Hugging Face Transformers, image segmentation, object detection
+Data & Tools: NumPy, Pandas, Matplotlib, Git, Linux, Docker, Google Colab, Weights & Biases
+
+Experience
+Hyderabad AI Club (student chapter), ML Lead, Hyderabad, Jan 2026 – Present
+- Run weekly PyTorch and computer vision study sessions for 60+ students and mentor 4 teams through Kaggle competitions
+Smart Farming Lab, JNTUH, Undergraduate Research Assistant, Hyderabad, Jun 2026 – Aug 2026
+- Trained a YOLOv8 object detection model for paddy-leaf disease spotting on 4,800 field images, reaching 0.81 mAP@0.5, and exported it to ONNX for a Raspberry Pi field kit
+- Built the data labelling and augmentation pipeline with OpenCV and Albumentations, cutting labelling time by about 40%
+
+Projects
+Road Pothole Segmentation | PyTorch, U-Net, OpenCV, Streamlit
+- Trained a U-Net image segmentation model on dashcam frames from Hyderabad roads (0.74 IoU) and served it in a Streamlit demo
+Handwritten Telugu Character Recognition | TensorFlow, CNN, scikit-learn
+- Built a CNN classifier for 52 Telugu characters (94% accuracy) and compared it with HOG + SVM baselines
+Movie Review Sentiment with Transformers | Hugging Face, DistilBERT, FastAPI
+- Fine-tuned DistilBERT for sentiment classification (91% accuracy) and wrapped it in a FastAPI endpoint
+
+Achievements
+Kaggle Competitions Expert; top 8% in a Kaggle image classification competition
+Smart India Hackathon 2025 finalist (crop disease detection app)

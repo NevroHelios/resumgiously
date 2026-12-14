@@ -1,0 +1,38 @@
+user_id: rsyn:0369
+stage: exp_0_2   (0-2 years of work)
+country: MX   (based in Guadalajara; remote-only market)
+target: remote Go engineer roles, preferably in fintech or SaaS, with scalable backend systems and cloud-native architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/remote, seed 700368
+
+Education
+Universidad de Guadalajara, Guadalajara, MX  Feb 2022 – Jun 2024, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Backend Development: Java, Node.js, FastAPI, Spring Boot, Go, REST API design, microservices
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Docker, Git, AWS (EC2, S3, Lambda), GitHub Actions
+API Design: OpenAPI/Swagger, rate limiting, authentication (JWT, OAuth2), error handling
+Systems & Performance: load testing, logging (ELK), request monitoring, response time optimization
+
+Experience
+CloudScale Solutions, Remote, Jan 2024 – Present
+Full-Stack Backend Engineer
+- Built a customer onboarding microservice in Spring Boot handling 15K+ daily active users, reducing onboarding time by 30% through optimized data validation and async email workflows
+- Designed and implemented REST APIs for user profile management, serving 50K+ requests per day with <200ms average response time using PostgreSQL indexing and connection pooling
+- Integrated Redis caching to reduce database load by 40% during peak hours (8–10 AM and 6–8 PM) in the user preferences module
+- Collaborated with frontend teams to define API contracts using OpenAPI, reducing integration bugs by 25% and improving development velocity
+
+TechNova Inc., Guadalajara, MX, Jun 2023 – Dec 2023
+Software Engineering Intern
+- Developed a payment status tracking tool in Node.js that processed 1K+ transactions daily, improving transaction visibility by 90% for operations teams
+- Created a logging pipeline using Winston and AWS S3 that captured 100% of error events and reduced incident response time by 15 minutes
+- Assisted in migrating legacy Java services to containerized environments using Docker, improving deployment speed by 30%
+
+Projects
+InvoiceSync API | FastAPI, PostgreSQL, Pydantic, Docker
+- Built a REST API for invoice processing that handles 100+ invoices per hour, with full validation, parsing, and storage using asynchronous processing in Python
+- Added rate limiting and CORS policies to prevent abuse, reducing failed requests by 60% during testing
+
+Achievements
+Successfully deployed first production-grade microservice in a remote team environment with 0 critical outages in 6 months
+Recognized as top performer in team code reviews for clear documentation and bug resolution in Q3 2024

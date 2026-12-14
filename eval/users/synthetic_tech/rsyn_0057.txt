@@ -1,0 +1,40 @@
+user_id: rsyn:0057
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in Leeds)
+target: Backend developer roles involving scalable services, real-time data pipelines, or high-performance APIs – open to data and systems engineering positions in the UK or remote
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/UK, seed 700056
+
+Education
+University of Leeds, Leeds, UK  September 2022 – September 2027, BSc Computer Science, 2:1 (upper second class)
+
+Technical Skills
+Languages: Python, Go, SQL, Bash
+Frameworks & Tools: Django, FastAPI, Kafka, Redis, Docker, Git
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Infrastructure: AWS (EC2, S3, Lambda), GitHub Actions, Kubernetes (basic)
+Algorithms & Systems: Competitive programming (ACM ICPC regional finalist), system design basics
+
+Experience
+LeedsTech Solutions, Junior Backend Developer, Leeds, UK  January 2025 – April 2025
+- Designed and deployed a user authentication microservice using Django and JWT, reducing login latency by 40% and handling 12k+ login requests per hour during peak hours
+- Integrated Kafka for real-time event streaming from user activity logs to analytics pipelines, cutting data processing delay from 30 seconds to under 1 second
+- Implemented rate limiting and caching with Redis to reduce database load by 60% during high-concurrency scenarios
+
+University of Leeds Student Innovation Lab, Capstone Project Lead, Leeds, UK  September 2024 – December 2024
+- Built a scalable campus event scheduling system using Python and FastAPI, supporting 500+ concurrent users with a 99.3% uptime during testing
+- Used PostgreSQL with indexing and query optimization to reduce event search latency from 1.8s to 230ms
+- Developed a cron-based job scheduler using Go to automate event reminders, reducing manual follow-ups by 80%
+
+Projects
+Real-Time Analytics Pipeline | Python, Kafka, FastAPI, PostgreSQL
+- Processed 10k+ events per minute from IoT sensors using Kafka and Python consumers, delivering real-time aggregated data to a dashboard with sub-second response times
+- Implemented schema evolution and message validation to ensure 99.9% data integrity across 3 weeks of continuous operation
+
+High-Performance API Gateway | Go, Docker, Redis, Nginx
+- Built a scalable API gateway with rate limiting, caching, and route routing using Go, handling up to 5k concurrent requests with <100ms average latency
+- Containerized the service with Docker and deployed on AWS EC2, achieving 98% startup time consistency under load
+
+Achievements
+Ranked in top 5 at the UK ACM ICPC regional competition in 2024
+Solved 340+ competitive programming problems on LeetCode and Codeforces with a consistent 400+ rating
+Recognized as a top student in systems and algorithms in the University of Leeds Computer Science department in 2025

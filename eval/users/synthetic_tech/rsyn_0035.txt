@@ -1,0 +1,34 @@
+user_id: rsyn:0035
+stage: year_1   (1st-2nd year student)
+country: US   (based in Boston)
+target: Software engineer roles focused on computer vision or natural language processing, particularly in scalable systems using TensorFlow or LLMs, with openness to remote or Boston-based opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/US, seed 700034
+
+Education
+Massachusetts Institute of Technology, Cambridge 2024 – 2029, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Computer Vision: OpenCV, PyTorch, YOLOv5, image segmentation, object detection
+Natural Language Processing: Hugging Face Transformers, BERT, RAG, text classification, sentiment analysis
+Deep Learning Frameworks: TensorFlow, PyTorch, Keras
+Hardware & Optimization: CUDA, GPU programming, tensor operations, memory efficiency
+Data & Tools: Pandas, NumPy, Jupyter, Git, Docker, Google Colab
+
+Experience
+NeuralMind Labs, Boston, Remote, Jan 2026 – Apr 2026
+- Built a real-time text-to-sentence summarization pipeline using BERT and a lightweight RAG system, reducing average summarization time by 40% on 10K+ input documents
+- Implemented a PyTorch-based NLP model to classify customer support tickets into 8 categories with 92% accuracy using a custom dataset of 12,000 labeled entries
+
+Projects
+Real-Time Drone Object Detection | PyTorch, YOLOv5, CUDA, OpenCV
+- Developed a lightweight object detection system for drone footage, achieving 94%  on a dataset of 15,000 annotated images from Boston urban environments
+- Optimized inference speed using CUDA kernel fusion, reducing latency by 35% on NVIDIA RTX 3090 hardware
+
+Sentiment Analysis in Medical Records | Hugging Face, Python, Transformers
+- Trained a fine-tuned BERT model on 18,000 anonymized patient notes to classify sentiment into positive, negative, or neutral with 89% F1-score
+- Improved performance by 12% over baseline using data augmentation and dynamic learning rate scheduling
+
+Achievements
+Completed 3 major hackathon projects in 2025, winning top 10 in MIT’s AI for Social Good Challenge
+Selected for MIT AI Research Fellowship (2025) for work on lightweight NLP models for edge devices
+Left PhD program in cognitive robotics at Stanford after two years due to focus shift toward applied AI systems

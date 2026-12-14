@@ -1,0 +1,39 @@
+user_id: rsyn:0124
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: Looking for opportunities as a backend engineer with a focus on systems that integrate machine learning, or transitioning into an AI/ML engineering role—open to Go-based backend work in remote or hybrid arrangements
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/US, seed 700123
+
+Education
+North Carolina State University, Raleigh, NC 2019 – 2023, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Languages: Go, Python, JavaScript, SQL
+Databases: PostgreSQL, Redis, MongoDB
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Terraform
+Tools & Frameworks: gRPC, FastAPI, Prometheus, Grafana, Git, Jenkins
+ML & AI: Scikit-learn, TensorFlow, PyTorch, Pandas, NumPy, MLflow
+
+Experience
+NeuroSync Labs, Raleigh, NC Remote 2023 – Present
+Senior Backend Engineer
+- Architected a real-time user activity monitoring system using Go and Redis, processing 500K+ events per minute with sub-100ms latency, reducing alert false positives by 40%
+- Built a scalable event pipeline with Kafka and Go workers, handling 10M+ daily events, cutting downstream processing time by 60% and reducing server costs by $18K/year
+- Integrated PostgreSQL with time-series extensions for user behavior analytics, improving query performance by 35% for trend analysis dashboards
+- Led migration of legacy Python services to Go, reducing service startup time from 12 seconds to 1.4 seconds and improving system reliability to 99.99%
+
+DataFlow Systems, Durham, NC 2020 – 2023
+Backend Engineer
+- Developed a billing reconciliation engine using Python and PostgreSQL that processed 50K+ transactions daily, reducing reconciliation errors from 8% to under 1%
+- Implemented Redis-based caching layer for user session data, reducing database load by 65% and improving API response time from 450ms to 180ms
+- Designed a modular API service with gRPC microservices, enabling faster deployment cycles and reducing CI/CD time by 30%
+
+Projects
+AnomalyDetection Engine | Go, Python, Redis, Scikit-learn
+- Built a real-time anomaly detection model using Python and trained on 10M+ user login logs, achieving 92% precision in identifying suspicious activity with 500ms inference latency
+- Stored and queried time-series data using Redis for streaming ingestion, enabling live dashboards to detect patterns within minutes
+
+Achievements
+Reduced backend service latency by 50% across key user-facing components
+Received internal innovation award for optimizing event processing pipeline
+Developed two open-source Go utilities for Redis monitoring and logging that are used in 10+ internal services

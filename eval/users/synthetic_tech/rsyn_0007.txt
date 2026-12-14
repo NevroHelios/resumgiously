@@ -1,0 +1,35 @@
+user_id: rsyn:0007
+stage: year_1   (1st-2nd year student)
+country: DE   (based in Cologne)
+target: product analyst roles, preferably remote or hybrid, focused on user behavior and feature adoption metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/DE, seed 700006
+
+Education
+University of Cologne, Cologne, DE  Sep 2022 – Sep 2026, Bachelor of Science in Data Science, GPA: 3.5/4.0
+
+Technical Skills
+Programming: Python, SQL, pandas, numpy, matplotlib
+Data Visualization: Tableau, Looker, Power BI
+Data Tools: Git, Jupyter Notebook, Google Colab, Airtable
+Statistical Methods: A/B testing basics, descriptive statistics, regression analysis
+Data Modeling: ETL pipelines, data cleaning, data wrangling
+
+Experience
+Cologne Data Hackathon Team, Remote, Jan 2024 – Mar 2024
+- Built a real-time user engagement dashboard in Tableau that tracked session duration, feature usage, and drop-off points for a fitness app with 5,000 simulated daily users
+- Used Python scripts to automate data ingestion from CSV files and cleaned 120K rows of user activity logs with missing values, reducing preprocessing time by 40%
+- Collaborated with 3 team members to define KPIs for app retention, identifying a 12% drop in daily active users after onboarding week
+
+Projects
+User Behavior Explorer | Python, SQL, pandas, Tableau
+- Scraped and cleaned 1.2M rows of anonymized app logs from a public GitHub dataset to analyze user paths, identifying that 38% of users abandon the app after the first onboarding screen
+- Created a dynamic Tableau dashboard showing funnel drop-offs by device type and time of day, enabling insights into peak usage patterns and conversion bottlenecks
+- Used SQL to join user demographics with feature access logs, uncovering that users under 25 were 2.3x more likely to engage with gamified features
+
+Open-Source Contributions
+- Contributed 12 pull requests to the open-source data pipeline project "dataflow-core" on GitHub, improving documentation and adding error handling for missing data
+- Fixed a bug in the data validation module that caused false negative flags in user activity reports, impacting 500+ downstream reports
+
+Achievements
+Recognized as top contributor in the 2024 German Student Data Science Challenge
+Won second place in the Cologne University Hackathon 2024 for best data visualization project

@@ -1,0 +1,38 @@
+user_id: rsyn:0277
+stage: year_1   (1st-2nd year student)
+country: US   (based in Austin)
+target: full-stack engineer roles, with openness to web developer positions, preferring remote or hybrid work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/year_1/US, seed 700276
+
+Education
+Texas A&M University, College Station, TX  Sep 2024 – May 2029, Bachelor of Science in Computer Science, GPA: 3.68
+
+Technical Skills
+Frontend Development: HTML5, CSS3, Tailwind CSS, React, Next.js, TypeScript, Angular
+Testing: Jest, Playwright
+Backend & Tools: Node.js, REST APIs, Git, npm, VS Code
+DevOps & Deployment: Vercel, GitHub Actions, Docker (basic)
+Design & UX: Figma (basic), responsive design principles
+
+Experience
+CodeCraft Labs, Austin, TX Remote Jun 2026 – Aug 2026
+- Built a responsive task management dashboard in Next.js and TypeScript for 5 internal users, reducing form submission errors by 40% through improved validation and real-time feedback
+- Integrated Jest for unit testing and Playwright for end-to-end tests, increasing test coverage to 85% and reducing regression bugs by 30% in sprint reviews
+
+Projects
+TaskFlow App | Next.js, TypeScript, Tailwind CSS, Firebase
+- Developed a personal task manager with drag-and-drop reordering and real-time sync, supporting 10+ users in a local test environment; reduced task completion time by 25% through optimized UI flow
+- Implemented responsive design with Tailwind that adapted seamlessly across mobile and desktop, tested on 12 devices using Chrome DevTools
+
+WebDev Hackathon Team, Austin, TX Jun 2026
+- Led a 4-person team to build a weather dashboard with location-based forecasts using OpenWeatherMap API; presented at final judging and won 2nd place in category "Best UX"
+- Used Angular for the core data binding layer and integrated Tailwind for styling, delivering a smooth, interactive interface with 100% load time under 1.2s
+
+University Web Accessibility Initiative, Austin, TX Sep 2025 – May 2026
+- Contributed to a campus-wide accessibility audit, identifying 12+ WCAG 2.1 non-compliant pages and proposing fixes using ARIA labels and keyboard navigation improvements
+- Wrote 15+ test cases in Jest to verify screen reader compatibility and implemented automated checks in CI pipeline
+
+Achievements
+Received Dean’s List twice during 2025–2026 academic year
+Ranked top 10% in the university’s frontend development course with 94% average
+Recognized as a finalist in the Southeast Regional Web Dev Hackathon 2026

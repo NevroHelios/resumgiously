@@ -1,0 +1,35 @@
+user_id: rsyn:0185
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in San Francisco)
+target: Data Engineer roles focused on building scalable data pipelines and transformation layers using cloud-native tools, preferably remote or hybrid, in industries like e-commerce, fintech, or SaaS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/US, seed 700184
+
+Education
+Stanford University, Stanford, CA  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Data Engineering: Apache Spark, AWS Glue, BigQuery, dbt, SQL, AWS S3, AWS Lambda
+Data Modeling: dimensional modeling, star schema, data lineage, schema versioning
+Cloud & DevOps: AWS (S3, Glue, Redshift, IAM), Git, CI/CD (GitHub Actions), Docker
+Programming: Python (Pandas, PySpark), Bash scripting
+Analytics Tools: Looker, Google Analytics 4 (for data validation and monitoring)
+
+Experience
+LuminaTech, Data Engineer Intern, Remote, Jun 2024 – Aug 2024
+- Built a daily ETL pipeline using AWS Glue and Spark to process 500M+ user interactions from mobile app logs, reducing data ingestion latency by 40% compared to the previous Airflow-based system
+- Modeled a dimensional schema for user engagement metrics in BigQuery, enabling faster querying for product analytics teams and cutting report generation time from 15 to 3 minutes
+- Automated nightly data validation checks with dbt and GitHub Actions, catching 90% of data quality issues before they reached production
+
+Verdant Analytics, Data Engineer (Entry Level), San Francisco, CA, Sep 2024 – Present
+- Designed and deployed a scalable data pipeline using Spark and AWS Glue to process 200M+ daily transaction records from a SaaS platform, reducing data processing time from 3 hours to 45 minutes
+- Implemented a dbt project to standardize and transform raw financial data into clean, consistent fact and dimension tables, improving downstream reporting accuracy by 35%
+- Collaborated with BI analysts to define metadata and data dictionary standards, which reduced data ambiguity in reports by 60% and decreased query errors by 50%
+- Set up automated monitoring alerts using BigQuery audit logs and AWS CloudWatch, reducing data pipeline failure detection time from 4 hours to under 15 minutes
+
+Projects
+E-Commerce Sales Pipeline | Python, Spark, BigQuery, dbt
+- Developed a data pipeline that ingests daily sales data from 10+ stores via S3, transforms it using PySpark with schema enforcement, and loads it into BigQuery for downstream analytics, processing 10M+ records per day with 99.9% success rate
+
+Achievements
+Reduced data processing time by 40% during internship through optimized Spark job configurations
+Achieved 95% data accuracy in transformed financial records after implementing dbt model validation rules

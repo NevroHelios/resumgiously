@@ -1,0 +1,39 @@
+user_id: rsyn:0074
+stage: exp_10_plus   (10+ years of work)
+country: UK   (based in Cambridge)
+target: applied scientist roles focusing on large language models, retrieval-augmented generation, and vision-language alignment, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/UK, seed 700073
+
+Education
+University of Cambridge, Cambridge UK  Jul 2008 – Jul 2012, MSc in Computer Science, First Class
+
+Technical Skills
+Natural Language Processing: Transformers, BERT, GPT-3/4 architectures, fine-tuning, prompt engineering, zero-shot learning
+Large Language Models: LLM training loops, model scaling, quantization, inference optimization, pipeline orchestration
+Computer Vision: CNNs, object detection, image segmentation, vision-language pretraining
+Model Deployment: ONNX, TensorRT, Docker, Kubernetes, model serving with low-latency guarantees
+Retrieval-Augmented Generation: dense and sparse retrieval, embedding models (Sentence-BERT, BGE), hybrid search pipelines
+Data & Infrastructure: Hugging Face, LangChain, FAISS, AWS SageMaker, GCP Vertex AI, MLOps pipelines
+
+Experience
+DeepMind Technologies, Cambridge, Remote  Jan 2023 – Present
+- Led a team of 5 applied scientists building a RAG-powered research assistant for biomedical literature, achieving 37% improvement in relevant document retrieval and reducing response latency from 8.2s to 1.4s under 10k queries per day
+- Designed and deployed an ONNX-optimized LLM serving pipeline handling 1.2M monthly inference requests with 99.8% uptime and <100ms average latency across 30+ query types
+- Spearheaded integration of vision-language models into RAG workflows, enabling multimodal question answering with 28% higher accuracy on medical image interpretation benchmarks
+
+Nexa AI, Cambridge, Remote  Mar 2019 – Dec 2022
+- Built and deployed a scalable computer vision pipeline for industrial defect detection in manufacturing, reducing false positives by 42% and increasing detection rate from 87% to 96% across 5 production lines
+- Developed a lightweight LLM-based anomaly detection module that reduced model inference cost by 60% through quantization and ONNX pruning, running on edge devices with 200ms average inference time
+
+CogniSense Ltd, Cambridge, Cambridge  Jun 2015 – Feb 2019
+- Designed and fine-tuned a multilingual NLP system for legal document processing, improving classification accuracy from 72% to 91% and reducing manual review time by 35% for 200k documents annually
+- Implemented a hybrid retrieval system combining dense and keyword search, cutting retrieval time by 50% while maintaining 94% precision at top-5 results
+
+Projects
+Vision-LLM Fusion Engine | PyTorch, ONNX, Hugging Face, FAISS
+- Developed a joint training framework for vision-LLM models on medical imaging datasets, achieving 89% accuracy on cross-modal QA tasks and reducing memory footprint by 30% via dynamic layer pruning
+
+Achievements
+Delivered a production-grade RAG system adopted by 30+ research labs at Cambridge University
+Reduced LLM inference cost by 55% across multiple deployments through ONNX and model compression strategies
+Pioneered a real-time vision-language pipeline used in industrial inspection with over 10 million queries processed in 2025

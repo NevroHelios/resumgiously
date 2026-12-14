@@ -1,0 +1,39 @@
+user_id: rsyn:0067
+stage: exp_10_plus   (10+ years of work)
+country: NL   (based in The Hague)
+target: Software engineering roles focused on scalable frontend architectures, particularly in TypeScript and React ecosystems, with an interest in performance optimization, design system leadership, and full-stack collaboration across data-driven products
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_10_plus/NL, seed 700066
+
+Education
+University of Twente, Enschede 2008 – 2012, B.Sc. Computer Science, First Class Honours
+
+Technical Skills
+Frontend Development: TypeScript, React, Vue.js, Redux, Next.js, Web Components, HTML5, CSS3
+State & Architecture: Redux Toolkit, Zustand, RxJS, Context API, Server-Side Rendering
+Performance & Optimization: Lighthouse, Web Vitals, code splitting, caching strategies, lazy loading, image optimization
+Design & Collaboration: Design Systems (Figma, Storybook), component libraries, accessibility (a11y), responsive design
+Tools & DevOps: Git, Docker, CI/CD (GitHub Actions, Jenkins), ESLint, Prettier, Vitest, Chrome DevTools
+
+Experience
+NexaFlow Solutions, Senior Frontend Lead, Remote 2023 – Present
+- Led the migration of a legacy Vue.js monorepo to a scalable React + TypeScript architecture across 12 micro-frontend services, reducing bundle size by 48% and improving page load times from 3.2s to 1.1s (Lighthouse score increased from 62 to 94)
+- Designed and launched a shared design system with 300+ reusable components, adopted by 90% of internal teams, cutting design-to-development cycles by 35% and reducing UI inconsistency by 70%
+- Spearheaded performance audits for a dashboard used by 20,000+ users monthly, implementing critical rendering path optimizations that reduced first input delay (FID) by 50% and improved Core Web Vitals overall by 30 points
+
+DataSight BV, Principal Engineer, The Hague 2018 – 2023
+- Built a real-time data visualization platform in React and TypeScript for a financial analytics client, handling 100k+ data points per second with sub-100ms rendering latency
+- Architected a modular Redux state layer for complex cross-module data flows, enabling real-time updates and reducing state inconsistency bugs by 80%
+- Introduced automated performance testing pipelines that caught 90% of performance regressions before production deployment
+
+Freelance Frontend Developer, Remote 2015 – 2018
+- Developed and maintained 5+ enterprise-level dashboards for healthcare and logistics clients, including a patient monitoring system with 24/7 data updates and 99.99% uptime
+- Implemented responsive design systems using Tailwind CSS and Storybook, reducing UI dev time by 40% across multiple client projects
+
+Projects
+HealthTrack Dashboard | React, TypeScript, Redux, D3.js
+- Built a real-time health monitoring dashboard with dynamic charting and live telemetry, handling 50k+ daily active users with 98% uptime and sub-2s render times
+
+Achievements
+Reduced frontend bundle size by 48% across a major enterprise platform
+Achieved 94% Lighthouse score for a product used by over 500k monthly users
+Led design system adoption across 8 internal product teams, increasing consistency and reducing UI rework by 60%

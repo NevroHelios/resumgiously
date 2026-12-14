@@ -1,0 +1,36 @@
+user_id: rsyn:0302
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Ahmedabad)
+target: Data analyst roles involving data visualization, reporting, and Python-based analysis in retail or e-commerce environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_3_4/IN, seed 700301
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2022 – 2027, B.Tech in Computer Science and Engineering, GPA 3.6/4.0
+
+Technical Skills
+Data Analysis & Visualization: Looker, Power BI, Excel (advanced pivot tables, VLOOKUP, macros), Tableau (basic), SQL (queries, joins)
+Programming: Python (pandas, NumPy, matplotlib, seaborn), Jupyter Notebooks
+Statistics: Hypothesis testing, regression analysis, descriptive statistics
+Data Tools: Git, Google Workspace, Google Analytics, Google BigQuery (basic)
+Data Management: CSV, Excel, SQLite, Google Sheets
+
+Experience
+Fintech Solutions Pvt. Ltd., Ahmedabad, Remote, Jan 2025 – Present
+- Built a monthly sales performance dashboard in Power BI using data from 12,000+ transactions across 8 retail outlets, reducing report generation time by 40%
+- Automated monthly customer segmentation using Python and pandas, identifying 3 key customer groups with 15% higher average spend using clustering analysis
+- Collaborated with operations team to visualize inventory turnover metrics, leading to a 10% improvement in stock optimization decisions
+- Created a looker-based ad performance tracking system for 3 marketing campaigns, enabling real-time ROI tracking and reducing manual reporting effort by 35%
+
+Projects
+E-Commerce Sales Trends Analysis | Python, pandas, Power BI, Excel
+- Analyzed 18 months of sales data from 500+ product categories, identifying seasonal trends and top-performing products using time-series decomposition and regression; presented findings to a product team that led to a 12% increase in inventory prioritization for peak months
+- Developed a dynamic Power BI dashboard showing sales by region, category, and customer segment, used by store managers to adjust promotions and reduce stockouts by 8%
+
+Data Visualization Workshop – University of Gujarat, Ahmedabad, 2024
+- Led a team of 4 students in building a real-time traffic flow visualization for Ahmedabad’s urban zones using Python and Power BI, focusing on congestion hotspots
+
+Achievements
+Completed a Google Data Analytics Professional Certificate in 2024
+Selected as top-performing student in the university’s Data Analytics Hackathon 2024, with a project on predicting student dropout rates using logistic regression
+
+Moved from Delhi to Ahmedabad in 2023 for a short-term work placement in a digital analytics firm, where I gained hands-on experience with real-time reporting tools and cross-functional team collaboration.

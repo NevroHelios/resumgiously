@@ -1,0 +1,37 @@
+user_id: rsyn:0183
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in San Francisco)
+target: Looking to transition into ML or AI engineering roles with a focus on scalable model development, while remaining open to quantitative analyst positions—preferring remote or hybrid setups
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/US, seed 700182
+
+Education
+University of Tokyo, Tokyo, Japan  May 2021 – May 2023, Master of Science in Data Science, GPA: 3.7/4.0
+
+Technical Skills
+Programming: Python, R, SQL, Bash
+Machine Learning: XGBoost, Random Forest, Logistic Regression, Neural Networks (PyTorch, Scikit-learn)
+Statistical Methods: Causal Inference (propensity score matching, difference-in-differences), A/B testing design, Bayesian modeling
+Tools & Platforms: Git, Docker, Jupyter, AWS (S3, EC2, SageMaker), Google Cloud Platform
+Data & Analytics: Pandas, NumPy, Seaborn, ggplot2, StatsModels
+
+Experience
+Data Science Team, ScaleUp Analytics, San Francisco, Remote  Jan 2023 – Present
+- Built a user retention prediction model using XGBoost on 5 million user sessions, improving forecast accuracy by 18% and reducing churn prediction error by 22%
+- Designed and executed 12 A/B tests across feature rollouts (e.g., onboarding flow, email triggers), leading to a 9% increase in conversion rate with 95% confidence in results
+- Implemented a causal inference pipeline to assess the impact of campaign changes, reducing false-positive attribution by 30% through difference-in-differences modeling
+- Containerized and deployed a real-time recommendation engine using Python and Docker, reducing inference latency by 40% and handling 10k+ requests per minute
+
+Data Science Intern, NovaMetrics, San Francisco, CA  Aug 2022 – Dec 2022
+- Assisted in building a pricing elasticity model using R and regression analysis, which helped optimize dynamic pricing and increased revenue by 7%
+- Cleaned and transformed 1.2M transaction records, improving data quality and reducing downstream errors by 50%
+
+Projects
+Real-Time Fraud Detection System | Python, Scikit-learn, XGBoost, Pandas
+- Developed a real-time fraud detection pipeline processing 10k+ transactions per minute, achieving 94% detection rate with 8% false positive rate using XGBoost and time-series features
+
+A/B Testing Framework for SaaS Product Launches | R, Python, SQL
+- Built a reproducible A/B testing framework in R that automated key metrics (conversion, retention) tracking, reducing manual reporting time by 60% and improving test validity
+
+Achievements
+Improved model-driven decision-making in product teams by 30% through structured causal analysis
+Reduced operational data latency by 45% via automated pipeline development and deployment

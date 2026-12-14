@@ -1,0 +1,41 @@
+user_id: rsyn:0196
+stage: new_grad   (graduated 2026)
+country: DE   (based in Cologne)
+target: Software Engineer roles focused on full-stack development with a focus on scalable web applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/DE, seed 700195
+
+Education
+Friedrich-Schiller-Universität Jena, Jena, DE 01/2023 – 06/2026, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Languages: Python, TypeScript, JavaScript, SQL
+Frontend: React, Next.js, Tailwind CSS
+Backend: Node.js, Express, FastAPI
+Databases: MongoDB, PostgreSQL
+DevOps & Tools: Git, Docker, GitHub Actions, REST APIs, GraphQL
+Testing: Jest, Supertest
+
+Experience
+CodeCraft Labs, Full-Stack Intern, Berlin, DE 04/2025 – 06/2025
+- Built a real-time task management app using React and Next.js, reducing page load time by 40% through client-side caching and optimized routing
+- Integrated MongoDB with a Node.js backend to support 500+ concurrent user sessions during peak hours, improving data retrieval speed by 35%
+- Implemented authentication using JWT and role-based access control, enabling secure login for 10+ users in a shared team environment
+
+University Capstone Project, University of Cologne, Cologne, DE 01/2026 – 06/2026
+- Developed a campus event discovery platform using TypeScript and Next.js, connecting 200+ students to events with 90% user engagement in internal testing
+- Used MongoDB to store and query event data, enabling dynamic filtering and search functionality that reduced average search time from 2.3s to 0.8s
+- Deployed the app via Vercel and a Dockerized backend on a cloud server, achieving 99.5% uptime during a 30-day testing period
+
+Projects
+TaskFlow Dashboard | Next.js, TypeScript, MongoDB, React
+- Created a dashboard for tracking team tasks with drag-and-drop functionality, supporting up to 200 tasks across 10 projects with real-time updates
+- Implemented a search feature using MongoDB’s text indexing, cutting average search time from 1.2s to 0.4s
+
+WeatherSync API | Python, FastAPI, PostgreSQL
+- Built a lightweight weather service exposing real-time forecasts via REST endpoints, supporting 100+ daily API requests with 99% response rate
+- Added rate limiting and error handling to prevent abuse and ensure stable performance under load
+
+Achievements
+Ranked top 10% in the university’s full-stack programming competition
+Received an academic excellence award for applied project work in software engineering
+Completed a 3-month self-taught Node.js and MongoDB bootcamp with a certified project portfolio

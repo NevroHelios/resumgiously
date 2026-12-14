@@ -1,0 +1,35 @@
+user_id: rsyn:0055
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Denver)
+target: Senior machine learning and AI roles focused on NLP, LLMs, and scalable model deployment—particularly in software and data products where I can build and optimize systems for real-world use at scale
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/US, seed 700054
+
+Education
+National University of Science and Technology, Kathmandu, Nepal  May 2018 – May 2021, Master of Science in Artificial Intelligence, GPA: 3.75
+
+Technical Skills
+Machine Learning: TensorFlow, PyTorch, Hugging Face Transformers, Scikit-learn, XGBoost
+Natural Language Processing: BERT, RoBERTa, T5, text classification, entity recognition, summarization, dialogue systems
+Large Language Models: Llama, Mistral, fine-tuning, prompt engineering, LoRA, quantization, RAG pipelines
+Data & Infrastructure: Pinecone, Weaviate, FAISS, Elasticsearch, Docker, Kubernetes, AWS SageMaker, GCP Vertex AI
+Tools & Workflows: Git, Jupyter, MLflow, Ray, VS Code, GitHub Actions
+
+Experience
+NeuraScale AI, Senior ML Engineer, Denver, CO  Jan 2023 – Present
+- Designed and deployed a fine-tuned LLM-based customer support chatbot using Llama 3 8B with LoRA, reducing response time by 40% and increasing user satisfaction from 72% to 89% in Q3 2023
+- Built a vector search system using Weaviate and Pinecone for semantic document retrieval, improving search relevance by 35% and cutting average query latency from 800ms to 220ms
+- Integrated RAG pipelines into a knowledge base system serving 20,000+ monthly queries, reducing false positives by 60% and decreasing support ticket volume by 18%
+- Led migration of legacy NLP models from TensorFlow to PyTorch with mixed-precision training, improving training throughput by 2.3x on a 12-node GPU cluster
+
+Aether Labs, ML Engineer, Denver, CO  Jun 2020 – Dec 2022
+- Developed an NLP pipeline for contract analysis using BERT-based models and custom data labeling, achieving 94% accuracy in clause extraction and reducing manual review workload by 45%
+- Engineered a pipeline to batch-process 10M+ documents using PyTorch and distributed training, processing 1.2M documents per day with <5% data loss
+- Implemented a dynamic prompt tuning system that increased model performance by 12% across 15 legal domains without retraining
+
+Projects
+SentimentSync | PyTorch, Hugging Face, FastAPI, PostgreSQL
+- Built a real-time sentiment analysis system for social media monitoring that processes 50K+ messages daily, delivering sentiment scores with 91% precision and reducing false negatives by 30%
+
+Achievements
+Reduced model inference latency by 50% across three production systems in 2023
+Recognized as Top Performer in ML Innovation at NeuraScale AI in 2023

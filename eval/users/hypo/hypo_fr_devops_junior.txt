@@ -1,0 +1,29 @@
+user_id: hypo:fr_devops_junior
+stage: exp_0_2   (1.5 years of full-time work)
+country: FR   (based in Paris; French native, English B2)
+target: Junior DevOps / cloud / platform engineer roles (Kubernetes, Terraform, AWS, CI/CD, Linux); Paris onsite/hybrid or remote France
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+EPITA, Paris, 2020 – 2025, Diplôme d'ingénieur (Master's level), specialisation Systems, Networks and Security
+Languages: French (native), English (B2)
+
+Technical Skills
+Cloud & Infra: AWS (EC2, S3, IAM, EKS), Terraform, Ansible, Docker, Kubernetes, Helm
+CI/CD: GitLab CI, GitHub Actions, Argo CD
+Systems: Linux (Debian, RHEL), Bash, Python, Nginx, networking (TCP/IP, DNS, VPN)
+Observability: Prometheus, Grafana, Loki
+
+Experience
+Néovia Assurances, Ingénieur DevOps (junior), Paris, Jun 2025 – Present
+- Wrote Terraform modules for AWS VPC, EKS and RDS used by 5 product teams; reviewed plans in GitLab CI merge requests
+- Migrated 12 services from VMs to Kubernetes with Helm charts and Argo CD, with zero-downtime cutovers
+- Set up Prometheus and Grafana dashboards and alerting for the payments platform
+
+Néovia Assurances, Apprenti DevOps (work-study), Paris, Sep 2023 – May 2025
+- Automated server provisioning with Ansible and maintained the GitLab CI runners
+
+Projects
+Homelab k3s cluster | Kubernetes, Terraform, Proxmox
+- Three-node k3s cluster with GitOps (Flux), cert-manager and a self-hosted Grafana stack

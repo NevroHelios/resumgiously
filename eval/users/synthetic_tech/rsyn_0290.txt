@@ -1,0 +1,41 @@
+user_id: rsyn:0290
+stage: exp_5_10   (5-10 years of work)
+country: UK   (based in Bristol)
+target: Senior frontend roles focused on scalable React or Angular applications with strong performance and design system integration, particularly in data-driven or enterprise environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_5_10/UK, seed 700289
+
+Education
+University of Bristol, Bristol, UK  Sep 2017 – Jun 2021, BSc Computer Science, Second Class Upper Division
+
+Technical Skills
+Frontend Frameworks: React, Angular, Vue
+State Management: Redux, NgRx, Zustand
+API & Data: GraphQL, REST, Apollo Client, Axios
+Performance & Optimization: Lighthouse scoring, code splitting, image optimization, service worker implementation, critical rendering path analysis
+Design Systems & UI: Figma, Storybook, component libraries, accessibility (a11y), responsive design
+DevOps & Tooling: CI/CD (GitHub Actions, Jenkins), Webpack, Vite, ESLint, TypeScript
+
+Experience
+SignalFlow Ltd, Senior Frontend Engineer, Bristol, UK  Mar 2023 – Present
+- Led migration of a monolithic Angular application to a modular React architecture, reducing bundle size by 42% and improving first-load performance from 4.8s to 1.9s (Lighthouse score improved from 58 to 92)
+- Built and maintained a shared design system with 300+ reusable components used across 10+ product teams, cutting onboarding time for new engineers by 35%
+- Implemented GraphQL-based data layer with Apollo Client, reducing API calls from 18 to 5 per user session and decreasing network load by 60%
+- Collaborated with UX and backend teams to introduce lazy loading for key features, improving page load times for high-traffic dashboards by 55%
+
+Apex Data Solutions, Frontend Lead, London, UK  Jun 2020 – Feb 2023
+- Spearheaded the development of a real-time analytics dashboard in React with D3.js and WebSocket integration, supporting 10k+ daily active users with sub-2s data refresh latency
+- Engineered a performance monitoring system using React Profiler and Web Vitals, identifying and fixing rendering bottlenecks that reduced average page load time by 38%
+- Designed and implemented a component library using Storybook and Figma, adopted by 8 product teams and reducing UI development time by 22%
+
+CodeSprint Labs, Senior Frontend Developer, Bristol, UK  Jun 2018 – May 2020
+- Developed a responsive e-commerce frontend with Angular and Stripe integration, supporting 50k+ monthly transactions with 99.9% uptime
+- Optimized image delivery pipeline using WebP and server-side rendering, cutting image load time by 45% and reducing server costs by £8k annually
+
+Projects
+RealTime Analytics Dashboard | React, D3.js, GraphQL, WebSocket
+- Built a live data visualization tool for monitoring user behavior, with dynamic charts and real-time updates that handle up to 10k data points per second
+
+Achievements
+Improved average frontend Lighthouse score from 62 to 94 over 3 years
+Reduced component duplication by 70% through design system adoption
+Built a reusable performance monitoring tool used across 3 internal products

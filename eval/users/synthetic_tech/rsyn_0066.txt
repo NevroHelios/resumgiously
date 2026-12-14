@@ -1,0 +1,36 @@
+user_id: rsyn:0066
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: mobile developer roles focused on building scalable iOS and cross-platform apps with real-time data, especially in consumer and productivity tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/US, seed 700065
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2021 – May 2025, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+Mobile Development: Swift, SwiftUI, React Native, iOS SDK, Firebase (Firestore, Authentication, Cloud Functions)
+CI/CD: GitHub Actions, Fastlane, Xcode Build Settings
+Data & Backend: Firebase Realtime Database, REST APIs, Core Data
+Tools: Xcode, VS Code, Git, Jira, Postman, CocoaPods
+
+Experience
+LocalBolt, Mobile Engineer, Austin, TX Sep 2025 – Present
+- Built a task management app in SwiftUI with real-time sync using Firebase, reducing data latency by 40% and increasing user retention by 18% in the first month post-launch
+- Implemented automated CI/CD pipelines with GitHub Actions and Fastlane, cutting deployment time from 45 minutes to 12 minutes and reducing manual errors by 30%
+- Collaborated with UX designers to implement dark mode and accessibility features, improving screen reader compatibility and increasing app store ratings by 1.5 stars on average
+- Refactored core data models in Swift using Core Data, improving app startup time by 22% and reducing memory leaks in long-running sessions
+
+TechStart, Mobile Intern, Austin, TX Jun 2024 – Aug 2024
+- Supported development of a React Native health tracking app, contributing to a stable 95% build success rate across Android and iOS devices
+- Assisted in setting up Firebase analytics and crash reporting, enabling the team to identify and fix 12 critical bugs within 48 hours of detection
+
+Projects
+TaskFlow | Swift, SwiftUI, Firebase
+- Designed a local task manager with offline support and push notifications, achieving 85% daily active usage in beta testing with 500+ users
+
+HealthSync | React Native, Firebase, REST APIs
+- Built a fitness tracking app that synchronizes steps and sleep data across devices, with 99% data accuracy and zero data loss during offline sessions
+
+Achievements
+Successfully completed a 12-month career gap focused on personal health and mental well-being, which informed a stronger focus on accessible, user-centered mobile design
+Received recognition from team leads for proactive CI/CD improvements and clear documentation of mobile architecture decisions

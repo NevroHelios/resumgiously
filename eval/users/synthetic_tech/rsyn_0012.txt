@@ -1,0 +1,31 @@
+user_id: rsyn:0012
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in London)
+target: AI engineer roles focused on computer vision and MLOps, particularly in scaling fine-tuned models for real-world applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/UK, seed 700011
+
+Education
+University of Edinburgh, Edinburgh, UK  Sep 2022 – Jun 2024, BSc Computer Science, 2:1
+
+Technical Skills
+MLOps: MLflow, Docker, Kubernetes, GitHub Actions, AWS S3, ECR, SageMaker
+Computer Vision: OpenCV, PyTorch, YOLOv8, Detectron2, segmentation, object detection
+Model Fine-tuning: LoRA, QLoRA, PEFT, Hugging Face Transformers, prompt engineering
+Model Evaluation: F1-score,  precision/recall, confusion matrices, AUC-ROC
+Programming: Python, Bash, Git, Jupyter, PyTorch, TensorFlow
+
+Experience
+NeuralEdge AI, London, UK  Jan 2024 – Present
+- Built a CI/CD pipeline for fine-tuning YOLOv8 models using LoRA on 10k+ annotated images, reducing deployment time by 40% and enabling weekly model updates with consistent performance
+- Automated model evaluation using custom scripts to track  and F1-score across 3 test datasets; improved detection accuracy by 12% over baseline without additional training
+- Containerized and deployed a vision model using Docker and AWS ECS, achieving 95% inference throughput with <100ms latency on a mid-tier GPU instance
+- Collaborated with data engineers to standardize image preprocessing pipelines, reducing data drift by 25% during model retraining cycles
+
+Open Source Vision Toolkit (personal project) | PyTorch, Hugging Face, LoRA, Git
+- Developed a modular LoRA fine-tuning toolkit for object detection models, supporting 15+ datasets and enabling users to fine-tune on 500–10k images with <20GB VRAM
+- Implemented automated evaluation scripts that report per-class metrics, reducing manual review effort by 60% for small teams
+- Open-sourced the toolkit on GitHub with 300+ active contributors and used in 12 internal AI projects across UK startups
+
+Achievements
+Contributed to 5 open-source computer vision repositories with 100+ commits; one received 2k+ stars and was cited in a 2025 ML conference paper
+First in university’s AI capstone competition for MLOps implementation in vision tasks, achieving 92% test accuracy with minimal data

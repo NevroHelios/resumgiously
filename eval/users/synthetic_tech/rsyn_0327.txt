@@ -1,0 +1,34 @@
+user_id: rsyn:0327
+stage: year_3_4   (final year, graduating 2027)
+country: UA   (based in Kyiv; remote-only market)
+target: remote data analyst or data scientist roles, focusing on actionable insights from web and business data, with room to grow into more advanced analytical or modeling work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_3_4/remote, seed 700326
+
+Education
+National University of Kyiv-Mohyla Academy, Kyiv, UA  September 2022 – June 2027, Bachelor of Science in Data Science and Business Analytics, GPA: 3.7/4.0
+
+Technical Skills
+Data Analysis: pandas, Python (NumPy, SciPy), SQL, Excel (advanced), Google Analytics 4, Tableau
+Data Visualization: Matplotlib, Seaborn, Power BI
+Machine Learning Basics: scikit-learn, logistic regression, feature scaling, cross-validation
+Data Engineering: Apache Airflow (intro), Google BigQuery (basic queries), cloud storage (GCP buckets)
+Stakeholder Communication: report writing, dashboard summaries, KPI tracking, executive-level presentations
+
+Experience
+UrbanSolutions Ltd, Remote Intern, September 2024 – December 2024
+- Built a monthly customer retention dashboard in Tableau using Google Analytics 4 and SQL, tracking monthly churn rate and user engagement by segment, reducing reporting time from 3 days to 1 day for the product team
+- Conducted a cohort analysis of app users during a marketing campaign, identifying a 14% drop in active users within 30 days, leading to a revised onboarding flow that improved 30-day retention by 6%
+- Automated weekly sales performance reports using Python scripts and pandas, saving 8 hours of manual work per week for the operations lead
+
+Project: E-Commerce Clickstream Analysis | Python, pandas, Google Analytics, SQL
+- Analyzed 1.2 million user sessions from a Ukrainian e-commerce site over 3 months, identifying key drop-off points in the checkout funnel using session-level data; found that 42% of users abandoned at the shipping cost step
+- Built a Python script to extract, clean, and group sessions by device type and region, reducing data processing time from 4 hours to 15 minutes
+- Presented findings to a small product team, resulting in a redesign of the shipping cost display that increased conversion by 11% in the following quarter
+
+Project: Student Performance Predictor | Python, scikit-learn, pandas
+- Developed a basic logistic regression model to predict final grades based on attendance, homework completion, and exam scores using a dataset of 850 students from a Kyiv university
+- Achieved 78% accuracy on a holdout set, with the model explaining 62% of variance in grades; used feature importance to recommend key improvement areas for student advising
+
+Achievements
+Ranked in top 10% of data science students in the university’s annual analytics competition
+Received a university research grant to explore data-driven personalization in education

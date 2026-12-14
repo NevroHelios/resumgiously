@@ -1,0 +1,31 @@
+user_id: rsyn:0050
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Hamburg)
+target: business intelligence analyst roles focusing on stakeholder reporting, performance dashboards, and data-driven decision support in mid-sized enterprises
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_0_2/DE, seed 700049
+
+Education
+Hamburg University of Applied Sciences, Hamburg, DE  Sep 2023 – Jun 2025, Bachelor of Science in Business Informatics, GPA: 3.6/4.0
+
+Technical Skills
+Data Querying & Extraction: SQL, Google Analytics, Google Sheets, Python (pandas)
+Visualization & Reporting: Power BI, Tableau, Excel (pivot tables, VLOOKUP)
+Data Modeling & Systems: Snowflake, Google BigQuery, relational databases
+Stakeholder Collaboration: KPI definition, report design, cross-functional meetings, requirement gathering
+Data Governance: data quality checks, data lineage documentation, metadata tagging
+
+Experience
+NexaLogix GmbH, Data Analyst Intern, Hamburg, DE Sep 2024 – Dec 2024
+- Built a monthly sales performance dashboard in Power BI using SQL queries from Snowflake, reducing report generation time from 3 days to under 12 hours
+- Created stakeholder-facing reports for the marketing team showing campaign ROI by channel, identifying a 14% underperformance in email campaigns leading to a revised targeting strategy
+- Mapped key performance indicators (KPIs) for customer retention and product adoption, aligning 5+ team members on reporting frequency and definitions
+- Automated monthly customer segment summaries using Google Analytics data and Excel scripts, improving data access for product managers by 30%
+
+Project
+E-Commerce Performance Tracker | Power BI, Google Analytics, SQL
+- Developed a real-time dashboard tracking daily traffic, conversion rates, and bounce rates for a local retail brand, monitoring 200K+ monthly sessions across 3 product categories
+- Integrated Google Analytics with SQL to extract funnel drop-off data, identifying a 22% drop at checkout and recommending a simplified form, which later improved conversion by 8%
+
+Achievements
+Recognized as top intern for data clarity and stakeholder communication in 2024
+Improved reporting efficiency by 40% through automation of recurring data pulls and formatting

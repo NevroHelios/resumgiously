@@ -1,0 +1,37 @@
+user_id: rsyn:0292
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: looking for entry-level DevOps or SRE roles with a focus on automation and infrastructure reliability, or SOC analyst positions with incident response and threat detection experience
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/year_3_4/US, seed 700291
+
+Education
+North Carolina State University, Raleigh NC  Jan 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.68
+
+Technical Skills
+Security Tools: Splunk, Wireshark, Metasploit, Burp Suite, OpenVAS, ELK Stack
+Security Frameworks: OWASP Top 10, NIST SP 800-61, CIS Controls
+DevOps & Automation: Docker, Kubernetes (k3s), Terraform, Bash, GitHub Actions, Ansible
+Incident Response: Log correlation, root cause analysis, MTTR reduction, forensic triage
+Languages: Python, Bash, Go (basic), SQL
+
+Experience
+Raleigh CyberShield Inc., Intern – Security Operations, Raleigh NC  Jun 2024 – Aug 2024
+- Set up Splunk forwarders on 15+ virtual machines in a dev environment, reducing log ingestion latency by 40% and enabling near-real-time alerting for failed logins
+- Conducted a penetration test on a sample web app using OWASP ZAP and Burp Suite, identifying 3 medium-severity vulnerabilities (SQL injection, XSS, insecure direct object reference), with 2 patched within 48 hours
+- Assisted in incident response drill simulating a phishing attack; reduced mean time to respond (MTTR) from 18 minutes to 12 minutes by improving alert prioritization rules in Splunk
+
+Raleigh Tech Foundry, Intern – DevOps Support, Raleigh NC  Feb 2024 – May 2024
+- Automated deployment scripts for a microservice backend using GitHub Actions and Docker, reducing deployment time from 15 minutes to 3 minutes
+- Configured k3s clusters on 3 VMs to run a CI/CD pipeline for a student-built API service, achieving 98% deployment success rate over 100 test runs
+- Built a simple monitoring dashboard using Prometheus and Grafana to track service uptime and error rates, improving team visibility into system health
+
+Projects
+SecureDevOps Pipeline | Docker, Kubernetes, Terraform, GitHub Actions
+- Deployed a secure CI/CD pipeline for a sample web service using Docker containers and k3s, with automated security scans via Trivy on every push; reduced container image vulnerabilities by 60% in testing phase
+
+DevSecOps Playbook | Python, Splunk, OWASP, Bash
+- Created a Python script to parse and tag logs in Splunk for common OWASP threats, enabling automated detection of suspicious behavior with 92% accuracy in test logs
+
+Achievements
+Ranked top 10 in university’s cybersecurity challenge competition in 2024
+Led a team of 3 in building a student-run vulnerability disclosure program that received positive feedback from faculty and external evaluators

@@ -1,0 +1,37 @@
+user_id: rsyn:0149
+stage: exp_0_2   (0-2 years of work)
+country: EG   (based in Cairo; remote-only market)
+target: remote software or data engineering roles focused on backend systems, APIs, and database design — especially in Python, PostgreSQL, or Java stacks — with flexibility for full-time or contract work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/remote, seed 700148
+
+Education
+Cairo University, Cairo, EG  Sep 2022 – Jun 2026, Bachelor of Science in Computer Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Backend Development: FastAPI, Django, Java Spring Boot, Flask
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Docker, Git, Linux (Ubuntu), Bash scripting, AWS (EC2, S3)
+APIs & Networking: REST, GraphQL, OpenAPI, HTTP/2
+Testing & Monitoring: PyTest, pytest-docker, basic logging setup
+
+Experience
+NexaFlow Inc., Backend Engineer, Remote, Jan 2025 – Present
+- Built a user authentication and profile management system using FastAPI and PostgreSQL, reducing login latency by 40% and supporting 500+ concurrent users during peak hours
+- Designed and implemented a real-time notification pipeline using Redis and FastAPI, cutting notification delivery time from 2.3s to under 300ms
+- Integrated Django-based admin tools with a microservice architecture, improving internal team onboarding time by 30% through simplified data management
+- Migrated legacy Java-based user data services to Python with PostgreSQL, reducing server CPU usage by 18% and improving response times by 25%
+
+Startup Internship, Data & Backend Support, Cairo, EG, Jul 2024 – Aug 2024
+- Assisted in building a small-scale inventory tracking system using Django and PostgreSQL, handling 10K+ product records with automated stock updates
+- Wrote scripts to clean and normalize raw CSV data from warehouse logs, reducing data import errors by 90% and improving batch processing speed by 50%
+
+Projects
+E-Commerce Order Tracker | FastAPI, PostgreSQL, Docker
+- Created a lightweight API to monitor order status and delivery timelines, supporting up to 1000 daily orders with real-time status updates and full audit logging
+
+Student Data Analytics Portal | Django, Python, PostgreSQL
+- Built a campus data dashboard to track student enrollment and course performance, visualizing trends with weekly updates and enabling faculty to filter by department and semester
+
+Achievements
+Successfully maintained 100% uptime of core backend services during the startup’s 6-month scaling phase
+Recognized as top intern in the university’s software engineering challenge for most effective API design in 2024

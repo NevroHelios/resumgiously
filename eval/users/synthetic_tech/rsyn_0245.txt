@@ -1,0 +1,40 @@
+user_id: rsyn:0245
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in New York)
+target: UI engineer roles focusing on scalable web applications with React and Next.js, preferably remote or hybrid, in product or SaaS environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_10_plus/US, seed 700244
+
+Education
+New York University, New York, NY 2012 – 2015, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Frontend Frameworks: React, Next.js, Angular
+Testing: Jest, Playwright, Cypress
+State Management: Redux, Zustand, RxJS
+Build Tools: Vite, Webpack, Parcel
+UI Libraries: Material UI, Tailwind CSS, Angular Material
+DevOps & Deployment: Docker, Vercel, GitHub Actions, AWS S3
+
+Experience
+Luminex Solutions, Senior Frontend Lead, Remote, Jan 2022 – Present
+- Led the migration of a 10M monthly active user SaaS platform from Angular 8 to React + Next.js, reducing page load time by 45% and cutting bundle size from 8MB to 2.1MB
+- Designed and implemented a reusable component library with over 500 components used across 12 internal products, improving dev velocity by 30% and reducing UI bugs by 60%
+- Introduced automated end-to-end testing with Playwright, achieving 92% test coverage for core user flows and reducing regression bugs by 50% in QA cycles
+- Mentored 8 junior engineers in React best practices, resulting in a 20% improvement in team code quality scores across code reviews
+
+TechNova Inc., Principal UI Engineer, Toronto, Canada, Jun 2016 – Dec 2021
+- Built the core dashboard UI for a financial analytics platform serving 200K+ users, achieving 99.9% uptime and handling 15K concurrent sessions with zero layout shifts
+- Architected a real-time data visualization layer using React and D3.js, enabling sub-second updates and supporting 10x faster user interaction response times
+- Integrated accessibility compliance (WCAG 2.1 AA) across all products, resulting in a 90% pass rate on automated audits and a 40% increase in user satisfaction scores
+
+UrbanFlow Labs, Senior Frontend Engineer, Remote, Apr 2014 – May 2016
+- Developed the onboarding flow for a ride-hailing app with 5M+ downloads, reducing user drop-off by 35% through improved micro-interactions and progress feedback
+- Collaborated with UX designers to implement a responsive grid system using CSS Grid and Flexbox, supporting 12 device breakpoints and improving mobile load times by 30%
+
+Projects
+Real-Time Analytics Dashboard | React, Next.js, D3.js, TypeScript, WebSocket
+- Built a dynamic, real-time data visualization tool used by internal analytics teams, supporting live stream updates with sub-second latency and handling up to 500 concurrent users
+
+Achievements
+Reduced frontend bundle size across 4 major product lines by 60% through code splitting and tree-shaking
+Won internal innovation award for most impactful UI redesign in 2023, resulting in a 28% increase in user retention

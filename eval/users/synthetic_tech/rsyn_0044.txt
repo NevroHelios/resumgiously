@@ -1,0 +1,39 @@
+user_id: rsyn:0044
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Ahmedabad)
+target: Backend developer roles involving scalable APIs, containerized services, and database optimization — open to software, systems, or data engineering positions with a focus on cloud-native and performance-driven systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/IN, seed 700043
+
+Education
+National Institute of Technology, Ahmedabad, IN  Jan 2022 – Jun 2027, B.Tech in Computer Science and Engineering, GPA 3.65/4.0
+
+Technical Skills
+Backend Development: Rust, Spring Boot, REST API design, Spring Security, JSON schema validation
+Databases: PostgreSQL (advanced querying, indexing, replication), Redis (caching, TTL management)
+Cloud & DevOps: Kubernetes (deployment, service discovery, Helm), Docker (multi-stage builds), AWS (EC2, S3, IAM)
+Tools & Practices: Git (branching strategies), Jenkins (CI/CD pipeline), Postman (API testing), Prometheus (metrics monitoring)
+Languages: Python (for scripting and automation), Bash (system scripting)
+
+Experience
+TechVista Solutions, Ahmedabad, IN – Summer Intern, Aug 2024 – Sep 2024
+- Built a scalable REST API in Spring Boot to manage user authentication and profile data, handling 500+ concurrent requests per minute during peak load with 99.4% uptime
+- Implemented JWT-based authentication with rate limiting (100 requests/minute per user) using Spring Security and Redis, reducing unauthorized access attempts by 60%
+- Deployed the service on Kubernetes using Helm charts, achieving 30% faster startup time compared to Docker standalone mode
+
+Innovate Labs, Ahmedabad, IN – Project Intern, Jan 2025 – Mar 2025
+- Developed a microservice in Rust to process real-time sensor data from IoT devices, processing 10k+ events per hour with under 50ms latency using async runtime and Tokio
+- Designed a PostgreSQL schema with partitioning and indexing for time-series data, reducing query execution time by 40% for historical reporting
+- Integrated Redis for caching frequently accessed metrics, cutting down average response time from 250ms to 80ms during peak data retrieval
+
+Projects
+WeatherSync API | Rust, PostgreSQL, REST, Redis
+- Built a real-time weather data service that aggregates forecasts from multiple sources and serves them via a REST API, supporting 500+ concurrent users with sub-second response times
+- Implemented caching using Redis with TTL expiration to reduce database load by 70% during high-traffic periods
+
+CampusConnect | Spring Boot, PostgreSQL, Docker, Kubernetes
+- Designed and deployed a campus event management system with user roles, event scheduling, and notifications, serving over 200 students and faculty members
+- Containerized the backend using Docker and deployed on Kubernetes with automated scaling (auto-scaling from 2 to 6 pods based on CPU usage)
+
+Achievements
+Ranked in top 10% in the National Programming Contest 2024
+Won first prize in the NIT Ahmedabad’s Cloud Infrastructure Hackathon 2025

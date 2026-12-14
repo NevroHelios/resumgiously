@@ -1,0 +1,41 @@
+user_id: rsyn:0201
+stage: exp_10_plus   (10+ years of work)
+country: FR   (based in Paris)
+target: applied scientist roles focused on AI agents, retrieval-augmented generation, and computer vision systems at scale
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/FR, seed 700200
+
+Education
+École Polytechnique, Palaiseau, FR 2013 – 2016, Master of Science in Computer Science, Distinction
+
+Technical Skills
+Vector Databases: Pinecone, Weaviate, Milvus, FAISS
+Computer Vision: OpenCV, PyTorch Vision, YOLOv8, detectron2, segmentation models
+Agent Systems & Tool Calling: LangChain, LangGraph, AutoGen, Tool Invocation Frameworks
+RAG: Dense and sparse retrieval, retrieval pipelines, embedding pipelines, context window optimization
+CUDA & GPU Computing: PyTorch CUDA, cuDNN, tensor parallelism, GPU memory optimization
+Machine Learning: Fine-tuning, prompt engineering, model distillation, active learning
+
+Experience
+DeepMind Paris, Principal AI Engineer, Paris, FR 2023 – Present
+- Led the design and deployment of a LangGraph-based agent system for automated document analysis, processing 3.2M documents monthly with 94% accuracy in intent classification and 89% reduction in manual review time
+- Built a hybrid RAG pipeline combining dense retrieval (using FAISS) and sparse retrieval (via Weaviate) for enterprise legal documents, improving retrieval relevance by 31% and reducing false positives by 45% in QA responses
+- Engineered a real-time computer vision pipeline using CUDA-optimized YOLOv8 models for warehouse inventory tracking, achieving 28 FPS inference on RTX 4090 and reducing manual audits by 60% across 120+ warehouse sites
+- Designed and deployed a tool-calling agent with dynamic action selection, reducing user interaction steps by 50% in a customer support workflow, with 92% success rate in task completion
+
+NeuralSight AI, Staff AI Engineer, Lyon, FR 2020 – 2023
+- Developed a scalable vector database indexing system using Milvus with 10M+ embeddings, enabling sub-100ms query latency at 99.9% availability across a medical imaging platform
+- Implemented a vision-to-text agent that processed radiology reports using OpenCV preprocessing and fine-tuned CLIP models, achieving 88% accuracy in pathology term matching and reducing annotation time by 40%
+- Integrated LangChain into a clinical decision support system, enabling dynamic tool calling for patient records and lab results, resulting in 30% faster diagnosis workflows
+
+CogniFlow, AI Research Lead, Paris, FR 2018 – 2020
+- Built a prototype of a multi-agent system for automated content moderation using tool calling and state management via LangGraph, handling 200K+ daily posts with 91% false positive reduction
+- Developed a lightweight RAG system for low-resource languages using domain-adapted embeddings, improving multilingual retrieval performance by 25% in Southeast Asian contexts
+
+Projects
+VisualAgent | LangGraph, PyTorch, CUDA, OpenCV
+- Built a real-time agent for industrial defect detection using computer vision and tool calling, processing 1000+ frames per minute with 96% detection accuracy and 15ms average inference latency
+
+Achievements
+Reduced operational costs in two major AI deployments by over 30% through automation of document and image processing
+Recognized with the Paris AI Innovation Award 2024 for contributions to agent-based automation in enterprise systems
+Successfully bridged a one-year career gap (2020–2021) due to family health needs, returning with enhanced focus on scalable, production-ready AI systems

@@ -1,0 +1,39 @@
+user_id: rsyn:0329
+stage: exp_2_5   (2-5 years of work)
+country: RO   (based in Bucharest; remote-only market)
+target: Remote ML/AI engineer roles with a focus on scalable model deployment; open to data science positions that allow remote work and hands-on model development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/remote, seed 700328
+
+Education
+University of Bucharest, Bucharest, RO  Jan 2020 – Jun 2022, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Programming: Python, R, Bash
+Machine Learning: scikit-learn, XGBoost, TensorFlow, PyTorch, random forests, SVM
+Data Processing: Pandas, NumPy, Polars, Spark (basic)
+Modeling & Evaluation: cross-validation, AUC, F1-score, precision-recall, SHAP, grid search
+Tools & Platforms: Git, Docker, Jupyter, Google Colab, AWS S3, AWS SageMaker
+
+Experience
+Data Insights Lab, Remote  Mar 2022 – Present
+- Built a customer churn prediction model using XGBoost on 1.2M customer transaction records, achieving 89% AUC and reducing false negatives by 22% in early warning signals
+- Developed a feature engineering pipeline in Python that processed 10K+ daily logs from a web app, reducing preprocessing time by 40% using vectorization and categorical encoding
+- Automated model retraining and monitoring via a lightweight Flask API that triggers weekly model refreshes with 95% accuracy retention over 3 months
+- Collaborated with product team to validate model outputs, leading to a 15% improvement in targeted retention campaigns
+
+CitySight Analytics, Bucharest, RO  Jul 2021 – Feb 2022
+- Implemented a time-series forecasting system using Prophet and ARIMA on retail sales data, predicting monthly demand with MAE of 8.2% accuracy across 18 stores
+- Created a dashboard in Streamlit to visualize forecast errors and model drift, used by operations staff to adjust inventory planning in real time
+- Built a small anomaly detection module in R using isolation forests, identifying 12% of fraudulent transactions in a test dataset of 200K entries
+
+Projects
+Smart Parking Prediction | Python, scikit-learn, Pandas, Flask
+- Developed a model to predict parking availability in Bucharest’s central zones using historical GPS data and traffic logs; achieved 78% accuracy on validation set with 90% precision at top-3 predictions
+
+Healthcare Readmission Risk Model | R, XGBoost, SHAP
+- Built and interpreted a model predicting hospital readmission using patient admission data from 5 Romanian hospitals; explained key features using SHAP values to improve clinician trust in model outputs
+
+Achievements
+Improved churn prediction accuracy by 18% in a remote project with no prior ML expertise
+Contributed to 4 open-source ML libraries on GitHub, including one for automated feature selection in Python
+First remote ML project deployed to AWS SageMaker with full CI/CD pipeline using GitHub Actions

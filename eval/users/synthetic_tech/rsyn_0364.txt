@@ -1,0 +1,37 @@
+user_id: rsyn:0364
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: First full-time big data engineer role, preferably remote or hybrid, focused on building scalable data pipelines using Apache Flink and Kafka, with experience in transformation and orchestration with dbt and Delta Lake
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/US, seed 700363
+
+Education
+North Carolina State University, Raleigh, NC – Aug 2024 – May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Big Data Processing: Apache Flink, Apache Kafka, Delta Lake, Apache Spark, Parquet
+Data Transformation & Modeling: dbt, SQL, Python (Pandas, PySpark)
+Data Infrastructure: AWS S3, AWS Glue, AWS EMR, Docker, Kubernetes (basic)
+Version Control & CI/CD: Git, GitHub Actions
+Data Quality & Monitoring: Great Expectations, Airflow (basic)
+
+Experience
+Raleigh Data Labs, Intern – Data Pipeline Developer, Remote, Jun 2025 – Aug 2025
+- Built a real-time event ingestion pipeline using Apache Kafka and Apache Flink to process 10k+ user events per minute from mobile app logs, reducing latency from 2.3 to 0.8 seconds in user session tracking
+- Implemented a data transformation layer using dbt to clean and standardize raw logs, improving data consistency by 92% and reducing downstream errors in reporting by 40%
+- Designed a schema evolution strategy using Delta Lake’s ACID transactions to support schema changes in a 500M-row historical dataset without data loss or downtime
+
+University of North Carolina at Charlotte, Capstone Project – Scalable Real-Time Analytics Platform, Remote, Jan 2026 – May 2026
+- Developed a data pipeline using Flink and Kafka to ingest and process streaming data from IoT sensors in a smart campus environment, processing 500 events per second with 99.7% message delivery rate
+- Integrated Delta Lake for efficient storage and querying of processed data, enabling sub-second query performance on large time-series datasets (up to 100GB)
+- Automated ETL workflows with dbt and Airflow, reducing manual intervention time by 70% and ensuring data freshness within 5 minutes of event occurrence
+
+Projects
+Real-Time User Activity Tracker | Flink, Kafka, Delta Lake, PostgreSQL
+- Built a streaming pipeline that ingests user clicks and page views from a web application and stores them in Delta Lake for both real-time and batch analysis, supporting 10k+ daily active users with <100ms latency
+
+Smart Campus Sensor Aggregator | Apache Kafka, Flink, Python, AWS S3
+- Collected and processed sensor data from 150+ campus devices in real time, aggregating and storing data in S3 with Delta Lake for efficient querying and visualization
+
+Achievements
+Ranked top 10% in the university’s data engineering capstone competition for innovation and scalability
+Received Dean’s List for three semesters with strong performance in data systems and distributed computing courses

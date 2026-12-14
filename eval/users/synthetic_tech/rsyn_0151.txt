@@ -1,0 +1,32 @@
+user_id: rsyn:0151
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Mumbai)
+target: Data scientist roles focusing on time-series forecasting and feature engineering in e-commerce or logistics, with an emphasis on scalable models and business impact
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/IN, seed 700150
+
+Education
+Indian Institute of Technology Bombay, Mumbai, IN 2022 – 2026, B.Tech in Computer Science and Engineering, GPA: 3.7/4.0
+
+Technical Skills
+Machine Learning: XGBoost, Random Forest, LSTM, Gradient Boosting, Time Series Forecasting
+Data Processing: Pandas, NumPy, PySpark
+Data Extraction & Analysis: SQL, PostgreSQL, MySQL, Excel
+Statistical & Visualization: R, ggplot2, seaborn, matplotlib
+Data Infrastructure: Git, Jupyter Notebooks, Docker (basic), AWS S3, EC2
+
+Experience
+Zyntra Logistics, Mumbai, IN, Jan 2025 – Present
+Data Scientist (Junior), Logistics & Supply Chain Optimization
+- Built a daily demand forecasting model using XGBoost on 18 months of shipment data from 45 warehouses, reducing forecast errors by 22% (MAPE from 18.4% to 14.4%) and improving inventory turnover by 15% in high-demand regions
+- Developed a feature engineering pipeline in Python using pandas and SQL to extract 12 key temporal and regional features (e.g., seasonality, holidays, temperature trends), improving model stability and reducing overfitting by 30%
+- Collaborated with operations team to deploy forecasts in a real-time dashboard using R and Plotly, enabling warehouse managers to adjust orders 3 days in advance, cutting stockouts by 28% in Q3 2025
+- Automated data ingestion from 5 legacy systems via SQL scripts and ETL pipelines, reducing manual processing time from 8 hours to 45 minutes per week
+
+Projects
+Retail Demand Forecasting | Python, Pandas, XGBoost, SQL, R
+- Created a monthly sales forecasting model using 3 years of point-of-sale data from 120 retail outlets, achieving a 19% reduction in forecast error compared to baseline linear models, with a 92% accuracy on out-of-sample validation
+- Implemented cross-validation with time-series splits and evaluated model performance using MAE, MAPE, and RMSE, identifying key drivers like promotional events and local weather patterns
+
+Achievements
+Improved forecast accuracy for Zyntra’s regional demand models by 22% in six weeks
+Recognized as top performer in the company’s internal data science bootcamp (December 2024)

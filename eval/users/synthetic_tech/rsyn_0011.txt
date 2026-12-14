@@ -1,0 +1,39 @@
+user_id: rsyn:0011
+stage: exp_0_2   (0-2 years of work)
+country: TR   (based in Istanbul; remote-only market)
+target: remote QA automation engineer roles focusing on API and mobile app testing with CI/CD integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_0_2/remote, seed 700010
+
+Education
+Istanbul Technical University, Istanbul TR  Sep 2022 – Sep 2024, PhD in Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+API Testing: Postman, RESTful services, JSON schema validation, status code monitoring
+Automation Frameworks: Appium, Cypress, pytest, Page Object Model
+Performance Testing: JMeter, load testing, response time analysis
+CI/CD Tools: GitHub Actions, GitLab CI, Docker
+Scripting & Debugging: Python, Bash, logging, error tracing
+Test Documentation: Test case design, test reports, defect tracking
+
+Experience
+NexaTech Solutions, Remote QA Automation Engineer, Remote  Jan 2025 – Present
+- Built and maintained a test automation framework using Cypress and Appium for a mobile banking app, reducing regression test cycle time from 45 to 18 minutes across 80+ test cases.
+- Automated 25+ API endpoints using Postman collections and pytest, achieving 98% test execution success rate and reducing manual testing effort by 60%.
+- Integrated test scripts into GitHub Actions, enabling automated execution on every merge to main, cutting deployment delays by 3 days.
+- Identified and resolved 12 critical API bottlenecks during load testing using JMeter, improving response time from 3.2s to 1.1s under 500 concurrent users.
+
+Sakarya Innovations, QA Intern, Istanbul TR  Jun 2023 – Sep 2023
+- Assisted in writing and executing test cases for a task management web app using Cypress and Postman.
+- Performed manual and automated regression testing on 30+ scenarios, identifying 14 critical bugs before product release.
+- Helped set up a basic test environment with Docker and configured test data for API validation.
+
+Projects
+E-Commerce Order Flow Automation | Python, Appium, pytest, Postman
+- Developed a mobile test suite for app checkout flow using Appium and pytest, covering 50+ steps across 3 device configurations. The suite passed 95% of test cases with 99% accuracy in 3 consecutive runs.
+
+API Health Monitoring Tool | Python, Postman, JMeter
+- Created a Python script that monitors 15 core API endpoints for downtime, response time, and error rates, sending alerts via email when thresholds are breached. The tool reduced incident response time from 2 hours to under 10 minutes.
+
+Achievements
+Completed PhD in Computer Engineering with focus on software reliability, though discontinued after 2 years due to career transition.
+First automation engineer to achieve full CI/CD integration in a remote startup with no prior automation infrastructure.

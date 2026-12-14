@@ -1,0 +1,45 @@
+user_id: rsyn:0397
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Boston)
+target: transitioning into data scientist roles with a focus on LLM-driven insights and recommendation modeling, while remaining open to computer vision engineering opportunities in remote or hybrid settings
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/US, seed 700396
+
+Education
+Massachusetts Institute of Technology, Cambridge 2008 – 2011, Master of Science in Computer Science, GPA 3.8
+
+Technical Skills
+Recommender Systems: collaborative filtering, matrix factorization, deep learning embeddings, session-based models, A/B testing frameworks
+Large Language Models: LLM fine-tuning, prompt engineering, RAG pipelines (LangChain, LangGraph), model evaluation, deployment on Kubernetes
+Computer Vision: object detection, image classification, transformer-based vision models (ViT), real-time inference, edge optimization
+Data & ML Infrastructure: PyTorch, TensorFlow, Spark, Dask, MLflow, Docker, Airflow, AWS SageMaker, GCP Vertex AI
+Statistical & Analytical Methods: time series analysis, causal inference, A/B testing, experimental design, uncertainty quantification
+
+Experience
+DeepMind Innovations, Boston, Remote 2022 – Present
+Principal AI Engineer – Recommender & LLM Systems
+- Designed and deployed a session-aware hybrid recommender system for a streaming platform with 120M monthly active users, reducing click-through rate variance by 23% and increasing average session duration by 18% through real-time user behavior modeling
+- Built a LangGraph-based retrieval-augmented generation (RAG) pipeline that reduced user query resolution latency by 40% and improved intent classification accuracy from 72% to 89% in a high-volume customer support use case
+- Led a cross-functional team to implement a scalable vision pipeline processing 500K images/day from user-generated content, reducing false-positive spam by 35% using contrastive learning and transformer-based classification
+
+NeuralEdge, Cambridge, Remote 2018 – 2022
+Senior ML Engineer – Computer Vision & Recommendations
+- Developed a real-time product recommendation engine using deep learning embeddings trained on 80M user interactions, achieving a 27% improvement in conversion rates over baseline models
+- Pioneered a lightweight vision model for mobile app content filtering, processing 10M images/month with <100ms latency, reducing manual review workload by 60%
+- Integrated vision and text features into a unified user profile system, improving cross-modal relevance by 31% as measured by user engagement metrics
+
+CogniFlow Labs, Boston, Remote 2014 – 2018
+Lead ML Engineer – Recommendation & Analytics
+- Engineered a scalable collaborative filtering system for a B2B SaaS platform, handling 5M+ user interactions/month and reducing churn by 14% through personalized onboarding content
+- Architected a feature store pipeline that reduced model training time by 45% and improved feature consistency across 12+ models
+
+Projects
+VisionFlow | PyTorch, OpenCV, HuggingFace, FastAPI
+- Built a real-time product detection system for retail inventory using ViT with domain adaptation, achieving 94% accuracy on out-of-distribution products and deployed to 3 regional warehouses
+
+LLM-Driven Insights Dashboard | LangChain, LangGraph, Streamlit, Postgres
+- Developed a dynamic dashboard that ingests user queries and returns personalized insights from internal documents, improving internal search efficiency by 30% and reducing time-to-decision in product planning by 22%
+
+Achievements
+Reduced model deployment time by 50% through infrastructure automation and containerization
+Achieved 92% F1-score on a multiclass vision classification task with minimal labeled data using self-supervised learning
+Recognized as “Top Innovator in AI Applications” at the 2023 Boston AI Summit

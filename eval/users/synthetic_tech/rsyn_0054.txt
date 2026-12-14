@@ -1,0 +1,36 @@
+user_id: rsyn:0054
+stage: new_grad   (graduated 2026)
+country: IN   (based in Chennai)
+target: machine learning scientist roles focused on scalable A/B testing and predictive modeling in consumer product or e-commerce environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/new_grad/IN, seed 700053
+
+Education
+Indian Institute of Technology Madras, Chennai IN  January 2023 – December 2026, B.Tech in Computer Science and Engineering, GPA: 3.65 / 4.0
+
+Technical Skills
+Machine Learning: XGBoost, PyTorch, Logistic Regression, Random Forest, Neural Networks
+Statistics & Analysis: Hypothesis Testing, Confidence Intervals, A/B Testing Design, ANOVA, Descriptive Statistics
+Programming: Python (Pandas, NumPy, Scikit-learn), SQL, Bash
+Data Tools: Jupyter Notebooks, Git, Google Colab, Power BI
+Cloud & DevOps: AWS (S3, EC2), Docker (basic), GitHub Actions
+
+Experience
+UrbanEats Labs, Chennai, Remote Internship, April 2025 – June 2025
+- Designed and executed an A/B test on delivery slot recommendations using a PyTorch-based neural network model, improving click-through rate by 12% in a 2-week pilot with 15,000 users
+- Built a lightweight feature engineering pipeline in Python to extract time-of-day and order history patterns, reducing data preprocessing time by 30%
+- Collaborated with product team to define test variables and sample sizes, ensuring 95% power with 5% significance level for detecting meaningful changes
+
+Capstone Project, IIT Madras, Chennai, May 2026
+- Developed a customer churn prediction model using XGBoost on a 2.3M-row transaction dataset, achieving 89% accuracy and 84% precision in identifying at-risk users
+- Integrated feature importance analysis to recommend 5 key behavioral features (e.g., order frequency, session duration) for product team intervention
+
+Projects
+User Engagement Predictor | Python, PyTorch, Pandas, SQL
+- Trained a PyTorch deep learning model on 1.2M user interaction logs to predict session duration with 78% R² and 91% F1-score; deployed as a local scoring tool for product analytics teams
+
+A/B Test Optimization Framework | Python, Statsmodels, Jupyter
+- Built a statistical framework to automate sample size calculation and baseline comparison for A/B tests, reducing test planning time by 40% for internal teams
+
+Achievements
+Ranked in top 10% of IIT Madras B.Tech CS final year students for project innovation
+Recipient of the "Best Student Research Project" award at the IIT Madras AI Symposium 2025

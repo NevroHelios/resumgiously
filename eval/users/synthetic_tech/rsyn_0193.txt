@@ -1,0 +1,38 @@
+user_id: rsyn:0193
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: Looking to transition into a security-focused engineering role or a site reliability engineer position with a strong emphasis on infrastructure automation and system security
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/US, seed 700192
+
+Education
+New York University, New York, NY  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Automation & Configuration: Ansible, Terraform, GitHub Actions, GitLab CI
+Cloud & Infrastructure: Azure, AWS (basic), Kubernetes (EKS), Docker
+Languages: Go, Bash, Python
+Monitoring & Observability: Prometheus, Grafana, ELK Stack
+Security: OWASP Top 10, IAM policies, secure CI/CD pipelines, vulnerability scanning (using Trivy)
+
+Experience
+CloudFlow Inc., Remote Intern, Sep 2024 – Dec 2024
+- Automated deployment of a microservice container using GitHub Actions and Terraform, reducing deployment time from 45 minutes to 12 minutes
+- Implemented a security baseline in Kubernetes using Ansible, enforcing minimum RBAC policies and pod security standards across 10+ production workloads
+- Configured Jenkins pipelines to validate Go builds with static analysis (GoSec) and dependency scanning (DepCheck), catching 12 critical vulnerabilities before deployment
+
+OpenShift Labs, Remote Intern, Jun 2024 – Aug 2024
+- Built a CI/CD pipeline for a student project using GitLab CI and Docker, reducing build failures by 60% through improved image validation and environment consistency
+- Deployed a lightweight monitoring stack (Prometheus + Grafana) to track service health and latency, achieving 99.2% uptime for the internal tooling during testing
+
+Projects
+SecureDevOps-Stack | Go, Ansible, Terraform, Kubernetes, Azure
+- Designed a secure infrastructure-as-code pipeline with role-based access control and automated vulnerability checks, reducing configuration drift by 80% across 3 environments
+- Implemented a CI/CD workflow that runs both static analysis and dynamic scanning (using OWASP ZAP) on every Go build, detecting 14 high-risk issues in pre-production builds
+
+SecurityOps-Proxy | Python, Bash, Docker, GitLab CI
+- Built a lightweight reverse proxy that logs and monitors TLS traffic using Python and Prometheus, with automated alerts for certificate expiration and unusual request patterns
+- Integrated the proxy into a university internal network to monitor access patterns, identifying 3 anomalous login attempts per week that were later linked to test account abuse
+
+Achievements
+Completed a Capstone project on secure cloud infrastructure with 100% compliance with AWS and Azure security best practices
+Received top score in the NYU DevSecOps Hackathon for a project that reduced attack surface by 40% through automated policy enforcement

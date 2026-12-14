@@ -1,0 +1,36 @@
+user_id: rsyn:0315
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in New York)
+target: frontend engineering roles focused on web applications with strong accessibility and testability, especially in full-stack or product teams using modern React and server-side rendering
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/US, seed 700314
+
+Education
+Columbia University, New York, NY  Sep 2022 – May 2026, B.S. Computer Science, GPA 3.6
+
+Technical Skills
+JavaScript/TypeScript: React, Next.js, Vite, ES6+
+Testing: Jest, Playwright, Cypress
+Styling: Tailwind CSS, CSS Modules, Responsive Design
+Accessibility: ARIA, WCAG 2.1, screen reader testing, keyboard navigation
+Tools: Git, GitHub Actions, Figma, Chrome DevTools
+
+Experience
+BrightPath Labs, Frontend Engineer, Remote  Jan 2025 – Present
+- Built a real-time collaboration dashboard in Next.js with server-side rendering and WebSocket integration, reducing initial load time by 40% and improving first-contentful-paint by 28%
+- Implemented automated testing using Playwright and Jest, reducing regression bugs by 35% and cutting manual testing effort by 50%
+- Designed accessible components using ARIA labels, proper heading hierarchy, and keyboard navigation, achieving 98% success in automated accessibility audits
+- Collaborated with UX to rebuild a legacy form component suite, improving form completion rate by 22% and reducing user errors by 18%
+
+OpenFrame Inc., Frontend Intern, New York, NY  Jun 2024 – Aug 2024
+- Refactored a legacy React app using Tailwind CSS and modern state management, cutting CSS file size by 30% and improving component reusability
+- Wrote unit and integration tests in Jest for key user flows, achieving 90% test coverage on core components
+- Participated in a project to improve screen reader compatibility of an onboarding flow, resulting in a 15% increase in screen reader user completion
+
+Projects
+TaskFlow Manager | Next.js, React, Tailwind CSS, Jest, Playwright
+- Developed a task management app with drag-and-drop functionality and real-time sync, tested with Playwright to ensure consistent behavior across desktop and mobile browsers
+- Implemented full accessibility support including form labels, keyboard navigation, and screen reader announcements, passing all WCAG 2.1 AA checks
+
+Achievements
+Achieved 100% test coverage for core user flows during final project at Columbia
+Received top rating in team’s accessibility-focused sprint challenge in Q1 2025

@@ -1,0 +1,40 @@
+user_id: rsyn:0349
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Kolkata)
+target: analytics engineer roles focusing on data pipeline development and data modeling in scalable environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/IN, seed 700348
+
+Education
+Indian Institute of Technology Kharagpur, Kolkata, IN  July 2022 – July 2027, B.Tech in Computer Science and Engineering, CGPA: 3.75
+
+Technical Skills
+Data Engineering: SQL, ETL pipelines, data modeling, AWS Glue, Databricks, Delta Lake
+Cloud & Tools: AWS S3, AWS Glue, AWS Lambda, Databricks SQL, Apache Spark
+Data Modeling: Star schema, dimensional modeling, data quality rules, schema evolution
+Versioning & Workflow: Git, Airflow (basic), Databricks Workflows
+Analytics Integration: Pandas, Python (for ETL scripts), Power BI (basic visualization)
+
+Experience
+DataBridge Solutions Pvt. Ltd., Kolkata, IN – Intern, Data Pipeline Developer, June 2026 – August 2026
+- Built an ETL pipeline using AWS Glue and Databricks to consolidate daily sales data from 12 retail stores into a central Delta Lake table, reducing data ingestion time from 2 hours to 18 minutes with a 98% success rate
+- Designed a star schema model for sales data with 6 fact and 4 dimension tables, improving query performance by 40% for monthly revenue reporting
+- Implemented data validation rules in AWS Glue to catch 90% of data quality issues early, reducing downstream errors in reporting dashboards
+
+CityLab Analytics, Kolkata, IN – Intern, Data Engineering Support, March 2026 – May 2026
+- Assisted in building a weekly customer engagement pipeline using Databricks and Spark SQL, processing 500 million rows from CRM and website logs
+- Developed a partitioning strategy in Delta Lake that reduced table scan time by 60% and improved query response times for cohort analysis
+- Collaborated with analytics team to refine data definitions and metadata, resulting in 30% faster data discovery for BI reports
+
+Projects
+E-Commerce Sales Analytics Pipeline | AWS Glue, Databricks, Delta Lake, SQL
+- Designed and executed an ETL pipeline that ingests transaction data from 5 online stores, cleans and transforms it using Python scripts, and loads it into a Delta Lake table partitioned by date and region
+- Built a customer segmentation model using SQL aggregations and time-based cohorts, enabling identification of high-value users with 20% higher average order value
+
+Student Data Warehouse Project | AWS S3, Spark, Databricks, Airflow
+- Developed a scalable data warehouse using AWS S3 for raw data, Glue for ETL, and Databricks for transformation, processing 10M+ rows monthly from student records
+- Implemented incremental updates using CDC and timestamp-based partitioning, reducing data load overhead by 35%
+
+Achievements
+Ranked top 10 in campus-level Data Engineering Hackathon 2026
+Received Dean’s List twice during B.Tech program
+Led a student-led data cleaning initiative that improved data accuracy across 3 academic departments

@@ -1,0 +1,36 @@
+user_id: rsyn:0062
+stage: year_1   (1st-2nd year student)
+country: UK   (based in Bristol)
+target: Software engineer roles involving LLMs, NLP, or computer vision models, especially in research or startup environments where hands-on prototyping and experimentation are valued
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_1/UK, seed 700061
+
+Education
+University of Bristol, Bristol, UK  Sep 2024 – Jun 2029, BSc Computer Science, 2:1
+
+Technical Skills
+Natural Language Processing: Hugging Face Transformers, BERT, RoBERTa, fine-tuning, prompt engineering, tokenization, evaluation metrics (F1, BLEU, ROUGE)
+Computer Vision: CNNs, ResNet, image classification, object detection with YOLOv8, data augmentation
+Machine Learning: PyTorch, scikit-learn, gradient descent, model training loops, hyperparameter tuning
+Tools & Platforms: GitHub, Jupyter, Colab, Docker, Linux, Git, Weights & Biases
+Programming: Python, Pandas, NumPy, TorchVision
+
+Experience
+Bristol AI Hackathon Team, Remote, Jan 2026 – Mar 2026
+- Built a real-time sentiment analysis pipeline for social media posts using a fine-tuned RoBERTa model on 120k tweets, achieving 92% F1 score on a held-out test set
+- Integrated the model into a Flask API with rate limiting and logging, serving 500+ requests per hour during demo
+
+Projects
+Local Weather Forecast Summarizer | Python, Hugging Face Transformers, Transformers library, FastAPI
+- Fine-tuned a BART-based summarizer on 10,000 weather reports to generate concise summaries (under 100 tokens), improving human readability by 30% in user tests
+- Deployed a lightweight local version using ONNX runtime, enabling offline use on edge devices
+
+Image-Based Plant Disease Detector | PyTorch, YOLOv8, OpenCV, Google Colab
+- Trained a YOLOv8 model on 5,000 annotated plant images from local farms, achieving 87%  on a validation set with 30% less false positives than baseline
+- Applied data augmentation techniques (rotation, flip, brightness) to improve model robustness on low-light images
+
+AI-Powered Library Book Recommendation Engine | Python, NLP, cosine similarity, TF-IDF
+- Developed a simple collaborative filtering system using user reading history and book metadata from the Bristol University library database, achieving 78% precision at k=10 in recommending relevant titles
+
+Achievements
+Ranked 3rd in the 2026 UK AI Student Challenge for best applied NLP project
+Received a £500 grant from the Bristol AI Society to support computer vision research on agricultural imaging

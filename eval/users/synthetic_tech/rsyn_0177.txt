@@ -1,0 +1,38 @@
+user_id: rsyn:0177
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Denver)
+target: transitioning into ML or AI engineering roles with a focus on scalable models and experiment-driven development, while remaining open to machine learning scientist positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/US, seed 700176
+
+Education
+University of Colorado Boulder, Boulder, CO 2022 – 2026, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Machine Learning: scikit-learn, TensorFlow, PyTorch, XGBoost, time-series forecasting, causal inference
+Statistical Methods: A/B testing, hypothesis testing, confidence intervals, regression analysis, experiment design
+Data Engineering: Pandas, SQL, data pipelines, feature engineering
+Programming: Python, bash, Git, Jupyter Notebook
+Tools: Google Cloud Platform, Jira, Docker, MLflow
+
+Experience
+Local Insight Analytics, Data Scientist Intern, Denver, CO May 2024 – Aug 2024
+- Built a monthly demand forecasting model using time-series regression and ARIMA on 3 years of retail sales data, improving forecast accuracy by 18% (RMSE reduced from 12.4 to 10.7 units) for 15 product categories
+- Designed and executed 8 A/B tests on email campaign flows, identifying a 12% increase in open rates and a 5% uplift in conversion through feature variation and user segmentation
+- Created a feature pipeline using Python and Pandas to automate daily data ingestion and transformation, reducing manual processing time by 3 hours per week
+
+InnovateX Labs, Junior Data Scientist, Remote Nov 2023 – Feb 2024
+- Developed a causal inference framework using propensity score matching to evaluate the impact of a new customer onboarding process, showing a 9% reduction in churn compared to control group
+- Prototyped a user engagement model using logistic regression and feature importance analysis, identifying key behavioral signals that predicted drop-off with 82% accuracy
+- Collaborated with product teams to define experiment design principles, including randomization strategies and sample size calculations, for 3 new product features
+
+Projects
+Sentiment-Driven Demand Forecast | Python, scikit-learn, NLP, time-series
+- Trained a hybrid model combining text sentiment from social media with historical sales to predict seasonal demand for a retail brand, achieving a 21% improvement in forecast precision during holiday periods
+
+AI-Powered Product Recommendations | PyTorch, collaborative filtering, feature engineering
+- Built a lightweight recommendation engine using user-item interaction data from a fitness app, increasing session duration by 14% in a test group of 10,000 active users
+
+Achievements
+Improved forecast accuracy by 18% across 15 product lines through time-series modeling
+Reduced email campaign cost per acquisition by 12% through A/B testing and segmentation
+Successfully implemented a scalable feature pipeline that handles 500+ daily data updates with 99.5% reliability

@@ -1,0 +1,31 @@
+user_id: rsyn:0166
+stage: new_grad   (graduated 2026)
+country: FR   (based in Toulouse)
+target: Embedded systems engineer roles, preferably remote or hybrid, focusing on automotive or industrial IoT systems with real-time firmware development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/new_grad/FR, seed 700165
+
+Education
+University of Toulouse – INP, Toulouse, FR 2024 – 2026, Bachelor of Science in Electrical and Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Embedded Systems: ARM Cortex-M3/M4/M7, device drivers, CAN bus (ISO 11898), CANopen, UART, SPI, I2C
+Real-time Systems: AUTOSAR (Classic and RTE), RTOS (FreeRTOS, TinyOS), interrupt handling, timing constraints
+Development Tools: MATLAB / Simulink (modeling, CAN bus simulation, code generation), Keil MDK, STM32CubeMX, J-Link, Git
+Programming: C, C++, Python (for scripting and data analysis)
+Methodologies: Agile, embedded software lifecycle, requirements tracing
+
+Experience
+Société de Technologie Électronique (STE), Toulouse, FR Remote 2025 – 2026
+- Developed a CAN-based sensor fusion driver for a temperature and humidity monitoring module using STM32F4, reducing data latency by 22% compared to baseline implementation
+- Wrote device driver for a custom pressure sensor interface using FreeRTOS, achieving 98% reliable data transmission over 48-hour continuous operation in simulated industrial conditions
+- Integrated CAN message parsing logic into a Simulink model, enabling real-time validation of message formats before deployment to hardware
+
+Capstone Project | Smart Vehicle Diagnostics System
+- Built a diagnostic tool using ARM Cortex-M0+ and CAN bus communication for a small-scale electric vehicle prototype, enabling real-time fault detection with 92% accuracy in 30-minute test cycles
+- Designed and implemented a state machine-based error handling layer in C, reducing false positives by 30% compared to a simple timeout-based approach
+- Used MATLAB/Simulink to simulate CAN traffic patterns under varying load conditions, validating driver behavior before hardware deployment
+
+Achievements
+Completed a 6-month embedded systems internship with full code ownership and integration into a test automation pipeline
+Received distinction in final year project for innovation in low-power CAN communication design
+Developed a reusable driver library for common sensor interfaces, adopted by two team members in a shared project repository

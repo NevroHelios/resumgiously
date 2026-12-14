@@ -1,0 +1,38 @@
+user_id: rsyn:0068
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Bengaluru)
+target: Go-based backend systems with scalable microservices and real-time processing, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/IN, seed 700067
+
+Education
+Indian Institute of Technology Bombay, Mumbai, India  Jan 2017 – Jun 2021, M.Tech in Computer Science and Engineering, GPA: 3.7/4.0
+University of Waterloo, Waterloo, Canada  Sep 2012 – Jun 2016, B.Sc. in Information Technology, GPA: 3.5/4.0
+
+Technical Skills
+Backend Development: Python, Rust, Go, Django, FastAPI, REST API design, GraphQL
+Databases: Redis, PostgreSQL, MongoDB, Cassandra
+Infrastructure & DevOps: Docker, Kubernetes, AWS (EC2, S3, Lambda), Terraform
+Networking & Systems: gRPC, WebSockets, HTTP/2, load balancing, caching strategies
+Tools & Practices: Git, CI/CD (GitHub Actions, Jenkins), Prometheus, Grafana, logging (ELK stack), API gateways
+
+Experience
+Zylo Solutions, Bengaluru, India  Apr 2023 – Present
+Senior Backend Engineer – Remote
+- Built a real-time analytics engine in Rust that processes 1.2M events per minute from IoT devices, reducing latency by 40% and decreasing backend server costs by 22%
+- Migrated legacy Django services to FastAPI with Redis-backed caching, improving API response times from 800ms to 180ms and reducing 5xx errors by 65%
+- Led a team of 3 engineers to design and deploy a scalable notification system using gRPC and Redis streams, supporting 50K+ active users with <50ms delivery latency
+
+Nexora Labs, Bengaluru, India  Jan 2020 – Mar 2023
+Backend Engineer – Bengaluru
+- Developed a user profile service in Python with Django, handling 300K+ user sign-ups daily, achieving 99.95% uptime through automated failover and Redis-based session management
+- Implemented rate limiting and circuit breakers using Redis and Python decorators, reducing API abuse by 70% and preventing service outages during peak traffic
+- Collaborated with frontend and product teams to design a REST API with clear versioning and schema validation, reducing onboarding time for new developers by 30%
+
+Projects
+RealTime Dashboard Engine | Python, FastAPI, Redis, PostgreSQL
+- Built a real-time dashboard that aggregates and visualizes user activity streams from 10+ sources, processing 20K updates per second with sub-100ms response times
+
+Achievements
+Reduced API latency across key services by over 50% through caching and async processing
+Achieved 99.98% system availability for 18 months in production without major outages
+Recognized as top performer in engineering efficiency at Zylo Solutions in 2024

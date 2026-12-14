@@ -1,0 +1,41 @@
+user_id: rsyn:0254
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Raleigh)
+target: moving into ML or AI engineering roles with a focus on scalable models and experiment-driven development, while remaining open to quantitative analyst positions in fintech or e-commerce
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/US, seed 700253
+
+Education
+North Carolina State University, Raleigh NC 2022 – 2026, Bachelor of Science in Statistics and Computer Science, GPA: 3.7
+
+Technical Skills
+Machine Learning: PyTorch, XGBoost, scikit-learn, TensorFlow, time series forecasting
+Statistical Methods: A/B testing, hypothesis testing, experiment design, confidence intervals, Bayesian inference
+Data & Systems: SQL, Python (Pandas, NumPy), Git, Docker, AWS (S3, Lambda, EC2)
+Tools & Libraries: Statsmodels, Pandas, Matplotlib, Seaborn, Jupyter Notebooks
+Cloud & Deployment: AWS SageMaker, Kubernetes (basic), CI/CD pipelines
+
+Experience
+Optima Analytics, Raleigh, NC Oct 2024 – Present
+Data Scientist – Product Growth
+- Built an A/B testing framework in PyTorch and XGBoost to evaluate feature impacts on user retention, reducing false positives by 40% and improving experiment confidence by 25% over 6 months
+- Designed a monthly forecasting model for user engagement using SARIMA and Prophet, achieving 92% accuracy on 30-day rolling forecasts, reducing inventory overstock by 18% in retail product lines
+- Automated experiment deployment pipeline using Docker and AWS Lambda, cutting deployment time from 2 hours to 15 minutes and enabling 10x faster iteration cycles
+- Collaborated with product managers to define metrics for feature rollouts, leading to a 30% increase in conversion rate for a new checkout flow
+
+Nexora Labs, Raleigh, NC Jun 2023 – Sep 2024
+Data Analyst & ML Assistant
+- Developed a user behavior clustering model using K-means and XGBoost to identify high-value customer segments, improving targeted campaign ROI by 22%
+- Built a real-time anomaly detection system using PyTorch and streaming data from Apache Kafka, identifying 95% of system-level outages before they impacted users
+- Conducted a full experiment design for a pricing change, with 800+ users, resulting in a 12% increase in average order value and 9% improvement in customer lifetime value
+
+Projects
+Demand Forecasting System | PyTorch, XGBoost, Pandas, AWS S3
+- Developed a hybrid model combining LSTM for trend capture and XGBoost for seasonality, achieving 91% MAPE on 18 months of historical sales data for a retail chain
+
+Personal ML Experiment: Dynamic Pricing Model | Python, PyTorch, Scikit-learn
+- Created a reinforcement learning agent to simulate price adjustments based on demand and competitor data, achieving 15% higher profit margins in test environments
+
+Achievements
+First A/B test framework deployed at scale in a product team setting
+Reduced forecasting error by 20% through improved model feature engineering
+Received internal innovation award for experiment automation pipeline

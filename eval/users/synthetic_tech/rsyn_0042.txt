@@ -1,0 +1,34 @@
+user_id: rsyn:0042
+stage: year_1   (1st-2nd year student)
+country: US   (based in New York)
+target: data analyst roles with opportunities to grow into data scientist positions, focusing on projects that build statistical models and predictive insights
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/US, seed 700041
+
+Education
+Columbia University in the City of New York, NY, Sep 2024 – May 2028, Bachelor of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Data Visualization: Tableau, Power BI, Google Data Studio
+Statistics & Modeling: R, Python (Pandas, NumPy), hypothesis testing, regression analysis
+Web & Analytics Tools: Google Analytics, Google Tag Manager, SQL, Google Sheets
+Dashboarding & Reporting: stakeholder-facing dashboards, KPI tracking, automated weekly reports
+Data Cleaning & Wrangling: CSV, Excel, data validation, missing value imputation
+
+Experience
+NYC Transit Data Initiative, New York, Remote, Jan 2025 – May 2025
+- Built a Tableau dashboard tracking subway ridership by time of day, station, and weekday vs weekend, using 2023–2024 open data; improved reporting efficiency for student researchers by 40% through automated weekly updates
+- Conducted a statistical analysis of rider spikes during peak hours, identifying a 15% increase in weekday rush hour patterns from 2023 to 2024, informing a proposal for targeted service adjustments
+
+Projects
+Ride-Sharing Demand Forecasting | Python, R, Google Analytics, Tableau
+- Analyzed 18 months of Uber data from Brooklyn and Queens to predict daily ride demand using time-series regression; built a simple forecast model that explained 68% of variation in demand, with a 12-hour lead time accuracy for peak periods
+- Created a dynamic Tableau dashboard that visualized demand trends by hour, day of week, and weather conditions, used by a student policy group to plan bike-sharing station placement
+
+Student Analytics Club, Columbia University, NY, Sep 2024 – Present
+- Led a team of 6 students in a hackathon to build a dashboard for campus food service utilization, combining Google Analytics event data with on-campus survey responses; resulted in a stakeholder report that recommended changes to meal timing and dietary options
+- Co-organized a bi-monthly data literacy workshop for first-year students, teaching basic SQL and Tableau dashboarding with real campus datasets
+
+Achievements
+Ranked in top 10% of data science students in Columbia’s Fall 2025 capstone project competition
+Received Dean’s List for three consecutive semesters
+Completed a self-directed machine learning project on predicting student retention using logistic regression and student demographic data

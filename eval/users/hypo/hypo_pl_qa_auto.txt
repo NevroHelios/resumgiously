@@ -1,0 +1,32 @@
+user_id: hypo:pl_qa_auto
+stage: exp_0_2   (2 years of work)
+country: PL   (based in Kraków)
+target: QA automation engineer / test automation engineer / SDET roles
+heldout: true
+source: hypothetical applicant (not a real person), written 2026-12-08 for matcher evaluation. Pronouns they/them.
+
+Education
+AGH University of Krakow, Kraków, 2020 – 2024, Bachelor of Engineering in Computer Science
+
+Technical Skills
+Testing: Selenium WebDriver, Playwright, pytest, JUnit, TestNG, Cucumber, Postman, REST Assured, API testing, test automation
+Languages: Python, Java, JavaScript, TypeScript, SQL
+CI & Tools: Jenkins, GitHub Actions, Docker, Git, Jira, Allure, Linux
+Languages spoken: Polish (native), English (C1)
+
+Experience
+Fintech software house (payments platform), QA Automation Engineer, Kraków, Oct 2024 – Present
+- Built a Playwright + TypeScript end-to-end test suite of 450 tests for a payments web app, running in parallel in GitHub Actions and cutting regression time from 2 days to 40 minutes
+- Wrote API test automation in Python with pytest and requests for 60 REST endpoints, with contract checks and test data seeded through SQL
+- Maintain a legacy Selenium WebDriver + Java + TestNG suite and migrated 120 flaky tests to stable page objects
+- Work in Scrum with developers on test strategy, bug triage in Jira and Allure reporting
+IT outsourcing company, Junior QA Engineer (Intern), Kraków, Jul 2023 – Sep 2024
+- Manual and exploratory testing of e-commerce web apps; wrote first Selenium + Java automation scripts with Cucumber BDD scenarios
+- Ran Postman collections for API regression in Jenkins pipelines
+
+Projects
+Test automation framework template | Python, Playwright, pytest, Docker, Allure
+- Open-source starter kit for Playwright with pytest, Dockerised runs and Allure reports
+
+Certifications
+ISTQB Certified Tester Foundation Level (CTFL)

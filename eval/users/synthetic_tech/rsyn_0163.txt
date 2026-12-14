@@ -1,0 +1,38 @@
+user_id: rsyn:0163
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Boston)
+target: Go engineer roles focused on scalable microservices and cloud-native systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700162
+
+Education
+Massachusetts Institute of Technology, Cambridge 2022 – 2027, Bachelor of Science in Computer Science, GPA: 3.8/4.0
+
+Technical Skills
+Languages: Java, Rust, Python, Go, SQL
+Frameworks & Tools: Spring Boot, gRPC, Docker, Kubernetes, Terraform
+Cloud & DevOps: AWS (EC2, S3, Lambda, ECS), Git, CI/CD pipelines
+Databases: PostgreSQL, MongoDB
+Systems Design: REST, message queues (RabbitMQ), service discovery, API gateways
+
+Experience
+Innovatech Labs, Summer Intern – Software Engineering, Boston, Jun 2025 – Aug 2025
+- Built a real-time inventory sync microservice in Java and gRPC that reduced data latency by 40% and improved order fulfillment accuracy from 89% to 97% across 12 stores in the Northeast region
+- Containerized the service using Docker and deployed it on AWS ECS with health checks, reducing deployment time from 30 minutes to 8 minutes
+- Collaborated with frontend teams to implement secure authentication via OAuth2 using Spring Security, reducing API misuse by 65%
+
+Open Source Contribution, Personal Project – Go Backend Development, Boston, 2024 – 2026
+- Developed a lightweight logging framework in Go that supports structured logging and real-time ingestion via gRPC, used by 3 internal teams at a startup for observability
+- Integrated AWS Lambda triggers with Go functions to process user upload events, reducing processing time from 1.2 seconds to 300ms on average
+- Implemented rate limiting and circuit breaker patterns using Go’s net/http package and the go-micro library, reducing service outages by 30% during peak traffic
+
+Projects
+GoStockExchange | Go, PostgreSQL, gRPC, Docker
+- Designed and built a simple stock trading API with real-time price updates using gRPC and Go, supporting 100 concurrent users during load testing with 99.8% uptime
+- Implemented a transaction ledger with atomic operations and conflict resolution, reducing duplicate trades by 90% in simulated market scenarios
+
+CloudSync | Python, AWS, REST, Spring Boot
+- Built a file synchronization tool that syncs local folders to AWS S3 with versioning and conflict detection, reducing sync failures by 50% in a university-wide pilot
+
+Achievements
+Selected for MIT’s Summer of Code program for open-source contributions
+Recognized as top intern for innovation in system performance improvements at Innovatech Labs

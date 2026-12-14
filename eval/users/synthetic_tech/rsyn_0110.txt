@@ -1,0 +1,30 @@
+user_id: rsyn:0110
+stage: new_grad   (graduated 2026)
+country: DE   (based in Hamburg)
+target: analytics engineer roles that involve building and maintaining data pipelines to support business analytics and reporting
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/DE, seed 700109
+
+Education
+Hamburg University of Applied Sciences, Hamburg, DE 01 2024 – 07 2026, Bachelor of Science in Data Science, GPA 3.6/4.0
+
+Technical Skills
+Data Warehousing: BigQuery, Databricks, Snowflake
+ETL & Data Transformation: dbt, Apache Airflow, SQL
+Programming: Python (Pandas, NumPy, PySpark), Bash
+Data Modeling: Star Schema, Dimensional Modeling, Data Quality Checks
+Tools: Git, Jupyter Notebook, Google Cloud Platform (GCP), Tableau
+
+Experience
+Data Insights Lab GmbH, Hamburg, DE Remote 03 2026 – Present
+- Built a monthly ETL pipeline using dbt and Databricks to transform raw sales transaction data from 100+ daily CSV files into a normalized staging layer, reducing data processing time by 40% and enabling weekly performance reports for sales managers.
+- Designed and implemented a data quality layer in dbt with custom SQL checks that identified and logged 80% of missing or inconsistent product category entries, improving data reliability in the reporting dashboard.
+- Automated the ingestion of customer feedback data into BigQuery via a Python script using GCP’s Cloud Storage and Pub/Sub, increasing data availability for sentiment analysis by 3 days per month.
+
+University Capstone Project | Revenue Analytics Pipeline
+- Developed a full lifecycle ETL pipeline in Python and SQL to process 5 million daily user events from a simulated e-commerce platform, using BigQuery for storage and Databricks for transformation; the pipeline runs every 15 minutes and supports real-time dashboarding of conversion rates and average order value.
+- Built a dbt model to calculate daily active users (DAU), monthly recurring revenue (MRR), and customer lifetime value (CLV) from raw event logs, enabling the team to track key KPIs with 95% accuracy against manual calculations.
+
+Achievements
+Completed a university-level data engineering capstone with a project deployed to a live analytics environment at a local startup.
+Received top recommendation from the university’s data science club for technical aptitude and problem-solving in data pipeline design.
+Achieved 100% pass rate on all hands-on data modeling and SQL coding assessments during the final semester.

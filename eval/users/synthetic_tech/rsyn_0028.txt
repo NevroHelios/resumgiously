@@ -1,0 +1,33 @@
+user_id: rsyn:0028
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: product engineer roles focused on building scalable frontend and backend systems with real user impact
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/US, seed 700027
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – Expected May 2027, B.S. Computer Science, GPA: 3.75
+
+Technical Skills
+Frontend: React, Next.js, Tailwind CSS, Redux, GraphQL
+Backend: Node.js, Express, REST, GraphQL, MongoDB, Prisma
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, CloudWatch), Docker, GitHub Actions
+Databases: MongoDB, PostgreSQL, Redis
+Tools: Git, Figma, Jira, Postman, Swagger
+
+Experience
+DevBridge, Denver, CO Remote Sep 2024 – Present
+Junior Full-Stack Engineer
+- Built a real-time collaboration tool for remote teams using React and GraphQL, reducing onboarding time by 30% for new users through improved workflow visibility
+- Integrated AWS Lambda with MongoDB to handle user authentication and session management, cutting server costs by 25% during peak usage periods
+- Developed a Next.js dashboard with real-time data updates using WebSocket and GraphQL subscriptions, improving data refresh speed from 4 seconds to under 500ms
+
+Project
+TaskFlow Manager | React, Next.js, GraphQL, MongoDB, AWS S3
+- Designed a task management application that allows users to create, assign, and track workflows with real-time updates, supporting over 10,000 tasks across 500 active users in beta
+- Implemented pagination and filtering with GraphQL queries optimized to reduce average response time from 800ms to 320ms using efficient schema design and query caching
+- Deployed the app on AWS using EC2 and S3 for static hosting, with CI/CD via GitHub Actions, enabling automated testing and deployment in under 5 minutes
+
+Achievements
+Completed a semester-long capstone project on scalable frontend architectures at CU Boulder
+Successfully transitioned from PhD program in machine learning to a full-stack engineering path after two years, focusing on practical, user-centered product development
+Ranked in top 10% of class for software design and systems performance in two core courses

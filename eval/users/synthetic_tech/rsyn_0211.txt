@@ -1,0 +1,37 @@
+user_id: rsyn:0211
+stage: new_grad   (graduated 2026)
+country: GR   (based in Athens; remote-only market)
+target: Remote DevOps or Infrastructure Engineer roles with a focus on cloud automation and scalable systems, open to serverless and Kubernetes-based environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/new_grad/remote, seed 700210
+
+Education
+National Technical University of Athens, Athens, GR  May 2025 – Expected May 2026, B.Sc. in Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Networking: TCP/IP, DNS, BGP, VLANs, firewall rules, packet analysis
+Cloud & Infrastructure: AWS (EC2, S3, RDS, VPC, IAM, CloudWatch), Kubernetes (EKS, Helm, Pod manifests, deployments), Terraform, CI/CD pipelines
+Serverless: AWS Lambda, API Gateway, DynamoDB, CloudFront
+Scripting & Automation: Bash, Python (automation scripts, config parsing), Git
+Monitoring & Logging: Prometheus, Grafana, ELK stack basics
+
+Experience
+TechFlow Solutions, Remote Intern, May 2026 – Present
+- Deployed a lightweight monitoring dashboard using AWS Lambda and API Gateway to track server uptime across 5 microservices, reducing alert latency by 40%
+- Automated infrastructure provisioning for a test environment using Terraform, cutting setup time from 3 hours to 15 minutes and ensuring consistency across 3 dev machines
+- Configured Kubernetes EKS cluster with auto-scaling policies for a Python-based microservice, achieving 95% availability during peak load (200+ concurrent users)
+
+CloudStart Labs, Remote Intern, Jan 2026 – Apr 2026
+- Set up a serverless CI/CD pipeline using GitHub Actions and AWS CodePipeline to automate builds and deployments for a React frontend, reducing deployment time from 12 minutes to 2 minutes
+- Designed and implemented a secure VPC architecture on AWS with private subnets, security groups, and route tables for a student project, improving network isolation and compliance
+
+Projects
+AutoScale-App | AWS Lambda, DynamoDB, CloudWatch, Terraform
+- Built a serverless application that automatically scales backend services based on CPU usage, using AWS Lambda functions triggered by CloudWatch alarms, reducing costs by 30% during low-traffic periods
+
+DevOps Monitor | Kubernetes, Prometheus, Grafana, Bash
+- Developed a lightweight monitoring script that collects CPU, memory, and disk usage from 10 containerized services running in a local EKS cluster, visualizing metrics in real time using Grafana
+
+Achievements
+Completed a capstone project on automated infrastructure provisioning with Terraform and Kubernetes
+Received first-place award in the National Student Cloud Challenge for best use of serverless functions in a real-world scenario
+Successfully deployed and maintained a fully automated test environment using CI/CD and infrastructure-as-code practices

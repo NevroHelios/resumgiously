@@ -1,0 +1,35 @@
+user_id: rsyn:0111
+stage: exp_2_5   (2-5 years of work)
+country: PH   (based in Manila; remote-only market)
+target: remote product analyst roles focusing on user behavior, feature adoption, and conversion metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/remote, seed 700110
+
+Education
+Ateneo de Manila University, Manila, Philippines – June 2021 – June 2024, Bachelor of Science in Information Technology, GPA: 3.65
+
+Technical Skills
+Data Analysis & Visualization: Power BI, Tableau, Excel (advanced pivot tables, VBA macros), pandas, SQL, data cleaning, descriptive statistics
+Reporting & Stakeholder Communication: stakeholder reporting, executive dashboards, A/B testing interpretation, KPI tracking, monthly performance summaries
+Data Systems & Tools: Git, Google Workspace, Azure Data Factory (basic), Jupyter Notebook, Python (pandas, numpy, matplotlib)
+Statistical Methods: hypothesis testing, regression analysis, confidence intervals, trend forecasting, funnel analysis
+
+Experience
+Kapalit Solutions, Remote, April 2023 – Present
+Data Analyst – Product Insights
+- Built a user behavior dashboard in Power BI that tracks daily active users, session duration, and feature usage, reducing stakeholder meeting time by 30% through real-time visibility into product engagement
+- Analyzed conversion funnel drop-offs across three mobile app versions using pandas and SQL, identifying a 15% increase in onboarding completion by optimizing the first-step flow
+- Created a monthly report for product managers tracking feature adoption, with metrics like activation rate and retention at 7-day and 30-day intervals, helping prioritize 3 high-impact features in Q3 2024
+- Collaborated with UX and engineering teams to validate hypotheses about user drop-off points, leading to a 9% improvement in retention after implementing suggested changes
+
+NexaTech Philippines, Manila, February 2022 – March 2023
+Data Analyst Intern
+- Developed an automated Excel-based reporting system for sales team KPIs, reducing manual data compilation time from 8 hours to 2 hours per week
+- Performed descriptive statistics on customer churn data, identifying key demographic and behavioral factors tied to churn, which informed a targeted retention campaign used by customer success
+
+Projects
+User Engagement Trends Dashboard | Power BI, pandas, SQL
+- Built a dashboard tracking daily logins, feature usage, and session length across 12 product versions, enabling product teams to detect patterns in engagement drops and react within 48 hours
+
+Achievements
+Recognized as “Top Contributor in Data-Driven Insights” at Kapalit Solutions in Q1 2024
+Improved data reporting accuracy from 70% to 95% through systematic data validation processes

@@ -1,0 +1,36 @@
+user_id: rsyn:0304
+stage: year_3_4   (final year, graduating 2027)
+country: PL   (based in Warsaw)
+target: Security-focused DevOps or platform engineer roles, ideally with a focus on infrastructure security and observability, open to platform engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/PL, seed 700303
+
+Education
+Warsaw University of Technology, Warsaw, PL  Sep 2022 – Jun 2027, B.Sc. in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, IAM, CloudWatch, VPC), Terraform, Ansible
+Observability: Prometheus, Grafana, ELK Stack (Elasticsearch, Logstash, Kibana), OpenTelemetry
+Languages: Go, Bash, Python
+Security: OWASP Top 10, AWS Security Hub, CI/CD security scanning, SSH key rotation, vulnerability detection in config files
+Automation & CI/CD: Jenkins, GitHub Actions, Docker, Git
+
+Experience
+CodeFlow Labs, Warsaw, Remote  Jan 2025 – Jun 2025
+- Automated deployment pipeline for a microservice-based monitoring app using Jenkins and Docker, reducing deployment time from 45 minutes to 12 minutes
+- Built a script in Bash to validate AWS IAM policies for 50+ services and flagged 12 misconfigurations, improving compliance with internal security policies
+- Deployed a Terraform module for a secure VPC with private subnets and security groups, reducing attack surface by 30% in test environments
+
+Project: Secure Logging System for Campus IoT Devices | Go, Bash, AWS, Terraform
+- Developed a Go-based log collector that aggregates data from 100+ IoT sensors across campus using AWS S3 and Kinesis, reducing data loss by 95% compared to previous manual collection
+- Implemented secure log encryption at rest using AWS KMS and rotated encryption keys monthly with a Bash automation script
+- Used Terraform to define a compliant logging architecture with fine-grained IAM roles, achieving full audit trail visibility and reducing log access incidents by 70% in pilot phase
+
+Project: Security Audit Tool for Terraform Configs | Go, Python, AWS
+- Built a CLI tool in Go that scans Terraform files for insecure configurations (e.g., public S3 buckets, weak IAM permissions), flagging 18 high-risk patterns in a sample repo of 200+ modules
+- Integrated with GitHub Actions to run on every push, preventing 3 new insecure deployments in the test environment over two months
+- Documented findings with a dashboard using Grafana to visualize risks by module and region, helping team identify common misconfigurations
+
+Achievements
+Improved deployment reliability by 40% through automation in a university-scale project
+Identified and fixed a critical misconfiguration in a student-facing API that could have exposed 10k user records
+Won second place in the 2025 Polish DevSecOps Hackathon for a security-focused observability tool

@@ -1,0 +1,35 @@
+user_id: rsyn:0326
+stage: year_1   (1st-2nd year student)
+country: ES   (based in Malaga)
+target: Android developer roles, especially in app development with focus on offline capabilities and user experience
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_1/ES, seed 700325
+
+Education
+University of Málaga, Málaga, ES  Sep 2024 – Jun 2029, BSc in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+iOS Development: Swift, Jetpack Compose, SwiftUI, UIKit
+Offline Data Management: Room Database, SQLite, local caching, sync with Firebase
+Mobile Architecture: MVVM, Dependency Injection, LiveData, Coroutines
+Tools & Platforms: Android Studio, Git, Xcode, Firebase, Android Emulator
+Testing & Debugging: Unit testing, UI testing, crash logging, performance profiling
+
+Experience
+Malaga Startup Lab, Mobile App Developer Intern, Málaga, ES Sep 2026 – Dec 2026
+- Built a task manager app using Jetpack Compose and Room Database, enabling users to add, edit, and delete tasks offline with local persistence and automatic sync when back online
+- Implemented offline-first sync logic using Firebase Realtime Database, reducing app crashes by 40% during network outages in testing environments
+- Created a task categorization system with filtering and search, improving user navigation speed by 30% as measured in usability testing with 15 participants
+
+Projects
+Offline Notes App | Swift, Jetpack Compose, Room, Firebase
+- Designed a note-taking app allowing users to create, edit, and save notes without internet, with automatic sync upon reconnection
+- Implemented local backup and versioning of notes using Room, supporting up to 1000 notes per user without performance degradation
+- Added a dark mode toggle and local search functionality, reducing time to find a note by 25% in user testing
+
+Hackathon Project: Health Tracker | Kotlin, Android Jetpack, Firebase
+- Developed a simple fitness tracker that logs daily steps and calories using device sensors and stores data locally with offline support
+- Enabled data visualization in a clean UI using Compose and reduced load times by 50% compared to a basic version using only XML layouts
+
+Achievements
+Ranked 4th in the 2026 Málaga Mobile Hackathon for best usability and offline performance
+Recognized as top student in the university’s Mobile Development course for innovative use of offline sync patterns in coursework projects

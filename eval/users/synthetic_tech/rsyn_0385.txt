@@ -1,0 +1,42 @@
+user_id: rsyn:0385
+stage: exp_10_plus   (10+ years of work)
+country: GR   (based in Athens; remote-only market)
+target: remote data engineering roles involving real-time processing, ETL pipelines, and cloud data warehousing — especially those leveraging Flink, Spark, and AWS with a focus on scalability and reliability
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_10_plus/remote, seed 700384
+
+Education
+National Technical University of Athens, Athens, GR  Jan 2008 – Jun 2012, B.S. Computer Engineering, GPA 3.7/4.0
+
+Technical Skills
+Streaming Processing: Apache Flink, Apache Kafka, Flink SQL, Kinesis, event-time handling
+Batch & ETL: Apache Spark, AWS Glue, dbt, PySpark, Airflow, scheduled job orchestration
+Cloud & Infrastructure: AWS (S3, Redshift, Glue, Lambda, EC2, IAM), Docker, Kubernetes (EKS), Terraform
+Data Modeling & Quality: dbt models (materialized views, incremental loads), schema validation, data lineage
+Languages: Python, SQL (advanced), Scala (Flink), Bash
+
+Experience
+DataFlow Solutions, Athens, GR Remote Jan 2022 – Present
+Lead Data Engineer
+- Architected and deployed a real-time fraud detection pipeline using Flink on AWS EKS, processing 15M events/day from Kafka, reducing false positives by 38% and improving detection latency to under 400ms
+- Led migration of 12 legacy batch ETL jobs to AWS Glue + dbt, cutting processing time by 55% and reducing maintenance overhead by 60% through modular, reusable models
+- Designed a scalable data lake architecture with partitioned S3 layers and lifecycle policies, enabling cost savings of €220K/year and supporting 50+ analytics teams with consistent performance
+
+Nexora Analytics, Athens, GR Remote Jul 2018 – Dec 2021
+Principal Data Engineer
+- Built a Spark-based data ingestion system processing 100TB of daily transactional data from 20+ sources, reducing ETL runtime from 12 hours to under 2 hours via optimized partitioning and caching
+- Implemented Kafka-based event streaming for operational dashboards, enabling near-real-time reporting with 99.99% message delivery reliability across 150+ clients
+- Introduced automated monitoring and alerting using Python scripts and Prometheus, reducing incident response time by 40% and improving system uptime to 99.95%
+
+Apex Data Labs, Athens, GR Jan 2014 – Jun 2018
+Senior Data Engineer
+- Developed a unified data warehouse using Redshift and AWS Glue, integrating 120+ data sources and enabling faster BI reporting by 60%
+- Automated schema versioning and metadata tracking using dbt and AWS Glue metadata APIs, improving data governance compliance and audit readiness
+
+Projects
+Real-Time Analytics Platform | Flink, Kafka, Spark, AWS Glue, Redshift
+- Built a streaming pipeline processing IoT device telemetry with 10K devices, aggregating and storing 500K events/minute with sub-second latency
+
+Achievements
+Reduced end-to-end ETL processing time by over 60% across multiple data platforms
+Achieved 99.99% message delivery reliability in a high-throughput Kafka pipeline
+Led a team of 4 engineers in a cross-functional migration to cloud-native data architecture, saving €400K in infrastructure costs over 18 months

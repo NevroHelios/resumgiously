@@ -1,0 +1,40 @@
+user_id: rsyn:0176
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Boston)
+target: transitioning into security engineering roles with a focus on cloud security and infrastructure hardening, while remaining open to cloud engineering opportunities that involve observability and secure CI/CD pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_10_plus/US, seed 700175
+
+Education
+Massachusetts Institute of Technology, Cambridge 2008 – 2011, Bachelor of Science in Computer Science, GPA 3.8
+
+Technical Skills
+Infrastructure as Code: Terraform, Helm, CloudFormation
+CI/CD Pipelines: GitHub Actions, GitLab CI, Jenkins (with containerized agents)
+Cloud Platforms: Azure (Azure VMs, AKS, Azure Monitor, Log Analytics), AWS (S3, EC2, CloudWatch – used in past roles)
+Observability: Prometheus, Grafana, ELK Stack, Datadog, OpenTelemetry
+Linux & Systems: Red Hat Enterprise Linux, Ubuntu, systemd, bash scripting, automation, container orchestration (Kubernetes)
+Security: IAM policies, network segmentation, vulnerability scanning (Qualys, Nessus), secrets management (HashiCorp Vault), secure bootstrapping, audit logging
+
+Experience
+CloudFlow Inc., Senior DevOps Engineer, Boston, Remote 2023 – Present
+- Led migration of 12 microservices from AWS to Azure AKS, reducing infrastructure costs by 28% and improving deployment frequency from 1x/week to 4x/day via optimized CI/CD pipelines using GitHub Actions and Helm
+- Implemented centralized logging with Azure Monitor and Grafana, achieving 99.95% log visibility across 500+ containers in production; reduced incident mean time to resolution by 40%
+- Automated compliance checks using Terraform and Azure Policy, ensuring all environments met SOC 2 controls with 100% pass rate in quarterly audits
+
+Apex Systems Ltd., Lead SRE, Cambridge, MA 2018 – 2023
+- Designed and deployed a self-healing Kubernetes cluster for a high-availability payment processing app handling 1.2M transactions/day, reducing downtime to <5 minutes and increasing system reliability to 99.99%
+- Introduced automated vulnerability scanning in CI/CD pipeline using Snyk and Trivy, detecting and remediating 140+ high-risk dependencies across 80+ repos before deployment
+- Built Terraform modules for infrastructure standardization across 5 teams, cutting configuration drift by 60% and reducing onboarding time for new engineers by 30%
+
+OpenNet Solutions, DevOps Engineer, Boston, MA 2014 – 2018
+- Automated deployment of 15+ web services using Jenkins pipelines and Helm charts, reducing release cycles from 3 weeks to 1 day and achieving 95% deployment success rate
+- Implemented observability stack across 3 cloud environments, enabling real-time monitoring of 20+ services with sub-second latency for error detection
+
+Projects
+SecureKube | Kubernetes + Helm + OpenPolicy Agent + Azure Policy
+- Built a policy enforcement framework to enforce least-privilege access and deny unauthorized pod-to-pod communications in AKS clusters, reducing lateral movement risk in test environments by 80%
+
+Achievements
+Reduced incident response time by 50% across three major cloud platforms through improved observability and alerting
+Achieved zero critical production outages over 18 months in a 24/7 mission-critical service
+Served as lead for 4 major cloud migrations with zero unplanned downtime or data loss

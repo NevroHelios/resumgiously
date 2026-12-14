@@ -1,0 +1,33 @@
+user_id: rsyn:0199
+stage: exp_0_2   (0-2 years of work)
+country: UA   (based in Kyiv; remote-only market)
+target: remote quantitative analyst roles focusing on time-series modeling and financial data pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_0_2/remote, seed 700198
+
+Education
+National University of Science and Technology, Kyiv, UA  Sep 2023 – Jun 2025, Master of Science in Data Science, GPA 3.7/4.0
+
+Technical Skills
+Data Analysis: SQL, R, pandas, numpy, matplotlib, seaborn
+Statistical Modeling: regression, time-series forecasting, hypothesis testing, A/B testing
+Data Engineering: Python scripting, data cleaning, ETL pipelines, CSV/Parquet handling
+Machine Learning: basic regression models, cross-validation, model evaluation
+Tools & Platforms: Jupyter, Git, Google Colab, local cloud (AWS S3, EC2 small instances)
+
+Experience
+FinTech Analytics Ltd, Junior Data Scientist, Remote, Jan 2025 – Present
+- Built a daily stock volatility dashboard using SQL and Python pandas, processing 2M+ daily price records from Nasdaq and BSE to compute 30-day rolling volatility, reducing manual reporting time by 70%
+- Implemented a time-series model in R to forecast monthly transaction volumes for a Ukrainian fintech app, achieving 85% R-squared on historical data and improving forecast accuracy by 15% over baseline models
+- Automated weekly data validation scripts in Python that check 10+ financial indicators across 30+ stocks, reducing errors in reporting by 40% and catching inconsistencies in 98% of edge cases
+- Collaborated with finance team to clean and standardize 5 years of customer transaction logs, resolving missing value issues in 32% of entries and improving downstream model performance by 12%
+
+Projects
+Stock Volatility Prediction | R, SQL, pandas, ggplot2
+- Developed a rolling window model using ARIMA and GARCH to predict daily volatility of Ukrainian market indices, validated on 2022–2024 data, achieving mean absolute error of 0.034 in 15-day forecasts
+
+Retained Customer Forecast | Python, pandas, statsmodels
+- Analyzed churn patterns using logistic regression on 180K customer records, identifying 3 key behavioral indicators that reduced false positives by 25% in predictive alerts
+
+Achievements
+Improved model accuracy for volatility forecasting by 18% over initial baseline
+Reduced data processing time for financial reports from 4 hours to under 30 minutes through automation

@@ -1,0 +1,39 @@
+user_id: rsyn:0015
+stage: new_grad   (graduated 2026)
+country: US   (based in Austin)
+target: First full-time role as a software engineer with a focus on moving into machine learning or AI engineering, while remaining open to product engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/US, seed 700014
+
+Education
+University of Texas at Austin, Austin, TX  September 2023 – May 2026, Bachelor of Science in Computer Science, GPA: 3.65
+
+Technical Skills
+Cloud & DevOps: AWS (EC2, S3, Lambda, CloudWatch), Docker, Kubernetes, GitHub Actions, Jenkins
+Backend: Python, Ruby on Rails, Flask, Express.js
+Databases: MongoDB, PostgreSQL, Redis
+APIs & Frontend: GraphQL, REST, React, Node.js
+Machine Learning: Pandas, Scikit-learn, TensorFlow, PyTorch, data preprocessing, model evaluation
+
+Experience
+CodeFlow Solutions, Austin, TX – Intern, Software Engineer, March 2025 – May 2025
+- Built a scalable user onboarding workflow using Python and Flask, reducing form submission errors by 40% and cutting average processing time from 18 to 6 seconds
+- Integrated MongoDB with AWS S3 for secure user file storage, enabling 500+ users to upload documents with zero data loss or corruption
+- Implemented CI/CD via GitHub Actions to automate testing and deployment, reducing release cycle from 3 days to 12 hours
+
+ProductBridge Labs, Austin, TX – Intern, Product Engineering Associate, August 2024 – December 2024
+- Collaborated with product managers to design a feedback collection system using GraphQL APIs to pull real-time user input from mobile and web apps
+- Developed a React frontend that displayed sentiment analysis results from user comments, improving product team response time by 30%
+- Wrote unit and integration tests in Python, achieving 92% test coverage across core backend services
+
+Projects
+Sentiment Analyzer for Customer Reviews | Python, Flask, Scikit-learn, MongoDB
+- Trained a machine learning model on 10,000+ customer reviews to classify sentiment (positive, neutral, negative), achieving 89% accuracy on test data
+- Stored labeled results in MongoDB and built a REST endpoint to allow product teams to query sentiment trends by product category
+
+Real-Time Inventory Tracker | Ruby on Rails, GraphQL, PostgreSQL, Redis
+- Built a system that syncs inventory levels across 15+ retail stores using real-time updates via GraphQL, reducing manual reconciliation time by 60%
+
+Achievements
+Received Dean’s List for three consecutive semesters
+Top performer in the university’s AI/ML capstone project
+Awarded Innovation in Student Projects by the Computer Science Department

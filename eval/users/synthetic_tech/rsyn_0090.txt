@@ -1,0 +1,35 @@
+user_id: rsyn:0090
+stage: year_3_4   (final year, graduating 2027)
+country: UK   (based in London)
+target: Backend developer roles involving scalable systems, real-time data processing, or microservices in Python or Rust, with a focus on performance and reliability
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/UK, seed 700089
+
+Education
+University of Manchester, Manchester, UK  Sep 2022 – Sep 2027, BSc Computer Science, 2:1
+
+Technical Skills
+Languages: Rust, Python, SQL, Bash
+Frameworks & Tools: Django, Kafka, FastAPI, Docker, Kubernetes
+Databases: PostgreSQL, Redis, MongoDB
+DevOps & Systems: Git, CI/CD (GitHub Actions), Prometheus, Logstash
+Architecture: Microservices, REST, event-driven design
+
+Experience
+TechFlow Ltd, Backend Intern, Remote  Jan 2025 – Jun 2025
+- Built a scalable order processing microservice in Rust using Kafka for event streaming, reducing message latency by 40% compared to the legacy Python service
+- Implemented Redis-backed caching for user session data, cutting average session lookup time from 180ms to 35ms and reducing database load by 30%
+- Wrote unit and integration tests covering 95% of core endpoints, improving deployment stability and reducing production bugs by 25%
+
+Project
+RealTime Analytics Platform | Django, Kafka, Redis, PostgreSQL
+- Designed and deployed a microservices-based analytics system that ingests 50k events per minute from IoT devices via Kafka, processed in real time using Django workers and stored in Redis for low-latency dashboard queries
+- Implemented a decoupled architecture where data ingestion, transformation, and reporting services ran independently, allowing 20% faster deployment cycles and 15% better fault tolerance
+
+Project
+Task Scheduler with Retry Logic | Rust, Redis, PostgreSQL
+- Developed a task scheduler in Rust that handles 10k+ scheduled jobs per day with exponential backoff and Redis-based job tracking, achieving 99.9% reliability over 30 days of testing
+- Integrated with a PostgreSQL-based job history log to enable auditing and failure analysis, reducing manual troubleshooting by 50%
+
+Achievements
+Improved Kafka message throughput by 25% through message batching and consumer group tuning
+Recognized as top intern for technical initiative in the university's software engineering competition (2025)

@@ -1,0 +1,36 @@
+user_id: rsyn:0159
+stage: year_3_4   (final year, graduating 2027)
+country: DE   (based in Cologne)
+target: Looking to transition into ML/AI engineering roles with a focus on scalable systems, while remaining open to Go-based backend opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/DE, seed 700158
+
+Education
+Friedrich-Schiller-Universität Jena, Jena, DE  Sep 2022 – Sep 2027, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Backend Development: Node.js, Java, Spring Boot, Go, REST APIs, GraphQL
+Databases & Caching: Redis, PostgreSQL, MongoDB, MySQL
+DevOps & Tools: Docker, Git, Jenkins, Kubernetes (basic), Linux (Ubuntu)
+Machine Learning: Python, scikit-learn, TensorFlow, PyTorch, Pandas, NumPy
+Systems & Architecture: Microservices, event-driven design, API rate limiting, logging
+
+Experience
+DataFlow Labs, Cologne, DE Remote  Jan 2025 – Jun 2025
+- Built a real-time user activity tracking system in Node.js using Redis for session caching, reducing latency by 40% during peak hours (10k+ concurrent users)
+- Implemented rate limiting and request validation using Express.js middleware, decreasing API errors by 35% in internal testing
+- Designed a scalable message queue system using RabbitMQ to decouple user login and profile updates, improving system stability during high-volume signups
+
+Project
+SmartTraffic Predictor | Python, TensorFlow, Flask, Redis, Postgres
+- Developed a machine learning model to predict traffic congestion in urban zones using historical GPS data from 200k+ user trips; achieved 84% accuracy on test data using LSTM networks
+- Integrated model predictions into a real-time dashboard with Redis caching for low-latency updates, reducing response time from 1.2s to 400ms
+- Used data preprocessing pipelines to handle missing values and outliers, improving model robustness by 18%
+
+Project
+E-Commerce Inventory Sync | Node.js, Java, Spring Boot, Redis
+- Built a distributed inventory sync service using Spring Boot microservices to reconcile stock across 3 regional warehouses, reducing data inconsistency by 90%
+- Implemented Redis-based caching to store product availability, cutting redundant database queries by 60% and improving sync response time to under 200ms
+
+Achievements
+Completed a summer research project on anomaly detection in time-series data using autoencoders
+Recognized as top student in the university’s AI hackathon 2025 with a project on sentiment analysis in customer support logs

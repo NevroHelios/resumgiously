@@ -1,0 +1,38 @@
+user_id: rsyn:0231
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Chicago)
+target: transitioning into data scientist roles with a focus on real-world applications, while remaining open to applied scientist positions in ML and AI
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/US, seed 700230
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2024, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Recommender Systems: collaborative filtering, content-based ranking, matrix factorization, A/B testing
+ML Frameworks: TensorFlow, PyTorch, Scikit-learn
+ML Lifecycle Tools: MLflow, Docker, Git, Jupyter Notebooks
+Large Language Models: prompt engineering, LLM fine-tuning (LoRA), RAG, tool calling, agent design
+Data & Analytics: SQL, Pandas, NumPy, feature engineering, time-series analysis
+
+Experience
+NeuronAI, Chicago, IL Remote  Jan 2024 – Present
+ML Engineer Intern, Product Analytics
+- Built a real-time recommendation engine for a ride-sharing app using TensorFlow and collaborative filtering, improving user session duration by 18% in beta testing with 500k daily active users
+- Implemented MLflow tracking for 12+ model experiments, reducing experiment reproducibility issues by 40% and enabling faster iteration cycles
+- Designed a tool-calling agent to automate customer support queries using LLMs and external APIs, cutting response time by 30% and increasing first-contact resolution by 25%
+
+OpenMind Labs, Chicago, IL Remote  Jun 2023 – Dec 2023
+AI Research Intern, Recommender Systems
+- Developed a hybrid content-collaborative model for e-commerce product suggestions using user behavior data from 1.2M transactions; achieved 15% higher click-through rate compared to baseline
+- Contributed to open-source MLflow plugin for agent logging, which was adopted by 3 internal teams and integrated into a new internal workflow
+
+Projects
+Personalized News Aggregator | Python, TensorFlow, LLMs (Llama 3 8B), LangChain
+- Built a news recommendation system that uses user reading history and topic embeddings to generate personalized feeds; achieved 27% improvement in user engagement (time spent reading) in A/B test with 100 users over 3 weeks
+
+LLM Agent for Task Automation | Python, LangChain, OpenAI API, Tool Calling
+- Designed a tool-using agent to automate report generation from spreadsheets and databases; reduced manual work by 40% for a small finance team over two months
+
+Achievements
+First open-source contribution to MLflow's agent logging module accepted in May 2024
+Saw 25% increase in user retention in a deployed recommendation system within 30 days of launch

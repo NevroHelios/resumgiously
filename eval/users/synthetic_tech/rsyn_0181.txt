@@ -1,0 +1,36 @@
+user_id: rsyn:0181
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in New York)
+target: transitioning into ML/AI engineer roles with a focus on scalable backend systems, while remaining open to Go-based backend positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/US, seed 700180
+
+Education
+New York University, New York, NY  Sep 2017 – Jun 2021, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Languages: Rust, Python, Go, Java, JavaScript
+Frameworks: FastAPI, Django, Spring Boot, TensorFlow, PyTorch, Flask
+Architecture: Microservices, event-driven systems, Kubernetes, Docker, REST, gRPC
+Databases: PostgreSQL, MongoDB, Redis, Cassandra
+DevOps: CI/CD pipelines, AWS (EC2, S3, Lambda), Terraform, Prometheus, Grafana
+
+Experience
+NeuralFlow Inc., Senior Backend Engineer, New York, NY  Jan 2023 – Present
+- Led the redesign of the core user profile service using Rust and FastAPI, reducing latency by 42% and improving error resilience by 60% under 10M+ monthly active users
+- Architected a distributed logging system with Fluentd and Elasticsearch that reduced incident mean time to detect by 35% and improved observability for 20+ microservices
+- Built a real-time recommendation engine using Django and Redis, increasing session engagement by 28% and reducing bounce rate by 19%
+- Integrated a model serving layer using TensorFlow Serving with Python gRPC endpoints, enabling 500+ API calls per second with sub-100ms inference latency
+
+DataLoom Technologies, Backend Engineer, Remote  Jul 2020 – Dec 2022
+- Developed a scalable data ingestion pipeline using Python and Kafka that processed 2.5TB of user activity data monthly with 99.99% uptime
+- Improved the performance of a Spring Boot-based billing service by refactoring transactional logic and adding caching with Redis, cutting average response time from 3.2s to 420ms
+- Implemented automated health checks and circuit breakers using Hystrix, reducing service outages by 70% during peak traffic events
+
+Project
+Real-Time Anomaly Detection System | Python, PyTorch, FastAPI, PostgreSQL
+- Built a lightweight anomaly detection model using LSTM networks trained on time-series user behavior data, achieving 91% precision on validation datasets with a 15% reduction in false positives compared to baseline thresholds
+
+Achievements
+Reduced backend service latency by 40% across multiple high-traffic services
+Recognized as top contributor in internal innovation sprint for AI-integrated backend features
+Led the first production deployment of a Rust-based microservice in a team of 12 engineers

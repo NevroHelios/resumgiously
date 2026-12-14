@@ -1,0 +1,37 @@
+user_id: rsyn:0250
+stage: exp_2_5   (2-5 years of work)
+country: IN   (based in Ahmedabad)
+target: machine learning scientist roles focused on scalable A/B testing and causal modeling in e-commerce and digital product platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_2_5/IN, seed 700249
+
+Education
+Indian Institute of Technology Madras, Chennai 2021 – 2023, B.Tech in Computer Science and Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Machine Learning: R, XGBoost, Random Forest, Gradient Boosting, Logistic Regression, Neural Networks (small-scale)
+Statistical Methods: A/B Testing, Experiment Design, Causal Inference (Propensity Score Matching, Difference-in-Differences), Hypothesis Testing, Confidence Intervals
+Data Engineering: SQL, Python (Pandas, NumPy), Data Wrangling, Feature Engineering
+Tools & Platforms: Git, Jupyter, Google Colab, Tableau, AWS (S3, EC2, SNS), Docker (basic)
+Domain Knowledge: Digital Product Analytics, Conversion Optimization, User Behavior Modeling
+
+Experience
+Zephyr Labs, Ahmedabad, Remote 2023 – 2024
+- Built an A/B testing framework in R that reduced experiment setup time by 40% and enabled 12 experiments to run in parallel with automated statistical validation, improving decision velocity by 30% in product teams.
+- Designed a causal inference model using propensity score matching to evaluate the impact of a new checkout flow on cart abandonment, identifying a 7.2% reduction in drop-offs with 95% confidence.
+- Implemented a feature engineering pipeline that extracted 15+ behavioral features from user sessions, improving model accuracy in a recommendation model by 18% (AUC increased from 0.73 to 0.81).
+
+NexaTech Solutions, Ahmedabad 2022 – 2023
+- Developed an experiment design tool using R and Shiny that allowed product managers to pre-simulate test outcomes based on traffic allocation and expected lift, reducing planning errors by 25%.
+- Conducted a multi-armed bandit experiment on a mobile app’s onboarding flow, resulting in a 9% increase in user completion rate over 3 weeks with a 90% confidence interval for uplift.
+- Validated the statistical significance of conversion rate changes using chi-square and t-tests across 50+ user cohorts, ensuring compliance with internal quality standards.
+
+Projects
+User Engagement Prediction Model | R, XGBoost, SQL, Pandas
+- Trained a gradient-boosted model on 1.2M user session logs to predict engagement likelihood, achieving 84% accuracy and reducing false positives in retention campaigns by 15%.
+
+A/B Test Simulator for E-Commerce | R, Shiny, JSON
+- Built a lightweight web app that simulates experiment outcomes based on sample size, baseline conversion, and treatment effect, helping teams assess risk before launch.
+
+Achievements
+Reduced average experiment runtime from 10 days to 4 days through automation and standardized analysis pipelines.
+First in team to implement causal inference methods for a live product change, resulting in measurable business impact.

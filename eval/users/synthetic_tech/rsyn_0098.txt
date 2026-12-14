@@ -1,0 +1,39 @@
+user_id: rsyn:0098
+stage: exp_2_5   (2-5 years of work)
+country: ZA   (based in Cape Town; remote-only market)
+target: remote security roles focused on cloud infrastructure, network hardening, or automated threat detection using Python and SIEM tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/exp_2_5/remote, seed 700097
+
+Education
+University of Cape Town, Cape Town 2020 – 2023, Bachelor of Science in Computer Science, 3.7 GPA
+
+Technical Skills
+Security Frameworks: OWASP Top 10, NIST CSF, CIS Controls
+Tools & Platforms: Splunk, Kali Linux, Burp Suite, Wireshark, AWS IAM, Azure Security Center, Nessus
+Languages: Python, Bash, PowerShell
+Cloud & Infrastructure: AWS (EC2, S3, VPC), GCP (Firewall, Identity), Docker, Terraform
+Networking: TCP/IP, DNS, IP filtering, firewall rules, IDS/IPS
+
+Experience
+SecureEdge Solutions, Cape Town Remote 2023 – Present
+Security Engineer
+- Built a Python-based script that automates daily vulnerability scans across 12 AWS VPCs, reducing manual review time by 60% and increasing detection rate of misconfigured security groups by 40%
+- Integrated Splunk with AWS CloudTrail to create real-time alerts for unusual API access patterns, reducing incident response time from 18 hours to under 4 hours for 100+ critical events per month
+- Conducted penetration tests on a client’s SaaS platform using OWASP ZAP and Burp Suite, identifying 12 critical vulnerabilities (including insecure direct object references and weak authentication) and reducing exploit surface by 35%
+
+NexaTech Systems, Cape Town 2021 – 2023
+Junior Network Security Analyst
+- Deployed and maintained firewall rules and access controls across 8 internal networks, improving network segmentation and reducing unauthorized access attempts by 55%
+- Set up a SIEM dashboard in Splunk to monitor log activity across 50+ servers, enabling detection of anomalous login sequences and reducing breach detection time by 70%
+- Documented security policies and compliance checklists for internal teams, leading to a 20% improvement in audit readiness
+
+Projects
+Automated SIEM Alert Correlation | Python, Splunk, AWS CloudWatch
+- Developed a script that aggregates logs from 10+ AWS services and correlates failed login attempts with known attack patterns, reducing false positives by 65% and improving alert relevance for SOC analysts
+
+Cloud Security Policy Generator | Python, Terraform, AWS
+- Created a Python tool that generates secure IAM policies based on role-based access principles, reducing misconfiguration errors by 40% in 3 test environments
+
+Achievements
+Reduced average time to detect suspicious network activity from 14 to 6 hours through Splunk-based monitoring
+Achieved zero critical security incidents in the last 12 months during active penetration testing and monitoring cycles

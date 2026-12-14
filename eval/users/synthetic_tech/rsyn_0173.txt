@@ -1,0 +1,31 @@
+user_id: rsyn:0173
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: LLM engineer roles focused on fine-tuning, prompt engineering, and scalable inference pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700172
+
+Education
+North Carolina State University, Raleigh, NC 2023 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Machine Learning: PyTorch, Hugging Face Transformers, ONNX, LLM fine-tuning, evaluation metrics (BLEU, ROUGE, perplexity)
+Deep Learning: CUDA, tensor operations, GPU optimization, model parallelism, gradient checkpointing
+Programming: Python, Bash, Git, Jupyter Notebooks
+Tools & Platforms: Docker, Kubernetes (basic), AWS SageMaker, MLflow
+Systems: Recommender systems (collaborative filtering, matrix factorization), model serving, inference optimization
+
+Experience
+Nexora Labs, Raleigh, NC Remote, Jan 2025 – Present
+- Built a lightweight PyTorch-based recommender system for a product catalog with 1.2M items using implicit feedback, achieving 18% improvement in recall@10 over baseline collaborative filtering
+- Implemented CUDA-optimized matrix operations for low-latency item-to-user similarity computation, reducing inference time by 32% on a 48-core GPU setup
+- Containerized model serving with ONNX export and Docker, enabling deployment on edge devices with 15% smaller footprint and 25% faster startup
+
+Project
+Efficient Prompt Tuning for Legal Document Summarization | PyTorch, Hugging Face, CUDA, ONNX
+- Fine-tuned a LLaMA-3 8B model on 14,000 legal case summaries using LoRA with 120k parameter updates, achieving 91% ROUGE-L and 87% BLEU on held-out test set
+- Exported model to ONNX for optimized inference on edge GPUs, reducing latency from 1.8s to 0.4s per request on a consumer-grade RTX 4060
+- Implemented a prompt engineering pipeline using retrieval-augmented generation to improve factual accuracy by 22% over baseline prompts
+
+Achievements
+Ranked top 10% in NC State’s AI Systems Competition for scalable model inference design
+Presented a paper on low-resource LLM adaptation at the 2025 Student AI Symposium

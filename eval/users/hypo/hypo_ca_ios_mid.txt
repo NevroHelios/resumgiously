@@ -1,0 +1,27 @@
+user_id: hypo:ca_ios_mid
+stage: exp_2_5   (3 years of full-time work)
+country: CA   (based in Toronto; Canadian permanent resident)
+target: iOS / mobile engineer roles (Swift, SwiftUI, UIKit; React Native welcome); mid level; Toronto hybrid or remote Canada
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+University of Waterloo, 2017 – 2022, Bachelor of Applied Science in Computer Engineering (co-op)
+Languages: English (fluent), Mandarin (native)
+
+Technical Skills
+Mobile: Swift, SwiftUI, UIKit, Combine, Core Data, XCTest, React Native (basic), Kotlin (basic)
+Tooling: Xcode, Fastlane, GitHub Actions, Firebase (Crashlytics, Remote Config), App Store Connect
+Other: REST and GraphQL APIs, MVVM, modularisation with Swift Package Manager, accessibility (VoiceOver)
+
+Experience
+Northpay Financial, iOS Developer, Toronto ON, Jan 2024 – Present
+- Rebuilt the onboarding and KYC flow in SwiftUI for an app with 400k monthly users, raising completion from 61% to 74%
+- Split the app into 14 Swift packages and cut clean build time from 9 to 4 minutes
+- Added snapshot and XCTest UI tests to CI with Fastlane; crash-free sessions rose to 99.8%
+
+Shoplane Inc., Junior Mobile Developer, Toronto ON, Sep 2022 – Dec 2023
+- Built product listing and checkout screens in UIKit and later SwiftUI; integrated Stripe and Apple Pay
+- Maintained a small React Native companion app for store staff
+
+Earlier: 3 co-op terms (iOS intern at a Waterloo startup, QA intern, web developer intern), 2019 – 2021

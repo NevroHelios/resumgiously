@@ -1,0 +1,37 @@
+user_id: rsyn:0251
+stage: exp_5_10   (5-10 years of work)
+country: BR   (based in Sao Paulo; remote-only market)
+target: remote roles in mobile development, data platforms, or CI/CD systems that leverage Flutter, Firebase, and iOS integration — preferably with scalable backend or cross-platform architecture
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_5_10/remote, seed 700250
+
+Education
+Universidade de São Paulo, São Paulo, BR  Mar 2018 – Jun 2022, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Mobile Development: Flutter, iOS (Swift, UIKit), React Native (light usage), SwiftUI
+CI/CD & DevOps: GitHub Actions, GitLab CI, Jenkins, Docker, cloud-based pipelines
+Cloud & Analytics: Firebase (Firestore, Auth, Cloud Functions, Crashlytics), AWS S3, GCP Cloud Run
+Testing & Quality: XCTest, Flutter Driver, Unit/Integration testing, Sentry, Appium
+Infrastructure: Kubernetes (basic), Terraform, cloud monitoring tools
+
+Experience
+NexaTech Solutions, Senior Mobile Engineer, Remote  Mar 2023 – Present
+- Led the migration of a legacy iOS app to Flutter, reducing codebase size by 40% and cutting build time from 12 minutes to 3 minutes across 12 device types
+- Built a Firebase-based real-time analytics pipeline that tracks user engagement metrics with 99.2% data accuracy, enabling 30% faster feature prioritization for product managers
+- Integrated Firebase Cloud Functions with AWS S3 to automate user data backups, reducing manual operations by 80% and increasing data reliability to 99.9% uptime
+- Implemented automated regression testing with Flutter Driver and GitHub Actions, reducing post-release bugs by 55% and accelerating release cycles by 3 days per sprint
+
+Mobility Labs, Senior Mobile Engineer, São Paulo, BR  Aug 2020 – Feb 2023
+- Designed a CI/CD system using GitHub Actions and Docker for a cross-platform app with 200k+ monthly active users, cutting deployment time from 45 to 15 minutes
+- Developed a shared state management layer in Flutter using Riverpod, improving app performance by 28% on average and reducing memory leaks by 60%
+- Collaborated with backend teams to deploy Firebase Auth and Firestore with role-based access controls, enabling secure onboarding for 15,000+ users in 4 months
+- Implemented crash reporting integration with Sentry and Firebase Crashlytics, reducing crash rate by 42% over 6 months and improving user retention by 12%
+
+Projects
+SmartLog | Flutter, Firebase, REST API, Unit Testing
+- Built a real-time logging app used by 500+ field technicians that aggregates device logs with time-stamped metadata, reducing troubleshooting time by 30%
+
+Achievements
+Reduced mobile app crash rate by 42% across two major products
+Delivered a 40% reduction in mobile build times through optimized CI/CD pipelines
+Helped onboard 15,000+ users with secure, scalable Firebase authentication and data sync

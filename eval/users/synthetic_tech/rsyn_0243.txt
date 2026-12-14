@@ -1,0 +1,39 @@
+user_id: rsyn:0243
+stage: exp_2_5   (2-5 years of work)
+country: AR   (based in Buenos Aires; remote-only market)
+target: UI engineer roles focused on scalable, performance-driven web applications, fully remote, with strong emphasis on design systems and modern JavaScript frameworks
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_2_5/remote, seed 700242
+
+Education
+Universidad de Buenos Aires, Buenos Aires 2020 – 2022, PhD in Computer Science, GPA 3.4 (partial completion)
+
+Technical Skills
+Frontend Development: React, Next.js, Angular, TypeScript, GraphQL, HTML5, CSS3
+Testing: Jest, Playwright, Cypress
+Design Systems: Figma, Storybook, Styleguides, component libraries
+Performance: Lighthouse, Web Vitals, critical rendering path optimization, image optimization, code splitting
+DevOps & Tooling: Vite, Git, CI/CD pipelines, Docker (basic), Webpack
+
+Experience
+Luma Labs, Senior Frontend Engineer, Remote 2023 – Present
+- Led the redesign of the product dashboard using Next.js 14 App Router, reducing initial load time by 45% (from 3.2s to 1.7s) and improving Lighthouse score from 68 to 92
+- Built and maintained a reusable design system in Figma and Storybook with 250+ components, adopted across 8 internal teams, reducing design-to-code time by 30%
+- Integrated GraphQL with Apollo Client to reduce API calls by 30% and improve data fetching performance, cutting average page load by 22%
+- Implemented automated testing with Playwright, increasing test coverage from 40% to 85% and reducing regression bugs by 50% in quarterly releases
+
+Nexa Tech, Frontend Engineer, Buenos Aires 2021 – 2023
+- Developed a real-time analytics interface in Angular 15 with WebSocket integration, supporting 10k+ concurrent users with <50ms latency
+- Optimized image loading and lazy loading in a high-traffic e-commerce site, reducing page weight by 38% and improving mobile load speed by 40%
+- Wrote unit and integration tests using Jest, achieving 90% test coverage across core modules and improving stability in production releases
+
+Projects
+Performance Dashboard | Next.js, TypeScript, Tailwind CSS, D3.js
+- Built an interactive performance analytics tool for internal teams, tracking Web Vitals across 50+ pages and enabling real-time visualization of load metrics
+
+Design System for Health Portal | Figma, Storybook, React, TypeScript
+- Designed and implemented a component library with accessible, responsive UI patterns used by 3+ product teams, improving consistency and reducing UI development time by 25%
+
+Achievements
+Reduced average page load time by 45% across key internal products
+Improved test coverage from 40% to 85% in two years of engineering work
+Successfully transitioned a legacy Angular app to a modern React/Next.js stack with full compatibility and improved performance

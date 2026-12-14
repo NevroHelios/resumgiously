@@ -1,0 +1,36 @@
+user_id: rsyn:0358
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Noida)
+target: applied scientist roles focusing on scalable language models and retrieval-augmented generation systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/IN, seed 700357
+
+Education
+Indian Institute of Technology Delhi, New Delhi 2018 – 2022, B.Tech in Computer Science and Engineering, CGPA 3.75
+
+Technical Skills
+Machine Learning & Model Development: MLflow, Hugging Face Transformers, RAG, model evaluation (F1, precision-recall, AUC), ONNX, hyperparameter tuning, cross-validation
+Computer Vision: OpenCV, YOLOv5, image classification, object detection, edge detection
+Model Deployment & Optimization: ONNX Runtime, TensorFlow Serving, Docker, Kubernetes, GPU inference pipelines
+Data & Infrastructure: Pandas, NumPy, PyTorch, Scikit-learn, AWS S3, GCP Vertex AI, Airflow
+Research & Development: BLEU, ROUGE, perplexity, zero-shot and few-shot evaluation, prompt engineering
+
+Experience
+NeuralEdge AI, Senior ML Engineer, Noida 2022 – Present
+- Built a RAG pipeline for internal customer support using Hugging Face Transformers and ChromaDB, reducing response time by 40% and increasing user satisfaction from 72% to 89% in Q3 2023
+- Deployed a production-grade vision model for document understanding using YOLOv5 and ONNX, processing 10K+ scanned forms monthly with 94% detection accuracy and 91% inference latency under 200ms
+- Automated model evaluation workflows using MLflow and custom metrics, reducing manual QA effort by 60% and enabling weekly model drift detection across 12+ model versions
+- Improved model inference efficiency by 35% through ONNX conversion and quantization, reducing GPU utilization from 68% to 45% in a high-throughput pipeline
+
+Aimlabs Solutions, ML Engineer, Gurgaon 2019 – 2022
+- Developed a transformer-based NLP pipeline for intent classification using BERT and RoBERTa, achieving 96% F1 on test data and deployed across 10+ customer service bots
+- Designed a modular model registry with MLflow, enabling seamless versioning and rollback for 15+ models, cutting deployment downtime by 50%
+- Implemented automated testing with PyTorch Lightning and Scikit-learn, reducing model failure rate from 12% to 2% during production rollouts
+
+Projects
+VisualQA-Pipeline | Hugging Face Transformers, ONNX, OpenCV, PyTorch, Docker
+- Built a real-time document QA system that extracts answers from scanned forms using vision and language models, achieving 88% accuracy on 50K test samples and supporting 300+ queries per hour
+
+Achievements
+Reduced model inference latency by 35% in production via ONNX optimization
+Led RAG implementation that improved customer satisfaction by 17 points in internal metrics
+First engineer at NeuralEdge to deploy a zero-shot RAG system with end-to-end monitoring using MLflow and Prometheus

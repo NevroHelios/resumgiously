@@ -1,0 +1,40 @@
+user_id: rsyn:0333
+stage: exp_10_plus   (10+ years of work)
+country: IN   (based in Ahmedabad)
+target: Backend engineer roles focused on scalable microservices, cloud-native systems, and performance optimization on AWS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/IN, seed 700332
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2008 – 2012, B.Tech in Computer Science and Engineering, First Class
+
+Technical Skills
+Cloud & DevOps: AWS (ECS, EKS, S3, RDS, Lambda, CloudWatch, IAM), Docker, Kubernetes, CI/CD (Jenkins, GitHub Actions), Terraform
+Languages: Go, Python, Bash, SQL
+Architecture: Microservices, REST APIs, gRPC, Event-driven design, CQRS, Service Mesh (Istio)
+Databases: PostgreSQL, Redis, DynamoDB, MongoDB
+Monitoring & Logging: Prometheus, Grafana, ELK Stack, Sentry
+
+Experience
+Zylo Solutions, Senior Backend Engineer, Ahmedabad 2021 – Present
+- Architected a Go-based microservices platform handling 12M+ monthly active users, reducing latency by 45% through optimized API routing and caching with Redis;
+- Led migration of monolith to 18 microservices on AWS EKS, cutting deployment time from 45 minutes to under 5 minutes with automated blue-green deployments;
+- Implemented rate limiting and circuit breakers across 12 services using Envoy and Go middleware, reducing service failures by 60% during peak loads (up to 50K RPS);
+- Designed and deployed a real-time analytics pipeline using AWS Kinesis and Python for event processing, enabling 90% faster reporting for product teams.
+
+NexaTech Pvt Ltd, Lead Backend Engineer, Gandhinagar 2016 – 2021
+- Built a Python-based order processing system handling 1M+ daily transactions with 99.99% uptime; used PostgreSQL with read replicas and connection pooling to support 10K concurrent requests;
+- Developed a billing engine with automated reconciliation logic, reducing manual errors by 80% and cutting monthly reconciliation time from 4 days to 2 hours;
+- Integrated AWS SNS and SQS for asynchronous job processing, increasing system throughput by 30% during high-volume periods.
+
+Innovatech Labs, Backend Engineer (Contract), Hyderabad 2012 – 2016
+- Developed a REST API in Go for a fintech platform that processed 50K+ transactions daily; implemented JWT-based authentication and rate limiting to prevent abuse;
+- Optimized database queries and introduced indexing strategies, reducing average response time from 800ms to 150ms.
+
+Projects
+CloudFlow | Go, AWS ECS, PostgreSQL, Redis
+- Built a real-time workflow orchestration system with dynamic service scheduling, handling 20K+ events per minute across 20+ microservices with sub-200ms latency.
+
+Achievements
+Reduced backend service latency by 45% across a large-scale platform through architectural refactoring and caching strategy.
+Led a team of 6 engineers in migrating a legacy monolith to cloud-native microservices with zero downtime.
+Achieved 99.99% system availability for a financial transaction service over 18 months.

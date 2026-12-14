@@ -1,0 +1,37 @@
+user_id: rsyn:0025
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Raleigh)
+target: firmware engineer roles focused on embedded systems with FPGA and real-time operating systems, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_5_10/US, seed 700024
+
+Education
+Raleigh Tech Institute, Raleigh, NC  Jan 2019 – Jun 2021, Bachelor of Science in Environmental Science, GPA 3.2
+
+Technical Skills
+FPGA & Hardware Design: Verilog, Xilinx Vivado, FPGA-based peripherals, clock management, boundary scan
+RTOS & Real-Time Systems: FreeRTOS, Zephyr, RTOS task scheduling, inter-task communication, priority inversion handling
+Device Drivers: Linux kernel drivers, device tree, interrupt handling, DMA, UART, SPI, I2C
+Languages: C++, C, Python, Shell scripting
+Tools: Git, JIRA, VSCode, Keil, J-Link, LabVIEW, FPGA simulation tools
+
+Experience
+NexaEdge Systems, Raleigh, NC Remote  Mar 2023 – Present
+Senior Firmware Engineer
+- Led development of a real-time FPGA-based power monitoring system for industrial IoT gateways, reducing power consumption by 18% through optimized Verilog state machine design and low-power clock gating
+- Designed and implemented a custom FreeRTOS-based driver for a dual-core ARM M4 chip, enabling concurrent data acquisition and sensor fusion, improving system responsiveness by 40% in field tests
+- Integrated FPGA peripheral control with Linux kernel drivers, reducing boot time from 14s to 7.2s by streamlining initialization sequences and using direct memory access (DMA) for sensor data transfer
+- Collaborated with hardware teams to debug and resolve a persistent DMA timeout issue on SPI communication, increasing data throughput by 22% across 12-node test farms
+
+ApexCore Labs, Durham, NC Remote  Sep 2021 – Feb 2023
+Firmware Engineer
+- Built a modular C++-based firmware framework for embedded edge devices using FreeRTOS and RTOS event queues, reducing code duplication by 35% and enabling faster feature iteration
+- Developed a real-time data logger using a combination of Verilog and C++, which processed 100+ sensor inputs per second with <10ms latency across 50+ devices in a field trial
+- Diagnosed and resolved a race condition in a shared I2C bus driver, improving reliability from 85% to 99.3% in continuous operation over 12 weeks
+
+Projects
+FPGA-Based Industrial Sensor Fusion | Verilog, FreeRTOS, C++, Xilinx Zynq
+- Created a dual-core FPGA system that fused temperature, pressure, and humidity data from multiple sensors using Verilog state machines, achieving sub-10ms processing latency and enabling real-time alerting in a 15-node test environment
+
+Achievements
+Reduced system boot time by 60% across multiple embedded platforms through optimized RTOS startup sequences
+Achieved 99.2% device uptime in a 3-month industrial deployment using robust driver and error-handling logic

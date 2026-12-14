@@ -1,0 +1,36 @@
+user_id: rsyn:0202
+stage: new_grad   (graduated 2026)
+country: UK   (based in Manchester)
+target: computer vision engineer roles focused on real-world object detection and image classification in scalable, low-latency systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/new_grad/UK, seed 700201
+
+Education
+University of Manchester, Manchester, UK  Sep 2022 – Jun 2026, BSc Computer Science, First Class Honours
+
+Technical Skills
+Deep Learning Frameworks: TensorFlow, PyTorch
+Vision & Agents: YOLOv8, Detectron2, tool calling with LangChain, vision transformers (ViT)
+Fine-Tuning & Adaptation: LoRA, prompt tuning, quantization-aware training
+Recommender Systems: collaborative filtering, matrix factorization, hybrid models
+Data & Pipelines: OpenCV, Hugging Face Datasets, AWS S3, Docker, Git
+
+Experience
+DeepMind Innovations, Manchester, UK  Jun 2025 – Aug 2025 (Remote)
+- Built a lightweight YOLOv8 model for real-time object detection in urban surveillance footage, reducing inference latency by 40% on Raspberry Pi 4 while maintaining 92%  on a 10,000-image dataset of vehicles and pedestrians
+- Implemented tool calling pipeline using TensorFlow Serving and LangChain to extract bounding boxes and generate reports from video feeds, reducing manual review time by 35% for security analysts
+
+NexaVision Labs, Manchester, UK  Sep 2024 – May 2025 (Remote)
+- Developed a fine-tuned ViT model using LoRA to classify medical imaging anomalies (X-rays) from a dataset of 12,000 scans, achieving 91% accuracy with a 15% reduction in training time compared to full fine-tuning
+- Integrated model into a recommendation engine that suggests relevant diagnostic templates based on patient history and image features, improving diagnostic workflow efficiency by 22% in internal testing
+
+Projects
+Urban Object Detector | TensorFlow, YOLOv8, OpenCV, AWS EC2
+- Designed and trained a YOLOv8 model to detect 18 traffic-related objects (e.g., bicycles, vehicles, pedestrians) in low-light city environments using 25,000 annotated frames from Manchester’s public datasets, achieving 89% mAP and 12ms average inference time on a 16GB GPU
+
+Medical Image Classifier | PyTorch, LoRA, Hugging Face, Colab
+- Fine-tuned a base ViT model on a 12,000-image dataset of chest X-rays using LoRA with a 3% weight decay schedule, reducing training time by 60% and maintaining 91.3% accuracy on a hold-out set
+
+Achievements
+Completed a thesis on fine-tuning vision models for low-data scenarios using LoRA and prompt engineering
+Won the University of Manchester AI Innovation Challenge 2025 for best applied computer vision solution
+Moved from India to the UK for a work placement in 2023, gaining cross-cultural experience in AI deployment and team collaboration

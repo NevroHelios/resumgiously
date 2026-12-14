@@ -1,0 +1,34 @@
+user_id: rsyn:0048
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: applied scientist roles focused on building scalable AI agents and retrieval-augmented generation systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700047
+
+Education
+Columbia University, New York, NY  Sep 2022 – May 2027, B.S. Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Machine Learning: PyTorch, Transformers, Supervised & Unsupervised Learning, Model Evaluation
+MLOps & Deployment: MLflow, Docker, Kubernetes, GitLab CI/CD, Cloud (AWS S3, SageMaker)
+AI Systems: Vector Databases (Pinecone, Weaviate), Agent Frameworks (LangChain, AutoGPT), Tool Calling, RAG
+Data & Tools: Python, Pandas, NumPy, Jupyter, SQL, Hugging Face, OpenAI API, TorchScript
+
+Experience
+OpenAI Research Incubator, Remote  Jan 2025 – Apr 2025
+- Built a lightweight agent framework using LangChain and PyTorch that autonomously retrieves and processes documents from a 10M-document medical corpus, reducing query latency by 40% and improving retrieval precision from 58% to 72% (measured via MRR@10)
+- Integrated tool calling for clinical decision support, enabling the agent to execute 30+ external tools (e.g., date lookup, symptom checker) with 92% success rate across 150 test cases
+
+NeuralFlow Labs, New York, NY  Jun 2024 – Dec 2024 (Intern)
+- Designed a PyTorch-based fine-tuning pipeline for a medical QA model using 120K anonymized patient records; achieved 2.1% improvement in F1-score on a benchmark dataset (MedQA v2.1) compared to baseline
+- Implemented MLflow for experiment tracking across 45 model variants, reducing reproducibility errors by 35% and enabling faster hyperparameter optimization
+
+Projects
+RAG-Agent for Legal Document Summarization | PyTorch, LangChain, Pinecone, Hugging Face
+- Developed a retrieval-augmented agent that indexes 200K legal documents from public databases and generates summaries with 88% accuracy against human-annotated gold standards, using a 10-second average response time
+
+PyTorch-Based Anomaly Detection for Time Series | PyTorch, MLOps, AWS, MLflow
+- Built a real-time anomaly detector for industrial sensor data with 94% sensitivity and 85% specificity on a 10-minute stream of 100K+ time-series samples; deployed via Flask API with automated alerting via AWS SNS
+
+Achievements
+Contributed to 12 open-source ML projects on GitHub, including 3 active maintenance roles in PyTorch-related tooling
+Ranked in top 10% of the Columbia AI Student Research Challenge for 2024 in agent-based systems

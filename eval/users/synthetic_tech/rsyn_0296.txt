@@ -1,0 +1,42 @@
+user_id: rsyn:0296
+stage: exp_2_5   (2-5 years of work)
+country: IN   (based in Bengaluru)
+target: Software Engineer roles focused on building scalable web applications with backend and frontend systems, especially those involving containerization, database design, and automated deployment pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/IN, seed 700295
+
+Education
+Birla Institute of Technology and Science, Pilani – Hyderabad Campus, Jan 2020 – Jun 2024, B.Tech in Computer Science and Engineering, 3.7 GPA
+
+Technical Skills
+Backend Development: Ruby on Rails, Node.js, REST APIs, GraphQL
+Frontend Development: React, TypeScript, Redux, CSS-in-JS
+DevOps & Infrastructure: Docker, Kubernetes (basic), Git, Jenkins, GitHub Actions
+Databases: MongoDB, PostgreSQL, Redis
+Cloud & CI/CD: AWS (EC2, S3), CircleCI, Terraform (basic), environment variables, logging
+Testing & Monitoring: Jest, Cypress, Sentry (basic)
+
+Experience
+Zensight Technologies, Bengaluru, Remote, Mar 2024 – Present
+Full-Stack Engineer
+- Built and deployed a real-time analytics dashboard for sales teams using React and Node.js, reducing dashboard load time from 5.2s to 1.8s via code optimization and lazy loading, improving user engagement by 32%
+- Containerized the legacy Rails backend using Docker, reducing deployment time from 45 minutes to 12 minutes and enabling consistent environments across dev, staging, and production
+- Integrated MongoDB with Redis for caching high-frequency user queries, cutting query latency by 40% and increasing daily active users by 15%
+- Automated testing pipeline with Jest and Cypress using GitHub Actions, increasing test coverage from 60% to 88% and reducing regression bugs by 35%
+
+FusionLabs Pvt. Ltd, Bengaluru, Feb 2023 – Feb 2024
+Software Engineer
+- Developed a customer onboarding flow using React and Ruby on Rails, increasing onboarding completion rate from 45% to 73% in 3 months
+- Designed a scalable MongoDB schema for user profiles and transaction logs, handling 50K+ monthly active users with 99.6% uptime
+- Implemented CI/CD using Jenkins with Dockerized services, reducing deployment failures by 60% and enabling weekly feature releases
+
+Projects
+E-Commerce Inventory Tracker | React, Node.js, MongoDB, Express
+- Built a real-time inventory monitoring app for small retailers that syncs stock levels across 10+ stores, reducing manual stock reconciliation time by 60%
+
+TaskFlow Scheduler | Ruby on Rails, React, PostgreSQL
+- Developed a task management tool used internally by 50+ team members, improving task completion time by 25% through better deadline tracking and UI responsiveness
+
+Achievements
+Improved deployment speed by 70% through Docker adoption
+Reduced frontend load time by 40% via code splitting and image optimization
+Achieved 99.3% system uptime during peak user hours in production environment

@@ -1,0 +1,35 @@
+user_id: rsyn:0332
+stage: exp_2_5   (2-5 years of work)
+country: RO   (based in Bucharest; remote-only market)
+target: Remote Android developer roles with a focus on scalable, performance-optimized apps for mid-sized apps with active user bases
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_2_5/remote, seed 700331
+
+Education
+University of Bucharest, Bucharest RO 2020 – 2024, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Mobile Development: Swift, Kotlin, SwiftUI, Jetpack Compose, React Native, Android SDK, Jetpack Lifecycle, ViewModel, Room, WorkManager
+UI/UX: Auto Layout, ConstraintLayout, Material Design, Responsive Design
+Tools & Platforms: Android Studio, Git, Firebase, Espresso, JUnit, Gradle, Android Profiler, Xcode
+Backend Integration: REST APIs, GraphQL, Retrofit, OkHttp, Coroutines, LiveData
+Testing & Debugging: Unit testing, UI testing, crash reporting, performance profiling
+
+Experience
+TechFlow Solutions, Remote Android Developer, Bucharest RO 2024 – Present
+- Built a task management app for 200k+ users using Kotlin and Jetpack Compose, reducing UI rendering time by 40% through optimized composition and lazy loading
+- Integrated Firebase Authentication and Crashlytics, cutting crash reports by 35% in three months and improving app stability for remote users in Eastern Europe
+- Led migration of a legacy Android app from Java to Kotlin using Jetpack Compose, reducing memory leaks by 60% and improving app startup time by 18%
+- Collaborated with UX designers to implement dark mode and accessibility features, increasing user retention by 12% in the first quarter post-launch
+
+InnovateX Mobile, Senior Mobile Engineer (Junior Role), Cluj RO 2022 – 2024
+- Developed a fitness tracking app in React Native with Kotlin for Android, serving 50k daily active users; reduced app size by 15% through code splitting and asset optimization
+- Implemented background sync with WorkManager, ensuring data consistency even during low connectivity, reducing missed syncs by 90%
+- Refactored core data handling with Room database, cutting query execution time from 1.2s to 0.3s on average, improving user experience during data-heavy operations
+
+Projects
+HealthSync | Kotlin, Jetpack Compose, Room, Firebase
+- Built a real-time health monitoring app with daily sync and user profile management, achieving 98% data reliability over 4 months of testing
+
+Achievements
+Improved app load times by 25% across two major Android products through memory optimization and lazy loading
+Received internal innovation award for a performance-focused UI update that reduced user drop-off by 15%

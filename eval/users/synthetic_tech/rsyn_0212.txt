@@ -1,0 +1,30 @@
+user_id: rsyn:0212
+stage: new_grad   (graduated 2026)
+country: IN   (based in Noida)
+target: Data Scientist roles focusing on time series forecasting and causal modeling in retail, logistics, or supply chain domains
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/new_grad/IN, seed 700211
+
+Education
+Indian Institute of Technology Delhi, New Delhi  July 2023 – July 2026, B.Tech in Data Science and Machine Learning, GPA: 3.7/4.0
+
+Technical Skills
+Python: pandas, numpy, scikit-learn, statsmodels, matplotlib, seaborn
+Time Series & Forecasting: ARIMA, SARIMA, Prophet, exponential smoothing, cross-validation metrics (RMSE, MAE, MAPE)
+Causal Inference: Do-calculus, propensity score matching, inverse probability weighting, confounding analysis
+Data Pipelines: Airflow (basic), Docker (containerization), SQLite, PostgreSQL
+Machine Learning: regression, classification, model evaluation, hyperparameter tuning (GridSearch, RandomSearch)
+
+Experience
+AstraLogix Solutions Pvt Ltd, Noida, Remote Internship – May 2025 – Aug 2025
+- Built a daily demand forecasting pipeline for 100 SKUs using SARIMA and Prophet models, reducing forecast error by 18% (MAPE dropped from 14.2% to 11.8%)
+- Automated model retraining using Airflow, reducing manual intervention time by 40% and ensuring daily updates with 99% reliability
+- Performed sensitivity analysis on external variables (temperature, holidays) to improve forecast accuracy in seasonal product lines
+
+Capstone Project – Predicting Customer Churn in Telecom Services | Python, pandas, scikit-learn, causal inference
+- Analyzed 20,000 user records from a telecom provider to identify key churn drivers using logistic regression and propensity score matching
+- Found that customer service response time and data plan changes were significant confounders, reducing false positives by 22% in churn predictions
+- Evaluated causal impact of a service improvement campaign using a before-after design, showing a 9% increase in retention over 30 days
+
+Achievements
+Ranked in top 10% of cohort in the IITD Data Science Capstone Competition for real-world forecasting accuracy
+Received recognition for best use of causal inference in a non-medical domain during the National AI Hackathon 2025

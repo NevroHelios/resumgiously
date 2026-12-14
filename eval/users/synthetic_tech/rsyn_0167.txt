@@ -1,0 +1,40 @@
+user_id: rsyn:0167
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Atlanta)
+target: firmware engineer roles focused on real-time embedded systems, particularly in automotive and industrial automation, with a strong emphasis on low-level hardware interaction and Linux-based embedded platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_10_plus/US, seed 700166
+
+Education
+Georgia Tech, Atlanta, GA  Jan 2008 – Jun 2011, B.S. Electrical Engineering, GPA 3.7
+
+Technical Skills
+Embedded Systems: I2C, SPI, UART, CAN bus, USB, GPIO, RTOS (FreeRTOS, RTXC)
+Languages: C, C++, Python, Shell scripting
+Operating Systems: Embedded Linux (Yocto, Debian), U-Boot
+Hardware: FPGA (Xilinx Artix-7), Verilog, VHDL, ARM Cortex-M/A series
+Tools: JTAG, SWD, Logic Analyzer, Wireshark, Git, CI/CD pipelines
+Debugging: JTAG, trace tools, signal integrity analysis
+
+Experience
+NexaTech Automation, Senior Firmware Lead, Atlanta, GA  Jul 2022 – Present
+- Led development of real-time motor control firmware for 500+ industrial robots, reducing drive latency by 40% and improving system uptime from 92% to 99.3% through optimized CAN bus handling and event-driven interrupt scheduling
+- Architected modular firmware framework using C++ with RTOS, enabling reuse of 60% of core drivers across multiple robot models; cut onboarding time for new engineers by 35%
+- Integrated FPGA-based sensor preprocessing using Verilog to reduce CPU load by 30% on embedded Linux nodes; enabled real-time motion control at 10kHz sampling rate
+- Reduced firmware flash write failures by 80% through improved memory wear leveling and error-correcting code (ECC) implementation in C
+
+InnovateCore, Lead Embedded Engineer, Dec 2017 – Jun 2022
+- Designed and deployed a dual-core ARM-based control system for vehicle diagnostic modules using CAN and I2C, supporting 15+ vehicle models with 100% field reliability over 2 years
+- Implemented secure boot and firmware signing in embedded Linux using C++ and OpenSC, reducing unauthorized firmware updates by 99.9%
+- Optimized UART communication stack to handle 100+ serial devices simultaneously with <5ms response time under peak load; improved diagnostic throughput by 60%
+
+TerraEdge Systems, Embedded Firmware Engineer, Atlanta, GA  Aug 2012 – Nov 2017
+- Built low-level drivers for I2C and SPI interfaces in C, enabling reliable communication between sensor arrays and main processors in environmental monitoring systems deployed across 30+ field sites
+- Developed a custom logging system in C++ that reduced data corruption by 90% during power cycling events; supported 24/7 operation in harsh environments
+
+Projects
+SmartCAN Bus Monitor | Embedded Linux, CAN, C++, Python
+- Developed a real-time CAN bus analyzer that captures and decodes messages from 100+ CAN channels, identifying protocol violations and faults within 200 microseconds of occurrence
+
+Achievements
+Reduced mean time to repair (MTTR) for field devices by 45% through robust error handling and logging
+Recognized as "Embedded Engineer of the Year" by Georgia Tech Engineering Alumni Association, 2023

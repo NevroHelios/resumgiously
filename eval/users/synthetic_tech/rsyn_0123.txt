@@ -1,0 +1,38 @@
+user_id: rsyn:0123
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in New York)
+target: software and AI roles involving LLMs, RAG, agent systems, or vector-based retrieval — especially in product or data-heavy environments where model performance and scalability matter
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/US, seed 700122
+
+Education
+Columbia University, New York, NY  Sep 2020 – May 2024, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Model Evaluation: AUC-ROC, precision-recall curves, F1 score, calibration, confusion matrix analysis, benchmarking against baselines
+LLMs & Foundation Models: Llama 3, Mistral, Gemma, fine-tuning with LoRA, prompt engineering, in-context learning
+RAG & Retrieval Systems: dense and hybrid retrieval, context window optimization, retrieval-augmented generation pipelines, chunking strategies
+Vector Databases: Chroma, FAISS, Pinecone, embedding normalization, similarity threshold tuning
+Agents & Tool Calling: tool selection via policy models, state management, memory tracing, execution logging
+ONNX: model conversion, inference optimization, cross-framework compatibility, performance profiling
+
+Experience
+ScaleAI Inc., AI Engineer, Remote  Jan 2024 – Present
+- Built a RAG pipeline for a customer support bot using Llama 3 8B with Chroma for dense retrieval, reducing response latency by 35% and increasing relevant answer rate from 42% to 68% in user testing
+- Designed an agent system with tool calling for internal workflows, integrating 12 tools including calendar access and CRM queries, cutting manual task completion time by 40% across 500+ monthly requests
+- Implemented ONNX conversion for a fine-tuned sentiment classifier, reducing inference time from 180ms to 75ms on CPU, enabling real-time deployment in a live chat system
+
+DataSage Labs, Machine Learning Engineer, New York, NY  Jun 2022 – Dec 2023
+- Evaluated 12 different LLM fine-tuning methods for a document summarization task, identifying LoRA with gradient checkpointing as top performer, improving summarization quality by 19% (measured via BLEU and ROUGE)
+- Developed a vector database indexing strategy that reduced retrieval time from 500ms to 180ms at scale (10M+ documents), using hybrid retrieval with sentence-transformer embeddings
+- Collaborated with product to refine prompt templates and evaluation metrics, increasing user satisfaction scores from 3.1 to 4.2 on a 5-point scale
+
+Projects
+EfficientRAG | Llama 3, Chroma, LangChain, Python
+- Implemented a dynamic retrieval strategy with adaptive chunk size and semantic overlap scoring, improving retrieval accuracy by 14% in real-world QA scenarios
+
+AgentFlow | OpenAI API, LangGraph, ToolKit, Python
+- Built a stateful agent for automated data pipeline execution, tracking tool calls and errors with logging, reducing pipeline failure rate by 22% in testing
+
+Achievements
+Improved retrieval precision in a production RAG system by 20% through better embedding normalization and query expansion
+Reduced model inference latency by 30% across multiple services using ONNX optimization and batching

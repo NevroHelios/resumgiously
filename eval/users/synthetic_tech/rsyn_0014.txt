@@ -1,0 +1,37 @@
+user_id: rsyn:0014
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Raleigh)
+target: Big data engineer roles focused on scalable data pipelines and real-time analytics using cloud-native tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_2_5/US, seed 700013
+
+Education
+North Carolina State University, Raleigh, NC – Jan 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Data Engineering: dbt, Apache Spark, Python, Flink, Delta Lake, AWS Glue, AWS S3, AWS DMS
+Cloud & Infrastructure: AWS (S3, Glue, EMR, Redshift), Docker, Kubernetes (EKS), Airflow
+Data Processing: Apache Parquet, Avro, CDC, windowing, stateful processing
+Tools & DevOps: Git, Jupyter, Terraform, CI/CD pipelines
+
+Experience
+DataFlow Inc., Senior Data Engineer, Raleigh, NC – Mar 2024 – Present
+- Built a real-time event processing pipeline using Flink to ingest 15M+ daily user events from mobile app logs, reducing data latency from 12 minutes to under 3 seconds and improving downstream analytics accuracy by 28%
+- Implemented a modular dbt model suite in Delta Lake to unify data from 8 source systems across SaaS and web platforms, enabling faster ETL runs (down to 45 minutes avg) and reducing data inconsistencies by 40%
+- Automated data quality checks and pipeline monitoring with Airflow and custom Python scripts, cutting manual audit time by 60% and improving pipeline reliability to 99.95% uptime
+
+Nexa Analytics, Data Engineer, Raleigh, NC – Aug 2022 – Feb 2024
+- Developed a scalable Spark-based ETL workflow to process 500GB/day of customer transaction data, reducing processing time from 8 hours to 2.5 hours and enabling daily reporting for 12 business units
+- Designed a Delta Lake table structure with Z-ordering and partitioning to improve query performance by 35% on large fact tables used by the marketing team
+- Integrated CDC from Oracle databases into a Spark pipeline, reducing data ingestion lag from 30 minutes to under 5 minutes and enabling near-real-time reporting
+
+Projects
+Real-Time Fraud Detection System | Flink, Python, Kafka, Spark Streaming
+- Built a streaming pipeline that processes 500K events per second from payment gateways using Flink, flagging anomalous behavior in real time with 98.2% accuracy on historical test data
+
+Data Quality Dashboard | dbt, Python, Airflow, Redash
+- Created a centralized data quality monitoring dashboard that tracks 150+ metrics across 10 data sources, reducing data drift detection time from days to minutes
+
+Achievements
+Reduced end-to-end ETL pipeline runtime by 40% across three major data projects
+Achieved 99.9% pipeline success rate during peak usage months in 2024
+First engineer at DataFlow Inc. to deploy a production Flink application with zero data loss or drift

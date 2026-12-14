@@ -1,0 +1,35 @@
+user_id: rsyn:0076
+stage: exp_2_5   (2-5 years of work)
+country: IN   (based in Pune)
+target: backend engineer roles focusing on scalable microservices, event-driven architectures, and cloud-native systems on AWS
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_2_5/IN, seed 700075
+
+Education
+College of Engineering Pune, Pune, IN  Jul 2020 – Jun 2024, B.Tech in Computer Science and Engineering, 3.7/4.0 GPA
+
+Technical Skills
+Cloud & DevOps: AWS (EC2, S3, Lambda, CloudWatch, ECS, EKS), Kubernetes (Helm, kubectl, deployment management), CI/CD (GitHub Actions, Terraform)
+Messaging & Events: Apache Kafka, Kafka Streams, Confluent Platform, message durability, consumer groups, topic partitioning
+Backend & Languages: Python (Django, REST APIs), PostgreSQL, Redis, gRPC
+Microservices: Service discovery, API gateways, asynchronous processing, containerization
+Monitoring & Logging: Prometheus, Grafana, ELK stack, Sentry
+
+Experience
+Zylo Solutions Pvt Ltd, Backend Engineer, Pune, IN Jun 2024 – Present
+- Built and deployed a scalable order processing microservice using Django and PostgreSQL, handling 15k+ orders/day with 99.4% uptime and sub-200ms average response time
+- Integrated Kafka as the event bus to decouple order creation from inventory update and shipping services, reducing system latency by 40% and enabling near real-time stock synchronization
+- Containerized Django services using Docker and orchestrated on EKS with Helm, reducing deployment time from 45 mins to 10 mins and improving service recovery times by 60%
+- Implemented health checks and circuit breakers in production services, cutting downstream failures by 35% and reducing incident response time by half
+
+TechWave Inc, Junior Backend Developer, Hyderabad, IN Nov 2022 – May 2024
+- Developed a user authentication and profile management backend using Django REST Framework, supporting 50k+ active users with OAuth2 and JWT, achieving 99.2% login success rate
+- Migrated legacy monolith to 8 microservices using PostgreSQL and Redis, reducing database load by 50% and enabling independent scaling of user, product, and payment services
+- Automated infrastructure provisioning using Terraform for AWS EC2 and S3, cutting setup time from 3 hours to 15 minutes and enabling consistent environment replication
+
+Projects
+E-Commerce Order Sync Engine | Django, Kafka, PostgreSQL, Redis
+- Designed a Kafka-based event pipeline that processes order events in real time, triggering inventory updates and sending shipping notifications with 100% message delivery and <100ms end-to-end latency
+
+Achievements
+Reduced average API latency from 800ms to 180ms in production services through service optimization and caching
+Achieved 100% message delivery in Kafka pipelines during peak traffic (10k events/minute) without data loss

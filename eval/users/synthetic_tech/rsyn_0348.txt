@@ -1,0 +1,40 @@
+user_id: rsyn:0348
+stage: exp_5_10   (5-10 years of work)
+country: AR   (based in Buenos Aires; remote-only market)
+target: remote React developer roles with strong focus on component architecture, state management, and testing, preferably in SaaS or productivity tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_5_10/remote, seed 700347
+
+Education
+Universidad Nacional de Ingeniería, Lima, Peru  Jun 2017 – Jun 2021, Bachelor of Science in Computer Engineering, GPA 3.7/4.0
+
+Technical Skills
+Frontend Development: React, TypeScript, Vue.js, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS
+Testing: Jest, Playwright, Cypress
+State & Data: Redux Toolkit, Zustand, GraphQL, Apollo Client
+Tools & Systems: Git, Vite, Webpack, Docker, GitHub Actions
+DevOps & CI/CD: GitHub Actions, CircleCI, AWS S3, CloudFront
+
+Experience
+Fusion Labs, Senior Frontend Engineer, Remote, Jan 2023 – Present
+- Led migration of 12 legacy Vue.js applications to React with TypeScript, reducing bundle size by 42% and improving load times from 3.8s to 1.2s on mobile
+- Built and maintained a reusable component library with over 500 components, adopted by 8+ product teams, cutting onboarding time by 30%
+- Implemented end-to-end testing suite using Playwright and Jest, increasing test coverage from 45% to 91% and reducing regression bugs by 65%
+- Integrated GraphQL with Apollo Client to replace REST APIs in three major product modules, improving data fetching performance by 38% and reducing server load
+
+TechNova Solutions, Senior Frontend Developer, Buenos Aires, Sep 2020 – Dec 2022
+- Developed a real-time analytics dashboard for 50k+ users, using React, D3.js, and WebSocket, achieving 99.7% uptime and a 40% increase in user engagement
+- Collaborated with backend teams to optimize GraphQL queries, reducing average response time from 1.2s to 500ms across 15+ endpoints
+- Introduced Tailwind CSS as a default styling system across all internal tools, reducing CSS maintenance time by 35% and speeding up design-to-code cycles
+
+SysAdvisory Group, Frontend Developer, Buenos Aires, Jul 2018 – Aug 2020
+- Built and maintained a client-facing portal with Vue.js and TypeScript for enterprise clients, supporting 10k+ concurrent users
+- Designed and implemented a modular routing system with dynamic imports, reducing initial page load time by 28%
+
+Projects
+TaskFlow Dashboard | React, TypeScript, Tailwind CSS, Redux Toolkit, Playwright
+- Created a task management UI with drag-and-drop, real-time updates, and role-based access, used by 120+ internal teams, reducing task completion time by 22%
+
+Achievements
+Reduced frontend bundle size by 42% across multiple products through optimized code splitting and tree-shaking
+Achieved 91% test coverage in core React components using Jest and Playwright
+Increased component reuse rate from 15% to 85% by building a centralized, documented component library

@@ -1,0 +1,39 @@
+user_id: rsyn:0208
+stage: new_grad   (graduated 2026)
+country: UK   (based in Leeds)
+target: full-time backend software engineer roles, focusing on scalable services built with Python and cloud-native tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/new_grad/UK, seed 700207
+
+Education
+University of Leeds, Leeds UK  Sep 2023 – Jun 2026, BSc Computer Science, Second-Class Honours
+
+Technical Skills
+Languages: Python, C#, TypeScript, SQL
+Databases: PostgreSQL, Redis, MongoDB
+Frameworks & Tools: Django, ASP.NET Core, gRPC, Docker, Kubernetes (basic)
+DevOps & CI/CD: GitHub Actions, Terraform, Linux (Ubuntu)
+Networking: REST APIs, gRPC, message queues (RabbitMQ)
+
+Experience
+Leeds Tech Solutions, Intern – Backend Development, Leeds, Jun 2025 – Aug 2025
+- Implemented a gRPC service in Python to synchronize user session data between frontend and authentication microservices, reducing session sync latency by 40% and decreasing API call volume by 25%
+- Built a Redis-backed cache layer for user preferences, cutting database load during peak hours (10 AM–2 PM) by 30% and improving response time from 2.1s to 0.4s on average
+- Wrote unit and integration tests for 12 core endpoints, achieving 95% test coverage and reducing critical bugs in staging by 60%
+
+Leeds University Research Lab, Capstone Project – Scalable Real-Time Analytics Platform, Jun 2025 – Aug 2025
+- Developed a Python-based data pipeline using Redis for real-time ingestion and buffering of sensor data from 50+ IoT devices, processing up to 10,000 events per minute
+- Designed a scalable API using gRPC to serve aggregated analytics to a dashboard, supporting 100 concurrent users with sub-200ms response times under load
+- Implemented rate limiting and error handling using C#/.NET for the dashboard service, reducing 5xx errors by 70% during high-volume spikes
+
+Projects
+Real-Time Chat Backend | Python, gRPC, Redis, PostgreSQL
+- Built a secure messaging system with real-time message delivery using gRPC and Redis pub/sub, supporting up to 100 concurrent users with <500ms end-to-end latency
+- Stored message history in PostgreSQL with efficient indexing, reducing query time from 3s to 120ms for users with 100+ message histories
+
+Task Scheduler Service | C#, ASP.NET Core, SQL Server
+- Created a background job scheduler using C# and .NET Core that handles 500+ scheduled tasks daily, with 99.8% uptime and retry logic for failed jobs
+
+Achievements
+Completed a capstone project that processed real-time sensor data at scale, used in a university IoT research initiative
+Achieved 95% test coverage in two key backend modules during internship, exceeding team benchmarks
+Ranked in top 10% of final year students for backend project performance in the university's software engineering competition

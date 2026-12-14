@@ -1,0 +1,36 @@
+user_id: rsyn:0004
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Denver)
+target: Flutter developer roles focusing on building scalable cross-platform apps with modern mobile workflows and CI/CD integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/US, seed 700003
+
+Education
+University of Colorado Denver, Denver, CO 2022 – 2024, B.S. Computer Science, GPA: 3.6
+
+Technical Skills
+Mobile Development: Flutter, Jetpack Compose, SwiftUI, Kotlin, Dart, Android SDK, iOS SDK
+DevOps & CI/CD: GitHub Actions, GitLab CI, Fastlane, AppCenter, automated testing pipelines
+Tools & Platforms: Android Studio, Xcode, Firebase, REST APIs, AWS (S3, CloudWatch), Figma
+Version Control: Git, branching strategies, pull request reviews, code quality gates
+
+Experience
+Nexora Solutions, Mobile Engineer, Denver, CO Jan 2024 – Present
+- Built a task management app in Flutter with over 500,000 active users in beta, reducing crash rate by 40% through improved state management and error handling using Riverpod
+- Integrated CI/CD pipeline using GitHub Actions to automate build, test, and release workflows, cutting deployment time from 45 minutes to under 10 minutes
+- Collaborated with UX designers to implement a new onboarding flow in Flutter, increasing user completion rate from 32% to 68% in two weeks
+- Migrated a legacy Android feature from Java to Kotlin with Flutter, reducing memory leaks by 35% and improving app startup time by 18%
+
+Nexora Solutions, Mobile Intern, Denver, CO Aug 2023 – Dec 2023
+- Assisted in developing a real-time chat feature using Firebase Firestore and Flutter, supporting up to 10,000 concurrent users in testing environments
+- Participated in code reviews and contributed to testing scripts using Flutter Driver, improving test coverage from 40% to 62%
+
+Projects
+TaskFlow | Flutter, Riverpod, Firebase, REST API
+- Built a cross-platform task manager with drag-and-drop reordering and offline support, achieving 99.2% test pass rate across 80+ test cases
+
+LiveTrack | SwiftUI, Combine, iOS AppKit, Core Data
+- Created a location-tracking app for runners with real-time GPS updates and map visualization, enabling users to log over 100km of runs in testing
+
+Achievements
+Successfully delivered a Flutter app with zero critical bugs in production within the first month of launch
+Reduced CI pipeline failures by 60% through better configuration and error logging in GitHub Actions

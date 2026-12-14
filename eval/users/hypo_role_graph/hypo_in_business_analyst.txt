@@ -1,0 +1,21 @@
+user_id: hypo:in_business_analyst
+stage: exp_2_5   (3 years of full-time work)
+country: IN   (based in Pune, Maharashtra)
+target: IT business analyst / functional analyst roles in software teams; Pune, hybrid or remote India
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+Savitribai Phule Pune University, Pune, 2018 – 2022, BE in Information Technology
+
+Skills
+Business analysis: requirements gathering, user stories, process mapping (BPMN), gap analysis, UAT, functional specifications
+Tools: Jira, Confluence, Visio, Figma, SQL, Excel, Power BI
+Delivery: Agile, Scrum, sprint planning, stakeholder management
+
+Experience
+Tanvi Infotech, Business Analyst, Pune, Jul 2023 – Present
+- Wrote the user stories and acceptance criteria for an insurance claims portal rebuilt by a 9-person scrum team
+- Mapped 14 as-is / to-be processes in BPMN; ran UAT with 30 client users and tracked defects in Jira
+
+Tanvi Infotech, Associate Business Analyst, Pune, Aug 2022 – Jun 2023
+- Gathered requirements for reporting features; wrote SQL checks for data migration from the legacy system

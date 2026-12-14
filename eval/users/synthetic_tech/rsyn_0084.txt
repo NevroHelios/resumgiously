@@ -1,0 +1,38 @@
+user_id: rsyn:0084
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Bengaluru)
+target: Looking for ML/AI engineer roles with a focus on applied machine learning in real-world systems, or product engineering roles that involve data-driven features — open to remote or hybrid work
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/year_3_4/IN, seed 700083
+
+Education
+Indian Institute of Information Technology, Design and Manufacturing, Hyderabad – Sep 2022 – Expected Jun 2027, B.Tech in Computer Science and Engineering, CGPA 3.65
+
+Technical Skills
+Backend Development: PHP, Laravel, Node.js, TypeScript, Express, REST APIs
+Databases: MongoDB, MySQL, Redis
+Frontend: HTML, CSS, JavaScript, React, Tailwind
+DevOps & Tools: Git, Docker, AWS (S3, EC2), Linux, npm/yarn
+Machine Learning: Python, scikit-learn, PyTorch, Pandas, NumPy, data preprocessing, model evaluation
+
+Experience
+CodeCraft Labs, Bengaluru – Remote Intern, Jun 2025 – Aug 2025
+- Built a real-time inventory tracking microservice using Node.js and MongoDB, reducing manual reconciliation time by 40% for a retail inventory team
+- Integrated API rate limiting and logging with Express and Redis, improving system stability during peak usage (up to 500 concurrent requests per minute)
+- Collaborated with UX designers to implement a responsive dashboard with React and Chart.js, improving data visibility for 3 internal teams
+
+University Research Group, IIT Hyderabad – Project Intern, Jan 2025 – Mar 2025
+- Developed a student attendance prediction model using Python and scikit-learn on a dataset of 12,000 records, achieving 87% accuracy in predicting absence patterns
+- Evaluated model performance with precision, recall, and F1 score, identifying key factors like class size and prior attendance history
+
+Projects
+Smart Crop Recommendation Engine | Python, Flask, Pandas, scikit-learn, MongoDB
+- Built a lightweight model to predict crop yields based on soil type, rainfall, and temperature using historical data from 500 farms in Karnataka, achieving 82% R² on test data
+- Deployed the model as a REST API with Flask, allowing farmers to input local conditions and receive yield forecasts via mobile-friendly web interface
+
+Urban Mobility Predictor | Python, PyTorch, Pandas, OpenStreetMap
+- Designed a simple time-series model to predict traffic congestion in Bengaluru’s central zones using 18 months of GPS data from 10,000 vehicles
+- Trained a lightweight LSTM model on 300K time-stamped observations, reducing prediction error by 15% compared to a baseline linear model
+
+Achievements
+Ranked in top 10% in the National Programming Challenge 2024
+First student at IIT Hyderabad to present a machine learning project at the regional student tech summit in 2025

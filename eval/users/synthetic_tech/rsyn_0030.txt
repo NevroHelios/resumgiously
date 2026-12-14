@@ -1,0 +1,30 @@
+user_id: rsyn:0030
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Boston)
+target: data engineering roles involving real-time processing, ETL pipelines, and data warehousing, especially with Flink, Kafka, and dbt — open to both software and data-focused teams in Boston or remote with US-based opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_0_2/US, seed 700029
+
+Education
+Massachusetts Institute of Technology – Cambridge, MA  Sep 2023 – May 2024, Master of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Data Processing: Apache Flink, Apache Kafka, Apache Spark, Delta Lake, AWS Glue, Apache Airflow
+ETL & Data Modeling: dbt, SQL, Pandas, Python (Pandas, NumPy, PySpark)
+Data Platforms: AWS (S3, Redshift, Glue), Databricks, Snowflake
+Version Control & CI/CD: Git, GitHub Actions, Jenkins
+Observability: Prometheus, Grafana, ELK Stack
+
+Experience
+DataFlow Inc., Data Engineer (Remote), Jan 2025 – Present
+- Built a real-time fraud detection pipeline using Apache Flink processing 1.2M events per second from Kafka topics, reducing false positives by 35% and cutting latency from 45s to under 10s in live environment
+- Automated data transformations using dbt models that improved pipeline reliability by 40% and reduced manual errors in daily ETL runs from 12 to 2 incidents per week
+- Migrated legacy data workflows from Spark to Delta Lake with schema enforcement, achieving 30% faster writes and 20% reduction in data corruption during batch loads
+- Integrated Kafka consumer groups with Flink state stores to handle message replay and failover, improving system uptime to 99.8% during peak traffic periods
+
+Project: Real-Time Analytics Dashboard for Campus Events | Python, Flink, dbt, PostgreSQL
+- Developed a stream processing pipeline using Flink to ingest event logs from campus sensors and mobile check-ins, processing 10K records per minute and ingesting into a Delta Lake table
+- Built dbt models to transform raw event data into daily summaries, enabling real-time dashboards showing foot traffic, event popularity, and peak hours with a 90% reduction in data latency compared to static reports
+
+Achievements
+First bootcamp graduate from MIT’s Data Science Program with a non-CS background in environmental science
+Recognized as a top contributor in the Flink hackathon at Boston Data Conference 2025

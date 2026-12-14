@@ -1,0 +1,39 @@
+user_id: rsyn:0192
+stage: new_grad   (graduated 2026)
+country: US   (based in Denver)
+target: firmware engineer roles involving embedded systems, real-time control, and communication protocols
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/new_grad/US, seed 700191
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – May 2026, B.S. Electrical Engineering, GPA: 3.7
+
+Technical Skills
+Microcontrollers: ARM Cortex-M0+, Cortex-M4, Cortex-M7
+Communication Protocols: I2C, SPI, UART, CAN bus, USB
+Real-Time Systems: FreeRTOS, Zephyr RTOS, task scheduling, interrupt handling
+FPGA & Hardware Design: Verilog, Xilinx Artix-7, basic FPGA-based signal conditioning
+Software Tools: MATLAB, Simulink, C/C++, GNU Tools, JTAG debugging, oscilloscope analysis
+Development Environment: Keil, STM32CubeIDE, QEMU, Git
+
+Experience
+Aerovolt Systems, Denver, CO  Jun 2025 – Aug 2025 (Summer Intern)
+- Developed a low-power sensor interface using STM32F407 with I2C and SPI for environmental monitoring, reducing power consumption by 22% in active mode compared to baseline design
+- Implemented CAN bus communication between sensor nodes and central controller to enable real-time data aggregation, increasing data throughput by 35% over UART-based system
+- Designed and tested RTOS task prioritization for sensor data handling, achieving 98% data delivery reliability under peak load conditions
+
+Colorado State University Research Lab, Fort Collins, CO  Jan 2025 – May 2025 (Capstone Project)
+- Built a prototype motor control system using ARM Cortex-M4 and FreeRTOS to manage PID feedback loops for a small DC motor, achieving position accuracy within ±0.5 degrees at 1 kHz sampling rate
+- Integrated Verilog-based FPGA logic to generate precise PWM signals, reducing jitter by 40% compared to software-only solution
+
+Projects
+Smart Agriculture Sensor Node | STM32F4, FreeRTOS, I2C, SPI, MATLAB
+- Designed a weather and soil moisture monitoring node with dual I2C sensors and SPI memory logging, deployed across 10 test plots; collected 2.3M data points over 4 weeks with 99.2% data integrity
+- Used MATLAB to simulate sensor response models and optimize sampling intervals, cutting unnecessary data transmission by 30%
+
+FPGA-Based ADC Interface | Xilinx Artix-7, Verilog, UART
+- Built a custom ADC front-end using Verilog to sample analog signals at 100 kHz and output raw data via UART to a microcontroller, achieving 12-bit resolution with 99.7% signal fidelity
+
+Achievements
+Completed a capstone project on embedded motor control with a focus on real-time performance and power efficiency
+Recognized as top student in the university’s Embedded Systems Design Workshop 2025
+Received first-place award in the CU Boulder Embedded Challenge 2025 for innovation in low-power sensor integration

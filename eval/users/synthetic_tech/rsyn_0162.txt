@@ -1,0 +1,29 @@
+user_id: rsyn:0162
+stage: new_grad   (graduated 2026)
+country: US   (based in San Francisco)
+target: Looking for a data analyst role where I can grow into a data scientist position, preferably remote or hybrid, with a focus on real-world business insights and scalable data systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/new_grad/US, seed 700161
+
+Education
+Stanford University, Stanford, CA  Sep 2023 – May 2026, Bachelor of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Data Analysis: Excel (pivot tables, VLOOKUP, macros), Google Analytics (GA4, audience segmentation, conversion tracking), SQL (joins, subqueries, window functions), Python (pandas, matplotlib, seaborn, NumPy)
+Dashboarding: Google Data Studio, Power BI (basic reports, KPIs, drill-downs)
+Data Pipelines: GitHub (version control), Airflow (basic workflows), CSV, JSON, Parquet
+Statistical Tools: Descriptive statistics, A/B testing fundamentals, correlation analysis
+
+Experience
+LocalTech Analytics, San Francisco, CA Remote  Jan 2025 – May 2025
+- Built a customer behavior dashboard in Google Data Studio that visualized daily session counts, page views, and bounce rates for 150K users across 3 product tiers, reducing reporting time from 3 days to 1 hour
+- Automated monthly marketing performance reports using Python scripts that pulled data from Google Analytics and SQL tables, cutting manual effort by 70% and improving report accuracy
+- Conducted a funnel analysis for user onboarding, identifying a 23% drop at step 3, leading to a redesigned flow that increased completion by 12% within 2 weeks
+
+Capstone Project | Sales Performance Forecasting
+- Developed a Python script using pandas and linear regression to forecast monthly sales based on historical data, seasonality, and promotional events, predicting accuracy within 8% error for 18 months of data
+- Built a Power BI dashboard showing monthly trends, regional performance, and top-performing products, used by sales leads to adjust targets and inventory planning
+
+Achievements
+Completed 3 hands-on data science side projects involving machine learning models for churn prediction and customer segmentation
+Ranked top 10% in Stanford’s Data Science Capstone competition with a model that improved forecasting accuracy by 15% over baseline
+Received mentorship from a data science lead at a San Francisco-based startup, gaining foundational exposure to ML pipelines and feature engineering

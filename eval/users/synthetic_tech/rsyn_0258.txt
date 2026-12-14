@@ -1,0 +1,37 @@
+user_id: rsyn:0258
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: Data scientist roles focusing on A/B testing, model evaluation, and scalable data pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_3_4/US, seed 700257
+
+Education
+North Carolina State University, Raleigh, NC – Sep 2022 – Expected May 2027, Bachelor of Science in Statistics and Data Science, GPA: 3.7
+
+Technical Skills
+Statistics: hypothesis testing, confidence intervals, Bayesian inference, power analysis
+Machine Learning: PyTorch, XGBoost, gradient boosting, model interpretability, hyperparameter tuning
+Data Tools: SQL, Pandas, NumPy, Git, Jupyter, Docker
+Experimentation: causal inference (do-calculus, propensity scoring), experiment design (randomized trials, blocking), statistical power calculations
+Visualization: Matplotlib, Seaborn, Plotly
+
+Experience
+Raleigh Analytics Lab, Intern – Data Science Intern, Raleigh, NC – Jun 2024 – Aug 2024
+- Built a causal inference pipeline using propensity score matching to evaluate the impact of a new onboarding email sequence on user retention, reducing estimated churn by 12% in the test cohort (n=14,200)
+- Designed and implemented an A/B test framework in Python using SQL and PyTorch for baseline modeling, achieving 95% statistical power with a 90% confidence interval for treatment effect
+- Automated experiment tracking and monitoring using a lightweight dashboard in Streamlit, reducing manual reporting time by 3 hours per week
+
+Raleigh Tech Solutions, Summer Project – Data Science Project Intern, Raleigh, NC – Aug 2023 – Sep 2023
+- Developed a regression model using XGBoost to predict customer lifetime value with 88% R² on a dataset of 25,000 anonymized user records; deployed a lightweight API using FastAPI for real-time inference
+- Engineered a SQL query system to extract and clean user behavior data from 3+ tables, improving data access speed by 40% and enabling faster model training cycles
+
+Projects
+User Retention Forecasting | PyTorch, XGBoost, SQL, Pandas
+- Trained a time-series model to predict monthly churn using rolling windows and exogenous features; achieved MAE of 4.2% and improved forecast accuracy by 15% over baseline models
+
+Causal Impact of Marketing Campaigns | Python, PyTorch, Propensity Scoring, SQL
+- Simulated treatment effects using a synthetic dataset of 50,000 users; validated causal estimates with counterfactual analysis, achieving 90% consistency with observed outcomes
+
+Achievements
+Contributed to 4 open-source data science tools on GitHub, including a library for causal inference in PyTorch
+Ranked top 10% in university’s data science challenge for predictive modeling in customer behavior analysis
+Recognized as a top student in the undergraduate statistics capstone course for rigorous experimental design and statistical reasoning

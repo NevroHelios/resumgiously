@@ -1,0 +1,37 @@
+user_id: rsyn:0380
+stage: exp_0_2   (0-2 years of work)
+country: PL   (based in Wroclaw)
+target: Data analyst roles focused on reporting, dashboarding, and business insights using Tableau or Power BI, especially in e-commerce, marketing, or operations teams
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_0_2/PL, seed 700379
+
+Education
+Wroclaw University of Science and Technology, Wrocław, PL  Sep 2021 – Jun 2024, B.Sc. in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Data Visualization: Tableau, Power BI, Excel (Advanced)
+Data Analysis: Google Analytics, SQL (basic), Pivot Tables, VLOOKUP
+Data Tools: Google Sheets, Google Data Studio, Microsoft Excel (Power Query, conditional formatting)
+Reporting & Communication: Stakeholder presentations, executive summaries, KPI tracking
+Statistical Methods: Descriptive statistics, trend analysis, basic segmentation
+
+Experience
+NexaTech Solutions, Wrocław, PL Jan 2024 – Present
+Data Analyst (Associate)
+- Built a real-time sales performance dashboard in Tableau for the marketing team, tracking 3 key KPIs (conversion rate, average order value, customer acquisition cost), reducing report preparation time by 40% and enabling weekly performance reviews.
+- Automated monthly product category performance reports using Power BI and Excel, pulling data from Google Analytics and internal CRM, resulting in 15 hours of manual work saved per month.
+- Collaborated with product managers to analyze user behavior in Google Analytics, identifying 2 underperforming product lines and recommending a targeted campaign that increased sales by 12% in Q2 2024.
+- Presented weekly reporting to senior stakeholders using clear visualizations and actionable insights, improving cross-team alignment on campaign priorities.
+
+Wroclaw Data Hub, Wrocław, PL Jul 2023 – Aug 2023
+Data Intern
+- Assisted in setting up a basic dashboard in Google Data Studio to track web traffic and user engagement metrics from a local e-commerce site.
+- Conducted a preliminary analysis of bounce rate trends by device type, identifying a 17% higher bounce rate on mobile devices during peak hours, leading to a recommendation for mobile-optimized page loading.
+
+Projects
+E-commerce Customer Behavior Analysis | Google Analytics, Excel, Power BI
+- Analyzed monthly user behavior from 12 months of GA4 data, focusing on funnel drop-offs and cart abandonment, identifying a 22% drop-off at checkout during weekends and suggesting weekend-specific promotions.
+
+Achievements
+Improved internal reporting efficiency by 40% through automation of recurring dashboards.
+Identified a key customer acquisition channel with a 19% ROI improvement in Q2 2024.
+Successfully navigated a one-year career gap due to personal health, maintaining data literacy and project management skills through self-directed learning and local community workshops.

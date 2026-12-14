@@ -1,0 +1,32 @@
+user_id: rsyn:0179
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: cloud engineer roles focused on automation, observability, and infrastructure as code
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/new_grad/US, seed 700178
+
+Education
+North Carolina State University, Raleigh, NC  Sep 2024 – May 2026, Bachelor of Science in Environmental Science, GPA: 3.6
+
+Technical Skills
+Observability: Prometheus, Grafana, ELK Stack, logging pipelines
+CI/CD: GitHub Actions, GitLab CI, Jenkins pipelines, automated testing workflows
+Infrastructure & Scripting: Bash, Linux (Ubuntu 22.04, CentOS 8), shell scripting, system monitoring
+Containerization & Orchestration: Kubernetes (kubectl, Helm, pod manifests), Docker containers
+Cloud & DevOps Tools: AWS EC2, S3, EKS, Terraform (basic), cloud access control (IAM)
+
+Experience
+Raleigh Cloud Solutions, Intern – DevOps Support, Raleigh, NC Sep 2025 – Dec 2025
+- Automated deployment pipeline for a microservice app using GitHub Actions, reducing deployment time from 15 minutes to 3 minutes
+- Set up monitoring with Prometheus and Grafana for a Python-based API, collecting metrics on request latency and error rates; reduced incident response time by 40%
+- Configured log aggregation with ELK stack, centralizing logs from 3 microservices and enabling faster root cause analysis for 20+ production errors
+- Wrote Bash scripts to automate daily backups of EKS cluster state and configuration files, cutting manual workload by 75%
+
+Raleigh Tech Labs, Capstone Project – Scalable Observability Dashboard, Raleigh, NC Jan 2026 – May 2026
+- Built a real-time observability dashboard using Prometheus for metrics and Grafana for visualization, monitoring 10+ containerized services in a Kubernetes cluster
+- Implemented alerting rules for CPU and memory thresholds, reducing downtime during peak traffic by 30%
+- Integrated logging from Fluentd into Elasticsearch, enabling searchable logs for 100k+ events per day
+
+Achievements
+Developed a fully automated CI/CD pipeline for a student-built service, deployed successfully 12 times in 3 months
+First-time deployment of a Kubernetes cluster on AWS EKS with automated scaling based on CPU load
+Received top student project award at the NC University DevOps Challenge for observability design

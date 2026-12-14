@@ -1,0 +1,40 @@
+user_id: rsyn:0323
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Raleigh)
+target: Android developer roles with strong focus on scalable mobile CI/CD pipelines, cross-platform architecture, and performance optimization in production environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_10_plus/US, seed 700322
+
+Education
+North Carolina State University, Raleigh NC 2014 – 2018, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Mobile Development: Kotlin, Swift, Flutter, Jetpack Compose, Android Architecture Components, Reactive Streams
+CI/CD & DevOps: GitHub Actions, Bitrise, Jenkins, Firebase App Distribution, Gradle, Docker, AWS CodePipeline
+Testing & Quality: Espresso, UI Automator, Mockito, TestFlight, Test Coverage >90%, A/B testing frameworks
+Performance & Security: Android Profiler, LeakCanary, Firebase Crashlytics, App Bundle Optimization, Privacy Compliance (GDPR, CCPA)
+Cloud & Backend: Firebase, REST APIs, GraphQL, AWS S3, Firebase Realtime DB
+
+Experience
+Apex Mobility, Senior Android Principal Engineer, Raleigh, NC 2022 – Present
+- Led the migration of a 5M monthly active user app from native iOS/Android to Flutter, reducing development time by 40% and cutting release cycle from 14 to 5 days
+- Built and maintained a mobile CI/CD pipeline using GitHub Actions and Bitrise, reducing build failures by 65% and accelerating rollouts by 30% across 12 product lines
+- Spearheaded performance optimization of a core shopping app, reducing app startup time from 4.2s to 1.8s and improving crash rate from 18% to 3.4% through memory and threading improvements
+- Mentored 6 junior engineers in Android architecture patterns, resulting in a 25% increase in test coverage and consistent code quality across feature teams
+
+NexaTech Solutions, Lead Android Engineer, Raleigh, NC 2018 – 2022
+- Architected a scalable Kotlin-based payment processing module used by 1.2M users across 20+ countries, achieving 99.95% uptime and 98% transaction success rate
+- Integrated Jetpack Compose into a legacy Android app, improving UI development speed by 35% and reducing UI bug reports by 50% over 12 months
+- Reduced app memory footprint by 30% through efficient lifecycle management and data binding improvements, improving battery life metrics by 18% in field testing
+
+UrbanSync, Android Engineer, Raleigh, NC 2014 – 2018
+- Developed the core location tracking module for a transit app with 2M daily users, supporting real-time updates with <200ms latency across 300+ city zones
+- Implemented automated test suites using Espresso and UI Automator, increasing test coverage from 55% to 92% and reducing regression bugs by 70%
+
+Projects
+RideFlow | Flutter + Kotlin + Jetpack Compose
+- Built a cross-platform ride-hailing app with real-time tracking, driver matching, and in-app payments, supporting 500K monthly users and achieving 99.4% session completion rate
+
+Achievements
+Reduced mobile app crash rate by over 80% across 3 major product lines through proactive monitoring and memory tuning
+Received internal innovation award for building a reusable CI/CD framework adopted across 8 Android teams
+Served as technical lead for Firebase-based analytics rollout, enabling data-driven decisions that improved user retention by 14%

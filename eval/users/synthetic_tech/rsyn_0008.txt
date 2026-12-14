@@ -1,0 +1,38 @@
+user_id: rsyn:0008
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: backend software engineer roles, preferably with scalable microservices and containerized deployment
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700007
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Backend Development: FastAPI, Node.js, Python, RESTful APIs, GraphQL
+Containerization & Orchestration: Kubernetes, Docker, Helm
+Data Streaming: Apache Kafka, MQTT
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tooling: Git, GitHub Actions, Terraform, Prometheus, ELK Stack
+
+Experience
+Nexora Solutions, Denver, CO Remote Jun 2024 – Aug 2024
+- Built a user authentication service in FastAPI handling 10K+ monthly active users, reducing login latency by 40% via optimized query caching in Redis
+- Deployed microservices on Kubernetes with Helm, achieving 99.5% uptime over 30 days during peak traffic periods
+- Integrated Kafka for event-driven user activity tracking, reducing database load by 35% and enabling real-time notifications
+
+Nexora Solutions, Denver, CO Remote Jun 2023 – Aug 2023
+- Developed a payment reconciliation engine in Node.js that processed 500+ transactions per minute with 99.9% success rate
+- Implemented health checks and circuit breakers in service-to-service communication, reducing failure cascades by 60%
+
+Projects
+OrderFlow API | FastAPI, PostgreSQL, Redis, Docker
+- Designed a scalable order processing system that supports up to 500 concurrent requests per second with under 200ms average response time
+- Used Redis to store session and order state, reducing database queries by 70% and improving system throughput
+
+RealTime Analytics Dashboard | Node.js, Kafka, PostgreSQL, React
+- Built a real-time dashboard that ingests and processes 10K+ data events per minute from Kafka and visualizes them in real time
+- Implemented schema evolution and message buffering to handle data spikes without service degradation
+
+Achievements
+Ranked in top 10% of student developers in the CU Boulder Backend Engineering Challenge 2024
+Won the Denver Tech Startup Hackathon 2024 for best scalable backend solution using Kubernetes and Kafka

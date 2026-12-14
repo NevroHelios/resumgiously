@@ -1,0 +1,38 @@
+user_id: rsyn:0275
+stage: new_grad   (graduated 2026)
+country: FR   (based in Nantes)
+target: frontend engineer roles focusing on Vue.js and Angular, with an emphasis on performance optimization and reusable component development
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/new_grad/FR, seed 700274
+
+Education
+Université de Nantes, Nantes, FR 2023 – 2026, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Frontend Frameworks: Vue.js, Angular, React (basic)
+UI Development: Storybook, Tailwind CSS, HTML5, CSS3
+Performance Optimization: Lighthouse scoring, bundle splitting, lazy loading, code splitting
+Testing & Tools: Jest, Cypress, Vitest, Git, Webpack, Vite
+Version Control: Git, GitHub
+
+Experience
+StartUp Lab Nantes, Frontend Intern, Nantes, FR May 2025 – Aug 2025
+- Built a reusable component library for a team of 5 developers using Vue.js and Storybook, reducing component duplication by 40% and improving onboarding time for new hires by 25%
+- Improved page load time for a dashboard by 35% through implementing lazy loading for non-critical modules and optimizing image loading with WebP format
+- Collaborated with a backend team to integrate real-time data updates using Vue 3’s Composition API, reducing API call latency by 20% during high-traffic events
+
+StartUp Lab Nantes, Capstone Project – E-Commerce UI Redesign, Nantes, FR Jan 2025 – Apr 2025
+- Redesigned the UI of a small local e-commerce site using Vue.js and Tailwind CSS, resulting in a 22% increase in user engagement metrics (session duration and conversion rate)
+- Created a component-based structure with Storybook for documentation and team alignment, enabling consistent design across 3 product pages
+
+Projects
+TaskFlow Dashboard | Vue.js, Vite, Tailwind CSS, Storybook
+- Developed a task management dashboard with real-time updates using Vue 3’s reactivity and event-driven architecture, supporting up to 50 concurrent users without performance degradation
+- Implemented a performance dashboard that reduced initial load time from 2.8s to 1.3s via code splitting and image optimization
+
+EcoTrack – Sustainability Tracker | Angular, RxJS, Material Design
+- Built a responsive web app for tracking carbon footprint, with modular components and responsive layout tested on mobile and desktop devices
+- Integrated form validation and dynamic data loading using Angular’s reactive forms and HTTP interceptors, reducing form submission errors by 30%
+
+Achievements
+Completed a full-stack capstone project in under 10 weeks with a team of 3 peers
+Recognized as top performer in the university’s Frontend Innovation Challenge 2025

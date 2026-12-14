@@ -1,0 +1,34 @@
+user_id: rsyn:0133
+stage: year_3_4   (final year, graduating 2027)
+country: FR   (based in Paris)
+target: ML engineer roles focused on building scalable recommendation systems, optimizing model pipelines with MLOps, or working with AI agents that use tool calling — especially in software or data-driven environments in Paris or remote EU-based teams
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/FR, seed 700132
+
+Education
+École Polytechnique Fédérale de Lausanne, Lausanne, CH 2024 – 2027, Master of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+MLOps: MLflow, Docker, Kubernetes, GitHub Actions, Airflow, CI/CD pipelines
+Model Evaluation: AUC-ROC, precision-recall curves, F1-score, SHAP values, bias detection
+Vector Databases: Pinecone, Weaviate, Chroma, FAISS
+Recommender Systems: collaborative filtering, matrix factorization, hybrid ranking, user-item interactions
+Agents & Tool Calling: LangChain, LlamaIndex, OpenAI APIs, structured tool invocation, prompt engineering
+Python, Git, SQL, Unix shell, Jupyter Notebooks
+
+Experience
+Data & AI Lab (Paris-based startup), Intern – MLOps & Model Pipeline Development, Paris, France, Jan 2026 – Jun 2026
+- Built a CI/CD pipeline for a customer recommendation model using MLflow and GitHub Actions, reducing model deployment time from 4 hours to 18 minutes
+- Automated evaluation scripts for 10+ model variants using AUC and F1 metrics, enabling weekly model comparisons and reducing manual review effort by 60%
+- Integrated a vector database (Chroma) into a user-item similarity engine, improving retrieval precision by 14% in test data
+
+Recommender System for Fashion E-commerce | Python, LangChain, Pandas, Scikit-learn, PostgreSQL
+- Designed a hybrid recommender using collaborative filtering and content-based features, achieving 12% higher click-through rate on product cards in a controlled A/B test
+- Implemented user session tracking and cold-start handling using item popularity and user demographics, improving recommendations for new users by 35%
+
+AI Agent for Technical Documentation | LangChain, OpenAI, Python, Postgres
+- Built an agent that automatically answers developer queries by calling tools such as code search, API documentation lookup, and version control logs
+- Achieved 78% query resolution rate and reduced average response time from 12 seconds to under 3 seconds in internal testing
+
+Achievements
+Ranked in top 10% of the Paris AI Hackathon 2025 for scalable model evaluation
+Recipient of the "Best Student Project in MLOps" award at the French Data Science Conference 2025

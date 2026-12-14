@@ -1,0 +1,32 @@
+user_id: rsyn:0142
+stage: year_3_4   (final year, graduating 2027)
+country: ES   (based in Seville)
+target: DevOps or SRE roles with a focus on cloud cost optimization and automated infrastructure, open to cloud engineering positions with a strong infrastructure foundation
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/year_3_4/ES, seed 700141
+
+Education
+University of Seville, Seville, ES  September 2022 – September 2027, Bachelor of Science in Computer Engineering, GPA: 8.4/10
+
+Technical Skills
+Cloud Platforms: AWS (EC2, S3, RDS, IAM, CloudWatch), AWS Lambda, CloudFormation
+Infrastructure as Code: Terraform (HCL, modules), GitHub Actions, GitOps
+Containerization & Orchestration: Kubernetes (EKS), Docker, Helm, Pod Security Policies
+Networking: VPCs, subnets, security groups, NAT gateways, load balancing (ALB, NLB)
+Monitoring & Observability: Prometheus, Grafana, CloudWatch, logging (CloudTrail, CloudWatch Logs)
+Automation & Scripting: Bash, Python (automation scripts, CI/CD pipelines), Ansible (basic)
+
+Experience
+CloudHub S.A., Cloud Infrastructure Intern, Seville, ES September 2024 – December 2024
+- Automated deployment of a 3-node EKS cluster using Terraform with a 20% reduction in setup time compared to manual configuration
+- Implemented cost alerts in AWS Cost Explorer for 12 EC2 instances, identifying 3 underutilized instances that were later terminated, saving ~€420/month
+- Set up a basic monitoring pipeline using CloudWatch and Prometheus to track CPU and memory usage across 5 microservices, reducing incident response time by 30%
+
+TechStart Labs, University Project – Serverless & Cost-Optimized Backend, Remote September 2023 – June 2024
+- Designed and deployed a serverless user management API using AWS Lambda and API Gateway, handling up to 10,000 requests per day with 99.7% uptime
+- Reduced cold start latency by 40% using provisioned concurrency and optimized function size; improved cost efficiency by 25% through layer reuse and reserved concurrency
+- Migrated legacy EC2-based logging service to AWS Lambda + S3 with serverless event triggers, cutting monthly costs from €310 to €180
+
+Achievements
+Optimized a university student portal’s cloud costs by 28% through spot instance scheduling and auto-scaling policies
+Received top student project award in the 2024 Seville Cloud Engineering Hackathon for infrastructure automation using Terraform and Kubernetes
+Developed a reusable Terraform module for EKS with auto-configuration of security policies, used in two internal team projects

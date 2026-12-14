@@ -1,0 +1,29 @@
+user_id: hypo:us_backend_go
+stage: exp_2_5   (4 years of full-time work)
+country: US   (based in Austin, Texas; US citizen, no sponsorship needed)
+target: Backend software engineer roles (Go, Kubernetes, PostgreSQL, distributed systems, APIs); mid level; Austin hybrid or remote US
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+University of Texas at Dallas, 2018 – 2022, Bachelor of Science in Computer Science
+Languages: English (native), Spanish (conversational)
+
+Technical Skills
+Languages: Go, Python, SQL, TypeScript (basic)
+Backend: gRPC, REST APIs, PostgreSQL, Redis, Kafka, microservices, event-driven design
+Infra: Kubernetes, Docker, AWS (EKS, RDS, SQS, S3), Terraform, GitHub Actions, Prometheus, Grafana, OpenTelemetry
+
+Experience
+Parcelwise Inc., Software Engineer II (Backend), Austin TX, Mar 2024 – Present
+- Own the shipment-tracking service in Go (gRPC + PostgreSQL) handling 4,000 requests per second with p99 under 80 ms
+- Split a Python monolith's billing module into two Go microservices on EKS with Kafka events, cutting deploy time from 40 to 8 minutes
+- Added OpenTelemetry tracing and Prometheus SLO alerts; on-call rotation for 6 services
+
+Brightline Health, Software Engineer, Dallas TX, Jul 2022 – Feb 2024
+- Built REST APIs in Python (FastAPI) and Go for appointment scheduling backed by PostgreSQL and Redis
+- Wrote Terraform modules for RDS and SQS; migrated CI from Jenkins to GitHub Actions
+
+Projects
+kvraft | Go
+- Raft-based replicated key-value store with snapshotting and linearizable reads, passing the MIT 6.824 test suite

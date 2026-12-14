@@ -1,0 +1,40 @@
+user_id: rsyn:0281
+stage: new_grad   (graduated 2026)
+country: MX   (based in Guadalajara; remote-only market)
+target: Remote DevOps Engineer roles with focus on cloud automation, infrastructure as code, and containerized systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/new_grad/remote, seed 700280
+
+Education
+Instituto Tecnológico de Guadalajara, Guadalajara, MX  Jan 2023 – May 2026, Bachelor of Science in Computer Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Cloud & Platforms: Google Cloud Platform, Kubernetes, GCP Compute Engine, GCP Cloud Run, Cloud Storage
+Automation & Configuration: Ansible, Bash scripting, Terraform, GitOps
+Languages: Go, Bash, Python, YAML
+Monitoring & Logging: Prometheus, Grafana, Cloud Monitoring
+CI/CD: GitHub Actions, Docker, Jenkins (basic)
+
+Experience
+CloudFlow Solutions, Remote Intern, Remote, Jun 2025 – Aug 2025
+- Automated deployment of a microservice using Terraform and Ansible, reducing manual setup time from 45 minutes to 12 minutes per environment
+- Built a Bash script to validate and format configuration files in GCP, catching 90% of syntax errors before deployment
+- Configured a Kubernetes cluster on GCP with 3 node pools (2 for app workloads, 1 for monitoring), enabling seamless scaling during peak traffic (up to 200 concurrent users)
+- Developed a simple CI/CD pipeline with GitHub Actions to deploy a Go-based API to GCP Cloud Run, reducing deployment failures by 40%
+
+DevOps Mentorship Program, University of Guadalajara, Remote, Sep 2024 – May 2025
+- Assisted in setting up a student lab environment using Terraform and Docker, enabling 20+ students to deploy and manage their own containerized applications
+- Documented configuration best practices and common troubleshooting paths, shared via a shared Google Drive repository used by 50+ peers
+
+Projects
+Automated DevOps Pipeline for a University Course Portal | Go, Terraform, Kubernetes, Ansible, Bash
+- Designed a full automation workflow to deploy a student portal with role-based access control using Kubernetes and Terraform, reducing manual setup from 3 hours to 15 minutes
+- Implemented a health-check script in Bash that monitors service availability and restarts containers if downtime exceeds 10 seconds
+- Used GCP Cloud Storage to store and version control configuration files, enabling rollback to prior stable states with 30% faster recovery times
+
+Cloud-Based Logging System for IoT Devices | Go, GCP, Prometheus, Grafana
+- Built a lightweight Go service to collect and forward logs from 100+ simulated IoT devices to GCP Cloud Storage and Cloud Logging
+- Set up Prometheus to scrape metrics every 10 seconds and visualize them in Grafana, enabling real-time monitoring of device connectivity and error rates
+
+Achievements
+Successfully delivered a fully automated CI/CD pipeline for a university project with zero deployment failures in 4 weeks
+Received top academic performance in the Cloud Infrastructure course at ITG with a 95% average in hands-on labs

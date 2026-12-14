@@ -1,0 +1,32 @@
+user_id: rsyn:0072
+stage: new_grad   (graduated 2026)
+country: IN   (based in Chennai)
+target: Full-time roles in cloud infrastructure, DevOps, or backend systems where I can work with Azure and AWS, build scalable serverless and containerized services, and contribute to cost-efficient, high-availability architectures.
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/new_grad/IN, seed 700071
+
+Education
+Chennai Institute of Technology, Chennai, IN  Jan 2023 – May 2026, B.Tech in Computer Science and Engineering, GPA: 3.67/4.0
+
+Technical Skills
+Cloud Platforms: Microsoft Azure, Amazon Web Services (AWS), Google Cloud Platform (GCP)
+Infrastructure & Orchestration: Kubernetes, Docker, Terraform, Helm
+Serverless & Functions: AWS Lambda, Azure Functions, API Gateway
+Networking: VPCs, load balancers, DNS, security groups, route tables
+Cost & Operations: Cloud cost monitoring, reserved instances, spot instances, auto-scaling policies
+
+Experience
+NexaCloud Solutions Pvt Ltd, Chennai, IN – Intern, Cloud Infrastructure, Jun 2025 – Aug 2025
+- Designed and deployed a serverless payment validation microservice on AWS Lambda using Node.js and API Gateway, reducing backend response time by 40% and cutting server costs by 25% through function scaling optimization.
+- Configured and monitored VPCs and security groups in AWS for a customer portal, improving network security and reducing unauthorized access incidents by 90% over a 4-week testing period.
+- Automated infrastructure provisioning using Terraform, reducing deployment time from 2 hours to under 10 minutes for 5 new environments.
+
+Thesis Project
+Scalable Cost-Optimized Cloud Architecture for IoT Data Ingestion | AWS + Kubernetes + Terraform
+- Built a data pipeline that ingests sensor data from 10,000+ IoT devices using AWS Kinesis and Lambda, processing data at ~150,000 events per minute with 99.9% uptime.
+- Implemented auto-scaling policies and spot instance scheduling in Kubernetes, reducing monthly cloud spending by 30% without impacting service reliability.
+- Used AWS Cost Explorer and CloudWatch to generate monthly cost reports and identify underutilized resources, leading to a 15% reduction in compute costs after optimization.
+
+Achievements
+Successfully passed AWS Cloud Practitioner and Microsoft Azure Fundamentals certifications in Q3 2025
+First-time deployment of a fully automated CI/CD pipeline for a cloud-native microservice using GitHub Actions and Terraform
+Received highest rating in the university’s Cloud Innovation Capstone Project (2025) for scalability and cost efficiency

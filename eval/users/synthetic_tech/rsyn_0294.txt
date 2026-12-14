@@ -1,0 +1,33 @@
+user_id: rsyn:0294
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: analytics engineer roles focusing on building scalable data pipelines and transforming raw data into actionable insights for business teams
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700293
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Data Engineering: SQL, Databricks, AWS Glue, AWS S3, AWS Redshift, data modeling (dimensional, star schema), ETL pipelines
+Programming: Python (Pandas, PySpark), Bash scripting
+Data Platforms: AWS (S3, Glue, Redshift), Databricks notebooks, Airflow (basic)
+Analytics Tools: Tableau (basic), Power BI (intro), Looker (familiarity)
+
+Experience
+Pioneer Data Labs, Seattle WA Remote, Jan 2025 – Present
+- Built a nightly ETL pipeline using AWS Glue and Databricks to ingest 15+ million user session logs from web and mobile apps, reducing data processing time by 40% compared to legacy scripts
+- Designed a dimensional data model in Databricks to organize event logs by user, session, and device type, enabling faster queries and improving downstream analytics performance by 30%
+- Automated data quality checks with Python scripts that flag missing or malformed records, reducing manual audit effort by 50% and improving data reliability across the analytics team
+
+Project: Sales Analytics Pipeline | Python, SQL, Databricks, AWS S3
+- Developed a scalable pipeline that ingests monthly sales data from 10 regional stores into a centralized Databricks warehouse, processing 200M+ rows per month with consistent latency under 10 minutes
+- Modeled sales data using a star schema with fact and dimension tables, enabling efficient filtering and aggregation for monthly revenue, regional performance, and product category analysis
+- Delivered insights on top-performing products and seasonal trends to a product team, which informed a new product bundling strategy with a projected 12% increase in average order value
+
+Project: User Engagement Dashboard | SQL, Tableau, AWS Redshift
+- Aggregated daily user activity data from 50+ web events across a SaaS product, storing it in AWS Redshift and creating a real-time dashboard to track daily active users and session duration
+- Identified a 15% drop in session duration during Q3, which was later linked to a new onboarding flow—this led to a redesign that improved engagement by 9% in the following quarter
+
+Achievements
+Top 10% in university data engineering capstone course with a project on real-time event processing
+Awarded the "Innovative Data Solution" prize at the 2025 UW Data Science Student Competition

@@ -1,0 +1,35 @@
+user_id: rsyn:0305
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Mumbai)
+target: Software engineer roles with focus on full-stack development, preferably remote or hybrid, working with scalable backend systems and modern frontend architectures
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_5_10/IN, seed 700304
+
+Education
+Indian Institute of Technology Bombay, Mumbai, IN  Jan 2017 – Jun 2021, B.Tech in Computer Science and Engineering, GPA 3.7/4.0
+
+Technical Skills
+Languages: TypeScript, Ruby, JavaScript, Python
+Frameworks & Libraries: GraphQL, React, Express, Rails, Node.js
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, CloudWatch), Docker, Kubernetes, Jenkins, GitHub Actions
+Databases: PostgreSQL, MongoDB, Redis
+Tools: Git, REST APIs, CI/CD pipelines, Terraform, Postman
+
+Experience
+ScaleUp Labs, Senior Full-Stack Engineer, Remote, Jul 2022 – Present
+- Built a real-time inventory tracking system using GraphQL and TypeScript that reduced API latency by 40% and improved frontend response times from 1.8s to 0.6s under 50k concurrent users
+- Designed and deployed a CI/CD pipeline on AWS using GitHub Actions and Jenkins, cutting deployment time from 45 minutes to 12 minutes and reducing production outages by 60%
+- Led migration of legacy Rails monolith to microservices using Node.js and PostgreSQL, resulting in 30% faster load times and improved scalability during peak sales events
+- Integrated AWS Lambda with S3 for automated file processing in a document management system, reducing manual processing time by 70% and saving 15 hours per week in operations
+
+CloudFlow Technologies, Full-Stack Engineer, Mumbai, IN, Jan 2019 – Jun 2022
+- Developed a customer onboarding platform with React and Ruby on Rails that processed 10k+ new accounts monthly, reducing onboarding time from 4 days to 2 hours
+- Implemented role-based access controls and audit logging using JWT and PostgreSQL, increasing system security compliance and reducing internal incident reports by 50%
+- Set up automated monitoring with CloudWatch and Prometheus, enabling 99.9% uptime and reducing incident response time from 4 hours to 15 minutes
+
+Projects
+E-Commerce Analytics Dashboard | React, TypeScript, GraphQL, PostgreSQL
+- Connected real-time sales data from a Shopify backend via GraphQL, enabling dynamic filtering and visualization of metrics with sub-second refreshes
+
+Achievements
+Reduced average API response time by 35% across three major systems in 2023
+Recognized as Top Performer in DevOps and Engineering Excellence at ScaleUp Labs in 2024

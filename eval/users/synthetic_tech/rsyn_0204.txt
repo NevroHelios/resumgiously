@@ -1,0 +1,37 @@
+user_id: rsyn:0204
+stage: year_3_4   (final year, graduating 2027)
+country: PL   (based in Gdansk)
+target: cloud engineer roles, preferably remote or hybrid, focused on infrastructure automation and cloud migration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/year_3_4/PL, seed 700203
+
+Education
+University of Gdansk, Gdansk, PL  Sep 2022 – Expected Jun 2027, B.Sc. Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Cloud Platforms: Microsoft Azure, Amazon Web Services, Google Cloud Platform
+Infrastructure as Code: Terraform, Azure Resource Manager (ARM), AWS CloudFormation
+Containerization & Orchestration: Docker, Kubernetes (K8s), Helm
+DevOps Tools: Git, Jenkins, Ansible, Prometheus, Grafana
+Scripting & Automation: Bash, Python (basic), PowerShell
+
+Experience
+TechStart Poland, Remote Intern, Dec 2024 – Jan 2025
+- Automated deployment of a microservice stack using Terraform and Kubernetes, reducing manual setup time by 70% and cutting environment provisioning from 3 hours to 22 minutes
+- Configured monitoring with Prometheus and Grafana for a backend API service handling 500+ API requests per minute, improving incident response time by 40%
+- Migrated a legacy on-premises MySQL database to Azure VMs with automated backups, achieving 99.9% uptime and reducing backup recovery time from 2 hours to 15 minutes
+
+InnovateLab Gdansk, Remote Project Intern, Jun 2024 – Aug 2024
+- Built a scalable Terraform module for AWS S3 and Lambda to support a media processing pipeline handling 10,000+ files daily, improving storage cost efficiency by 18%
+- Designed a CI/CD pipeline using Jenkins and Docker to automate testing and deployment for a student project, reducing deployment failures by 50%
+
+Projects
+Cloud-Native E-Commerce Backend | Terraform, AWS, Docker, Kubernetes
+- Deployed a multi-tier e-commerce application on AWS using Terraform, with auto-scaled EC2 instances and RDS for product catalog and order processing, supporting up to 5,000 concurrent users during peak hours
+- Implemented role-based access control with AWS IAM and configured automated scaling policies based on CPU load, reducing cost by 12% compared to static configurations
+
+Cloud Migration Assistant | Azure, ARM Templates, Azure Monitor
+- Assisted in migrating a small Polish SME’s legacy app from on-prem to Azure, using ARM templates to deploy 12 core services with zero downtime; reduced latency by 30% and improved reliability to 99.9%
+
+Achievements
+Completed a 6-month cloud automation bootcamp with AWS and Azure certifications in Terraform and basic security configurations
+Recognized as top student in the university's DevOps and Cloud Computing course in 2024

@@ -1,0 +1,39 @@
+user_id: rsyn:0099
+stage: year_3_4   (final year, graduating 2027)
+country: AR   (based in Buenos Aires; remote-only market)
+target: remote backend developer roles focused on scalable services, data storage, and cloud infrastructure using Node.js and Rust
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/remote, seed 700098
+
+Education
+Universidad de Buenos Aires, Buenos Aires 2022 – 2027, Bachelor of Science in Computer Science, GPA: 8.5/10
+
+Technical Skills
+Backend Development: Node.js, Rust, microservices, REST APIs, GraphQL
+Databases: PostgreSQL, MongoDB, Redis
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Docker, GitHub Actions
+Networking & Systems: HTTP/2, gRPC, message queues (RabbitMQ), CI/CD pipelines
+Tools: Git, Postman, Prometheus, Grafana, Swagger
+
+Experience
+Fintech Start-up Lab, Remote Intern, Dec 2025 – Jan 2026
+- Refactored legacy payment processing service into microservices using Node.js and PostgreSQL, reducing API response time by 40% and increasing system uptime to 99.8%
+- Implemented rate limiting and request logging using Redis and Express middleware, cutting down 50% of failed requests due to client overload
+- Deployed service on AWS EC2 with auto-scaling enabled, supporting peak load of 1,200 concurrent users during monthly billing cycles
+
+University Research Project, Remote, Feb 2026 – Jun 2026
+- Built a real-time data aggregation microservice in Rust for processing sensor data from IoT devices, achieving 15,000 messages per second with under 100ms latency
+- Integrated with PostgreSQL for time-series storage and used cron jobs to generate daily analytics reports for 10+ devices
+- Used Docker to containerize and deploy the service locally and on AWS ECS, enabling consistent environment behavior across teams
+
+Projects
+Real-time Analytics Engine | Node.js, PostgreSQL, Redis, gRPC
+- Developed a service that ingests and aggregates user activity data from multiple sources, processing over 100,000 events per day with 95% data accuracy
+- Implemented partitioned tables in PostgreSQL to optimize query performance, reducing average report generation time from 12 seconds to 3 seconds
+
+Rust-Based Task Scheduler | Rust, PostgreSQL, Docker
+- Designed a lightweight, concurrent task scheduler for batch jobs with sub-second execution times, handling up to 500 queued tasks without blocking
+- Stored scheduled jobs in PostgreSQL with automatic retries and failure logging, achieving 99.9% job completion rate over 30 days of testing
+
+Achievements
+Top student in Systems Programming during 2025 semester
+Received university innovation award for most impactful technical project in spring 2026

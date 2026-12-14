@@ -1,0 +1,31 @@
+user_id: rsyn:0024
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Ahmedabad)
+target: platform engineer roles focused on cloud infrastructure, automation, and incident response in scalable, startup-like environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_0_2/IN, seed 700023
+
+Education
+Indian Institute of Technology Madras, Chennai  Sep 2021 – Jun 2025, B.Tech in Computer Science and Engineering, CGPA 3.62
+
+Technical Skills
+Cloud & Infrastructure: Azure, Linux (Ubuntu, RHEL), AWS (basic), Docker, Kubernetes (basic)
+Automation & Configuration: Ansible, Bash scripting, Terraform (basic)
+Monitoring & Observability: Prometheus, Grafana, ELK Stack, CloudWatch
+Incident Management: Incident response playbooks, root cause analysis, post-mortems, Jira
+DevOps Tools: Git, Jenkins, GitHub Actions, Nagios
+
+Experience
+TechFlow Solutions, Junior DevOps Engineer, Ahmedabad, Jan 2024 – Present
+- Built and maintained a CI/CD pipeline using GitHub Actions and Jenkins, reducing deployment time from 45 minutes to 12 minutes for 3 microservices handling 500+ daily active users.
+- Automated server provisioning and configuration using Ansible playbooks, reducing manual setup time by 70% and standardizing environments across 12 production servers in Azure.
+- Responded to 15+ production incidents in 2024, including a 10-minute outage in the user authentication service caused by a misconfigured load balancer, resolving it within 8 minutes and implementing a rollback automation script.
+- Set up real-time monitoring with Prometheus and Grafana, increasing system alerting coverage from 30% to 95%, enabling faster detection of CPU spikes and memory leaks.
+
+Startup Project: HealthSync, Platform Infrastructure (Personal Initiative) | Azure, Ansible, Docker, Linux
+- Designed and deployed a scalable backend platform using Azure App Services and VMs to support 500 concurrent users during peak hours; used Ansible to automate deployment across 4 environments.
+- Implemented a health monitoring system that reduced service downtime by 40% through proactive alerting and automated restarts on failed containers.
+
+Achievements
+Reduced incident resolution time by 60% through better playbook documentation and runbooks.
+Automated 90% of server-level configuration tasks using Ansible, improving operational consistency.
+Successfully migrated legacy monolith services to microservices with zero downtime during a 2-week transition period.

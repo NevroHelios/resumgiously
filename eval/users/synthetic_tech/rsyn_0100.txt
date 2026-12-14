@@ -1,0 +1,37 @@
+user_id: rsyn:0100
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Ahmedabad)
+target: transitioning into ML/AI engineering roles with a focus on scalable data pipelines, while remaining open to analytics engineering positions that leverage my strong foundation in data engineering and modeling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/exp_5_10/IN, seed 700099
+
+Education
+Indian Institute of Technology Gandhinagar, Gandhinagar, IN  Jan 2018 – Jun 2021, M.Sc. in Computer Science and Engineering, GPA 3.7/4.0
+
+Technical Skills
+Data Engineering: Apache Spark, Kafka, AWS Glue, Airflow, Databricks, ELT pipelines, data ingestion, batch & streaming
+Data Modeling: dimensional modeling, star schema, entity-relationship diagrams, data warehouse design
+SQL & Analytics: complex joins, window functions, performance optimization, schema evolution
+Cloud & Tools: Snowflake, AWS S3, Redshift, Docker, CI/CD pipelines, Terraform
+Machine Learning Basics: scikit-learn, pandas, feature engineering, data preprocessing, model validation
+
+Experience
+DataFlow Solutions, Ahmedabad, IN  Jul 2023 – Present
+Senior Data Engineer
+- Built a real-time ETL pipeline using Apache Kafka and Spark Streaming that processes 500k+ daily transactions from 12 banking partners, reducing data latency from 30 minutes to under 2 minutes with 99.8% success rate
+- Designed a scalable data model in Snowflake for a retail analytics platform serving 10K+ users, enabling faster query performance and reducing report generation time by 60%
+- Integrated Airflow with CI/CD to automate pipeline testing and deployment, cutting manual intervention by 40% and improving pipeline stability by 35%
+
+Nexa Analytics Pvt Ltd, Vadodara, IN  Mar 2020 – Jun 2023
+Lead Data Engineer
+- Engineered a data warehouse in Snowflake handling 10TB of structured and semi-structured data from 150+ sources, supporting daily reporting for 12 business units
+- Developed a Kafka-based streaming pipeline that captured user behavior from web and mobile apps, enabling real-time session tracking with 99.5% data accuracy
+- Led the migration from legacy flat files to a cloud-native data lake using AWS S3 and Glue, reducing storage costs by 30% and improving data access speed by 45%
+
+Projects
+Time-Series Forecasting for Retail Demand | Python, Spark, Pandas, scikit-learn
+- Preprocessed 3 years of sales data from 120 stores, engineered 15+ features including seasonality and promotions, and built a time-series model achieving 89% accuracy on out-of-sample validation
+
+Achievements
+Reduced end-to-end ETL runtime from 4 hours to 18 minutes in a high-volume retail use case
+Improved data consistency across 5+ data platforms through automated schema validation and monitoring
+Recognized as internal technical lead for innovation in pipeline automation and monitoring tools

@@ -1,0 +1,31 @@
+user_id: rsyn:0291
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: UI engineer roles focused on building accessible, performant web interfaces with modern frontend tooling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/new_grad/US, seed 700290
+
+Education
+North Carolina State University, Raleigh NC  Sep 2024 – May 2026, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Frontend Development: TypeScript, HTML5, CSS3, Tailwind CSS, React, Responsive Design
+Accessibility: ARIA roles, screen reader testing, contrast ratios, keyboard navigation, WCAG 2.1 compliance
+Performance: Lighthouse scores, image optimization, lazy loading, code splitting, bundle size reduction
+Dev Tools: Git, VS Code, Chrome DevTools, Figma, PostCSS
+Testing: Jest, Cypress (basic), unit and integration testing
+
+Experience
+Raleigh Tech Collective, UI Intern, Raleigh, NC Sep 2025 – Dec 2025
+- Improved form accessibility in a student loan calculator by adding proper labels, error states, and aria-live regions, resulting in 100% pass rate on automated accessibility audits.
+- Reduced first render time of the dashboard by 40% through implementing lazy loading for non-essential components and optimizing image loading with next.js image optimization.
+- Collaborated with UX designers to prototype a new onboarding flow using Figma and React, which was later adopted for the v2 product launch.
+
+Capstone Project, Accessibility-First E-Commerce UI | React, TypeScript, Tailwind CSS, Figma
+- Built a responsive e-commerce interface with full accessibility support, including keyboard navigation, screen reader compatibility, and ARIA labeling for all interactive elements.
+- Achieved 95+ Lighthouse scores on performance, accessibility, and best practices across all device views.
+- Integrated a dynamic color contrast checker that alerts users when text and background combinations fall below WCAG 2.1 AA standards.
+
+Achievements
+Completed a full-stack accessibility audit of a university course portal during capstone, identifying 12 high-impact accessibility issues.
+Ranked in top 10% of CS majors at NC State for project-based performance in the Frontend Innovation Challenge.
+Built a personal portfolio site that loads in under 1.2 seconds on average, with under 200KB bundle size and 100% mobile responsiveness.

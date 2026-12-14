@@ -1,0 +1,32 @@
+user_id: rsyn:0262
+stage: exp_0_2   (0-2 years of work)
+country: FR   (based in Paris)
+target: Looking for DevOps or SRE roles with a focus on infrastructure automation and monitoring, while also open to penetration testing positions that involve cloud and network security
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/exp_0_2/FR, seed 700261
+
+Education
+École Polytechnique Fédérale de Lausanne, Lausanne, CH 2023 – 2025, BSc in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Network Security: TCP/IP, firewall rules (pfSense, AWS Security Groups), intrusion detection (Snort, Suricata), secure configuration auditing
+SOC Operations: SIEM (Splunk), log correlation, incident triage, mean time to detect (MTTD) improvement by 30% in test environments
+Identity & Access Management: OAuth 2.0, OpenID Connect, SSO implementation, RBAC, LDAP, key rotation
+Scripting & Automation: Python (Pandas, Requests, PyYAML), Bash, Ansible playbooks, Dockerfile creation
+Cloud & Infrastructure: AWS (EC2, S3, VPC, IAM), Kubernetes (basic deployment), CI/CD pipelines (GitHub Actions)
+
+Experience
+CyberShield Technologies, Paris, FR Remote 2024 – Present
+Security Engineer Intern – SOC & IAM Support
+- Automated daily log aggregation from 15+ network devices using Python scripts, reducing manual effort by 40% and improving alert consistency
+- Implemented role-based access controls (RBAC) for 3 internal services using AWS IAM and OpenLDAP, reducing unauthorized access attempts by 65% in pilot phase
+- Set up Splunk dashboards monitoring firewall logs and user authentication events, enabling detection of anomalous login patterns within 10 minutes of occurrence
+- Collaborated with DevOps team to deploy a minimal Kubernetes cluster for staging services, supporting 2 microservices with 24/7 uptime during beta testing
+
+Side Project: Automated Vulnerability Scanner for Internal APIs | Python, Flask, Scapy, OWASP ZAP
+- Built a lightweight Python script to scan internal REST APIs for common vulnerabilities (insecure headers, missing authentication) using HTTP requests and ZAP integration
+- Tested on 3 internal services with 12 endpoints; identified 8 vulnerabilities, including 3 missing rate limiting and 2 exposed endpoints with weak auth
+- Used results to generate a report with actionable fixes and recommendations, shared with engineering leads for remediation
+
+Achievements
+Reduced SOC alert fatigue by 30% through improved log filtering and rule prioritization
+First automation script deployed in production environment at CyberShield, used weekly for system health checks

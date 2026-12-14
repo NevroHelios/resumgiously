@@ -1,0 +1,42 @@
+user_id: rsyn:0256
+stage: exp_5_10   (5-10 years of work)
+country: PH   (based in Manila; remote-only market)
+target: Remote ML/AI Engineer or Machine Learning Scientist roles with a focus on scalable model development and experimentation, open to any domain including fintech, e-commerce, or logistics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_5_10/remote, seed 700255
+
+Education
+Ateneo de Manila University, Manila 2018 – 2022, B.S. Computer Science, Cum Laude
+
+Technical Skills
+Data Analysis: SQL, pandas, matplotlib, seaborn
+Machine Learning: XGBoost, scikit-learn, PyTorch, TensorFlow, hyperparameter tuning
+Experimentation & Modeling: A/B testing frameworks, statistical significance testing, cross-validation
+Data Engineering: ETL pipelines, Apache Spark, AWS S3, DynamoDB
+DevOps & Tools: Git, Docker, Jupyter, Google Colab, GitHub Actions
+
+Experience
+Kapal Corporation, Senior Data Scientist, Remote 2023 – Present
+- Built a customer churn prediction model using XGBoost on 2.3M transaction records, reducing customer attrition by 18% in Q3 2023 through targeted retention campaigns
+- Designed and implemented a feature engineering pipeline in pandas and Spark that improved model performance by 12% in validation metrics (AUC 0.89 → 0.91)
+- Led a 3-month experiment to test two user segmentation strategies using A/B testing; found that dynamic segmentation increased cross-selling conversion by 9.4%
+- Automated model retraining and monitoring with Python scripts and GitHub Actions, cutting deployment time from 48 to 12 hours
+
+SmartFlow Logistics, Data Science Lead, Manila 2020 – 2023
+- Developed a demand forecasting model using time-series analysis and scikit-learn on 18 months of shipment data, improving inventory planning accuracy from 72% to 86%
+- Built a real-time anomaly detection system in Python using pandas and XGBoost that reduced delivery route inefficiencies by 15%
+- Collaborated with operations teams to implement model feedback loops, resulting in a 20% improvement in dispatch turnaround time
+
+DataBridge Solutions, Data Analyst, Manila 2017 – 2020
+- Created SQL dashboards for warehouse performance using Power BI, reducing reporting time from 4 days to 12 hours
+- Conducted exploratory data analysis on 1.2M shipment logs to identify bottlenecks; recommended process changes that saved 140 hours of manual labor per month
+
+Projects
+Fraud Detection Model | Python, XGBoost, pandas, SQL
+- Trained a binary classification model on 500K transaction records to detect fraudulent patterns with 94% sensitivity and 91% specificity
+
+Time Series Forecasting for Retail | PyTorch, scikit-learn, pandas
+- Built a hybrid model combining ARIMA and neural networks to forecast weekly sales, reducing forecast error by 22% compared to historical methods
+
+Achievements
+Recognized as Top Performer in Data Science at Kapal Corporation in 2024
+Completed a personal AI project to automate invoice classification using NLP and BERT-based models in early 2024

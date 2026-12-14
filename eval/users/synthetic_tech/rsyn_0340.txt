@@ -1,0 +1,36 @@
+user_id: rsyn:0340
+stage: new_grad   (graduated 2026)
+country: US   (based in Boston)
+target: data analyst roles focused on stakeholder reporting, financial trends, and operational metrics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/new_grad/US, seed 700339
+
+Education
+Massachusetts Institute of Technology, Cambridge, MA  Sep 2024 – May 2026, Bachelor of Science in Data Science, GPA: 3.7
+
+Technical Skills
+Data Analysis: pandas, Python (NumPy, Matplotlib), Excel (VLOOKUP, pivot tables, macros), Power BI, Looker
+Data Visualization: Power BI dashboards, Looker Studio reports, Tableau (basic)
+Data Wrangling: data cleaning, missing value handling, outlier detection
+Stakeholder Communication: report writing, presentation decks, executive summaries
+Database Basics: SQL (queries, joins, aggregations), Google Sheets, Airtable
+
+Experience
+BrightPath Analytics, Boston, MA  Jun 2025 – Present (Intern)
+- Built a Power BI dashboard tracking customer churn for a SaaS product, reducing reporting time from 4 days to 12 hours by automating monthly data pulls from SQL and Salesforce.
+- Collaborated with product managers to identify key churn drivers, leading to a 7% improvement in onboarding follow-up process.
+- Created a stakeholder report with KPIs (churn rate, retention, support ticket volume) updated weekly, used by 3 department heads to inform retention strategy.
+
+Project Work
+Customer Retention Trends Analysis | Python, pandas, Power BI, Excel
+- Analyzed 18 months of customer data from a Boston-based fintech startup, identifying 3 key retention risk factors (payment delays, low engagement, support ticket volume) using pandas for feature engineering and Power BI for visualization.
+- Built a dynamic Excel model that forecasts monthly churn based on historical trends, reducing manual forecast time by 50%.
+
+Capstone Project
+Supply Chain Efficiency in Regional Retail | SQL, Looker, Excel
+- Examined 2023 warehouse shipment data from a regional retail chain with 12 distribution centers, using SQL to extract and clean data on delivery times and order fulfillment.
+- Developed a Looker dashboard showing on-time delivery rates, inventory turnover, and regional bottlenecks, which was presented to faculty and used for internal process review.
+
+Achievements
+Selected for MIT’s Data Science Internship Showcase 2025
+Top performer in the MIT Capstone Data Analysis Challenge
+Recognized for clarity and practical impact in stakeholder reporting during the BrightPath internship

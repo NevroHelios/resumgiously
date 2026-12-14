@@ -1,0 +1,36 @@
+user_id: rsyn:0175
+stage: exp_2_5   (2-5 years of work)
+country: FR   (based in Nantes)
+target: Product analyst roles focused on user behavior, feature adoption, and product health metrics in SaaS environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/FR, seed 700174
+
+Education
+Université de Nantes, Nantes, FR 2020 – 2023, BSc in Data Science and Engineering, GPA 3.6/4.0
+
+Technical Skills
+Statistics: hypothesis testing, regression analysis, A/B testing, descriptive analytics
+Data Visualization: Power BI, Looker, Tableau (basic)
+Data Manipulation: SQL (PostgreSQL, Snowflake), Excel (pivot tables, VLOOKUP, macros)
+Data Modeling: entity-relationship diagrams, star schema design, dimensional modeling
+Product Analytics: funnel analysis, retention tracking, cohort analysis, feature usage metrics
+
+Experience
+Lumina Solutions, Product Analyst, Nantes, FR May 2023 – Present
+- Built a user funnel in Power BI tracking onboarding completion from sign-up to first payment, reducing drop-off by 18% through identifying missing prompts in the flow
+- Created a monthly feature adoption dashboard in Looker using 30+ metrics across 5 product modules, enabling faster prioritization of feature improvements
+- Analyzed 2M+ user sessions over 6 months to identify key pain points in the onboarding flow, leading to a 22% increase in first-time active users within 30 days
+- Automated weekly product health reports in Excel using SQL queries pulled from Snowflake, cutting report generation time from 4 hours to 15 minutes
+
+NexaTech, Data Analyst Intern, Rennes, FR Sept 2022 – Jan 2023
+- Developed a SQL query pipeline to extract daily user engagement data from PostgreSQL, processing 10M+ rows per day with 99% accuracy
+- Designed a Power BI dashboard showing daily active users, session duration, and bounce rate for three product features, used by the product team for sprint planning
+- Conducted a cohort analysis of users who signed up during a promotional campaign, identifying a 15% higher 30-day retention rate compared to baseline
+
+Projects
+User Retention Insights | SQL, Power BI, Looker
+- Built a cohort analysis of users segmented by signup month and device type, identifying a 30% higher retention for mobile users in the 1–30 day window, leading to a mobile-first onboarding redesign
+
+Achievements
+Improved feature adoption metrics by 25% through data-driven changes to the onboarding flow
+Reduced reporting cycle time by 75% via automation of key product dashboards
+Recognized as top performer in internal analytics challenge for accurate prediction of feature churn using logistic regression

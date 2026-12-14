@@ -1,0 +1,39 @@
+user_id: rsyn:0117
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Bengaluru)
+target: Backend systems roles involving scalable microservices, gRPC APIs, or data pipelines — open to both software and data-focused positions in Bengaluru or remote
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/IN, seed 700116
+
+Education
+Indian Institute of Technology Bombay, Mumbai, India  Sep 2022 – Jun 2026, B.Tech in Computer Science and Engineering, CGPA 3.65
+
+Technical Skills
+Backend Development: gRPC, Node.js, Python, Rust, PostgreSQL, Express.js, FastAPI
+Systems & Architecture: microservices, containerization (Docker), Kubernetes (basic), service mesh (Istio)
+Databases: PostgreSQL (with indexing, partitioning), Redis (caching), MongoDB (for logs)
+DevOps & Tooling: Git, GitHub Actions, Terraform, Prometheus (monitoring), logging (ELK stack)
+Testing & Observability: unit testing (Jest, PyTest), integration testing, logging, error tracing
+
+Experience
+CodeCraft Labs, Bengaluru, India  Jan 2025 – Present
+Backend Engineer (Junior)
+- Built a real-time analytics microservice using gRPC and Node.js that processes 10K+ events per minute from IoT devices, reducing latency from 400ms to 80ms via service-level optimization
+- Implemented a scalable message queue system using RabbitMQ to decouple user profile updates from notification services, cutting failed message retries by 60%
+- Designed and deployed a Rust-based API gateway for internal tooling that processed 5K+ requests per second with 99.4% uptime and reduced memory footprint by 30% compared to Python equivalents
+- Integrated PostgreSQL with partitioned tables and optimized queries to handle 1M+ daily user activity records, improving query performance by 45% on average
+
+OpenSourced, Bengaluru, India  Jul 2024 – Dec 2024 (Intern)
+Software Engineering Intern
+- Developed a RESTful microservice in Python to manage user authentication and session tokens, handling 500 concurrent users with JWT-based security and rate limiting
+- Contributed to a data ingestion pipeline that processed 500MB of daily logs using Python and PostgreSQL, reducing ingestion time by 30% with better indexing strategies
+
+Projects
+Real-Time Chat Platform | gRPC, Node.js, PostgreSQL, Redis
+- Built a chat service with message delivery guarantees using gRPC, supporting up to 1000 users in a single room with <100ms end-to-end latency and message loss rate under 0.1%
+
+Data Processing Pipeline | Python, Rust, PostgreSQL, Docker
+- Engineered a batch processing system using Python for ETL and Rust for performance-critical data validation, reducing processing time from 180s to 45s on 10M+ records
+
+Achievements
+Received 'Best Junior Engineer' award at CodeCraft Labs for performance optimization in 2025
+Top 10% in full-stack project evaluation during IIT Bombay’s summer internship program

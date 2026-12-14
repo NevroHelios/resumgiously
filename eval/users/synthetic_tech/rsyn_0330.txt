@@ -1,0 +1,30 @@
+user_id: rsyn:0330
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Boston)
+target: Product analyst roles that focus on user behavior, conversion funnels, and feature impact using data to drive product decisions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_0_2/US, seed 700329
+
+Education
+Massachusetts Institute of Technology, Cambridge 2022 – 2026, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+SQL: wrote queries to extract and analyze user engagement data from PostgreSQL databases with 10M+ rows, joined 5+ tables to track session duration and feature usage
+Pandas: used Python pandas to clean and transform raw daily logs into structured datasets, reducing data processing time by 40%
+Looker: built 8+ interactive dashboards for product teams, including funnel analysis and daily active users metrics
+Excel: created automated monthly reports using pivot tables and VLOOKUPs to support sprint planning
+Dashboarding: designed real-time dashboards tracking user retention, feature adoption, and CAC using Looker Studio and Google Data Studio
+
+Experience
+LaunchHub Inc., Data Analyst Intern, Boston, Remote, Jan 2024 – Aug 2024
+- Built a user onboarding funnel in Looker to track drop-off at each step, identifying a 22% drop-off at the third step due to unclear instructions, leading to revised onboarding flows
+- Extracted daily user activity logs from Snowflake using SQL, aggregating metrics like session count, time on site, and feature usage for 50K+ users across 3 product versions
+- Automated a weekly report on feature adoption using pandas and Python scripts, cutting manual reporting time from 5 hours to 30 minutes
+- Collaborated with product managers to define key performance indicators (KPIs) for a new in-app notification system, measuring open rate and engagement lift of 18% after launch
+
+Projects
+User Retention Analysis | SQL, Python, Looker
+- Analyzed 12 months of user data from a SaaS platform to identify churn drivers using cohort analysis, finding that users who missed three consecutive emails had a 4x higher churn rate
+
+Achievements
+Improved onboarding conversion by 15% through data-driven redesign of the first-screen flow
+Received top intern rating in the company’s annual review for analytical rigor and collaboration with product teams

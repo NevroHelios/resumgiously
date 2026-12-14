@@ -1,0 +1,31 @@
+user_id: hypo:uk_ml_phd
+stage: new_grad   (final-year PhD, thesis submission mid 2027)
+country: GB   (based in London)
+target: Research engineer / research scientist roles in NLP and large language models
+source: hypothetical applicant (not a real person), written 2026-12-08 for matcher evaluation. Pronouns they/them.
+
+Education
+University College London, London, 2023 – 2027, PhD in Computer Science (Natural Language Processing), thesis on faithful reasoning and evaluation of large language models
+University of Edinburgh, Edinburgh, 2018 – 2022, MInf in Informatics, First Class Honours
+
+Technical Skills
+ML & NLP: PyTorch, JAX, Hugging Face Transformers, large language models, fine-tuning, RLHF, instruction tuning, interpretability, LLM evaluation, NLP
+Engineering: Python, C++, CUDA, distributed training, DeepSpeed, Slurm, Docker, Git, Linux
+Research: experiment design, statistics, scientific writing
+
+Experience
+UCL NLP Group, PhD Researcher, London, Sep 2023 – Present
+- Developed a method for training language models to produce faithful chain-of-thought reasoning; first-author paper at ACL 2026
+- Built an LLM evaluation benchmark of 6,000 multi-step reasoning problems with contamination checks, used by two external labs
+- Trained and fine-tuned 1B–8B parameter transformer models with PyTorch, DeepSpeed and Slurm on a 64-GPU cluster
+Google DeepMind, Research Scientist Intern, London, Jun 2025 – Sep 2025
+- Researched reward model robustness for RLHF; ran large-scale ablations in JAX and co-authored a NeurIPS 2025 workshop paper
+University of Edinburgh, Research Assistant, Edinburgh, Sep 2022 – Aug 2023
+- Built multilingual NLP data pipelines and fine-tuned machine translation models for low-resource languages
+
+Projects
+Open-source interpretability toolkit | PyTorch, Python
+- Maintain a library for activation patching and probing of transformer models (900+ GitHub stars)
+
+Publications
+First-author papers at ACL 2026 and EMNLP 2025 on LLM reasoning and evaluation; co-author at NeurIPS 2025 workshop

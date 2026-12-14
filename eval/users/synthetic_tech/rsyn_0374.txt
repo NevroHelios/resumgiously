@@ -1,0 +1,40 @@
+user_id: rsyn:0374
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Atlanta)
+target: Product engineer roles focused on backend systems and APIs, preferably remote or hybrid, with a strong emphasis on scalable, data-driven features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/US, seed 700373
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2020 – May 2024, Bachelor of Science in Computer Science, GPA: 3.6
+
+Technical Skills
+Backend Development: Node.js, Python, GraphQL, Express, FastAPI
+Databases: MongoDB, PostgreSQL, Firebase
+DevOps & Automation: CI/CD (GitHub Actions, Jenkins), Docker, AWS (EC2, S3), Terraform
+Tools & Platforms: Git, Postman, Redis, Supabase, Figma
+Testing & Monitoring: Jest, PyTest, Sentry, Prometheus
+
+Experience
+LumaFlow Inc., Remote Product Engineer, Atlanta, GA  Jan 2024 – Present
+- Built a real-time inventory sync system using GraphQL and Node.js, reducing API latency by 40% and improving data consistency across 12+ retail partners
+- Designed and implemented a MongoDB-based product catalog with sharding and indexing, enabling 50k+ product queries per second during peak sales events
+- Automated deployment pipelines with GitHub Actions and Docker, cutting release times from 8 hours to 30 minutes and reducing deployment failures by 65%
+- Collaborated with UX and product teams to launch a feature that reduced user onboarding time by 30%, increasing first-time sign-up completion by 18%
+
+Skyward Solutions, Remote Full-Stack Developer, Atlanta, GA  Jun 2022 – Dec 2023
+- Developed a customer analytics dashboard using Python and Plotly, delivering actionable insights to 50+ regional managers with a 95% adoption rate in 3 months
+- Integrated MongoDB with Redis for caching high-frequency user sessions, improving page load times by 35% and reducing server load by 22%
+- Led end-to-end development of a subscription billing engine using Python and GraphQL, handling 10k+ monthly transactions with 99.9% uptime
+- Set up CI/CD with Jenkins and AWS, reducing manual testing cycles by 50% and enabling faster feature rollouts
+
+Projects
+TaskFlow Sync | Node.js, GraphQL, MongoDB, Docker
+- Created a real-time task synchronization service that connects 50+ team members across 3 departments, supporting 10k+ daily updates with 99.5% uptime
+
+EcoTrack API | Python, FastAPI, PostgreSQL, Redis
+- Built a lightweight environmental data API that aggregates emissions data from 200+ local sources, enabling real-time reporting with sub-minute response times
+
+Achievements
+Reduced API response time by 40% in a high-traffic inventory system
+Delivered a product feature that increased user engagement by 25% in under 60 days
+Automated 80% of deployment and testing workflows, improving team velocity and reliability

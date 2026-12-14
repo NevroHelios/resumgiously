@@ -1,0 +1,31 @@
+user_id: rsyn:0040
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Austin)
+target: Full-stack mobile engineering roles focused on cross-platform apps with strong offline capabilities, especially in healthcare or productivity tools
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_0_2/US, seed 700039
+
+Education
+University of Texas at Austin, Austin, TX  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Mobile Development: Kotlin, SwiftUI, React Native, Jetpack Compose, React Native with Expo
+Offline & Data: Room, SQLite, Firebase Cloud Messaging, Sync Engine (custom), Conflict resolution strategies
+Tools & Platforms: Git, Xcode, Android Studio, Figma, GitHub Actions, Jira, Postman
+Architecture: MVVM, Clean Architecture, State management (ViewModel, Redux)
+Testing: Unit testing (JUnit, Jest), UI testing (Espresso, Detox), CI/CD pipelines
+
+Experience
+Mobile Solutions Inc., Junior Mobile Engineer, Austin, TX Sep 2024 – Present
+- Built a patient symptom tracker app in Kotlin using Room for local data storage, enabling offline logging and sync when reconnected, reducing data loss by 95% during network outages
+- Migrated a legacy React Native feature to SwiftUI with native performance improvements, reducing app load time by 40% and improving user retention by 12% in testing
+- Implemented real-time sync between user devices using Firebase Realtime Database with conflict resolution logic, achieving 98% successful sync rates across 10,000+ users during beta
+- Collaborated with backend team to design offline-first data models, reducing API calls by 30% during low-connectivity scenarios
+
+Project
+HealthSync | Kotlin, SwiftUI, Room, Firebase
+- Developed a medical journal app allowing users to log symptoms, medications, and vital signs with full offline support; data persisted locally and synced when online
+- Used conflict resolution strategies to handle concurrent edits from multiple devices, ensuring data integrity even during network interruptions
+
+Achievements
+Reduced app crashes during offline use by 60% through improved error handling and state management
+Received internal recognition for implementing a scalable offline sync solution that reduced user-reported data loss by 85%

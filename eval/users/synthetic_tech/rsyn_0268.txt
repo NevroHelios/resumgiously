@@ -1,0 +1,40 @@
+user_id: rsyn:0268
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Bengaluru)
+target: Looking for DevOps or SRE roles with a security focus, or security engineer positions that allow growth into automation and infrastructure security
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/year_3_4/IN, seed 700267
+
+Education
+Indian Institute of Information Technology, Design and Manufacturing, Bengaluru – Jul 2022 – Jul 2027, B.Tech in Computer Science and Engineering, CGPA: 3.72
+
+Technical Skills
+Cybersecurity Tools: Burp Suite, Nmap, Metasploit, OWASP ZAP, Wireshark
+Programming: Python, Bash, Git
+Infrastructure & DevOps: Docker, Kubernetes (basic), Jenkins, Ansible, Terraform
+Security Operations: SIEM (Splunk), log analysis, threat modeling, vulnerability scanning
+Cloud & Networking: AWS (EC2, S3, IAM), basic VPC setup, TCP/IP, DNS
+
+Experience
+CyberShield Labs, Bengaluru – Jun 2024 – Aug 2024, Intern – Security Testing & Vulnerability Analysis
+- Conducted penetration testing on a microservices-based internal API gateway using Burp Suite, identifying 12 high-risk vulnerabilities including insecure direct object references and missing authentication checks
+- Automated vulnerability scanning scripts in Python to process 500+ endpoints weekly, reducing manual review time by 40%
+- Documented findings in a standardized format used by the team for patching and compliance reporting, improving audit readiness by 30%
+- Collaborated with DevOps engineers to integrate security checks into CI/CD pipeline using Jenkins and a custom Python script for static analysis
+
+OpenSource Security Initiative, Bengaluru – Jan 2024 – May 2024, Research Intern – Threat Modeling & DevSecOps
+- Built a threat modeling workflow using STRIDE and DREAD for a student-built SaaS application with 20+ endpoints and 15 user roles
+- Developed a Python-based tool that generates threat models and visualizes them in a simple dashboard, reducing modeling time from 8 hours to under 45 minutes per service
+- Proposed a logging strategy using Splunk to monitor failed login attempts and API anomalies, which was piloted in a university project with 10,000+ monthly active users
+
+Projects
+SecureCI Pipeline | Python, Docker, Jenkins, Splunk
+- Built a CI/CD pipeline that automatically runs OWASP ZAP scans on every code commit, integrating security alerts into the build status and sending notifications to the team via Splunk
+- Monitored security logs from Docker containers running on a 3-node test cluster, detecting and flagging 3 anomalous access patterns over a 30-day period
+
+CloudGuard | Python, Terraform, AWS, Kubernetes
+- Designed a minimal Kubernetes cluster with automated security checks via AWS IAM policies and Terraform templates, enabling secure deployment of 5 microservices
+- Implemented role-based access control (RBAC) and enforced least privilege in container access, reducing attack surface by 60% in the prototype
+
+Achievements
+Ranked in top 10% for cybersecurity projects in the university’s annual hackathon
+Won the 'Innovative DevSecOps Solution' award at the Bengaluru Student Cybersecurity Summit 2024

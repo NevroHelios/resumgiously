@@ -1,0 +1,40 @@
+user_id: rsyn:0198
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Ahmedabad)
+target: transitioning into ML/AI engineer roles with a focus on scalable backend systems, while remaining open to platform engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/IN, seed 700197
+
+Education
+Indian Institute of Technology Madras, Chennai IN  Jan 2022 – Jun 2026, B.Tech in Computer Science and Engineering, CGPA 3.7/4.0
+
+Technical Skills
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, ECS), Kubernetes (EKS, Helm, pod autoscaling), CI/CD (GitHub Actions), Terraform
+Backend & APIs: Java, Spring Boot, gRPC, REST, Hibernate, Jackson
+Databases: PostgreSQL, MongoDB, Redis
+ML & Data: Python, scikit-learn, Pandas, NumPy, TensorFlow Lite, PyTorch (basic)
+Tools & Practices: Docker, Git, JUnit, ELK stack, Prometheus, Grafana
+
+Experience
+Zyntra Solutions, Ahmedabad IN  Apr 2024 – Present
+Backend Engineer
+- Built a gRPC-based microservice for user session management using Spring Boot and Java, reducing session timeout failures by 40% and improving authentication latency from 380ms to 190ms
+- Deployed and managed 3 microservices on Kubernetes in AWS EKS, achieving 99.5% uptime across 15K+ active users with auto-scaling based on CPU and memory thresholds
+- Integrated Redis for caching frequently accessed user data, cutting database load by 35% and reducing average API response time from 450ms to 210ms
+- Collaborated with frontend teams to implement rate limiting and retry logic, reducing API abuse incidents by 60% over 3 months
+
+Nexora Labs, Ahmedabad IN  Jun 2023 – Aug 2023 (Remote Internship)
+Software Intern
+- Assisted in deploying a Spring Boot service on AWS EC2 that processed real-time sensor data from IoT devices, handling up to 10K events per hour with 99% data delivery success
+- Wrote unit and integration tests using JUnit and Mockito, improving code coverage to 85% and reducing regression bugs by 25%
+
+Projects
+Smart Crop Predictor | Python, TensorFlow, Flask, AWS S3
+- Developed a lightweight ML model to predict crop yields using historical weather and soil data, achieving 89% accuracy on a test set of 10,000 samples; deployed as a REST API that serves predictions in under 300ms
+
+Real-Time Anomaly Detector | Java, gRPC, Kafka, Spring Boot
+- Built a system to detect unusual user behavior in a fintech app using gRPC for low-latency communication between services; processed 50K+ events per day with 95% detection accuracy in early testing
+
+Achievements
+Improved backend response times by 40% through caching and service optimization
+Delivered a scalable ML prototype that can process 10K+ data points per minute with under 500ms latency
+Received internal recognition for clean code and maintainable architecture in a team of 5 engineers

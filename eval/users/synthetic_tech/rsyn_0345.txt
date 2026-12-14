@@ -1,0 +1,37 @@
+user_id: rsyn:0345
+stage: year_3_4   (final year, graduating 2027)
+country: IN   (based in Kolkata)
+target: Big data engineer roles involving ETL pipelines, data warehousing, and real-time processing in cloud environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/IN, seed 700344
+
+Education
+Indian Institute of Technology Kharagpur, Kolkata, IN  May 2022 – May 2027, B.Tech in Computer Science and Engineering, CGPA 3.75
+
+Technical Skills
+Data Engineering: dbt, Airflow, Databricks, AWS Glue, BigQuery, Flink
+Cloud & Infrastructure: AWS (S3, IAM, EC2, Glue), Docker, Kubernetes (basic)
+Data Pipelines: ETL, CDC, batch & streaming pipelines
+Languages: Python, SQL, Scala
+DevOps & CI/CD: GitHub Actions, Terraform (basic)
+
+Experience
+Wipro Technologies, Kolkata, IN  June 2024 – September 2024
+- Built a customer analytics pipeline using AWS Glue and Airflow to extract and transform transactional data from 50+ legacy databases, reducing data ingestion time by 40% and enabling daily reporting for 10 product teams
+- Integrated Flink for real-time event processing of user session data, reducing latency from 30 seconds to under 2 seconds, improving user behavior tracking accuracy by 25%
+- Designed a modular dbt model structure with reusable macros, cutting SQL code duplication by 35% and improving team onboarding time by 20%
+
+ProductLeap, Kolkata, IN  May 2025 – August 2025
+- Developed a scalable data lake architecture in Databricks using Delta Lake to store 10TB+ of user interaction logs, enabling faster query performance and reducing query times from 15 minutes to under 3 minutes
+- Automated daily ETL workflows using Airflow with monitoring and alerting, reducing manual intervention by 60% and improving pipeline reliability to 99.5%
+- Collaborated with product and analytics teams to build a user funnel dashboard in BigQuery, supporting product decisions with a 10-day turnaround on new feature analysis
+
+Projects
+Real-Time Fraud Detection System | Python, Flink, AWS S3, Airflow
+- Built a streaming pipeline processing 500K events per minute from payment gateways using Flink, detecting anomalies in real time with 92% accuracy using statistical thresholds and rule-based models
+
+E-commerce Customer Segmentation Pipeline | dbt, BigQuery, Python, Airflow
+- Processed 20M+ order records monthly from multiple sources into a unified fact table using dbt, enabling segmentation that increased targeted marketing conversion rates by 18%
+
+Achievements
+Ranked top 10% in the university’s Data Engineering Internship Challenge 2024
+Won the campus hackathon on “Real-time Data Processing” in 2025 with a scalable Flink-based solution

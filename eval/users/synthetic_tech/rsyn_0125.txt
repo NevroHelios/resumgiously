@@ -1,0 +1,38 @@
+user_id: rsyn:0125
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Atlanta)
+target: LLM engineer roles focused on fine-tuning and deploying large language models in production environments, particularly with transformer-based architectures and scalable inference pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/US, seed 700124
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+MLOps: Docker, Kubernetes, MLflow, GitLab CI/CD, Prometheus, Grafana
+Deep Learning Frameworks: TensorFlow, PyTorch, Hugging Face Transformers
+Vector Databases: Pinecone, Weaviate, Chroma
+LLM Tools: LoRA, QLoRA, PEFT, Hugging Face Accelerate, Transformers pipeline
+Cloud & Infrastructure: AWS (EC2, S3, SageMaker), GCP (Vertex AI), Terraform
+
+Experience
+NeuralEdge AI, Atlanta, GA  Mar 2024 – Present
+LLM Engineer
+- Built and deployed a fine-tuned Llama-3 8B model using LoRA on a 12-node Kubernetes cluster, achieving 92% accuracy on a domain-specific QA dataset with 10,000+ samples, reducing inference latency by 35% compared to baseline
+- Integrated Hugging Face Transformers with a vector database (Pinecone) to enable context-aware retrieval-augmented generation, improving question-answering relevance by 22% in internal customer support use cases
+- Automated model versioning and monitoring using MLflow and Prometheus, reducing manual drift detection time from 4 hours to under 15 minutes
+- Designed a scalable inference pipeline with AWS SageMaker and TorchServe, supporting 100+ concurrent requests with 99.5% uptime during peak business hours
+
+DataFlow Labs, Remote  Jun 2022 – Feb 2024
+Machine Learning Engineer (Contract)
+- Developed a pipeline for training and serving a multilingual summarization model using TensorFlow and Hugging Face Transformers on 500k+ document samples, achieving 89% BLEU score on test set
+- Implemented a vector database (Chroma) for storing and retrieving document embeddings, reducing retrieval latency from 2.1s to 0.4s in production
+- Collaborated with product team to define evaluation metrics and A/B test performance across three model versions, resulting in a 14% improvement in user engagement
+
+Projects
+FastQA-LLM | Hugging Face Transformers, LoRA, Pinecone, Python
+- Fine-tuned a distilled BERT model for fast QA using LoRA with 20k labeled questions, achieving 87% F1 score and 1.2s average response time on a real-time customer service API
+
+Achievements
+Improved LLM inference throughput by 40% through optimized batch processing and GPU utilization
+Reduced model deployment cycle time from 10 days to 3 days using automated CI/CD and containerization
+First team member to implement end-to-end monitoring for LLMs in production at NeuralEdge AI

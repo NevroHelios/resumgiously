@@ -1,0 +1,34 @@
+user_id: rsyn:0073
+stage: new_grad   (graduated 2026)
+country: US   (based in San Francisco)
+target: QA Automation Engineer roles focusing on end-to-end test automation, CI/CD integration, and mobile app testing
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/new_grad/US, seed 700072
+
+Education
+San Francisco State University, San Francisco, CA  Sep 2023 – May 2026, Bachelor of Science in Computer Science, GPA: 3.67
+
+Technical Skills
+Programming: Java, JavaScript, Python
+Automation Tools: Appium, Cypress, Selenium WebDriver
+CI/CD & DevOps: GitHub Actions, Jenkins, Git
+Mobile Testing: Android, iOS (native and hybrid apps)
+Testing Methodologies: BDD (Gherkin), REST API testing, test data generation
+
+Experience
+TechFlow Labs, San Francisco, CA Remote  Jan 2026 – Present
+- Developed and maintained a mobile test automation framework using Appium and Java, reducing regression test execution time by 40% for a healthcare app with 120+ test cases
+- Integrated Cypress into a web-based dashboard to automate UI testing, decreasing manual test cycle time from 4 hours to 1 hour for 50+ core user flows
+- Set up CI/CD pipelines using GitHub Actions that automatically trigger test runs on every code push, achieving 98% test coverage on both mobile and web components
+
+Capstone Project
+E-Health Portal Automation | Java, Appium, Cypress, REST APIs, Postman
+- Built a modular test suite for a full-stack e-health portal, automating 85% of user journey flows including login, appointment booking, and prescription submission
+- Implemented data-driven testing using CSV files to validate 150+ test cases across 3 mobile platforms and 2 browsers
+- Wrote test scripts in Java using Appium for Android and Cypress for web, achieving 99.2% test pass rate in 100+ test runs
+
+Achievements
+Completed a full-cycle automation project for a health tech startup with zero critical bugs found in production after deployment
+Achieved top 10% in the university’s software testing capstone competition for innovation and test coverage
+
+Background
+Moved from Canada to the U.S. in 2024 for a remote software engineering internship at a fintech startup, which led to a permanent role in testing. This experience sparked a deeper interest in automation and CI/CD integration.

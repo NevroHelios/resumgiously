@@ -1,0 +1,39 @@
+user_id: rsyn:0260
+stage: exp_10_plus   (10+ years of work)
+country: ES   (based in Madrid)
+target: UI engineering roles focused on high-performance, accessible web experiences with strong emphasis on modern frameworks and user-centric design
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_10_plus/ES, seed 700259
+
+Education
+University of Barcelona, Barcelona, ES  Jan 2007 – Jun 2011, Bachelor of Science in Computer Science, with distinction in software systems
+
+Technical Skills
+Web Performance: Lighthouse scores >95, critical render path optimization, bundle size reduction to <150KB, server-side rendering (SSR), caching strategies
+CSS & Frameworks: Tailwind CSS, CSS-in-JS, custom property systems, responsive design, mobile-first, CSS architecture patterns
+Frontend Frameworks: React (hooks, context, server components), Angular (lazy loading, state management), Vue (composition API)
+Testing: Jest, Playwright (end-to-end), Cypress, unit and integration testing coverage >85%, automated regression suite
+Accessibility: WCAG 2.1 AA compliance, a11y audits, screen reader testing, keyboard navigation, semantic HTML, ARIA implementation
+
+Experience
+TechNova Solutions, Senior UI Lead, Madrid, ES Jun 2022 – Present
+- Led redesign of client dashboard for a SaaS platform serving 400K+ users, improving initial load time from 3.8s to 1.2s and reducing bounce rate by 32% through code splitting and image optimization
+- Implemented a global accessibility framework across 12 products, achieving 100% WCAG 2.1 AA compliance and increasing screen reader usage by 45% after user testing
+- Introduced a shared component library built with React and Tailwind, reducing component duplication by 60% and accelerating UI development cycles by 30%
+- Led a migration from Angular 7 to React with SSR, cutting bundle size by 42% and improving SEO rankings by 28%
+
+Luminex Group, Principal Frontend Engineer, Valencia, ES Mar 2018 – May 2022
+- Architected a performance-first user interface for a financial analytics platform with 2M+ monthly active users, achieving sub-1.5s load times even under peak traffic
+- Built a test automation suite using Playwright and Jest that reduced regression bugs by 55% and cut QA cycle time by 40%
+- Led refactoring of legacy Angular monorepo to modular React components, improving team velocity by 35% and reducing build times from 12s to 4s
+
+EcoWeb Spain, Senior Frontend Engineer, Madrid, ES Sep 2013 – Feb 2018
+- Developed a responsive e-commerce UI with Tailwind and React, increasing conversion rates by 18% through improved form accessibility and reduced visual clutter
+
+Projects
+RealTime Dashboard | React, Tailwind, Redux, Playwright
+- Built a real-time analytics dashboard for 10K+ daily users with dynamic data updates, reducing latency from 500ms to 80ms using efficient state management and virtualized lists
+
+Achievements
+Reduced average page load time across 10+ products from 2.9s to under 1.1s over 4 years
+Achieved 100% WCAG 2.1 AA compliance in 3 major product lines
+Led successful migration from Angular to React with zero regression in core functionality

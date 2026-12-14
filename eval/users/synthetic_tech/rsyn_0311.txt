@@ -1,0 +1,39 @@
+user_id: rsyn:0311
+stage: new_grad   (graduated 2026)
+country: CA   (based in Toronto; remote-only market)
+target: full-stack developer roles, remote only, with focus on scalable web applications and modern cloud infrastructure
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/remote, seed 700310
+
+Education
+University of Toronto, Toronto, ON  Sep 2022 – Jun 2026, B.Sc. Computer Science, Cumulative GPA 3.7/4.0
+
+Technical Skills
+Backend: Node.js, Ruby on Rails, Express, GraphQL, REST APIs
+Frontend: Next.js, React, Tailwind CSS, TypeScript
+DevOps & Cloud: AWS (EC2, S3, Lambda, RDS, CloudWatch), Docker, GitHub Actions, CI/CD pipelines
+Databases: PostgreSQL, MongoDB
+Tools: Git, Postman, VS Code, Figma (for UX prototyping)
+
+Experience
+CodeStream Labs, Remote Intern, Jun 2024 – Aug 2024
+- Built a real-time collaboration dashboard using Next.js and Socket.IO, enabling 12 users to edit documents simultaneously with 200ms latency on average
+- Implemented GraphQL queries to reduce API call volume by 35% compared to REST endpoints, improving frontend load time from 1.8s to 1.1s
+- Set up automated testing with GitHub Actions, reducing deployment failures by 50% in the first month
+
+Thesis Project, University of Toronto, Sep 2025 – Dec 2025
+- Designed and deployed a student feedback system using Node.js and PostgreSQL, allowing 500+ students to submit and filter feedback with 99.2% uptime during peak usage hours
+- Integrated AWS S3 for storing media uploads, reducing server costs by 40% through optimized storage tiering and lifecycle policies
+
+Projects
+TaskFlow | Node.js, React, PostgreSQL, AWS Lambda
+- Developed a task management app with real-time updates using WebSockets, supporting 500+ concurrent users during peak load tests
+- Implemented role-based access control (RBAC) with JWT authentication, reducing unauthorized access incidents by 100% in testing
+
+CloudSync | Next.js, Ruby on Rails, AWS EC2, Docker
+- Built a file synchronization tool connecting local drives to cloud storage, enabling 10+ users to sync files across devices with 95% success rate in 24-hour tests
+- Containerized the backend with Docker and deployed to AWS EC2, cutting deployment time from 45 minutes to 12 minutes
+
+Achievements
+Successfully completed a capstone project with a 94% satisfaction rating from faculty reviewers
+Ranked in top 10% of computer science students in university’s annual full-stack challenge
+Achieved 100% test coverage for core features in thesis project using Jest and Cypress

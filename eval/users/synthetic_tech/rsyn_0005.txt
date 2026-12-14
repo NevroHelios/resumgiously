@@ -1,0 +1,39 @@
+user_id: rsyn:0005
+stage: new_grad   (graduated 2026)
+country: US   (based in Atlanta)
+target: Infrastructure Engineer roles, preferably remote or hybrid, focusing on cloud platforms and containerized systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/new_grad/US, seed 700004
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2023 – May 2026, B.S. Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, AWS (basic)
+Containers & Orchestration: Kubernetes, Docker, Helm
+Networking: TCP/IP, VLANs, load balancing, DNS, firewalls
+Serverless: Cloud Functions, Cloud Run, API Gateway
+Scripting & Automation: Bash, Python, Ansible, Terraform
+DevOps Tools: Git, CI/CD pipelines, Prometheus, Grafana
+
+Experience
+CodeBridge Labs, Remote Intern, Remote, Jan 2025 – Apr 2025
+- Deployed a microservices-based task scheduler using Kubernetes on GCP, reducing deployment time from 45 minutes to 12 minutes through optimized pod scheduling and auto-scaling
+- Configured a load balancer with health checks to handle 500+ concurrent requests during peak hours, improving system uptime to 99.9%
+- Automated infrastructure provisioning using Terraform, cutting manual setup time by 60% for new developer environments
+
+UrbanFlow Solutions, Capstone Project, Remote, May 2025 – Aug 2025
+- Built a scalable serverless weather monitoring API using Cloud Functions and Cloud Storage, processing 12,000+ daily requests with <100ms latency
+- Designed a network topology with redundant subnets and security groups to support a distributed team of 10 remote developers, improving network reliability by 30%
+- Implemented monitoring with Prometheus and Grafana to track CPU, memory, and request latency, achieving 95% detection rate of performance anomalies
+
+Projects
+CloudOps Playground | Kubernetes, GCP, Terraform, Docker
+- Set up a multi-node Kubernetes cluster with 3 worker nodes and 1 control plane on GCP, achieving 100% node availability during 10-hour stress tests
+- Automated deployment and rollback workflows using Helm charts and GitOps, reducing manual intervention by 80%
+
+- Deployed a serverless image-processing pipeline using Cloud Run and Cloud Storage, processing 500 images per hour with <500ms average processing time
+
+Achievements
+Completed a capstone project with full CI/CD pipeline from code to production
+Ranked top 10% in university’s cloud infrastructure hackathon
+Received teaching assistant role in a networking lab course for undergraduates

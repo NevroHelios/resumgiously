@@ -1,0 +1,37 @@
+user_id: rsyn:0191
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Raleigh)
+target: AI engineer or data scientist roles focused on building scalable AI systems, with a strong interest in agent-based workflows and real-world data pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/year_3_4/US, seed 700190
+
+Education
+North Carolina State University, Raleigh, NC  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+ML & Modeling: PyTorch, scikit-learn, XGBoost, TensorFlow, MLflow
+AI Frameworks: LangChain, LangGraph, OpenAI API, Hugging Face Transformers
+Model Serving & Deployment: ONNX, FastAPI, Docker, Kubernetes (basic)
+Tooling & Automation: Git, GitHub Actions, Jupyter, Pandas, NumPy
+Systems & DevOps: Docker, AWS S3, GCP Cloud Storage, CI/CD pipelines
+
+Experience
+RaleighAI Labs, AI Research Intern, Raleigh, NC  Jan 2026 – Jun 2026
+- Built a tool-calling agent using LangGraph to automate document summarization workflows for 50+ legal case files, reducing manual review time by 40%
+- Integrated ONNX models into a FastAPI microservice, enabling inference at 120ms average latency across 100 concurrent requests
+- Tracked model performance and experiment parameters using MLflow, logging over 200 runs with clear metric drift detection
+
+Freelance AI Developer, Remote  Sep 2024 – Dec 2025
+- Developed a personalized news recommendation agent using LangChain and vector databases (FAISS), delivering 150+ daily user sessions with 72% user retention over 3 weeks
+- Created a data pipeline in Python to clean and normalize 2.5M weather records, reducing preprocessing time by 60% and enabling faster model training cycles
+
+Projects
+SmartAgent Hub | LangChain, LangGraph, ONNX, MLflow, PostgreSQL
+- Designed a modular agent system that uses tool calling to perform tasks like booking flights, checking weather, and generating travel itineraries, with 90% success rate in completing complex user requests
+- Used MLflow to track hyperparameter experiments across 12 different agent configurations, identifying a 15% improvement in task completion accuracy
+
+DataFlow Pipeline | PyTorch, Pandas, MLflow, AWS S3
+- Built a scalable data processing pipeline that ingests, cleans, and labels 10M+ user interaction logs from a mobile app, reducing data noise by 35% and enabling a new user segmentation model
+
+Achievements
+Selected for NC State’s AI Innovation Fellowship in Fall 2025
+Received top score in the 2025 AI for Sustainability Hackathon (Raleigh)

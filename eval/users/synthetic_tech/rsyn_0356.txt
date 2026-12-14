@@ -1,0 +1,35 @@
+user_id: rsyn:0356
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Denver)
+target: mobile-first software roles with focus on offline-first architectures and cross-platform development, especially in apps handling real-time data in low-connectivity environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_2_5/US, seed 700355
+
+Education
+University of Colorado Boulder, Boulder 2020 – 2022, PhD in Computer Science, GPA 3.6
+
+Technical Skills
+Mobile Development: SwiftUI, React Native, Android, iOS, Kotlin, Swift
+Offline Data: Fetched, Realm, SQLite, conflict resolution strategies, sync with local-first models
+State & Architecture: Redux, Combine, React Navigation, MVVM
+Testing & CI: XCTest, JUnit, Detox, GitHub Actions
+Tools: Git, Firebase, AWS Amplify, Xcode, Android Studio, Figma
+
+Experience
+UrbanSync Inc., Senior Mobile Engineer, Denver 2023 – Present
+- Built an offline-first ride-sharing app using React Native with React Query and Realm, enabling users to book rides with full sync when connectivity returns; reduced app crashes by 40% in field testing and improved session retention by 18% in users with intermittent connectivity
+- Implemented a conflict resolution engine for trip data in offline mode, handling up to 500 concurrent edits per user, reducing sync errors by 65% and cutting backend load by 22% during peak hours
+- Led migration of 200+ existing iOS features to SwiftUI, cutting UI development time by 30% and improving app stability in edge cases like device rotation and low-memory states
+
+DataPath Labs, Mobile Engineer, Denver 2021 – 2023
+- Developed a health tracking app using Swift and Combine that stored daily vitals locally and synced only when the device was online; achieved 92% sync accuracy over 3 months and reduced data transmission by 70% compared to the previous cloud-only model
+- Designed a data schema with versioned events to support backward compatibility across app versions; enabled smooth rollouts of 4 major updates with no data loss
+- Collaborated with backend team to implement an incremental sync strategy using delta encoding, reducing network usage by 35% in low-bandwidth scenarios
+
+Projects
+OfflineExplorer | SwiftUI, Realm, Combine
+- Created a field data collection app for environmental scientists that allows users to capture sensor readings and images offline, syncing only when returning to network; successfully used in 3 field studies with 100+ users and 100% data integrity retention
+
+Achievements
+Reduced data sync latency by 40% in production by optimizing local caching policies
+Achieved 99.3% device uptime in testing under 3G or no connectivity conditions
+First PhD student in CS at CU Boulder to transition into a full-time mobile engineering role after two years

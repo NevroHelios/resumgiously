@@ -1,0 +1,32 @@
+user_id: rsyn:0130
+stage: new_grad   (graduated 2026)
+country: US   (based in Raleigh)
+target: Full-time Big Data Engineer roles focused on building scalable data pipelines and analytics platforms in cloud environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/US, seed 700129
+
+Education
+North Carolina State University, Raleigh, NC  May 2024 – Expected May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud & Platforms: AWS Glue, AWS S3, AWS Lambda, Google Cloud BigQuery, Databricks
+Data Processing: SQL, PySpark, Pandas, Apache Airflow
+Data Engineering Tools: AWS Glue ETL, Databricks notebooks, Airflow DAGs, JSON schema validation
+Data Modeling: Star schema, dimensional modeling, data lineage
+DevOps & CI/CD: GitHub Actions, Docker, basic CI/CD pipelines
+
+Experience
+Raleigh Analytics Inc., Data Pipeline Intern, Raleigh, NC May 2025 – Aug 2025
+- Built a daily ETL pipeline using AWS Glue and Airflow to process 150GB of customer transaction logs from S3, reducing data ingestion time by 40% compared to the legacy script
+- Designed a schema migration process using SQL and Databricks to standardize customer data across multiple tables, improving query performance by 30% for reporting dashboards
+- Automated nightly data validation checks using Airflow with error alerts via Slack, reducing manual oversight and catching 95% of data quality issues early
+- Collaborated with the analytics team to create a metadata catalog in Databricks, improving data discovery time by 50% for new team members
+
+Projects
+Student Performance Analytics Platform | SQL, Python, Databricks, Airflow
+- Developed a pipeline that ingests 200GB of academic records annually from CSV files, cleans them using PySpark, and loads them into BigQuery for analysis
+- Built a scheduled Airflow DAG to run daily data validation and generate performance reports, reducing report generation time from 2 hours to 15 minutes
+- Created a dashboard in Databricks to visualize student performance trends, enabling department heads to identify at-risk students with 90% accuracy based on historical data
+
+Achievements
+Completed a capstone project on scalable data pipeline design with real-world data from a university’s student records system
+Recognized with the university’s Outstanding Technical Project Award for innovative data engineering solutions in a student-led initiative

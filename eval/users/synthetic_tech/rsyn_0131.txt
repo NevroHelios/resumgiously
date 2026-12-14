@@ -1,0 +1,36 @@
+user_id: rsyn:0131
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Raleigh)
+target: Android developer roles focusing on scalable, performance-optimized apps with strong CI/CD pipelines and cloud backend integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/exp_2_5/US, seed 700130
+
+Education
+North Carolina State University, Raleigh NC  Sep 2020 – May 2024, Bachelor of Science in Computer Science, GPA: 3.65
+
+Technical Skills
+Mobile Development: Kotlin, Swift, SwiftUI, Jetpack Compose
+Cloud & Backend: Firebase (Authentication, Firestore, Cloud Functions, Crashlytics), AWS S3 (for asset storage)
+DevOps & CI/CD: GitHub Actions, GitLab CI, Android Studio, Gradle, App Bundle optimization
+Testing & Quality: Espresso, JUnit, Mockito, Test Coverage > 85%
+Tools: Android Studio, Xcode, Firebase CLI, Figma (for UI prototyping)
+
+Experience
+MobileWave Inc., Senior Android Engineer, Raleigh, NC  Jan 2024 – Present
+- Led migration of 3 legacy Android apps to modern Kotlin with Jetpack Architecture Components, reducing crash rate by 40% and improving app start time from 4.2s to 1.8s
+- Built and maintained a cross-platform CI pipeline using GitHub Actions that automatically runs unit, UI, and performance tests on every commit, cutting deployment time by 35% and reducing post-release bugs by 25%
+- Implemented Firebase Cloud Messaging with backoff logic for push notifications, increasing user engagement by 18% over 6 months in the retail app
+- Reduced app bundle size from 38MB to 24MB via code splitting, ProGuard optimization, and resource deduplication, improving download success rates by 12%
+
+RapidFlow Solutions, Android Developer, Cary, NC  Jun 2022 – Dec 2023
+- Developed a task management app with offline-first capabilities using Room and Firebase Firestore, supporting 50K+ active users with <2% data loss during network outages
+- Integrated Firebase Analytics to track user behavior, identifying 3 key drop-off points that led to a 15% improvement in onboarding completion rate
+- Collaborated with UX team to build a reusable UI component library in Jetpack Compose, reducing component development time by 30% across 10+ screens
+
+Projects
+TaskFlow Dashboard | Kotlin, Jetpack Compose, Firebase, Retrofit
+- Built a real-time task tracking interface with drag-and-drop reordering and offline sync, supporting 500+ daily active users with sub-100ms response times
+
+Achievements
+Reduced Android app crash rate by 40% through proactive error monitoring and code improvements
+Automated 80% of Android build and test workflows using GitHub Actions and Gradle scripts
+Recognized as “Top Contributor” in internal innovation challenge for optimizing app performance and user experience

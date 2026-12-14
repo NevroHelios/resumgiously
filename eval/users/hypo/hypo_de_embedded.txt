@@ -1,0 +1,29 @@
+user_id: hypo:de_embedded
+stage: exp_2_5   (4 years of work)
+country: DE   (based in Munich)
+target: Embedded software engineer roles (C/C++, automotive, AUTOSAR, embedded Linux)
+source: hypothetical applicant (not a real person), written 2026-12-08 for matcher evaluation. Pronouns they/them.
+
+Education
+Technische Universität München, Munich, 2020 – 2022, Master of Science in Electrical Engineering and Information Technology
+Hochschule München, Munich, 2016 – 2020, Bachelor of Engineering in Electrical Engineering
+
+Technical Skills
+Embedded: C, C++, embedded C, AUTOSAR Classic, RTOS, FreeRTOS, microcontrollers (Infineon AURIX, NXP S32K, STM32), CAN, LIN, Ethernet, UDS diagnostics, bootloaders
+Tools: Vector CANoe, CANalyzer, DaVinci Configurator, Lauterbach TRACE32, Git, Jenkins, Python, MISRA C, Polyspace
+Standards: ISO 26262 (functional safety), ASPICE
+Languages spoken: German (native), English (C1)
+
+Experience
+Automotive Tier-1 supplier, Embedded Software Engineer, Munich, Jan 2023 – Present
+- Develop AUTOSAR Classic basic software and application SWCs in C for a brake control ECU on Infineon AURIX, ASIL-D under ISO 26262
+- Configure the communication stack (CAN, CAN FD, LIN) and UDS diagnostics with Vector DaVinci Configurator; debug with Lauterbach TRACE32 and CANoe
+- Write MISRA C compliant code, unit tests on target and HIL tests; work in an ASPICE level 2 process
+Engineering services company, Embedded Software Developer, Munich, Oct 2022 – Dec 2022
+- Ported a FreeRTOS-based sensor firmware in C to NXP S32K microcontrollers and wrote a CAN bootloader
+Automotive OEM, Working Student, Embedded Systems, Munich, Apr 2021 – Sep 2022
+- Wrote Python test scripts for ECU validation in CANoe and embedded C drivers for an STM32 prototype board
+
+Projects
+Embedded Linux sensor gateway | C++, Yocto, embedded Linux, MQTT
+- Built a Yocto image and C++ service on a Raspberry Pi CM4 that forwards CAN data to MQTT

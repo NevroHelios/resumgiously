@@ -1,0 +1,23 @@
+user_id: hypo:gb_mgmt_consultant
+stage: exp_2_5   (4 years of full-time work)
+country: GB   (based in London)
+target: Management consulting / strategy consultant roles, or strategy & transformation roles in industry; London or hybrid
+source: hypothetical applicant written by hand for role-graph evaluation, not a real person (they/them). Kept outside eval/users/hypo so the onboarding and golden-set runs do not pick it up.
+
+Education
+London School of Economics, London, 2017 – 2021, BSc in Economics
+
+Skills
+Consulting: problem structuring, business cases, operating model design, due diligence, stakeholder management, workshop facilitation
+Analysis: financial modelling, market sizing, Excel, PowerPoint, SQL basics, Tableau
+Change: transformation programmes, process improvement, change management
+
+Experience
+Halden & Rowe Consulting, Consultant, Strategy & Transformation, London, Sep 2023 – Present
+- Led the operating-model workstream of a cost transformation for a FTSE 250 retailer; £14M run-rate savings identified
+- Built the commercial due-diligence model for a private-equity buyer of a logistics software firm
+- Ran weekly steering committees with client directors
+
+Halden & Rowe Consulting, Business Analyst, London, Sep 2021 – Aug 2023
+- Market sizing and customer research for a bank entering SME lending; synthesised 40 interviews into the go / no-go case
+- Process mapping and benefits tracking for a public-sector digital transformation programme

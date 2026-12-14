@@ -1,0 +1,37 @@
+user_id: rsyn:0029
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in San Francisco)
+target: moving into data scientist roles with a focus on real-world NLP and retrieval systems, while remaining open to applied scientist positions in scalable AI applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/US, seed 700028
+
+Education
+Stanford University, Stanford, CA  Sep 2008 – Jun 2012, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Machine Learning: NLP, deep learning, supervised/unsupervised learning, latent topic modeling, prompt engineering
+MLOps & Pipelines: MLflow, Docker, Kubernetes, Airflow, CI/CD, feature stores, model registry, A/B testing
+Vector Databases: Pinecone, Weaviate, Chroma, FAISS, hybrid search, relevance ranking, retrieval-augmented generation
+Languages: Python, Scala, SQL, Bash
+Data & Infrastructure: Spark, Hadoop, AWS (S3, EC2, SageMaker), GCP (Vertex AI), PostgreSQL, Redis
+
+Experience
+Omnivore AI, Principal ML Engineer, San Francisco, CA Sep 2022 – Present
+- Led design and deployment of a production-scale vector search system for customer support queries, serving 2.8M monthly user interactions; reduced response time by 45% and improved first-contact resolution rate from 68% to 83% using hybrid retrieval with dense and keyword matching.
+- Built a model registry and pipeline in MLflow that tracks 12+ versions of fine-tuned LLMs, enabling rollback and performance drift detection; reduced model drift incidents by 60% and improved model performance consistency across 8 deployment environments.
+- Integrated retrieval-augmented generation (RAG) into a customer service chatbot, increasing user satisfaction scores by 22% (from 3.4 to 4.1 on a 5-point scale) and cutting hallucination rates by 37%.
+
+ScaleAI, Senior ML Engineer, San Francisco, CA Mar 2018 – Aug 2022
+- Designed and implemented a document embedding pipeline using sentence-transformers and FAISS, indexing 12M+ internal documents; reduced search latency from 800ms to 180ms at scale.
+- Automated model evaluation using MLflow and custom metrics; improved model accuracy by 11% across 5 NLP tasks through systematic hyperparameter tuning and active learning.
+
+Nexa Labs, Lead ML Engineer, San Jose, CA Jun 2014 – Feb 2018
+- Developed a topic modeling system using Latent Dirichlet Allocation and BERT-based embeddings for product categorization; reduced manual tagging effort by 40% and increased category accuracy from 72% to 89%.
+
+Projects
+Customer Intent Analyzer | Python, spaCy, MLflow, Pinecone, PostgreSQL
+- Built a real-time intent classification system for customer service tickets using fine-tuned BERT models and dynamic rule-based fallbacks; achieved 94% accuracy on test set and processed 50K+ tickets monthly with <200ms latency.
+
+Achievements
+Reduced model deployment time from days to under 4 hours in production environment
+First to integrate real-time feedback loops into a vector search system at scale
+Recognized as “Top 10 Innovator in ML Systems” by ML Engineering Conference 2023

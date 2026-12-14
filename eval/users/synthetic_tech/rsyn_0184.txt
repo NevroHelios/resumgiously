@@ -1,0 +1,32 @@
+user_id: rsyn:0184
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Raleigh)
+target: DevOps Engineer roles with remote or hybrid options, focusing on cloud infrastructure, CI/CD pipelines, and automation in scalable environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_0_2/US, seed 700183
+
+Education
+North Carolina State University, Raleigh NC  May 2022 – May 2024, Bachelor of Science in Computer Science, GPA 3.6
+
+Technical Skills
+Cloud Platforms: AWS, Google Cloud Platform, GCP
+Infrastructure as Code: Terraform, Helm
+CI/CD Tools: GitHub Actions, GitLab CI, Jenkins
+Scripting & Automation: Bash, Python (basic), Shell scripting
+Networking & Systems: Docker, Kubernetes (EKS), DNS, basic monitoring (Prometheus, Grafana)
+Version Control: Git, Git branching strategies
+
+Experience
+ScaleUp Labs, Remote DevOps Associate, Raleigh NC  Jul 2024 – Present
+- Automated deployment pipeline for a customer-facing SaaS product using GitHub Actions, reducing deployment time from 45 minutes to 12 minutes and improving release frequency from once per week to twice per week
+- Built and maintained Terraform modules for AWS EC2, RDS, and S3 configurations, enabling consistent environment setup across dev, staging, and production with 95% configuration accuracy and 100% reproducibility
+- Configured Helm charts for Kubernetes deployments on EKS, reducing manual cluster setup efforts by 70% and standardizing app deployments across microservices
+- Set up basic monitoring and alerting using Prometheus and Grafana for a payment processing microservice, reducing incident response time by 30% and increasing system visibility
+
+Startup Project: HealthSync, Remote DevOps Intern, Raleigh NC  Jan 2023 – Jun 2023
+- Created a CI/CD pipeline with Jenkins to automate testing and deployment of a mobile health app backend, reducing manual testing steps by 60% and cutting deployment failures from 15% to 3%
+- Wrote Bash scripts to automate log rotation, server health checks, and backup tasks on AWS EC2 instances, cutting maintenance hours by 10 hours per month
+- Implemented a simple Terraform setup for a staging environment with AWS S3, EC2, and RDS, enabling the team to spin up environments in under 5 minutes
+
+Achievements
+Successfully deployed a fully automated CI/CD workflow for a product with 100% test coverage and zero deployment outages in the first 3 months
+Reduced infrastructure provisioning time from 2 hours to under 15 minutes using modular Terraform and Helm configurations

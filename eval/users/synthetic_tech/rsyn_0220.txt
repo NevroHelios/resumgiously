@@ -1,0 +1,38 @@
+user_id: rsyn:0220
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: DevOps or SRE roles with a focus on cloud infrastructure, or cloud engineer positions with strong emphasis on automation and cost optimization
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona cloud_platform/year_3_4/US, seed 700219
+
+Education
+New York University, New York, NY  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, Amazon Web Services, Azure (basic exposure)
+Containerization & Orchestration: Kubernetes, Docker, Helm
+Scripting & Automation: Python, Bash, Terraform
+Serverless: AWS Lambda, Cloud Functions, API Gateway
+Monitoring & Observability: Prometheus, Grafana, CloudWatch
+Infrastructure as Code: Terraform, CloudFormation
+Cost Optimization: GCP Cost Management, AWS Trusted Advisor, spot instance utilization
+
+Experience
+CloudScale Inc., Remote Intern, Nov 2025 – Dec 2025
+- Automated deployment pipeline for 5 microservices using Kubernetes and Helm, reducing deployment time from 45 minutes to 12 minutes
+- Improved GCP instance utilization by 28% through right-sizing and spot instance adoption for non-critical workloads
+- Configured monitoring with Prometheus and Grafana to track CPU, memory, and network usage across 3 production pods, achieving 99.2% uptime during the internship
+
+Project
+AutoScale-Cloud | GCP, Kubernetes, Python, Terraform
+- Built a serverless-based auto-scaling system using GCP’s Compute Engine and Cloud Run that scales based on real-time HTTP request load, handling up to 10,000 concurrent requests per minute during peak hours
+- Implemented cost-saving measures by using preemptible VMs and auto-termination policies, reducing monthly cloud spend by 35% without impacting service SLA
+- Deployed and managed a Kubernetes cluster with 12 nodes across 3 zones, with automatic scaling triggered by CPU utilization above 70%
+
+Project
+DevOps Pipeline for Campus App | AWS, GitHub Actions, ECS, Docker
+- Developed a CI/CD pipeline using GitHub Actions that automatically builds, tests, and deploys a student portal app to AWS ECS, cutting release cycle from days to under 30 minutes
+- Integrated AWS CloudWatch for logging and alerting, reducing incident response time by 40% during testing phases
+
+Achievements
+Ranked top 10% in university’s cloud computing capstone competition
+Won a hackathon at NYU’s TechFest 2025 for best cost-optimized infrastructure solution

@@ -1,0 +1,31 @@
+user_id: rsyn:0058
+stage: year_1   (1st-2nd year student)
+country: CA   (based in Toronto; remote-only market)
+target: remote data engineer roles focused on building scalable data pipelines and analytics systems using cloud tools and Python
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_1/remote, seed 700057
+
+Education
+University of Toronto, Toronto, ON  Sep 2022 – May 2026, B.Sc. Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Cloud & Data Platforms: AWS Glue, Amazon S3, AWS Lambda, Databricks, Apache Flink
+Languages: Python, SQL, Bash
+Data Processing & Tools: Pandas, PySpark, Apache Airflow (basic), Git
+Data Modeling: Star schema, ETL workflows, schema design
+
+Experience
+Toronto Data Labs, Remote Intern, Dec 2024 – Jan 2025
+- Built a daily ETL pipeline using AWS Glue and Python to extract customer transaction data from a legacy CSV system and load it into a Databricks Delta table, reducing data processing time by 40% compared to manual processes
+- Designed a simple schema for customer order events using a star model, improving query performance by 25% for reporting dashboards used by marketing teams
+
+Projects
+City Mobility Data Pipeline | Python, SQL, AWS Glue, Databricks
+- Developed a pipeline that ingests real-time public transit data from Toronto’s Transit API using Python and AWS Lambda, storing it in S3 and processing it in Databricks with PySpark to generate daily ridership summaries used by city planners
+- Automated daily data refresh using a simple Airflow DAG, reducing human intervention and ensuring data freshness within 15 minutes of new data arrival
+
+Urban Analytics Challenge Team, Toronto, Mar 2024 – Jun 2024
+- Collaborated in a 3-week hackathon to build a predictive model for bike rental demand using historical data from a local bike-sharing service; used Flink to simulate real-time data flows and evaluated model accuracy at 82% on test data
+
+Achievements
+Top 10% in University of Toronto’s Data Engineering Mini-Project Course
+Recognized with a campus innovation award for the most practical data pipeline in a student hackathon

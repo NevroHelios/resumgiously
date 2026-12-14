@@ -1,0 +1,39 @@
+user_id: rsyn:0264
+stage: new_grad   (graduated 2026)
+country: US   (based in New York)
+target: Product engineer roles focused on building user-facing features with backend APIs, working in agile teams, and shipping features with measurable impact
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/US, seed 700263
+
+Education
+New York University, New York, NY  Sep 2023 – May 2026, Bachelor of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Frontend: React, TypeScript, Redux, Tailwind CSS
+Backend: Node.js, Express, Python (Django, Flask), PHP (Laravel), GraphQL
+DevOps & Infrastructure: Docker, GitHub Actions, AWS (S3, EC2), PostgreSQL
+Databases: MongoDB, MySQL, Redis
+Tools: Git, Jira, Figma, Postman, REST APIs, Webpack
+
+Experience
+CodeFlow Labs, Product Intern, Remote, Jan 2025 – May 2025
+- Built a real-time task management dashboard using React and GraphQL, reducing feature load time by 35% through query optimization and caching with Redis
+- Integrated user authentication using Laravel Passport and JWT, improving login success rate from 78% to 94% in beta testing
+- Collaborated with UX designers to prototype a new onboarding flow, resulting in a 20% reduction in user drop-off during first session
+
+Capstone Project, NYU, Spring 2026
+- Designed and deployed a microservice-based event booking platform using React (frontend), Node.js (backend), and Dockerized services on AWS EC2
+- Implemented GraphQL queries to serve dynamic event data, cutting API response time from 800ms to 230ms under peak load (100 concurrent users)
+- Used Python scripts to automate data validation and sent emails via SMTP, reducing manual errors by 40% in test phase
+
+Personal Projects
+TaskSync App | React, Node.js, PostgreSQL, Express, GraphQL
+- Developed a team task tracker with drag-and-drop interface and real-time sync, supporting 20+ users in local testing with zero downtime
+- Integrated calendar sync via Google Calendar API, enabling users to view tasks in their calendar, increasing task visibility by 50% in usability tests
+
+Open Source Contribution
+- Contributed to a public React component library by fixing accessibility issues in 3 components, improving WCAG 2.1 compliance score from 75% to 90%
+
+Achievements
+Ranked top 5% in NYU’s software engineering capstone competition for innovation and scalability
+First-time contributor to an open-source React library with 100+ downloads/month within 3 months of contribution
+Received Dean’s List twice during undergraduate studies

@@ -1,0 +1,38 @@
+user_id: rsyn:0194
+stage: year_3_4   (final year, graduating 2027)
+country: PH   (based in Manila; remote-only market)
+target: remote ML/AI or platform engineering roles with a focus on scalable backend systems and real-world data pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/remote, seed 700193
+
+Education
+Ateneo de Manila University, Quezon City, Philippines – January 2022 – Expected June 2027, Bachelor of Science in Computer Science, GPA: 3.65
+
+Technical Skills
+Programming: Python, Go, SQL, Bash
+Backend & APIs: FastAPI, Flask, REST, gRPC
+Data & Streaming: Apache Kafka, Pandas, NumPy, PySpark
+Cloud & DevOps: AWS (S3, Lambda, EC2), Docker, GitHub Actions
+ML & AI: Scikit-learn, TensorFlow, PyTorch, Pandas, Jupyter
+
+Experience
+PharmaStream Analytics, Remote – May 2024 – Present
+- Built a real-time drug interaction monitoring system using Kafka to stream patient ingestion data from 50+ hospital APIs, reducing latency from 4.2s to under 1.1s via message batching and consumer parallelism
+- Implemented FastAPI microservices to serve structured and unstructured medical data to internal research teams, improving data retrieval speed by 60% and enabling 20+ daily queries per researcher
+- Designed a logging pipeline in Go to capture and filter errors from backend services, cutting down incident response time by 35% through automated alerting and error classification
+
+OpenSource Contributions
+- Contributed 3 pull requests to the open-source Kafka consumer library kafka-python, improving error handling for network timeouts in high-latency environments
+- Fixed a memory leak in a PyTorch data loader used in a local AI training benchmark, reducing GPU memory usage by 18% during batch processing
+
+Projects
+Real-Time Sentiment Tracker | Python, FastAPI, Kafka, Pandas
+- Developed a sentiment analysis pipeline that ingests social media data from 10,000+ daily posts via Twitter API, processes them using a lightweight LSTM model, and publishes sentiment scores in real time to a Kafka topic
+- Achieved 92% accuracy on a test set of 10,000 labeled posts and reduced processing time by 40% through batching and vectorization optimizations
+
+AI-Powered Plant Disease Detector | Python, TensorFlow, Flask, OpenCV
+- Built a mobile-friendly model trained on 25,000 labeled images of rice plants from Philippine farms, achieving 89% accuracy in detecting early-stage leaf diseases
+- Deployed the model via a Flask API with image preprocessing to reduce false positives by 22% compared to baseline models
+
+Achievements
+Ranked in top 10% of students in university’s Data Engineering Capstone competition
+First student from Ateneo to contribute to the Kafka Python community in 2024

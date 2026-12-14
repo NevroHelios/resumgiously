@@ -1,0 +1,33 @@
+user_id: rsyn:0180
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Atlanta)
+target: looking to transition into data scientist roles with a focus on NLP and natural language understanding, while remaining open to computer vision engineering opportunities
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_0_2/US, seed 700179
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+MLOps: MLflow, Docker, GitHub Actions, Kubernetes (basic), AWS S3, EC2
+NLP: TensorFlow, Hugging Face Transformers, BERT, spaCy, text preprocessing, evaluation metrics (F1, precision, recall)
+Deep Learning Frameworks: TensorFlow, PyTorch (basic), ONNX
+Data & Tools: Pandas, NumPy, Scikit-learn, Jupyter, Git, SQL
+Cloud & DevOps: AWS (S3, EC2, Lambda), basic CI/CD pipelines
+
+Experience
+NeuralEdge, Atlanta, GA  Jan 2025 – Present
+Junior ML Engineer
+- Built and deployed a pipeline using MLflow and Docker to track and version a BERT-based sentiment analysis model for customer support tickets, reducing model drift detection time by 40% and improving label accuracy from 78% to 89% on test data
+- Containerized a TensorFlow model using ONNX for inference optimization, reducing latency by 22% in production serving on AWS EC2 instances with 10k+ daily requests
+- Automated model retraining using GitHub Actions triggered by data freshness, cutting retraining time from 4 hours to 15 minutes and reducing manual oversight by 60%
+- Collaborated with data engineers to define data schema and quality checks for training datasets, improving dataset consistency and reducing label errors by 15%
+
+Project: Resume Analyzer | TensorFlow, Hugging Face, PyTorch, LangChain
+- Developed a transformer-based model to extract key skills and experiences from resumes using BERT and custom fine-tuning on 10,000+ anonymized resumes, achieving 85% F1 score on skill extraction and 91% precision for job title matching
+
+Project: Visual Defect Detection for Manufacturing | PyTorch, OpenCV, ONNX
+- Trained a CNN model on 50k labeled images of product surfaces, achieving 92% accuracy in detecting surface defects; exported model to ONNX for edge deployment on Raspberry Pi-based inspection units
+
+Achievements
+Successfully deployed first full MLOps pipeline in a startup environment with zero downtime during model rollout
+Improved model inference speed by 20% through ONNX optimization in a production workload with high-throughput demands

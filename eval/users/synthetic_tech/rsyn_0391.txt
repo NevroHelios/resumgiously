@@ -1,0 +1,39 @@
+user_id: rsyn:0391
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Atlanta)
+target: backend engineer roles, preferably remote or hybrid, focusing on scalable systems built with cloud and microservices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700390
+
+Education
+Georgia Tech, Atlanta, GA  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud & DevOps: AWS (EC2, S3, RDS, Lambda, CloudWatch), Docker, Kubernetes (basic), CI/CD (GitHub Actions)
+Languages: Python (Django), Go, JavaScript (Node.js)
+Databases: PostgreSQL, Redis, MongoDB
+Architecture: Microservices, REST APIs, event-driven design, API gateways
+Tools: Git, Postman, Terraform, Swagger
+
+Experience
+Innovatech Solutions, Remote Intern, Dec 2024 – Jan 2025
+- Built a user session management service in Go using Redis for caching, reducing login latency by 40% and handling 10k+ concurrent sessions during peak hours
+- Designed and deployed a Django-based API for internal inventory tracking, serving 500+ requests per minute with 99.5% uptime over 3 weeks
+- Containerized the service using Docker and deployed it on AWS EC2 with auto-scaling, cutting infrastructure costs by 15% compared to manual scaling
+
+UrbanSync, Remote Intern, Jun 2024 – Aug 2024
+- Developed a real-time notification microservice in Python (Django) that used Redis pub/sub to deliver alerts to 10k+ users with <200ms latency
+- Integrated AWS S3 and DynamoDB to store and serve user-generated event data, improving data retrieval speed by 35%
+- Implemented logging and monitoring with CloudWatch, reducing incident response time from 45 minutes to 15 minutes
+
+Projects
+E-Commerce Order Tracking System | Django, PostgreSQL, Redis, AWS S3
+- Built a scalable order processing pipeline that tracks shipments in real time, processing up to 500 orders per hour with 98% success rate
+- Used Redis to cache order status, reducing database load by 60% and enabling sub-second response times during high-volume events
+
+Go-Based API Gateway | Go, Docker, AWS API Gateway
+- Created a lightweight gateway to route requests between microservices, handling 1k+ concurrent requests with consistent 100ms response time
+- Implemented rate limiting and logging using Go middleware, preventing abuse during peak traffic
+
+Achievements
+Selected for Georgia Tech’s Summer Innovation Fellowship 2024
+Recognized as top student in cloud computing lab, Fall 2024

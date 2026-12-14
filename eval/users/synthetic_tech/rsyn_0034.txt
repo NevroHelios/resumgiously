@@ -1,0 +1,37 @@
+user_id: rsyn:0034
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: iOS engineer roles focused on building scalable mobile apps with clean architecture and real-time features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/year_3_4/US, seed 700033
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+iOS Development: Swift, SwiftUI, UIKit, Jetpack Compose, iOS 17+
+Backend & Cloud: Firebase (Authentication, Firestore, Cloud Functions), REST APIs, AWS Amplify
+Mobile Testing: XCTest, Xcode Test Navigator, App Store Connect
+Tools & Platforms: Git, Xcode, Android Studio, Figma, Jira, Postman
+Development Practices: MVVM, Clean Architecture, Unit Testing, CI/CD pipelines
+
+Experience
+NexaMobility Inc., Mobile Developer Intern, Denver, CO Sep 2024 – Dec 2024
+- Built a real-time ride-sharing tracking feature using Firebase Firestore and GeoFire, reducing location sync latency by 40% and improving ride matching accuracy by 25%
+- Implemented Swift-based UI components in SwiftUI using Jetpack Compose for cross-platform consistency, resulting in a 15% reduction in UI rendering time
+- Collaborated with a 3-person team to integrate push notifications via Firebase Cloud Messaging, increasing user engagement by 30% in the beta phase
+
+Project
+FitFlow | Flutter + Firebase
+- Developed a fitness tracking app with workout logging, calorie tracking, and progress visualization, supporting over 10,000 daily active users during the beta test phase
+- Implemented Firebase Authentication with social login and email/phone options, reducing onboarding time by 50% and increasing first-time retention to 45% after 7 days
+- Used Flutter’s state management with Provider to manage user sessions and workout data, improving app stability and reducing crash rates by 35%
+
+Project
+WeatherSnap | SwiftUI + Core Location + Firebase
+- Created a real-time weather app displaying current conditions, forecasts, and alerts using Core Location and a third-party weather API, serving users in Colorado and surrounding areas
+- Designed a reactive UI using SwiftUI’s @State and @Observable properties, enabling automatic updates when location changed or weather data refreshed
+- Integrated Firebase Cloud Functions to push location-based alerts when severe weather warnings were issued, improving user response time by 20 seconds on average
+
+Achievements
+Ranked in top 10% of students in the university’s Mobile App Development Course in Spring 2024
+Received the Innovation in Tech Project Award for FitFlow at the CU Boulder Engineering Showcase, 2024

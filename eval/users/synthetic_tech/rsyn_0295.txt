@@ -1,0 +1,37 @@
+user_id: rsyn:0295
+stage: exp_2_5   (2-5 years of work)
+country: DE   (based in Munich)
+target: business intelligence analyst roles that involve building dashboards to track key performance metrics and analyzing customer behavior data
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/DE, seed 700294
+
+Education
+Technical University of Munich, Munich, DE  Jan 2020 – Jun 2023, Bachelor of Science in Data Science, GPA 3.6/4.0
+
+Technical Skills
+Statistics: hypothesis testing, regression analysis, time series forecasting
+Data Tools: Looker, Tableau, Excel (advanced pivot tables, VLOOKUP, macros), pandas (data cleaning, grouping, merging)
+Programming: Python (pandas, NumPy, matplotlib), SQL (SELECT, JOINs, window functions)
+BI & Visualization: Tableau (dashboard design, data storytelling), Looker (modeling, exploration, filtering)
+Data Management: data validation, ETL pipelines, data profiling
+
+Experience
+Data Insights GmbH, Munich, DE Jun 2023 – Present
+Business Intelligence Analyst
+- Built a customer segmentation dashboard in Tableau using pandas to clean and merge 200K transaction records from 3 sales systems, reducing reporting time by 40% and enabling real-time trend analysis for marketing teams
+- Developed a Looker model to track monthly conversion rates across 12 product lines, identifying a 12% drop in high-value segment conversions, leading to a targeted campaign that improved conversion by 8% in Q3 2024
+- Automated monthly sales performance reports using Python scripts and Excel templates, cutting manual workload by 15 hours per month and improving report accuracy from 78% to 99%
+- Collaborated with product managers to define KPIs for new feature rollouts, resulting in a shared dashboard used by 12 cross-functional teams
+
+TechStream AG, Munich, DE Jan 2022 – May 2023
+Data Analyst Intern
+- Conducted statistical analysis on user engagement data from 10,000 app sessions using Python and Excel, identifying that users who completed onboarding in under 3 minutes had 3x higher retention
+- Created interactive Tableau visualizations to present daily active users and churn rates, used by leadership to adjust onboarding flow design
+- Supported data pipeline improvements by validating raw data ingestion logs, reducing duplicate entries by 18%
+
+Projects
+Customer Behavior Analysis | Python, pandas, Tableau, SQL
+- Analyzed 18 months of e-commerce transaction data to model purchase frequency and average order value, using regression to identify key drivers; findings used to refine promotional offers
+
+Achievements
+Recognized as “Top Contributor in Data Insights” at Data Insights GmbH in Q1 2024
+Improved report delivery speed by 40% through automation of data extraction and formatting

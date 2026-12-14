@@ -1,0 +1,41 @@
+user_id: rsyn:0355
+stage: exp_0_2   (0-2 years of work)
+country: US   (based in Boston)
+target: backend engineer roles with opportunities to grow into machine learning or AI engineering, especially in scalable systems or data-driven platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_0_2/US, seed 700354
+
+Education
+Massachusetts Institute of Technology, Cambridge 2022 – 2026, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Database Systems: PostgreSQL, MySQL, Redis
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS, CloudWatch), Docker, Kubernetes (basic)
+Backend Frameworks: FastAPI, Django, Flask
+Messaging & Event Systems: Apache Kafka, RabbitMQ
+API Design & Microservices: REST, GraphQL, service discovery, circuit breakers
+Data & ML Tools: Pandas, NumPy, scikit-learn, PyTorch (side projects)
+
+Experience
+DataFlow Labs, Boston, Remote, Jan 2025 – Present
+Backend Engineer
+- Built a real-time event logging service using Kafka and FastAPI, processing over 500k events per hour from user interactions, reducing log processing latency by 40% and enabling faster debugging for product teams
+- Designed and deployed a microservice to aggregate user session data in PostgreSQL, increasing data retrieval speed by 30% and supporting a 20% improvement in feature analytics accuracy
+- Implemented role-based access control and audit logging in Django, reducing unauthorized data access incidents by 90% and improving compliance with internal security policies
+- Containerized and deployed services on AWS ECS with monitoring via CloudWatch, reducing deployment failures by 50% and enabling faster rollback times
+
+TechBridge Solutions, Boston, On-site, Jun 2024 – Dec 2024
+Software Engineering Intern
+- Developed a Django-based dashboard for sales analytics, aggregating data from 10+ CSV sources and improving data visualization load time by 60%
+- Created a background job scheduler using Celery and Redis to process daily report generation, reducing report generation time from 12 minutes to under 3 minutes
+- Collaborated with product team to design a REST API for customer feedback, supporting 500+ monthly requests with 99.5% uptime
+
+Projects
+Real-Time Anomaly Detection System | FastAPI, PostgreSQL, Kafka, scikit-learn
+- Built a lightweight anomaly detection model using time-series data from IoT sensors, achieving 88% accuracy in detecting abnormal temperature spikes with a 10-second inference time
+
+Sentiment Analyzer for Customer Reviews | Python, PyTorch, FastAPI
+- Trained a small transformer-based model on 15k product reviews, achieving 82% F1-score on test data and deployed a REST endpoint to analyze new reviews in real time
+
+Achievements
+First project to use Kafka for real-time data streaming in a production environment
+Built a personal ML pipeline from raw data to inference using open-source tools and minimal compute resources

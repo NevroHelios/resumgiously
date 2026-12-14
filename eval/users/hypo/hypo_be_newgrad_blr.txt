@@ -1,0 +1,32 @@
+user_id: hypo:be_newgrad_blr
+stage: new_grad   (graduated 2026)
+country: IN   (based in Bengaluru)
+target: Backend software engineer / SDE-1 roles (Java, Go, distributed systems, microservices); entry level, Bengaluru or remote India
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+PES University, Bengaluru, 2022 – 2026, Bachelor of Technology in Computer Science and Engineering, CGPA 8.3/10
+
+Technical Skills
+Languages: Java, Go, Python, SQL, C++
+Backend: Spring Boot, gRPC, REST APIs, Kafka, Redis, PostgreSQL, MySQL
+DevOps & Cloud: Docker, Kubernetes (basics), GitHub Actions, AWS (EC2, S3, RDS), Linux
+Practices: microservices, unit and integration testing (JUnit, Testcontainers), system design fundamentals
+
+Experience
+Razorgrid Payments, Backend Engineering Intern, Bengaluru, Jan 2026 – Jun 2026
+- Built a Go service that reconciles UPI settlement files against the ledger, cutting manual reconciliation tickets by 35%
+- Added idempotency keys and retry with backoff to the Java Spring Boot payouts API, removing duplicate payouts seen under load
+- Wrote Testcontainers integration tests for PostgreSQL and Kafka consumers, raising service test coverage from 48% to 76%
+
+Kirana Cloud, Software Engineering Intern, Remote, May 2025 – Jul 2025
+- Developed REST endpoints in Java Spring Boot for inventory sync across 1,200 small retail stores, with Redis caching of catalogue reads
+
+Projects
+Distributed Rate Limiter | Go, Redis, gRPC, Docker
+- Implemented token-bucket and sliding-window rate limiting as a gRPC sidecar backed by Redis Lua scripts, load-tested to 20k requests per second
+URL Shortener at Scale | Java, Spring Boot, PostgreSQL, Kafka
+- Designed a sharded key-generation service with Kafka click-event streaming and a PostgreSQL analytics rollup
+
+Achievements
+LeetCode 1,900 rating; ICPC Asia-West regional participant 2025

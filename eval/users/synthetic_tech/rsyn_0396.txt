@@ -1,0 +1,37 @@
+user_id: rsyn:0396
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Denver)
+target: computer vision engineer roles focusing on object detection, scene understanding, and real-time inference in edge devices
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/US, seed 700395
+
+Education
+University of Colorado Boulder, Boulder 2018 – 2022, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Machine Learning: TensorFlow, PyTorch, scikit-learn, Hugging Face Transformers
+Computer Vision: YOLOv8, RetinaNet, OpenCV, Detectron2, segmentation, 3D object detection
+Deep Learning Frameworks: Keras, TorchVision, ONNX, TensorRT
+Vector Databases: Pinecone, Weaviate, Milvus
+Agents & Tool Calling: LangChain, AutoGPT, tool orchestration with LLMs
+Cloud & DevOps: AWS (S3, SageMaker, EC2), Docker, Kubernetes, CI/CD pipelines
+
+Experience
+VistaAI Technologies, Senior Computer Vision Engineer, Denver, CO 2023 – Present
+- Led development of a real-time pedestrian detection system using YOLOv8 and custom training pipelines, achieving 96%  on city street datasets with 40ms inference latency on NVIDIA Jetson AGX Orin edge devices
+- Built a scalable pipeline for annotating 2M+ frames of traffic footage using semi-supervised learning and active learning, reducing labeling costs by 35% and improving model accuracy by 12% over baseline
+- Integrated vision models with autonomous vehicle decision agents using tool calling via LangChain, enabling dynamic response to lane deviations and traffic congestion with 92% success rate in simulation trials
+- Deployed a model serving layer on AWS SageMaker with auto-scaling, supporting 10,000+ concurrent requests per hour with <50ms end-to-end latency
+
+NexaVision Labs, Computer Vision Engineer, Denver, CO 2020 – 2023
+- Developed a scene classification model for retail environments using ResNet-50 and transfer learning, achieving 94% accuracy on 100K labeled store images and deployed to 200+ locations in Colorado and Wyoming
+- Implemented a novel vector database indexing system (Weaviate) to store and retrieve visual embeddings for product search, reducing average query time from 3.2s to 0.4s and increasing user engagement by 28%
+- Collaborated with hardware teams to optimize model size for mobile deployment using quantization and pruning, reducing model size by 60% without dropping mAP below 90%
+
+Projects
+UrbanFlow Vision | TensorFlow, PyTorch, OpenCV, ONNX
+- Built a traffic flow analysis system using convolutional networks to detect vehicle speed and density in real-time, achieving 91% precision on 30K video clips and deployed to 5 city intersections for public safety monitoring
+
+Achievements
+Improved object detection accuracy by 18% in edge environments through optimized model design and hardware-aware training
+Reduced inference latency by 40% in production systems via quantization and efficient model selection
+Recognized as "Top 10 Innovator in Vision AI" at the 2023 Denver AI Summit

@@ -1,0 +1,33 @@
+user_id: rsyn:0049
+stage: exp_0_2   (0-2 years of work)
+country: FR   (based in Nantes)
+target: frontend engineer roles, preferably remote or hybrid, with focus on scalable, accessible user interfaces and design system integration
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/FR, seed 700048
+
+Education
+Université de Nantes, Nantes, FR 2022 – 2024, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Frontend Development: React, TypeScript, HTML5, CSS3, Tailwind CSS
+State Management: Redux, Redux Toolkit, Zustand
+Design Systems & UI Tools: Storybook, Figma, React Component Libraries, accessible component patterns
+Accessibility: WCAG 2.1 AA compliance, aria-labels, keyboard navigation, screen reader testing
+Testing: Jest, React Testing Library, Cypress (basic integration)
+DevOps & Tools: Git, GitHub Actions, Webpack, Vite, npm
+
+Experience
+Lumina Labs, Frontend Developer, Remote 03 2024 – Present
+- Built and maintained a reusable component library for internal tools, reducing component duplication by 40% and cutting onboarding time for new hires by 30%
+- Integrated Storybook into the development workflow, enabling visual testing and component documentation used by 12+ teams across product lines
+- Implemented accessibility audits across 18 core pages, improving screen reader compatibility and achieving WCAG 2.1 AA compliance for 95% of public-facing pages
+- Collaborated with UX designers to refine design tokens and theming system, reducing inconsistent styling issues by 50% across 5 product modules
+
+Startup Project: HealthTrack, React + TypeScript | Storybook, Figma, Accessibility API
+- Developed a patient dashboard with real-time health metrics, using React and TypeScript to ensure type safety and maintainable code
+- Built accessible data visualization components with responsive layouts that support screen readers and keyboard navigation, tested with 10+ assistive technologies
+- Used Storybook to document 30+ components, enabling consistent reuse and reducing development time by 25% across feature builds
+
+Achievements
+Improved component reusability across internal tools by 40% through standardized design system adoption
+Reduced frontend bug rate in QA by 35% after introducing automated accessibility checks and testing frameworks
+Successfully on-boarded 3 new junior developers through a documented component library and Storybook-guided onboarding process

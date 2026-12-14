@@ -1,0 +1,32 @@
+user_id: rsyn:0276
+stage: exp_2_5   (2-5 years of work)
+country: ZA   (based in Cape Town; remote-only market)
+target: remote data analyst roles focused on e-commerce, marketing, and user behavior tracking
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/remote, seed 700275
+
+Education
+University of Cape Town, Cape Town 2020 – 2023, Bachelor of Science in Data Science, Second-Class Upper Division
+
+Technical Skills
+Data Analysis: Google Analytics, Excel (pivot tables, VLOOKUP, macros), SQL (queries, joins, window functions), statistical modeling (regression, hypothesis testing)
+Data Visualization: Power BI, Tableau
+Automation: Python (pandas, basic scripting), Google Apps Script
+Tools: Git, Jira, Slack, Microsoft 365
+
+Experience
+Data Insight Solutions, Remote 2023 – Present
+- Built a monthly customer journey dashboard in Power BI using Google Analytics 4 data, tracking drop-off rates across 5 key funnel stages, which improved retention rate predictions by 18% and reduced customer acquisition costs by R12,000/month
+- Automated monthly sales performance reports using Python scripts and Excel, reducing report generation time from 8 hours to 1.5 hours and enabling faster decision-making for marketing teams
+- Conducted A/B testing analysis on email subject lines using Google Analytics and SQL, identifying a 22% increase in open rates for specific messaging patterns, leading to a revised email campaign strategy
+
+Sustainalytics Group, Cape Town 2021 – 2023
+- Developed a SQL-based reporting system to track campaign ROI across 12 digital channels, enabling real-time visibility into cost-per-acquisition and conversion rates, reducing reporting delays by 40%
+- Created a user engagement scorecard in Excel using statistical models to predict churn risk, which was adopted by the customer success team and led to a 9% improvement in early intervention rates
+
+Projects
+E-commerce Funnel Optimization | Google Analytics, SQL, Excel
+- Mapped the user conversion path for a local fashion brand using GA4 event tracking and SQL queries, identifying a 30% drop-off at the cart stage and recommending product bundling, which increased average order value by R800
+
+Achievements
+Improved data reporting efficiency by 50% through automation in remote roles
+Recognized with internal "Innovation in Data Use" award at Data Insight Solutions for dashboard development that reduced manual analysis time

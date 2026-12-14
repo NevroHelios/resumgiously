@@ -1,0 +1,42 @@
+user_id: rsyn:0319
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Raleigh)
+target: Senior QA and test automation roles in software development, data pipelines, or cloud-based systems where I can leverage my deep experience in performance testing, end-to-end automation, and CI/CD integration across large-scale applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona qa/exp_10_plus/US, seed 700318
+
+Education
+North Carolina State University, Raleigh, NC 2013 – 2017, B.S. Computer Science, GPA: 3.8
+
+Technical Skills
+Automation Frameworks: Selenium WebDriver, Cypress, JMeter, TestNG, Playwright
+Languages: Java, JavaScript, Python, SQL
+CI/CD & DevOps: Jenkins, GitLab CI, GitHub Actions, Docker, Kubernetes
+Testing Methodologies: BDD, API testing, performance testing, regression suites, defect prediction
+Tools & Platforms: Postman, JIRA, Confluence, AWS, Azure DevOps
+
+Experience
+ApexFlow Solutions, Raleigh, NC Remote 2023 – Present
+Senior Test Automation Lead
+- Designed and maintained a scalable Java-based automation framework for a cloud-native SaaS platform with 1.2M+ monthly active users, reducing regression test cycle time from 4 hours to 18 minutes via parallel execution and smart test selection
+- Integrated JMeter with Jenkins to perform load testing on payment processing endpoints, identifying and resolving 9 critical bottlenecks under 50K concurrent users, improving transaction throughput by 42%
+- Led a cross-functional team in implementing Cypress-based UI automation for a customer portal, achieving 99.2% test coverage and reducing critical UI defects by 60% in Q3 2024
+
+DataCore Analytics, Raleigh, NC 2018 – 2023
+Principal QA Engineer
+- Built end-to-end test suites in Selenium and Java for a real-time data ingestion system handling 10TB/day, reducing data corruption incidents by 75% through enhanced validation logic and input sanitization
+- Automated 80+ API endpoints using Postman collections and Python scripts, cutting API test execution time from 2.5 hours to 15 minutes and improving test reliability by 90%
+- Collaborated with DevOps to embed automated smoke tests into GitLab CI pipelines, reducing production deployment failures by 58%
+
+TechVista Inc., Durham, NC 2014 – 2018
+Senior QA Engineer
+- Developed a performance test suite using JMeter to simulate 100K+ users on a mobile banking app, uncovering memory leaks and response time spikes that led to a 30% improvement in mobile performance
+- Wrote reusable Java libraries for test data generation and assertion logic, used across 12+ projects and saving 150+ hours annually in test setup
+
+Projects
+E-Commerce Load & Security Testing | Java, JMeter, Selenium, Docker
+- Simulated 50K concurrent users during peak traffic in a seasonal sales event, identifying 3 critical latency issues that were fixed before go-live, reducing checkout abandonment by 28%
+
+Achievements
+Ranked top 10 in a 3-year ACM programming competition series with 80+ problem-solving wins
+Reduced critical production defects by over 70% across 5 major product releases
+Automated 95% of regression testing for a core enterprise module, enabling faster release cadence

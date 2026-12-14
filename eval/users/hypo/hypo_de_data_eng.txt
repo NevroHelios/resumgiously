@@ -1,0 +1,29 @@
+user_id: hypo:de_data_eng
+stage: exp_2_5   (3 years of full-time work)
+country: DE   (based in Berlin; German B1, English fluent)
+target: Data engineer roles (Python, Spark, Airflow, dbt, data pipelines, data warehouse); mid level, Berlin or remote Germany
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+Technische Universität Dresden, 2017 – 2021, Master of Science in Computer Science
+Languages: English (fluent), German (B1), Portuguese (native)
+
+Technical Skills
+Languages: Python, SQL, Scala (basic)
+Data: Apache Spark, PySpark, Airflow, dbt, Kafka, Snowflake, BigQuery, PostgreSQL, Delta Lake
+Cloud & DevOps: AWS (S3, Glue, EMR, Redshift), GCP, Docker, Terraform, GitLab CI
+Practices: data modelling (Kimball, data vault), data quality testing (Great Expectations), orchestration, CDC
+
+Experience
+Lumora Mobility GmbH, Data Engineer, Berlin, Oct 2023 – Present
+- Migrated 140 batch pipelines from cron scripts to Airflow with dbt models on Snowflake, cutting failed nightly loads from weekly to rare
+- Built a PySpark job on EMR that deduplicates 2 billion vehicle telemetry events per day into Delta Lake tables for analytics
+- Introduced dbt tests and Great Expectations checks on 60 core models and set up freshness alerting for the analytics team
+
+Hexwave Analytics, Junior Data Engineer, Berlin, Jan 2022 – Sep 2023
+- Wrote Python ingestion jobs from REST APIs and PostgreSQL CDC (Debezium, Kafka) into BigQuery for marketing reporting
+- Maintained Airflow DAGs and Terraform for GCP data infrastructure
+
+Projects
+Open-data transit warehouse | Python, Airflow, dbt, DuckDB
+- Built a small warehouse of Berlin VBB GTFS data with dbt models and a daily Airflow DAG, published as an open-source example

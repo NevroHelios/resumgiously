@@ -1,0 +1,37 @@
+user_id: rsyn:0077
+stage: new_grad   (graduated 2026)
+country: EG   (based in Cairo; remote-only market)
+target: full-time software engineering roles in remote settings, focusing on backend, frontend, or full-stack development using Python, React, or PHP, with a strong interest in scalable systems and modern tooling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/new_grad/remote, seed 700076
+
+Education
+Cairo University, Cairo, EG  September 2022 – June 2026, Bachelor of Science in Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Languages: Python, JavaScript, PHP, SQL
+Frontend: React, Next.js, Tailwind CSS
+Backend: Node.js, Laravel, GraphQL, REST APIs
+DevOps & Tools: Git, Docker, GitHub Actions, CI/CD pipelines, Postman, Figma
+Databases: PostgreSQL, MySQL
+
+Experience
+CodeHub Labs, Remote Intern, Remote, January 2025 – June 2025
+- Built a student activity dashboard using React and Next.js, improving page load speed by 40% through code splitting and lazy loading
+- Integrated a GraphQL API with Laravel backend to allow real-time updates for event schedules, reducing frontend request latency from 800ms to 200ms
+- Configured GitHub Actions for automated testing and deployment, reducing manual deployment time by 75%
+
+CodeBridge Egypt, Remote Intern, Remote, September 2024 – December 2024
+- Developed a university course recommendation engine using Python and Flask, processing 1,200+ course enrollments to generate personalized suggestions
+- Improved API response time for course search by optimizing database queries and adding indexing, reducing average response time from 1.2s to 400ms
+- Collaborated with a design team to implement responsive UI components using Tailwind CSS, increasing mobile usability by 30%
+
+Projects
+TaskFlow Manager | React, Next.js, Node.js, PostgreSQL
+- Created a task management app with real-time collaboration features, supporting up to 50 concurrent users in testing; implemented role-based access control and user authentication using JWT
+
+EduTrack API | Python, Flask, GraphQL, PostgreSQL
+- Built a backend API for tracking student learning progress, handling 10,000+ API calls per day during peak semester; integrated with a frontend dashboard for real-time analytics
+
+Achievements
+Completed a capstone project on scalable task management systems with a focus on performance and user experience
+Won second place in the Egyptian University Innovation Challenge 2025 with a student mobility app prototype

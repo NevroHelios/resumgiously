@@ -1,0 +1,35 @@
+user_id: rsyn:0237
+stage: exp_5_10   (5-10 years of work)
+country: PH   (based in Manila; remote-only market)
+target: Moving into ML/AI or platform engineering roles with a focus on scalable backend systems, remote-first, with a preference for roles that allow integration of data pipelines and machine learning models in production environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/remote, seed 700236
+
+Education
+Ateneo de Manila University, Manila, PH 2018 – 2022, B.S. Computer Science, GPA 3.65
+
+Technical Skills
+Backend Development: C#/.NET, Java, REST API design, Microservices, ASP.NET Core, Entity Framework
+Data & Streaming: Apache Kafka, Confluent Platform, Schema Registry, Kafka Streams
+Cloud & DevOps: AWS (EC2, S3, Lambda), Docker, Kubernetes, Terraform, CI/CD pipelines
+Databases: PostgreSQL, MySQL, Redis, MongoDB
+ML & Data: Python, scikit-learn, PyTorch, Pandas, NumPy, TensorFlow Lite
+
+Experience
+NexaLog Solutions, Senior Backend Engineer, Remote, May 2023 – Present
+- Architected a real-time log ingestion pipeline using Kafka and .NET Core microservices, processing 1.2M events/day from 150+ customer applications, reducing log processing latency by 60% and cutting alert false positives by 40%
+- Led redesign of the customer analytics API using REST best practices, improving response time from 800ms to 200ms and reducing server load by 35% via caching and query optimization
+- Integrated Kafka-based event triggers with AWS Lambda to automate data pipeline orchestration, reducing manual intervention by 70% and cutting deployment time from 4 hours to 15 minutes
+
+TechFlow Philippines, Senior Java Developer, Manila, PH 2020 – 2023
+- Built a scalable order management system in Java 17 with Spring Boot and Hibernate, handling 50K+ daily transactions with 99.98% uptime and sub-500ms average transaction latency
+- Designed and implemented a REST API for inventory synchronization with 3 external suppliers, reducing order fulfillment errors by 25% and improving delivery accuracy to 99.2%
+- Deployed the system on AWS using Docker and Kubernetes, achieving 90% auto-scaling efficiency during peak traffic (e.g., holiday sales)
+
+Projects
+SmartPredictor | Python, Kafka, PyTorch, Scikit-learn
+- Built a time-series demand forecasting model using historical sales data from 10K+ retail transactions, achieving 88% accuracy in predicting weekly demand for 3 major product categories; deployed as a local service for internal planning
+
+Achievements
+Reduced backend API latency by 60% through optimized data flow and caching strategies
+Achieved 99.98% system uptime across two major production systems over 18 months
+Led a data pipeline migration from batch to streaming architecture, cutting processing time by 75%

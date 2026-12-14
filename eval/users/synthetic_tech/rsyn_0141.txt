@@ -1,0 +1,31 @@
+user_id: rsyn:0141
+stage: new_grad   (graduated 2026)
+country: US   (based in Denver)
+target: Android developer roles with a focus on building scalable, performant mobile apps using Kotlin and modern Android tooling
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona mobile/new_grad/US, seed 700140
+
+Education
+University of Colorado Boulder, Boulder, CO  September 2023 – May 2026, B.S. Computer Science, GPA: 3.82
+
+Technical Skills
+Android Development: Kotlin, Jetpack Compose, Android Architecture Components, Room, ViewModel, Navigation
+Cross-Platform: React Native, Flutter
+Backend & Cloud: Firebase (Firestore, Authentication, Cloud Functions), REST APIs, AWS S3 (basic)
+Tools & DevOps: Git, GitHub Actions, Android Studio, IntelliJ IDEA, Figma
+Problem Solving: Competitive Programming (LeetCode, Codeforces), algorithmic design, system design basics
+
+Experience
+CodeWave Labs, Denver, CO – Remote Intern, June 2025 – August 2025
+- Built a task management app using React Native with Firebase backend, reducing onboarding time by 30% through optimized onboarding flow and improved error handling
+- Implemented real-time sync between devices using Firebase Firestore, achieving 99.2% data consistency across 15+ test devices over 2 weeks of testing
+- Refactored a legacy screen component using React Native’s new reconciliation system, cutting render time by 22% in a high-frequency UI component
+
+Capstone Project – SmartHealth Tracker | Flutter + Firebase + Kotlin
+- Developed a health monitoring app that tracks sleep, activity, and daily steps using device sensors and cloud analytics, logging over 50,000 user sessions across 100+ test users in a 6-week user study
+- Integrated Firebase Authentication with biometric login, reducing login friction by 40% and increasing user engagement by 18% during the beta phase
+- Designed a data visualization dashboard using Flutter’s animated widgets, improving user comprehension of trends by 35% based on usability testing
+
+Achievements
+Ranked top 10% in LeetCode challenges with over 200 problems completed in 2025
+Solved 4 medium-level problems in Codeforces Division 2 contests in 3 consecutive months
+Awarded Best Technical Presentation at the CU Boulder Student Engineering Symposium for capstone project

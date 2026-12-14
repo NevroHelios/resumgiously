@@ -1,0 +1,37 @@
+user_id: rsyn:0147
+stage: exp_0_2   (0-2 years of work)
+country: FR   (based in Grenoble)
+target: embedded systems roles involving real-time firmware, Linux-based devices, or low-level hardware communication — open to adjacent software or data work if it uses C or embedded platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_0_2/FR, seed 700146
+
+Education
+Grenoble Institute of Technology, Grenoble, FR 2023 – 2025, Master’s in Electrical Engineering, GPA: 3.6/4.0
+
+Technical Skills
+Embedded Linux: Yocto, Buildroot, systemd, device trees, udev
+C Programming: real-time tasking, memory management, interrupt handling, RTOS integration
+Hardware Interfaces: CAN bus (ISO 11898-1), SPI, I2C, GPIO, ADC
+Microcontrollers: ARM Cortex-M4, Cortex-M7, STM32F4, STM32L4
+Debugging Tools: J-Link, GDB, Wireshark (for CAN), logic analyzers
+
+Experience
+Solex Dynamics, Grenoble, FR Jun 2024 – Present
+Embedded Firmware Engineer (Junior)
+- Developed CAN-based communication stack for vehicle diagnostic system in a fleet of 500+ electric buses, reducing diagnostic response time from 8.2s to 1.7s by optimizing message filtering and using cyclic buffers.
+- Implemented real-time data logging in embedded Linux using C with udev rules and custom kernel modules, increasing log reliability from 65% to 98% in field tests.
+- Integrated SPI-based sensor readings into a safety monitoring module, reducing false alarms by 40% through better noise filtering and threshold tuning.
+- Collaborated with mechanical engineers to adapt firmware for new chassis mounts, ensuring stable sensor readings under vibration (up to 3G).
+
+Innovatech Solutions, Grenoble, FR Sep 2023 – May 2024 (Internship)
+Embedded Systems Intern
+- Built a temperature monitoring system using STM32F4 with embedded Linux on a Raspberry Pi 4, deployed across 12 test rooms in a lab environment.
+- Designed a CAN message parser in C that reduced packet loss by 30% under high-traffic conditions through improved frame scheduling.
+- Wrote device drivers for a custom I2C-based pressure sensor, achieving sub-10ms response time in controlled environments.
+
+Projects
+Smart CAN Bus Monitor | STM32F4, CANopen, Linux (C, Python)
+- Built a real-time CAN bus monitoring tool that logs and visualizes message traffic from industrial equipment, supporting 20+ nodes in a single test setup with 100% message capture rate.
+
+Achievements
+First junior engineer at Solex Dynamics to deliver a production-ready CAN driver in under 6 weeks
+Improved firmware stability by 35% through systematic memory leak detection and heap profiling in embedded Linux environment

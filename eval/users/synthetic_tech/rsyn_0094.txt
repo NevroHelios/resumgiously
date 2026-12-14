@@ -1,0 +1,41 @@
+user_id: rsyn:0094
+stage: exp_5_10   (5-10 years of work)
+country: UK   (based in Cambridge)
+target: DevOps engineer roles focused on incident response, infrastructure automation, and cloud-native systems in GCP and AWS environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_5_10/UK, seed 700093
+
+Education
+University of Cambridge, Cambridge UK  Sep 2017 – Jun 2021, MEng in Mechanical Engineering, Second Class Upper Division
+
+Technical Skills
+Cloud Platforms: Google Cloud Platform, Amazon Web Services
+Containerization & Orchestration: Kubernetes, Helm, Docker
+Infrastructure as Code: Terraform, Ansible, CloudFormation
+Operating Systems: Linux (Ubuntu, CentOS), systemd, shell scripting
+Monitoring & Observability: Prometheus, Grafana, ELK Stack, Datadog
+CI/CD: GitHub Actions, Jenkins, ArgoCD
+Security: IAM, Cloud Security Rules, SSH Key Management, Audit Logs
+Scripting: Bash, Python, Go
+
+Experience
+Nexus Systems, Cambridge UK  Jan 2023 – Present
+Senior DevOps Engineer
+- Led incident response for a production Kubernetes cluster supporting 12 million monthly users; reduced mean time to resolution (MTTR) from 90 minutes to 22 minutes through automation of alerts and root cause analysis workflows.
+- Automated deployment pipelines using Helm and ArgoCD, cutting deployment time from 45 minutes to 12 minutes and reducing human error by 85% in weekly releases.
+- Designed and implemented a multi-zone GCP architecture for a distributed microservices platform, improving availability to 99.99% and reducing regional outages by 70%.
+- Deployed Prometheus-based monitoring with custom metrics across 30+ services, enabling proactive detection of CPU spikes and memory leaks, reducing incident frequency by 40% over six months.
+
+Apex Dynamics, Cambridge UK  Jun 2020 – Dec 2022
+DevOps Engineer
+- Built and maintained a CI/CD pipeline on AWS using Terraform and Jenkins to deploy a SaaS application with 500K monthly active users; achieved 99.5% deployment success rate and 100% rollback readiness.
+- Resolved a major production outage affecting 30% of users by identifying a misconfigured load balancer in AWS Auto Scaling groups; implemented automated health checks and recovery scripts.
+- Containerized legacy monoliths using Docker and migrated to Kubernetes on AWS EKS, reducing container restarts by 60% and improving service scalability during peak loads.
+
+Projects
+CloudOps for Campus Services | GCP, Kubernetes, Terraform, Helm
+- Deployed a secure, scalable infrastructure for a university’s student portal, supporting 15k concurrent users with zero downtime during peak registration periods.
+
+Achievements
+Reduced incident response times by 75% through automation and improved monitoring coverage
+Achieved 99.99% system availability across all cloud services in 2024
+Led the migration of 12 microservices to Kubernetes with zero data loss or downtime

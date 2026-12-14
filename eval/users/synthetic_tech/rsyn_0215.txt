@@ -1,0 +1,40 @@
+user_id: rsyn:0215
+stage: exp_5_10   (5-10 years of work)
+country: NL   (based in Amsterdam)
+target: Java developer roles with strong backend systems, scalable microservices, and integration with cloud platforms like AWS and message brokers such as Kafka
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/NL, seed 700214
+
+Education
+University of Twente, Enschede, NL  June 2019 – June 2022, Master of Science in Computer Science, GPA 3.7/4.0
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, ECS, CloudWatch), Kubernetes, Terraform
+Backend Development: Java 17+, Spring Boot, FastAPI, gRPC, RESTful APIs
+Messaging & Event Streaming: Apache Kafka, RabbitMQ, event-driven architecture
+Databases: PostgreSQL, DynamoDB, MongoDB
+DevOps & Tools: Docker, Jenkins, Git, CI/CD pipelines, Prometheus, Grafana
+
+Experience
+NexaScale Solutions, Amsterdam, NL  March 2023 – Present
+Senior Backend Engineer
+- Led the migration of a monolithic Java application to a microservices architecture using Spring Boot and gRPC, reducing service latency by 40% and improving system scalability to support 50k+ concurrent users during peak trading hours
+- Designed and deployed a Kafka-based event pipeline that processed 1.2 million messages per day from user activity streams, enabling real-time analytics and fraud detection with 99.2% message delivery reliability
+- Built a resilient AWS Lambda-based notification service using Java and SQS, cutting operational costs by 30% through serverless automation and reduced instance overhead
+
+Sensory AI, Amsterdam, NL  June 2020 – February 2023
+Backend Engineer
+- Developed a high-availability user authentication service in Java with JWT and OAuth2, handling 10k+ login attempts per minute with 99.99% uptime and zero authentication failures over 18 months
+- Integrated FastAPI for internal APIs to streamline data exchange between services, reducing API response time by 35% and improving internal tooling efficiency across dev and QA teams
+
+OpenData Labs, Utrecht, NL  September 2017 – May 2020
+Software Engineer
+- Created a scalable data ingestion pipeline using Kafka and Java, processing 500k daily records from IoT sensors with 98% data completeness and minimal latency (<200ms)
+- Deployed a containerized Java service on AWS ECS that scaled automatically to handle traffic spikes during data export events, maintaining stable performance under 10x load increases
+
+Projects
+Real-Time Analytics Hub | Java, Spring Boot, Kafka, AWS Lambda, PostgreSQL
+- Built a real-time analytics engine that aggregates event data from multiple sources and delivers insights via gRPC endpoints, enabling dashboards to update every 100ms with 99.5% accuracy
+
+Achievements
+Reduced system downtime by 65% through improved monitoring and auto-healing in production
+Recognized as Engineering Team Lead for innovation in event-driven architecture at NexaScale in 2024

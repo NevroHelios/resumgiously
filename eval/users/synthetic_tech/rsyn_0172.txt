@@ -1,0 +1,37 @@
+user_id: rsyn:0172
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Atlanta)
+target: analytics engineer roles focused on building scalable data pipelines and transforming raw data into actionable business insights
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700171
+
+Education
+Georgia Tech, Atlanta, GA – Aug 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.75
+
+Technical Skills
+Data Engineering: BigQuery, dbt, SQL, ETL pipelines, Airflow, Docker
+Data Modeling: star schema, dimensional modeling, data lineage
+Data Quality: data profiling, validation rules, schema enforcement
+Tools & Platforms: Google Cloud Platform, Git, Cloud Storage, Jupyter Notebooks
+Languages: Python, Bash
+
+Experience
+DataBridge Analytics, Atlanta, GA – Jun 2024 – Aug 2024, Data Engineering Intern
+- Built an ETL pipeline using dbt and BigQuery to automate weekly customer behavior data ingestion from 5 marketing platforms, reducing report generation time from 48 hours to under 2 hours
+- Developed a data validation layer in dbt that caught 12% of data inconsistencies before loading into the analytics warehouse, improving data accuracy for monthly retention analysis
+- Collaborated with product analysts to model funnel metrics using star schema in BigQuery, enabling real-time tracking of user conversion across 3 key touchpoints
+
+CityView Solutions, Remote – Jan 2025 – Apr 2025, Summer Data Intern
+- Designed and deployed a daily ETL workflow in Airflow to consolidate sales data from 4 CRM systems into a centralized staging layer, processing 10M+ rows per day with 99.8% success rate
+- Implemented automated error logging and alerting in Airflow, reducing incident response time by 40% and improving pipeline reliability
+
+Projects
+E-commerce Conversion Analytics | BigQuery, dbt, Python, SQL
+- Built a full data pipeline to process 500K+ daily transactions from a mock e-commerce site, transforming raw events into a normalized fact table with 10+ dimensions and 15+ metrics
+- Created reusable dbt models for customer lifetime value and session duration, enabling analysts to generate dashboards in under 30 minutes
+
+Personal Analytics Dashboard | Google Data Studio, BigQuery, Python
+- Automated the collection of weekly engagement metrics from internal web analytics, combining clickstream and user login data to visualize user activity trends across 3 product features
+
+Achievements
+Ranked top 10% in university data science capstone competition for scalable data pipeline design
+Won campus innovation challenge for a data quality tool that flags missing fields in transaction data

@@ -1,0 +1,37 @@
+user_id: rsyn:0331
+stage: exp_2_5   (2-5 years of work)
+country: FR   (based in Toulouse)
+target: Business intelligence analyst roles focused on building interactive dashboards and reporting systems for marketing and operations teams using real-time data from web and CRM platforms
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_2_5/FR, seed 700330
+
+Education
+Université de Toulouse – INSA Toulouse, Toulouse, FR 2020 – 2023, BSc in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Data Visualization: Tableau, Power BI, Looker, Google Analytics
+Data Extraction & Querying: SQL (PostgreSQL, Snowflake), Google BigQuery
+Data Integration & ETL: Apache Airflow, Python (Pandas, PySpark)
+Business Metrics & KPIs: CTR, conversion rate, bounce rate, customer acquisition cost, LTV, churn rate
+Data Modeling: Dimensional modeling, star schema, data warehouse design
+
+Experience
+Data Insights Lab, Toulouse, FR Jun 2023 – Present
+Business Intelligence Analyst
+- Built a real-time marketing performance dashboard in Tableau that tracks campaign ROI across 12 digital channels, reducing weekly reporting time by 40% and enabling sales to respond to underperforming campaigns within 24 hours
+- Developed a SQL-based data pipeline to extract and consolidate user behavior data from Google Analytics 4 and Salesforce, improving data accuracy for marketing attribution by 25% and enabling monthly campaign performance reviews with 100% data consistency
+- Implemented a Looker-based reporting layer for operations, creating 15 automated reports that monitor inventory turnover, order fulfillment times, and supply chain delays, cutting manual reporting effort by 30% and improving stakeholder decision-making speed by 20%
+- Collaborated with product and marketing teams to define 12 key KPIs for the customer lifecycle, including first-touch acquisition and average session duration, which informed a new onboarding flow that increased new user retention by 14%
+
+Nexa Solutions, Toulouse, FR Jan 2022 – May 2023
+Data Analyst Intern
+- Created a Power BI dashboard to visualize customer churn trends by region and product segment, identifying a 12% increase in churn for the northern region, which led to targeted retention initiatives
+- Automated weekly sales performance reports using Python scripts and Power BI, reducing data refresh time from 3 hours to under 15 minutes and improving visibility for regional managers
+
+Projects
+E-commerce Conversion Analytics | Tableau, SQL, Google Analytics, Google BigQuery
+- Analyzed 8 months of clickstream and transaction data from a mid-sized e-commerce platform to identify friction points in the checkout flow, resulting in a 19% improvement in conversion rate after recommending changes to the payment and shipping step
+
+Achievements
+Improved marketing campaign ROI by 28% through data-driven campaign adjustments
+Reduced reporting cycle time from 7 days to 2 days across key business units
+Recognized as top performer in Q1 2024 for delivering a real-time dashboard that exceeded stakeholder expectations

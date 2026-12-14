@@ -1,0 +1,41 @@
+user_id: rsyn:0122
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in Leeds)
+target: Software engineer roles with opportunities to grow into AI and machine learning engineering, particularly in scalable backend systems or data-driven applications
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_0_2/UK, seed 700121
+
+Education
+University of Leeds, Leeds, UK  Sep 2022 – Jul 2024, BSc Computer Science, 2:1
+
+Technical Skills
+Frontend: React, TypeScript, Next.js, Tailwind CSS
+Backend: Node.js, Express, REST APIs, GraphQL
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Docker, Git, AWS (EC2, S3), CI/CD (GitHub Actions)
+AI/ML: Python, scikit-learn, TensorFlow, PyTorch (side projects), Pandas, NumPy
+
+Experience
+BrightPath Solutions, Leeds, UK  Jun 2024 – Present
+Full-Stack Engineer
+- Built a real-time inventory tracking dashboard using Next.js and TypeScript, reducing manual data entry by 40% and cutting order processing time from 24 to 12 hours per week
+- Developed a PostgreSQL-based inventory management system with automated stock alerts and audit logs, improving accuracy from 78% to 96% across 12 product categories
+- Implemented role-based access control in React with JWT authentication, reducing unauthorized access incidents by 90% across internal team tools
+- Migrated legacy frontend to React with TypeScript and Next.js, improving page load times by 35% and reducing bundle size by 22%
+
+AstraTech Labs, Leeds, UK  Jul 2023 – May 2024 (internship)
+Software Engineering Intern
+- Assisted in building a customer feedback analysis pipeline using Node.js and PostgreSQL, processing 500+ user submissions monthly with automated tagging
+- Created a simple React admin interface for viewing and filtering feedback, reducing support team response time by 15%
+- Wrote unit tests and documented API endpoints using JSDoc, improving code coverage from 40% to 65%
+
+Projects
+Smart Crop Predictor | Python, TensorFlow, Pandas, PostgreSQL
+- Developed a machine learning model to predict crop yield based on weather and soil data, achieving 82% accuracy on test data using a neural network with 12 input features
+- Stored and queried historical data in PostgreSQL, enabling real-time model inference and performance monitoring
+
+Personal Analytics App | React, Node.js, PostgreSQL
+- Built a personal productivity tracker with goal-setting and habit logging features, used by 30+ users in a private beta, with 25% monthly active user growth
+
+Achievements
+Successfully completed a 1-year career gap due to family health reasons, during which I maintained technical skills through self-paced learning and personal projects
+Built a full-stack application from concept to deployment with no external mentorship, using modern tooling and best practices in clean code and testing

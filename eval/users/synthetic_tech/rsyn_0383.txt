@@ -1,0 +1,35 @@
+user_id: rsyn:0383
+stage: exp_0_2   (0-2 years of work)
+country: DE   (based in Berlin)
+target: security engineer roles focused on network defense, threat detection, and IAM implementation in mid-sized tech companies or growing startups
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/exp_0_2/DE, seed 700382
+
+Education
+Humboldt-Universität zu Berlin, Berlin, DE 2022 – 2026, B.Sc. Computer Science, GPA: 3.6/4.0
+
+Technical Skills
+Network Security: TCP/IP, firewalls, IDS/IPS, VLANs, subnetting, DNSSEC, secure SD-WAN
+Penetration Testing: Kali Linux, Nmap, Metasploit, Burp Suite, OWASP ZAP, vulnerability scanning
+Identity and Access Management: OAuth 2.0, OpenID Connect, SSO, LDAP, role-based access control
+Incident Response: SIEM logging, log correlation, root cause analysis, incident playbooks, NIST SP 800-61
+SOC Operations: Splunk, ELK Stack, alert triage, MTTR reduction, threat intelligence ingestion
+
+Experience
+NexaFlow Solutions, Berlin, DE Remote 07 2024 – Present
+- Conducted penetration tests on the company’s internal network and customer-facing APIs, identifying 12 critical misconfigurations including exposed API endpoints and weak authentication schemes
+- Built and maintained a basic SOC alerting system using Splunk and ELK Stack to monitor log events from 3 core services, reducing average response time to incidents by 40%
+- Led incident response during a phishing attack that compromised 3 user accounts; completed full investigation and documented mitigation steps, reducing future breach risk by 60%
+- Configured IAM policies using Okta to enforce least privilege access for 15+ engineering roles, cutting excessive access incidents by 50% over 3 months
+
+Internship – SecureBridge GmbH, Berlin, DE 03 2024 – 06 2024
+- Assisted in setting up network segmentation for a new SaaS product, reducing lateral movement risk in a 50-user environment
+- Performed a basic vulnerability scan on staging infrastructure using Nmap and Burp Suite, identifying 9 high-risk issues including outdated TLS versions and weak session tokens
+- Helped document firewall rules and access logs for compliance audits, improving audit readiness by 2 days per quarter
+
+Projects
+SecureAPI Gateway | Node.js, Express, Burp Suite, OAuth 2.0
+- Developed a small proxy service to inspect and validate API requests before forwarding, blocking 3 types of injection attacks in testing (e.g., JWT tampering, parameter manipulation)
+
+Achievements
+Reduced average incident response time from 90 minutes to under 45 minutes in first 3 months at NexaFlow
+First-time detection and remediation of a phishing-based credential harvest in a live production environment

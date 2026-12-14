@@ -1,0 +1,31 @@
+user_id: hypo:nl_sre_senior
+stage: exp_5_10   (8 years of full-time work)
+country: NL   (based in Amsterdam)
+target: Senior / lead site reliability engineer, DevOps or platform engineer roles (Kubernetes, Terraform, AWS); open to team lead roles; Amsterdam or remote Netherlands/EU
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+Vrije Universiteit Amsterdam, 2013 – 2017, Bachelor of Science in Computer Science
+
+Technical Skills
+Cloud & Infra: AWS (EKS, EC2, VPC, IAM, RDS, Lambda), Terraform, Terragrunt, Kubernetes, Helm, Argo CD
+Observability: Prometheus, Grafana, Loki, OpenTelemetry, PagerDuty, SLOs and error budgets
+Languages: Go, Python, Bash
+CI/CD & Tools: GitHub Actions, GitLab CI, Docker, Vault, Linux, Istio
+
+Experience
+Tulpspace B.V., Senior Site Reliability Engineer, Amsterdam, Apr 2021 – Present
+- Tech lead of a four-person SRE team running 30 EKS clusters across three AWS regions with Terraform and Argo CD GitOps
+- Defined SLOs and error budgets for 45 services and rebuilt on-call, cutting pages per week by 60%
+- Led the migration from self-managed Kubernetes on EC2 to EKS with zero customer-facing downtime
+
+Canalbyte, DevOps Engineer, Amsterdam, Sep 2018 – Mar 2021
+- Wrote Terraform modules and GitLab CI pipelines for 80 microservices; introduced Helm charts and Vault secrets
+- Built Prometheus and Grafana monitoring and incident runbooks for the payments platform
+
+Rotterdam Hosting Co, Systems Engineer, Rotterdam, Aug 2017 – Aug 2018
+- Automated Linux server provisioning with Ansible and Bash for 400 hosting customers
+
+Achievements
+Certified Kubernetes Administrator (CKA); AWS Certified Solutions Architect – Professional

@@ -1,0 +1,38 @@
+user_id: rsyn:0104
+stage: exp_10_plus   (10+ years of work)
+country: FR   (based in Toulouse)
+target: LLM engineer roles focused on agent-based systems, tool calling, and real-world deployment with strong MLOps pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_10_plus/FR, seed 700103
+
+Education
+Université de Toulouse – Institut National Polytechnique de Toulouse, Toulouse, FR 2013 – 2017, Master of Science in Computer Science, with distinction in AI and machine learning systems
+
+Technical Skills
+Machine Learning: TensorFlow, PyTorch, scikit-learn, model evaluation (precision, recall, F1, AUC), hyperparameter optimization
+LLM & Agents: LangChain, LlamaIndex, AutoGPT, tool calling, state management, prompt engineering, reasoning chains
+MLOps & DevOps: MLflow, Docker, Kubernetes, GitLab CI/CD, AWS SageMaker, Airflow, monitoring with Prometheus and Grafana
+Recommender Systems: collaborative filtering, matrix factorization, deep learning-based models, A/B testing frameworks
+Data & Infrastructure: SQL, Spark, Pandas, Redis, AWS S3, GCP Cloud Storage
+
+Experience
+CogniFlow AI, Principal ML Engineer, Toulouse, FR 2023 – Present
+- Led the design and deployment of a tool-calling agent framework for customer support bots, enabling 30% faster response times and reducing average handling time by 22% across 12 million user interactions monthly
+- Built a scalable MLOps pipeline using MLflow and Kubernetes to manage 50+ LLM variants, achieving 98% model version reproducibility and reducing deployment downtime by 40%
+- Improved recommendation accuracy for e-commerce by 18% through a hybrid model combining collaborative filtering with deep learning embeddings, increasing click-through rate by 12% and conversion by 8%
+
+Neuronix Systems, Senior ML Engineer, Toulouse, FR 2018 – 2023
+- Developed a real-time recommender system for a SaaS platform with 1.2M active users, reducing user churn by 15% through personalized content delivery using matrix factorization and online learning
+- Engineered a model evaluation suite in Python with custom metrics and drift detection, catching 92% of concept drift events before performance degradation, enabling proactive retraining cycles
+
+Aurora Labs, Lead AI Engineer, Remote (EU-based) 2015 – 2018
+- Built and deployed a domain-specific agent for financial data analysis, integrating with 15+ financial APIs and reducing manual reporting effort by 60% for 100+ analysts
+- Introduced a model monitoring system with automated alerts based on latency and accuracy thresholds, cutting incident response time from hours to under 15 minutes
+
+Projects
+ToolCall Agent Framework | LangChain, TensorFlow, MLflow, Docker
+- Built a modular agent architecture supporting 12+ tools (e.g., calendar, CRM, email) with dynamic routing, achieving 94% success rate in tool selection and reducing user error by 35% in internal trials
+
+Achievements
+Reduced LLM inference latency by 30% through optimized batching and GPU utilization
+Deployed the first production-grade agent with full tool calling and state persistence at a French fintech firm
+Received internal innovation award for MLOps automation that cut model retraining time by 50%

@@ -1,0 +1,35 @@
+user_id: rsyn:0037
+stage: new_grad   (graduated 2026)
+country: US   (based in Denver)
+target: applied scientist roles focused on building and evaluating AI agents, particularly in NLP and tool-using systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/new_grad/US, seed 700036
+
+Education
+University of Colorado Boulder, Boulder, CO  Sep 2022 – May 2026, Bachelor of Science in Computer Science, GPA: 3.87
+
+Technical Skills
+Natural Language Processing: BERT, RoBERTa, T5, fine-tuning with LoRA, prompt engineering, semantic parsing
+Agent Systems: LangChain, LangGraph, tool calling, state management, chain orchestration, retrieval-augmented generation
+Vector Databases: Pinecone, Weaviate, FAISS, similarity search, hybrid retrieval
+Machine Learning: PyTorch, Hugging Face Transformers, gradient-based optimization, evaluation metrics (F1, BLEU, ROUGE)
+Programming: Python, Bash, SQL, Git, Jupyter, Docker, FastAPI
+
+Experience
+NeuralMind Labs, Boulder, CO Remote Jun 2025 – Aug 2025
+- Built a tool-calling agent using LangGraph that dynamically selected from 12 tools to answer user queries in a legal document analysis task, achieving 89% success rate in retrieving relevant clauses across 1,200+ documents with <2-second latency
+- Implemented LoRA fine-tuning on a BERT-based model to improve intent classification accuracy from 72% to 85% on a custom legal query dataset of 5,000 labeled examples
+
+Capstone Project, University of Colorado Boulder, Boulder, CO Sep 2025 – Dec 2025
+- Developed a multilingual NLP agent using LangChain and Hugging Face that supports 5 languages with dynamic tool selection; achieved 78% F1 on a cross-lingual QA benchmark (500 test samples) and reduced response time by 40% via optimized retrieval chains
+
+Projects
+LegalQueryAgent | LangChain, LangGraph, LoRA, Pinecone, Python
+- Designed a retrieval-augmented agent that answers legal questions by querying a vector database of 200,000 case summaries and calling external tools (e.g., date parser, statute lookup); improved QA accuracy from 65% to 82% via hybrid retrieval and prompt refinement
+
+CodeCraft Challenge Winner, Colorado Statewide Programming Competition, Jan 2025
+- Solved 7 out of 8 problems in the top 100 in a 3-hour contest with a focus on algorithmic efficiency and memory usage; average runtime reduction of 22% across competitive problems compared to baseline solutions
+
+Top 10 in ACM ICPC Regional, Colorado, 2024
+- Solved 5 problems in a 5-hour competition, including a dynamic programming challenge involving real-time resource allocation under constraints, with an average solution time of 23 minutes per problem
+
+Competitive programming record: 150+ problems solved in online judges (LeetCode, Codeforces, AtCoder), including 25 in advanced algorithmic challenges

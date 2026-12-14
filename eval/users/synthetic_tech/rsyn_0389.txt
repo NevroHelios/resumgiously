@@ -1,0 +1,39 @@
+user_id: rsyn:0389
+stage: year_3_4   (final year, graduating 2027)
+country: UA   (based in Kyiv; remote-only market)
+target: backend engineer roles in remote settings, focusing on scalable services with microservices and cloud infrastructure
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/remote, seed 700388
+
+Education
+National University of Science and Technology, Kyiv  Sep 2022 – Jun 2027, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, ECS, Lambda), Kubernetes (EKS, Helm, Pod Autoscaling), Docker, Terraform
+Languages: Node.js, Python (Django), C#, .NET Core
+Messaging & Streaming: Apache Kafka, RabbitMQ
+Databases: PostgreSQL, MongoDB, Redis
+DevOps & Tools: Git, CI/CD (GitHub Actions), Prometheus, Grafana, Jenkins
+
+Experience
+CodeFlow Labs, Remote Intern, Dec 2024 – Jan 2025
+- Built a microservice in Node.js that processed user authentication events and routed them to Kafka topics, reducing event processing latency by 40% compared to the legacy polling system
+- Deployed a Django-based API service using Docker and Kubernetes, achieving 99.2% uptime over 4 weeks during peak load (10k+ monthly requests)
+- Automated deployment pipelines using GitHub Actions and Terraform, cutting deployment time from 45 minutes to 12 minutes
+
+TechStart Ukraine, Remote Intern, Jun 2024 – Aug 2024
+- Developed a real-time inventory tracking service in C#/.NET with Redis caching, reducing average response time from 800ms to 180ms under 500 concurrent users
+- Integrated Kafka to stream stock updates from multiple stores to a central dashboard, enabling near-instant visibility with <1-second latency
+- Configured AWS S3 with lifecycle policies to auto-archive old logs, saving 1.2 TB of storage annually
+
+Projects
+E-Commerce Order Processing System | Node.js, Django, Kafka, PostgreSQL
+- Designed a distributed order workflow where Kafka handles event-driven processing between cart, payment, and fulfillment services, achieving 10k orders per day with no data loss
+- Implemented retry logic and dead-letter queues in Kafka to handle failed payments, reducing failure rate from 3.2% to 0.8%
+
+Real-Time Analytics Dashboard | C#, .NET Core, Redis, AWS Lambda
+- Built a dashboard that aggregates user activity data from multiple sources using Redis as a buffer and processes it via AWS Lambda, delivering updates every 30 seconds
+- Optimized memory usage by 35% through efficient data serialization and caching strategies, enabling smooth performance on low-cost Lambda instances
+
+Achievements
+Ranked top 10% in university’s software engineering capstone competition
+Won a student innovation grant for a scalable microservice architecture project

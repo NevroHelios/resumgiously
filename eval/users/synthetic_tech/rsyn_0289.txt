@@ -1,0 +1,35 @@
+user_id: rsyn:0289
+stage: exp_0_2   (0-2 years of work)
+country: PT   (based in Lisbon; remote-only market)
+target: remote software and embedded roles involving real-time systems, communication protocols, or firmware development — especially those with a focus on automotive or industrial IoT systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona embedded/exp_0_2/remote, seed 700288
+
+Education
+Universidade de Lisboa, Lisbon PT  Sep 2022 – Jun 2024, Bachelor of Science in Electrical and Computer Engineering, GPA 3.6/4.0
+
+Technical Skills
+Embedded Programming: C, C++, RTOS (FreeRTOS, RTX), ARM Cortex-M4, Cortex-M7
+Communication Protocols: I2C, SPI, UART, CAN, LIN, USB
+Firmware Development: Device drivers, peripheral configuration, interrupt handling, memory management
+Software Frameworks: AUTOSAR Classic, CANopen, POSIX (basic), STM32 HAL
+Tools & Environments: Keil MDK, J-Link, PlatformIO, Git, Linux (bare-metal), Wireshark
+
+Experience
+SensioTech Solutions, Lisbon, Remote  Jan 2024 – Present
+- Developed a low-power CAN-based sensor driver for a battery monitoring module in a smart agricultural system, reducing power consumption by 18% through optimized interrupt scheduling and sleep modes
+- Integrated I2C-based EEPROMs and temperature sensors into a real-time telemetry system for field equipment, improving data reliability by 22% and reducing sensor read errors from 8% to 2%
+- Ported a legacy UART-based control module to FreeRTOS, enabling concurrent communication with a CAN bus and a serial gateway, reducing data latency by 35ms on average
+- Implemented a CAN message parser in C with error detection, used in a fleet management system that now handles over 100 vehicles with <5% packet loss over 3 months
+
+TerraNova Labs, Lisbon, Intern  Jun 2023 – Aug 2023
+- Assisted in building a firmware update system for a small industrial PLC using UART and SPI, enabling over-the-air updates in a secure, verified manner
+- Wrote device drivers for a custom motor control module using STM32F4, achieving stable operation at 10kHz PWM with 99.4% cycle accuracy
+
+Projects
+Smart Farm Sensor Hub | STM32F4, CAN, I2C, FreeRTOS
+- Designed a multi-sensor node that collects soil moisture, temperature, and humidity via I2C and transmits data over CAN to a central gateway, deployed in 12 test plots with consistent data collection over 60 days
+
+Achievements
+Successfully completed a full firmware stack for a CAN-based sensor node from concept to deployment in a field test
+Maintained 100% test coverage for critical driver functions during a 3-month production cycle
+Moved to Portugal from Spain for a work-based relocation, gaining firsthand experience with European embedded engineering standards and supply chains

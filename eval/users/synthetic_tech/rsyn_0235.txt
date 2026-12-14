@@ -1,0 +1,31 @@
+user_id: rsyn:0235
+stage: year_3_4   (final year, graduating 2027)
+country: FR   (based in Grenoble)
+target: Cloud engineer roles, preferably remote or hybrid, focusing on Azure cloud infrastructure, container orchestration, and monitoring systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_3_4/FR, seed 700234
+
+Education
+Grenoble Institute of Technology, Grenoble, FR 2022 – 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Cloud Platforms: Microsoft Azure (IaaS, PaaS, DevOps services), AWS (basic familiarity)
+Infrastructure & Automation: Linux (RHEL, Ubuntu), Bash, Ansible, Terraform, CI/CD pipelines
+Containerization & Orchestration: Docker, Kubernetes (EKS, AKS), Helm, Kubernetes Operators
+Monitoring & Observability: Prometheus, Grafana, ELK stack, logging (Filebeat, Fluentd)
+Incident Management: Incident response playbooks, SLA tracking, postmortem documentation
+
+Experience
+Innovatech Solutions, Grenoble, FR Remote 2024 – 2026
+- Automated deployment of a microservice-based booking system using Terraform and Azure DevOps, reducing deployment time from 45 to 12 minutes
+- Set up Kubernetes clusters on Azure with 50+ pods handling 10k+ daily user requests, using Helm for configuration management and Prometheus for health monitoring
+- Configured Grafana dashboards to visualize CPU, memory, and error rates across services, reducing incident detection time by 30%
+
+Project
+Cloud-Native E-Commerce Backend | Azure, Kubernetes, Docker, Prometheus, Grafana
+- Built a scalable backend service using Docker containers and deployed on an Azure Kubernetes Service cluster with 3 nodes, supporting 200 concurrent users during peak hours
+- Implemented Prometheus metrics collection and Grafana visualization for request latency, error rate, and pod restarts, achieving 99.4% uptime over 30 days of testing
+- Automated alerting in Grafana for CPU spikes above 85% and error rates over 1%, reducing mean time to recovery from 45 to 18 minutes
+
+Achievements
+Received the 'Best Student Project' award at Grenoble Tech Week 2025 for the cloud-native e-commerce backend
+Completed two full-cycle cloud migrations from on-premises to Azure in university capstone projects, reducing infrastructure costs by 25%

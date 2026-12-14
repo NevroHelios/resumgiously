@@ -1,0 +1,40 @@
+user_id: rsyn:0234
+stage: exp_5_10   (5-10 years of work)
+country: AR   (based in Buenos Aires; remote-only market)
+target: remote machine learning scientist roles focusing on time-series forecasting and scalable model deployment
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/exp_5_10/remote, seed 700233
+
+Education
+Universidad de Buenos Aires, Buenos Aires, AR 2018 – 2022, Master of Science in Data Science, GPA 3.7/4.0
+
+Technical Skills
+Data Analysis: SQL, Python, R, Pandas, NumPy, Matplotlib, Seaborn
+Machine Learning: XGBoost, LightGBM, LSTM, Prophet, Scikit-learn, TensorFlow, PyTorch
+Time Series & Forecasting: ARIMA, SARIMA, Exponential Smoothing, Holt-Winters, cross-validation strategies
+Cloud & Infrastructure: AWS (S3, EC2, Sagemaker), Docker, Kubernetes, GitHub Actions
+Statistics & Modeling: A/B testing, hypothesis testing, regression analysis, feature engineering
+
+Experience
+DataFlow Analytics, Remote, Jan 2022 – Present
+- Built a daily demand forecasting system using XGBoost and time-series decomposition, reducing inventory overstock by 23% and improving forecast accuracy from 78% to 91% over 6 months
+- Led the migration of legacy Python scripts to a modular pipeline in AWS Sagemaker, cutting model training time by 40% and enabling weekly retraining cycles for 15+ product lines
+- Developed a feature engineering pipeline using Python and SQL to extract lagged features, rolling averages, and seasonality indicators, increasing model performance by 14% in retail demand predictions
+- Integrated automated anomaly detection using R-based statistical models, reducing false alerts by 35% and improving operational response time by 20%
+
+Neuronix Solutions, Buenos Aires, AR, Jun 2019 – Dec 2021
+- Designed and deployed a customer churn prediction model using XGBoost and logistic regression, achieving 89% AUC and reducing customer attrition by 18% through proactive retention campaigns
+- Built a dashboard in Streamlit to visualize model performance, feature importance, and real-time predictions, adopted by 12 sales teams across the region
+- Collaborated with product teams to refine model inputs using domain-specific business rules, improving feature relevance by 27% and reducing misclassification by 19%
+
+ForecastPro, Remote, Mar 2017 – May 2019
+- Developed a scalable forecasting engine in Python using Prophet and ARIMA, handling 500K+ time-series records monthly with sub-10-minute inference times
+- Implemented cross-validation with rolling windows to assess stability across different market segments, improving model generalization by 15%
+
+Projects
+Retail Demand Forecasting Pipeline | Python, SQL, XGBoost, AWS Sagemaker
+- Engineered a system that aggregates weekly sales data from 120 stores using SQL, applies feature engineering via Python scripts, and trains XGBoost models to predict monthly demand with 92% MAPE
+
+Achievements
+Reduced forecast errors by 25% across 3 major retail clients over two years
+Achieved 91% model accuracy in time-series forecasting at scale with 500K+ data points
+First engineer at DataFlow to deploy production ML models with full monitoring and alerting via AWS CloudWatch

@@ -1,0 +1,35 @@
+user_id: rsyn:0019
+stage: year_1   (1st-2nd year student)
+country: US   (based in Seattle)
+target: Remote or hybrid Site Reliability Engineer roles focused on cloud-native systems, observability, and automated infrastructure deployment
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/year_1/US, seed 700018
+
+Education
+University of Washington, Seattle 2024 – 2029, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, RDS, VPC), Kubernetes, Terraform, Docker
+Languages: Go, Bash, Python
+Observability: Prometheus, Grafana, Loki, log aggregation, alerting rules
+DevOps Tools: Helm, Git, GitHub Actions, Ansible, Docker Compose
+Linux: System administration, process monitoring, log parsing, shell scripting
+
+Experience
+Seattle Startup Lab, Intern, Remote, Apr 2026 – Jun 2026
+- Built a lightweight Go-based health checker that monitors microservice liveness and readiness endpoints across 12 containers in a Kubernetes cluster, reducing downtime alerts by 30% via real-time status reporting
+- Configured Prometheus scraping for 8 backend services and set up Grafana dashboards showing error rates, latency, and request volume, improving team visibility into service performance
+- Automated deployment pipelines using GitHub Actions and Helm to deploy a CI/CD workflow for a monorepo of 4 microservices, reducing manual deployment time from 45 minutes to 12 minutes
+
+Projects
+Cloud-Native Logging Pipeline | Go, Helm, Kubernetes, Prometheus, Loki
+- Designed and implemented a scalable logging pipeline that ingests logs from 15+ containerized services, aggregating and forwarding them to Loki with structured JSON formatting, reducing log processing latency by 40%
+- Used Prometheus to scrape log levels and create alert rules for error spikes, triggering notifications when error rates exceeded 5% over a 5-minute window
+
+Infrastructure-as-Code for a University Web App | Terraform, AWS, Go
+- Wrote Terraform scripts to provision a secure AWS environment including EC2 instances, S3 buckets, and a load-balanced VPC, enabling a student-facing web app to scale from 10 to 300 concurrent users during peak hours
+- Used Go to create a simple CLI tool that validates Terraform configurations and reports compliance with security policies, catching 9 out of 10 misconfigurations before deployment
+
+Achievements
+Received Dean’s List for three consecutive semesters
+Led a team of 4 students in a university hackathon to build a real-time observability dashboard for a simulated e-commerce platform
+Won second place in the Pacific Northwest DevOps Challenge 2026 for best observability solution using open-source tools

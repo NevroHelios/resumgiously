@@ -1,0 +1,31 @@
+user_id: rsyn:0105
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Austin)
+target: Data Engineer roles focused on building scalable ETL pipelines and data modeling in cloud environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700104
+
+Education
+University of Texas at Austin – Austin, TX  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+ETL & Data Pipelines: Airflow, dbt, Apache Kafka, Python, SQL, AWS Glue
+Data Modeling: Star schema, dimensional modeling, ER diagrams, data lineage
+Cloud & Databases: Snowflake, AWS S3, Redshift, PostgreSQL
+Automation & Monitoring: Cron, GitHub Actions, Prometheus, logging frameworks
+Tools & Frameworks: Pandas, PySpark, Docker, Bash scripting
+
+Experience
+Austin Data Labs – Data Engineering Intern, Austin, TX Sep 2024 – Dec 2024
+- Built a daily ETL pipeline using Airflow to ingest sales transaction data from Kafka topics into Snowflake, processing 5M+ records per day with 99.8% success rate and reducing data latency from 4 hours to under 15 minutes
+- Modeled sales data using a star schema in Snowflake, improving query performance by 40% for reporting dashboards used by the business analytics team
+- Automated data quality checks using dbt and Python scripts, catching 17+ data anomalies per week and reducing manual validation efforts by 60%
+
+Project
+Real-Time Analytics Pipeline | Airflow, Kafka, Snowflake, dbt, Python
+- Developed a real-time ingestion system that captures user session data from a web app via Kafka, processes it using Python scripts in Airflow, and loads it into Snowflake for downstream analysis
+- Implemented data validation rules in dbt to ensure consistency across dimensions, reducing data errors in reports by 35%
+- Built a monitoring dashboard using Airflow’s built-in UI and Prometheus to track pipeline run times, failure rates, and data volume, enabling proactive issue resolution
+
+Achievements
+Ranked top 10% in the university’s Data Engineering Capstone Competition for innovative pipeline design
+Received Dean’s List for 3 consecutive semesters with emphasis in data systems and software engineering

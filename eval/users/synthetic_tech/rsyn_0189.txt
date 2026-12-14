@@ -1,0 +1,32 @@
+user_id: rsyn:0189
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Seattle)
+target: Go engineer roles focusing on scalable backend services with event-driven architectures and REST API performance
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700188
+
+Education
+University of Washington, Seattle WA  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Backend Development: Go, Python, FastAPI, REST API design, gRPC
+Databases & Caching: Redis, PostgreSQL, MongoDB
+Message Brokers & Streaming: Apache Kafka, RabbitMQ
+DevOps & Tooling: Docker, Git, AWS (EC2, S3, Lambda), GitHub Actions
+Infrastructure: Kubernetes (basic), Terraform (introductory)
+
+Experience
+CodeFlow Labs, Seattle WA Remote Jun 2024 – Aug 2024
+Intern – Backend Developer
+- Designed and implemented a user session management microservice in Go using Redis for session storage, reducing session lookup latency by 40% and improving login performance by 35% under 10k concurrent users
+- Integrated Kafka for real-time user activity logging, enabling event-driven analytics pipelines that reduced data processing delays from 8 seconds to under 1 second
+- Built a health check endpoint in FastAPI that monitored service availability and triggered alerts via Slack when response times exceeded 500ms, improving system observability
+
+Project
+Realtime Chat Backend | Go, Redis, Kafka, WebSocket
+- Built a scalable chat service supporting up to 500 concurrent users with real-time message delivery using Go and WebSocket, reducing message delivery latency to under 150ms using Redis pub/sub for message queuing
+- Implemented Kafka to buffer messages during spikes, preventing message loss during peak hours (e.g., 10k messages in 10 minutes) and enabling reliable replay for offline processing
+- Deployed the service using Docker and a local Kubernetes setup, achieving 99.5% uptime over a two-week test period
+
+Achievements
+Successfully delivered a Go-based microservice that processed 5k messages per second with under 200ms latency during peak load
+Received top-tier internship evaluation for design clarity and performance optimization in a team of 4 engineers

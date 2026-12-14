@@ -1,0 +1,40 @@
+user_id: rsyn:0272
+stage: exp_10_plus   (10+ years of work)
+country: US   (based in Denver)
+target: platform engineering roles focused on scalable backend infrastructure, distributed systems, and cloud-native platforms using microservices and event-driven architectures
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_10_plus/US, seed 700271
+
+Education
+University of Colorado Boulder, Boulder 2008 – 2012, B.S. Computer Science, GPA 3.7
+
+Technical Skills
+Databases: PostgreSQL, Redis, Cassandra
+Cloud & Infrastructure: AWS (EKS, S3, RDS), GCP (Cloud Run, Pub/Sub), Docker, Terraform
+Messaging & Event Streaming: Apache Kafka, RabbitMQ, gRPC
+APIs & Services: gRPC, REST, OpenAPI, GraphQL
+DevOps & CI/CD: Jenkins, ArgoCD, GitHub Actions, Prometheus, Grafana, Fluentd
+Languages: Go, Python, Java, Shell
+
+Experience
+Aether Systems, Principal Backend Engineer, Denver, CO 2022 – Present
+- Architected and deployed a scalable event-driven platform using Kafka and gRPC, handling 1.2M events/day across 15 microservices with sub-100ms latency, reducing backend response time by 40%
+- Led migration of monolith to Kubernetes-based microservices on EKS, reducing deployment time from 45 minutes to 5 minutes and improving service availability from 97% to 99.99%
+- Built a self-service platform for developers to deploy and manage gRPC services using Terraform and ArgoCD, cutting onboarding time by 60% and enabling 30+ teams to deploy independently
+
+Nexora Labs, Staff Backend Engineer, Denver, CO 2017 – 2022
+- Designed and implemented a PostgreSQL-based analytics layer with partitioning and indexing optimizations, enabling real-time reporting on 20M+ daily user interactions with query times reduced from 8s to 200ms
+- Developed a Kafka-based logging pipeline that captured 100GB/day of application logs, enabling observability and reducing incident mean time to resolution by 35%
+- Integrated gRPC services into a distributed system with automated health checks and circuit breakers, improving system resilience during peak loads (up to 5x traffic spikes)
+
+CrestPath Inc., Senior Backend Engineer, Denver, CO 2013 – 2017
+- Built a scalable user profile service using PostgreSQL and Go, supporting 500K+ active users with <50ms response times under peak load
+- Introduced Kubernetes for container orchestration, reducing infrastructure costs by 25% and enabling zero-downtime deployments across 12 services
+
+Projects
+Real-Time Analytics Platform | Go, PostgreSQL, Kafka, gRPC, Kubernetes
+- Engineered a real-time analytics pipeline processing 1M+ events per hour, delivering near-real-time dashboards with 99.5% data accuracy and sub-second latency
+
+Achievements
+Reduced service outages by 68% through improved monitoring and automated recovery
+Led a team of 6 engineers to deliver a fully containerized platform in 8 months with zero downtime during rollout
+Won internal innovation award for building a developer self-service tool that reduced operational burden by 40%

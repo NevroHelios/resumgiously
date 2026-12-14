@@ -1,0 +1,35 @@
+user_id: rsyn:0280
+stage: exp_5_10   (5-10 years of work)
+country: IN   (based in Ahmedabad)
+target: computer vision engineer roles focused on real-world object detection, image segmentation, and visual reasoning in industrial inspection systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_5_10/IN, seed 700279
+
+Education
+Indian Institute of Technology Bombay, Mumbai 2018 – 2022, B.Tech in Computer Science and Engineering, CGPA 3.75
+
+Technical Skills
+Machine Learning & AI: Hugging Face Transformers, LoRA fine-tuning, RAG, model evaluation (F1, mAP, precision-recall), agent-based workflows, tool calling, model deployment pipelines
+Deep Learning Frameworks: PyTorch, TensorFlow, CUDA, ONNX
+Computer Vision: OpenCV, YOLOv8, Mask R-CNN, image preprocessing, dataset augmentation, edge detection, spatial alignment
+DevOps & Systems: Docker, Kubernetes, Git, CI/CD (GitHub Actions), AWS S3, EC2, cloud-based inference scaling
+Languages: Python, CUDA C++, Shell scripting
+
+Experience
+VisionAI Solutions Pvt Ltd, Senior AI Engineer, Ahmedabad 2023 – Present
+- Built a production-grade object detection system using YOLOv8 with LoRA fine-tuning on 1.2M industrial defect images, achieving 94.3%  and reducing false positives by 32% compared to baseline models
+- Integrated RAG with vision models to enable contextual query understanding in defect classification, improving user query accuracy by 28% in factory inspection workflows
+- Designed CUDA-optimized inference pipelines for edge devices, reducing latency from 420ms to 180ms on NVIDIA Jetson AGX Orin, enabling real-time processing in high-volume assembly lines
+- Led a model evaluation framework that standardized metrics across 7 inspection domains, enabling cross-team reproducibility and reducing drift by 19% over 6 months
+
+ApexTech Innovations, AI Systems Engineer, Pune 2021 – 2023
+- Developed a visual reasoning agent using tool calling to identify misaligned components in PCBs, integrating with OpenCV for image analysis and achieving 89% accuracy in automated defect diagnosis
+- Fine-tuned a multilingual vision transformer using LoRA on a dataset of 400K images across 5 languages, enabling cross-lingual labeling in multilingual manufacturing environments
+- Implemented automated evaluation benchmarks for model performance in low-light conditions, improving detection stability by 23% under challenging lighting scenarios
+
+Projects
+Industrial Defect Inspector | PyTorch, YOLOv8, OpenCV, CUDA
+- Deployed a real-time defect detection system for automotive parts using a custom dataset of 850K annotated images, achieving 92.1%  and processing 30 images per second on edge hardware
+
+Achievements
+Reduced false defect alerts in production by 35% through targeted model calibration and data augmentation
+First team at VisionAI Solutions to deploy a vision-based agent with tool calling in a live industrial setting

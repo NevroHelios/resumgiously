@@ -1,0 +1,36 @@
+user_id: rsyn:0178
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Austin)
+target: penetration testing roles for mid-sized tech companies and startups in Austin, focusing on cloud security and API exposure
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/year_3_4/US, seed 700177
+
+Education
+University of Texas at Austin – Austin, TX  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Security Frameworks: OWASP Top 10, NIST SP 800-115, CIS Controls
+Penetration Testing: Kali Linux, Burp Suite Professional, Metasploit, Nmap, sqlmap
+Languages: Python (flask, requests, scapy), Bash scripting
+Identity & Access Management: AWS IAM, Azure AD, OAuth 2.0, RBAC
+Incident Response: SIEM logs analysis (Splunk), MITRE ATT&CK mapping, post-incident reporting
+
+Experience
+Austin CyberShield Inc. – Intern, Security Operations, Austin, TX May 2024 – Aug 2024
+- Conducted a penetration test on the company’s customer portal API, identifying 8 critical vulnerabilities including improper error handling and missing rate limiting, resulting in a 40% reduction in potential attack surface post-fix.
+- Automated vulnerability scanning using Python scripts to analyze 15+ endpoints across AWS API Gateway, reducing manual scanning time by 60% and improving consistency.
+- Documented findings using a standardized report template adopted by the team, improving onboarding time for new security analysts by 25%.
+
+Texas Tech Startup Lab – Summer Intern, Cloud Security, Austin, TX Aug 2023 – Sep 2023
+- Assisted in securing a student-built SaaS platform using AWS IAM policies and S3 bucket encryption, reducing unauthorized access attempts by 90% in a 30-day test period.
+- Tested authentication flows using Burp Suite to detect broken object-level permissions in a user management service, leading to patch implementation and improved session management.
+
+Projects
+SecureAPI Gateway | Python, Flask, OWASP ZAP, Postman
+- Built a lightweight API gateway prototype to monitor and validate incoming requests, detecting 12+ common OWASP Top 10 issues (e.g., injection, insecure deserialization) in a simulated environment with 1,000+ request throughput per minute.
+
+CloudAccess Scanner | Python, AWS CLI, Bash, Splunk
+- Developed a script to scan AWS environments for misconfigured IAM roles and overly permissive policies, analyzing 50+ AWS accounts across 3 departments, identifying 18 high-risk configurations and flagging 9 for immediate remediation.
+
+Achievements
+Received University of Texas Cybersecurity Student Innovation Award for the CloudAccess Scanner project
+Top 10% in the 2024 Austin Cybersecurity Hackathon for API security solution design

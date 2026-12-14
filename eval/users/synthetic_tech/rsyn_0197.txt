@@ -1,0 +1,37 @@
+user_id: rsyn:0197
+stage: exp_2_5   (2-5 years of work)
+country: US   (based in Seattle)
+target: applied scientist roles focused on NLP, retrieval-augmented generation, and agent-based systems with real-world scalability and measurable performance impact
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona ml_ai/exp_2_5/US, seed 700196
+
+Education
+University of Washington, Seattle WA 2019 – 2023, Master of Science in Computer Science, GPA 3.7
+
+Technical Skills
+Natural Language Processing: BERT, RoBERTa, BLOOM, fine-tuning, prompt engineering
+Model Evaluation: precision, recall, F1, AUC-ROC, BLEU, METEOR, human evaluation, reliability metrics
+Retrieval-Augmented Generation: dense retrieval, cross-encoder ranking, hybrid search, retrieval pipelines
+Recommender Systems: collaborative filtering, matrix factorization, content-based models, item-to-item similarity
+Agents & Tool Calling: chain-of-thought prompting, function calling, tool selection, state management, LLM orchestration
+Python, PyTorch, Hugging Face, LangChain, LlamaIndex, scikit-learn, Pandas, SQL
+
+Experience
+AetherAI, Senior ML Engineer, Seattle WA 2023 – 2024
+- Built a RAG pipeline for customer support chatbots using dense retrieval with Sentence-BERT and cross-encoder ranking, reducing hallucination rate by 40% and improving user satisfaction scores from 3.2 to 4.5 on a 5-point scale
+- Designed a tool-calling agent that dynamically selects from 12 available backend services (e.g. billing, inventory) based on user intent, cutting average response time by 30% and reducing support ticket resolution time by 22%
+- Evaluated 15+ LLM variants for a document summarization task using custom evaluation metrics including coherence, factual accuracy, and entity consistency, identifying a lightweight fine-tuned Llama-3-8B variant that achieved 91% F1 on a test set of 10,000 documents
+
+Nexora Labs, ML Engineer, Remote 2021 – 2023
+- Developed a collaborative filtering recommender system for e-commerce product suggestions using matrix factorization on 5M user-item interactions, increasing click-through rate by 18% and improving average session duration by 12%
+- Implemented a lightweight NLP pipeline to extract product attributes from product descriptions, enabling better content-based recommendations and improving relevance scores by 25% in A/B tests
+
+Projects
+DocSage | Python, PyTorch, LangChain, LlamaIndex
+- Built a RAG system for legal document analysis that retrieves relevant precedents using hybrid retrieval (BM25 + dense), achieving 89% precision@10 and reducing false positives by 35% compared to baseline retrieval
+
+RecoFlow | Python, scikit-learn, Pandas, SQL
+- Engineered a real-time recommendation engine for a streaming service using item-to-item similarity and user session modeling, improving retention by 9% in a 30-day cohort study
+
+Achievements
+Optimized a customer-facing NLP system to reduce hallucination by 40% without increasing latency
+Delivered a scalable RAG pipeline used by 120+ support agents across 3 product lines with zero downtime during peak usage

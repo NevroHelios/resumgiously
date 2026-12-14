@@ -1,0 +1,41 @@
+user_id: rsyn:0013
+stage: exp_10_plus   (10+ years of work)
+country: IN   (based in Hyderabad)
+target: Cloud Engineer roles focused on infrastructure automation, scalable cloud deployments, and observability in AWS and Azure environments
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona devops_sre/exp_10_plus/IN, seed 700012
+
+Education
+Indian Institute of Technology Hyderabad, Hyderabad, IN  Jan 2008 – Jun 2012, B.Tech in Computer Science and Engineering, First Class
+
+Technical Skills
+Cloud Platforms: Azure, AWS, Google Cloud (GCP)
+DevOps & Automation: Terraform, Ansible, Jenkins, GitLab CI/CD, Docker, Kubernetes
+Scripting & Systems: Bash, Go, Python, Shell scripting, systemd, log parsing
+Monitoring & Observability: Prometheus, Grafana, ELK Stack, Datadog, Splunk
+Infrastructure as Code: Terraform, ARM templates, cloudformation
+Networking: VPCs, load balancers, DNS, security groups, network policies
+
+Experience
+Zensar Technologies, Senior DevOps Engineer, Hyderabad, IN Jan 2021 – Present
+- Architected and deployed a multi-region Azure-based infrastructure for a SaaS platform handling 2.5M+ monthly active users, reducing provisioning time from 45 minutes to under 5 minutes via Terraform modules and reusable configurations.
+- Led the migration of 3 legacy on-prem applications to Azure cloud with 99.95% uptime post-migration; achieved 40% cost savings through spot instance utilization and auto-scaling policies.
+- Built a centralized monitoring system using Prometheus and Grafana that reduced incident resolution time by 35% across 12 microservices, with real-time alerting based on CPU, memory, and error rates.
+- Automated deployment pipelines using Go-based operators and Jenkins pipelines, cutting release cycles from 6 days to 12 hours for critical feature rollouts.
+
+NexaSoft Solutions, Lead SRE, Hyderabad, IN Jul 2016 – Dec 2020
+- Designed and implemented a self-healing Kubernetes cluster on Azure AKS managing 200+ pods across 4 environments, reducing downtime by 70% through liveness and readiness probes and auto-restart policies.
+- Reduced CI/CD pipeline failure rate from 18% to 2% by implementing structured testing, image scanning, and rollback automation.
+- Developed a custom Bash-based health checker script that monitored 150+ services in production and triggered alerts via Slack and email with 99.9% accuracy.
+
+TechRise Labs, DevOps Engineer, Hyderabad, IN Jun 2013 – Jun 2016
+- Automated server provisioning and configuration using Terraform and Ansible, cutting manual setup time by 70% across 300+ servers in a distributed network.
+- Set up centralized logging with ELK stack, reducing log search time from 15 minutes to under 20 seconds during troubleshooting.
+
+Projects
+Cloud Native Microservices Platform | Go, Terraform, Kubernetes, Docker
+- Deployed a scalable microservices platform on Azure AKS with 5 services handling 10K+ RPS, using service mesh and auto-scaling policies; achieved 99.9% availability over 6 months.
+
+Achievements
+Reduced infrastructure provisioning time by 80% across 10+ projects using modular Terraform and reusable patterns.
+Achieved zero critical outages in production for 12 consecutive months through proactive monitoring and automated recovery.
+Spearheaded the adoption of cloud-native practices in three organizations, including migration to fully automated CI/CD pipelines.

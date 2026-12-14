@@ -1,0 +1,30 @@
+user_id: rsyn:0027
+stage: new_grad   (graduated 2026)
+country: MX   (based in Guadalajara; remote-only market)
+target: first full-time remote data engineer role focused on building scalable data pipelines and real-time processing systems
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/new_grad/remote, seed 700026
+
+Education
+Instituto Tecnológico de Guadalajara, Guadalajara, MX  May 2024 – Expected May 2026, Bachelor of Science in Data Science, GPA: 3.6/4.0
+
+Technical Skills
+Data Platforms: Delta Lake, Apache Kafka, Apache Flink, AWS S3, Databricks
+Programming: Python, SQL, Bash
+Data Pipelines: ETL workflows, batch and streaming data processing
+Tools & Practices: Git, Docker, Airflow, CI/CD pipelines, data versioning
+
+Experience
+Tecnología Verde S.A., Data Intern, Remote, June 2025 – Present
+- Built a real-time sensor data ingestion pipeline using Apache Kafka and Flink to process environmental monitoring data from 120 IoT devices, reducing data latency from 15 minutes to under 3 seconds
+- Designed a Delta Lake table schema for storing time-series sensor data, enabling efficient querying and ACID compliance with 100% data consistency across 50+ daily data loads
+- Automated nightly ETL jobs in Python using Airflow, reducing manual intervention by 80% and cutting processing time from 45 minutes to 12 minutes
+
+Project
+Real-Time Traffic Analytics Pipeline | Python, Kafka, Flink, Delta Lake, Databricks
+- Developed a streaming pipeline that ingests traffic data from 80 city sensors via Kafka, processes it in Flink for anomaly detection, and stores results in Delta Lake with time-partitioning and schema evolution
+- Implemented schema evolution in Delta Lake to support new sensor types without breaking downstream analytics, enabling 100% backward compatibility across 3 months of data
+- Used Databricks notebooks to create real-time dashboards with 5-minute updates, improving operational visibility for city planning teams by 40%
+
+Achievements
+Completed a capstone project on real-time anomaly detection in sensor networks, recognized with the Department of Data Science Innovation Award
+Ranked top 10% in the university’s data engineering bootcamp with a project that processed 500MB/day of streaming data with 99.2% accuracy

@@ -1,0 +1,33 @@
+user_id: rsyn:0378
+stage: year_1   (1st-2nd year student)
+country: FR   (based in Grenoble)
+target: moving toward ML or AI engineering roles with a focus on building scalable machine learning models, while remaining open to machine learning scientist positions
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_sci/year_1/FR, seed 700377
+
+Education
+École Nationale Supérieure de Chimie de Grenoble, Grenoble, FR 2024 – 2029, Bachelor of Science in Computer Science and Data Science, GPA 3.6/4.0
+
+Technical Skills
+Programming: Python, Bash, SQL
+Machine Learning: scikit-learn, PyTorch, TensorFlow, cross-validation, hyperparameter tuning
+Data Processing: Pandas, NumPy, Jupyter, data cleaning, feature engineering
+Tools & Systems: Git, Docker, Google Colab, VS Code, Jupyter Lab
+Mathematics: Linear algebra, probability, statistics, optimization basics
+
+Experience
+Grenoble University Data Science Lab, Research Assistant, Grenoble, FR 2026 – 2026
+- Designed a controlled experiment to evaluate the impact of data augmentation on small-scale image classification, improving model accuracy from 78% to 86% on a 500-image dataset using PyTorch and augmentation techniques like rotation and flipping
+- Built a lightweight pipeline to automate feature selection and model evaluation using scikit-learn, reducing manual processing time by 40% for 10+ datasets in a weekly analysis task
+
+Projects
+Weather Prediction Model | Python, PyTorch, scikit-learn, Pandas
+- Developed a time-series forecasting model using LSTM layers to predict daily temperature anomalies in Grenoble, achieving an RMSE of 1.8°C on 300 historical days with 89% accuracy on test splits
+- Implemented a sliding window preprocessing pipeline and validated model performance across different seasonal windows, showing robustness to short-term weather shifts
+
+Urban Mobility Pattern Analysis | Python, Pandas, scikit-learn, Matplotlib
+- Analyzed 18 months of public transit usage data from Grenoble’s open data portal to identify peak commute patterns, using clustering (K-means) to group user behaviors and detecting a 12% increase in morning congestion on specific routes
+- Built a visualization dashboard to present key insights, enabling a campus planning team to adjust bus schedules on high-demand corridors
+
+Achievements
+Selected for the Grenoble AI Hackathon 2026 as a top 10 finalist for a sustainable energy prediction project
+Recipient of the University Data Science Student Innovation Award 2026 for a project improving data quality in climate datasets

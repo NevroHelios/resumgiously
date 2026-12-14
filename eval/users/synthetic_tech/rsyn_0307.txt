@@ -1,0 +1,35 @@
+user_id: rsyn:0307
+stage: exp_5_10   (5-10 years of work)
+country: NL   (based in Eindhoven)
+target: Application security engineer roles focused on cloud-native environments, with emphasis on secure development practices, automated security testing, and integration with CI/CD pipelines
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona security/exp_5_10/NL, seed 700306
+
+Education
+Eindhoven University of Technology, Eindhoven, NL  Jan 2018 – Jun 2022, BSc in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Cloud Security: AWS, Azure, Kubernetes, IaC (Terraform, Ansible)
+Incident Response: MITRE ATT&CK mapping, mean time to detect (MTTD) <15 mins, mean time to respond (MTTR) <60 mins
+SIEM & Monitoring: Splunk, ELK stack, log correlation, alert tuning
+Network Security: Firewalls (Cisco ASA, Palo Alto), IPS/IDS, Zero Trust architecture, DNS security
+Threat Modeling: STRIDE, DREAD scoring, attack surface reduction in microservices
+
+Experience
+NexaSecure Solutions, Senior Security Engineer, Eindhoven, NL Jun 2023 – Present
+- Led incident response for 220+ security events per quarter, reducing MTTR by 40% through automated triage in Splunk with custom scripts and playbooks
+- Designed and implemented threat modeling framework for 8 microservices in AWS EKS, reducing identified vulnerabilities by 65% and cutting high-risk findings by 70%
+- Integrated AWS GuardDuty and AWS Config with Splunk to monitor IAM policies and S3 access, achieving 99.2% detection rate for anomalous behavior in production
+- Built a CI/CD security gate using SAST and DAST tools (SonarQube, OWASP ZAP) in Jenkins pipelines, increasing code review quality and reducing critical vulnerabilities by 50% in 6 months
+
+CloudShield BV, Security Engineer, Arnhem, NL Mar 2021 – May 2023
+- Configured and maintained SIEM alerting rules for 150+ logs across 10 cloud environments, reducing false positives by 60% through rule optimization and correlation logic
+- Deployed network segmentation using AWS VPCs and security groups across 40+ environments, reducing lateral movement risk by 80% in penetration tests
+- Partnered with DevOps to enforce least privilege access via IAM roles and service accounts, reducing unauthorized access attempts by 90% over 12 months
+
+Projects
+SecureCI Pipeline | AWS, Kubernetes, Jenkins, SonarQube, OWASP ZAP
+- Automated security scanning for 120+ PRs per month in a microservices architecture, reducing critical findings from 18 to 2 per release
+
+Achievements
+Reduced average incident resolution time by 40% across three cloud environments
+Achieved zero critical vulnerabilities in production for 6 consecutive quarters through proactive threat modeling and pipeline integrations

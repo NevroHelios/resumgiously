@@ -1,0 +1,116 @@
+{"id": 1, "text": "Looks great, thanks!", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 2, "text": "ooh this one is nice", "lang": "en", "context": {"company": "Swiggy", "title": "Data Analyst"}, "intent": "like", "reason": null, "company": null}
+{"id": 3, "text": "👍", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 4, "text": "love this role", "lang": "en", "context": {"company": "Zalando", "title": "ML Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 5, "text": "Interested!", "lang": "en", "context": {"company": "Freshworks", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 6, "text": "This is exactly what I was looking for", "lang": "en", "context": {"company": "Celonis", "title": "Process Mining Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 7, "text": "Applied 🙂", "lang": "en", "context": {"company": "Flipkart", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 8, "text": "just applied to the Flipkart one", "lang": "en", "context": {"company": "Flipkart", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 9, "text": "I'll apply tonight", "lang": "en", "context": {"company": "N26", "title": "Data Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 10, "text": "applying now, thanks", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 11, "text": "send me the apply link pls", "lang": "en", "context": {"company": "Zoho", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 12, "text": "submitted my application", "lang": "en", "context": {"company": "Siemens", "title": "Embedded Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 13, "text": "accha hai ye", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 14, "text": "bahut badhiya role hai bhai", "lang": "hi", "context": {"company": "Paytm", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 15, "text": "ye wala sahi hai", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 16, "text": "mast hai, apply kar diya", "lang": "hi", "context": {"company": "Zomato", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 17, "text": "apply karunga kal", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 18, "text": "kal tak apply kar dunga", "lang": "hi", "context": {"company": "Swiggy", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 19, "text": "haan interested hoon", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 20, "text": "Gefällt mir!", "lang": "de", "context": {"company": "Zalando", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 21, "text": "Klingt super, danke", "lang": "de", "context": {"company": "SAP", "title": "Werkstudent Data Science"}, "intent": "like", "reason": null, "company": null}
+{"id": 22, "text": "Sehr interessant", "lang": "de", "context": {"company": "Celonis", "title": "Backend Engineer"}, "intent": "like", "reason": null, "company": null}
+{"id": 23, "text": "Hab mich beworben", "lang": "de", "context": {"company": "N26", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 24, "text": "Ich bewerbe mich morgen", "lang": "de", "context": {"company": "Siemens", "title": "Backend Engineer"}, "intent": "apply", "reason": null, "company": null}
+{"id": 25, "text": "not interested in Infosys, had a bad experience there", "lang": "en", "context": {"company": "Infosys", "title": "Systems Engineer"}, "intent": "not_interested", "reason": "company", "company": "Infosys"}
+{"id": 26, "text": "never TCS again", "lang": "en", "context": {"company": "TCS", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "TCS"}
+{"id": 27, "text": "please don't send me Byju's jobs", "lang": "en", "context": {"company": "Byju's", "title": "Business Development Associate"}, "intent": "not_interested", "reason": "company", "company": "Byju's"}
+{"id": 28, "text": "I already work at Wipro lol", "lang": "en", "context": {"company": "Wipro", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Wipro"}
+{"id": 29, "text": "heard the culture at Accenture is toxic, skip", "lang": "en", "context": {"company": "Accenture", "title": "Associate Software Engineer"}, "intent": "not_interested", "reason": "company", "company": "Accenture"}
+{"id": 30, "text": "no thanks, not that company", "lang": "en", "context": {"company": "Cognizant", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Cognizant"}
+{"id": 31, "text": "Amazon rejected me last month, skip them", "lang": "en", "context": {"company": "Amazon", "title": "SDE I"}, "intent": "not_interested", "reason": "company", "company": "Amazon"}
+{"id": 32, "text": "hate this company", "lang": "en", "context": {"company": "Paytm", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Paytm"}
+{"id": 33, "text": "Infosys mat bhejo yaar", "lang": "hi", "context": {"company": "Infosys", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Infosys"}
+{"id": 34, "text": "is company se nahi chahiye", "lang": "hi", "context": {"company": "HCL", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "HCL"}
+{"id": 35, "text": "TCS mein kabhi nahi", "lang": "hi", "context": {"company": "TCS", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "TCS"}
+{"id": 36, "text": "is kampani ka review bahut kharab hai", "lang": "hi", "context": {"company": "Tech Mahindra", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Tech Mahindra"}
+{"id": 37, "text": "Nicht bei Delivery Hero, danke", "lang": "de", "context": {"company": "Delivery Hero", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Delivery Hero"}
+{"id": 38, "text": "Bitte keine Jobs mehr von dieser Firma", "lang": "de", "context": {"company": "HelloFresh", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "HelloFresh"}
+{"id": 39, "text": "Bei Capgemini will ich nicht arbeiten", "lang": "de", "context": {"company": "Capgemini", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "company", "company": "Capgemini"}
+{"id": 40, "text": "not my field, I do backend not frontend", "lang": "en", "context": {"company": "Swiggy", "title": "Frontend Developer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 41, "text": "not interested, this is a sales role", "lang": "en", "context": {"company": "Zoho", "title": "Inside Sales Executive"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 42, "text": "I don't want testing / QA roles", "lang": "en", "context": {"company": "Razorpay", "title": "QA Engineer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 43, "text": "wrong kind of job, I'm into data science", "lang": "en", "context": {"company": "Razorpay", "title": "Java Developer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 44, "text": "no, I'm not looking for support roles", "lang": "en", "context": {"company": "Razorpay", "title": "Technical Support Engineer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 45, "text": "not the type of work I want", "lang": "en", "context": {"company": "Razorpay", "title": "Data Entry Operator"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 46, "text": "this is basically a marketing job, pass", "lang": "en", "context": {"company": "Razorpay", "title": "Growth Associate"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 47, "text": "ye mera kaam nahi hai, main ML karta hoon", "lang": "hi", "context": {"company": "Razorpay", "title": "Android Developer"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 48, "text": "sales wala kaam nahi chahiye", "lang": "hi", "context": {"company": "Razorpay", "title": "Sales Executive"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 49, "text": "Das ist nicht mein Bereich", "lang": "de", "context": {"company": "Razorpay", "title": "SAP Consultant"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 50, "text": "Keine Vertriebsjobs bitte", "lang": "de", "context": {"company": "Razorpay", "title": "Vertriebsmitarbeiter"}, "intent": "not_interested", "reason": "role", "company": null}
+{"id": 51, "text": "too senior for me, I'm still in college", "lang": "en", "context": {"company": "Razorpay", "title": "Senior Backend Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 52, "text": "they want 5+ years of experience, I have 1", "lang": "en", "context": {"company": "Razorpay", "title": "Software Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 53, "text": "this is an internship, I'm looking for full time", "lang": "en", "context": {"company": "Razorpay", "title": "Data Science Intern"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 54, "text": "overqualified for this tbh", "lang": "en", "context": {"company": "Razorpay", "title": "Junior Developer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 55, "text": "needs a lead, I'm not there yet", "lang": "en", "context": {"company": "Razorpay", "title": "Tech Lead"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 56, "text": "too junior", "lang": "en", "context": {"company": "Razorpay", "title": "Graduate Trainee"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 57, "text": "itna experience nahi hai mere paas", "lang": "hi", "context": {"company": "Razorpay", "title": "Senior Data Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 58, "text": "ye toh fresher wala hai, mujhe senior role chahiye", "lang": "hi", "context": {"company": "Razorpay", "title": "Fresher Developer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 59, "text": "Zu senior für mich", "lang": "de", "context": {"company": "Razorpay", "title": "Senior ML Engineer"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 60, "text": "Ich habe nicht genug Berufserfahrung dafür", "lang": "de", "context": {"company": "Razorpay", "title": "Lead Data Scientist"}, "intent": "not_interested", "reason": "level", "company": null}
+{"id": 61, "text": "too far, I can't relocate to Bangalore", "lang": "en", "context": {"company": "Flipkart", "title": "SDE I"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 62, "text": "only looking for remote", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 63, "text": "onsite in Mumbai? no", "lang": "en", "context": {"company": "Razorpay", "title": "Data Analyst"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 64, "text": "I don't want to move to Germany", "lang": "en", "context": {"company": "SAP", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 65, "text": "location doesn't work for me", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 66, "text": "commute would be 2 hours, skip", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 67, "text": "Pune bahut door hai", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 68, "text": "relocate nahi kar sakta", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 69, "text": "sirf remote chahiye bhai", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 70, "text": "Zu weit weg, ich will nicht umziehen", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 71, "text": "Nur remote bitte, kein Büro", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "location", "company": null}
+{"id": 72, "text": "pay is too low", "lang": "en", "context": {"company": "Razorpay", "title": "Junior Developer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 73, "text": "15k stipend? no way", "lang": "en", "context": {"company": "Razorpay", "title": "Intern"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 74, "text": "unpaid, skip", "lang": "en", "context": {"company": "Razorpay", "title": "Research Intern"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 75, "text": "salary isn't mentioned, not interested", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 76, "text": "3 LPA is way below what I make", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 77, "text": "paisa bahut kam hai", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 78, "text": "itne kam salary mein kaun karega", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 79, "text": "Das Gehalt ist zu niedrig", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 80, "text": "Unbezahlt? Nein danke", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "pay", "company": null}
+{"id": 81, "text": "not interested", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 82, "text": "nah", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 83, "text": "skip", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 84, "text": "👎", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 85, "text": "nahi yaar", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 86, "text": "Nein danke", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 87, "text": "doesn't feel right", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "not_interested", "reason": "other", "company": null}
+{"id": 88, "text": "more like this please", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 89, "text": "can you send more roles like this one?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 90, "text": "send me similar jobs", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 91, "text": "more ML roles like this would be great", "lang": "en", "context": {"company": "Razorpay", "title": "ML Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 92, "text": "aise aur bhejo", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 93, "text": "isi tarah ke jobs aur chahiye", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 94, "text": "Mehr davon bitte!", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 95, "text": "Kannst du mir ähnliche Stellen schicken?", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "more_like_this", "reason": null, "company": null}
+{"id": 96, "text": "stop", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 97, "text": "please stop sending me jobs", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 98, "text": "pause for 2 weeks, I'm travelling", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 99, "text": "I got a job! you can stop now", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 100, "text": "unsubscribe", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 101, "text": "abhi band karo, exams chal rahe hain", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 102, "text": "kuch din mat bhejo", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 103, "text": "Bitte keine Nachrichten mehr", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 104, "text": "Pausieren bitte bis Januar", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "stop", "reason": null, "company": null}
+{"id": 105, "text": "is this remote?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 106, "text": "what's the salary range?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 107, "text": "do they sponsor visas?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 108, "text": "how many years of experience do they want?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 109, "text": "is it in Bangalore or Hyderabad?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 110, "text": "what does this company do?", "lang": "en", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 111, "text": "salary kitna hai?", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 112, "text": "ye remote hai kya?", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 113, "text": "kab tak apply karna hai?", "lang": "hi", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 114, "text": "Ist die Stelle remote?", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 115, "text": "Wie hoch ist das Gehalt?", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}
+{"id": 116, "text": "Wo ist das Büro?", "lang": "de", "context": {"company": "Razorpay", "title": "Backend Engineer"}, "intent": "question", "reason": null, "company": null}

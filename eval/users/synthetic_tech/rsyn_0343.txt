@@ -1,0 +1,34 @@
+user_id: rsyn:0343
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in New York)
+target: platform engineering roles focused on scalable backend systems and event-driven architectures
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700342
+
+Education
+Columbia University, New York, NY  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7/4.0
+
+Technical Skills
+Languages: Go, Python, SQL, Bash
+Backend & APIs: FastAPI, REST, GraphQL
+Databases: PostgreSQL, Redis
+Messaging & Streaming: Kafka, RabbitMQ
+DevOps & Tooling: Docker, Kubernetes (basic), Terraform, Git, GitHub Actions
+Systems & Architecture: Microservices, Event-driven design, Caching, Log aggregation
+
+Experience
+DataFlow Labs, New York, NY Remote Sep 2024 – Present
+Intern, Backend Systems Engineer
+- Built a Kafka-based event streaming pipeline that ingests 1.2M events per hour from user activity logs, reducing downstream latency by 40% and cutting data processing time from 15 to 9 seconds on average
+- Developed a Go service to process user session data in real time, handling up to 10k sessions per minute with 99.9% availability using a stateful Redis cache and Kafka consumer group partitioning
+- Implemented health checks and monitoring with Prometheus and Grafana, reducing incident response time by 30% during peak traffic periods
+
+Project
+Realtime Analytics Engine | Go, FastAPI, PostgreSQL, Kafka, Redis
+- Designed and deployed a real-time analytics pipeline that processes user interaction events and aggregates session-level metrics, serving dashboards with sub-second latency
+- Used Kafka to decouple data ingestion from computation, enabling processing of 50k events per minute without service degradation
+- Stored aggregated metrics in PostgreSQL with time-series optimized indexing, reducing query response time by 60% compared to raw event storage
+
+Achievements
+Completed a research project on scalable event processing in Go, presented at Columbia’s CS Undergraduate Symposium
+Recognized as top performer in the university’s Systems Programming Lab for efficient memory management and concurrency patterns
+Left PhD program in Computer Systems at MIT after two years to focus on applied backend engineering and real-world system design

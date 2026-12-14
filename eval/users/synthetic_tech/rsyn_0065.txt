@@ -1,0 +1,34 @@
+user_id: rsyn:0065
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Chicago)
+target: Big data engineer roles involving ETL pipelines, real-time data processing, and cloud-based data lakes
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_eng/year_3_4/US, seed 700064
+
+Education
+University of Illinois at Chicago, Chicago, IL  Sep 2022 – May 2027, Bachelor of Science in Computer Science, GPA: 3.72
+
+Technical Skills
+Data Engineering: Apache Spark, AWS Glue, Databricks, Delta Lake, Kafka, AWS S3, AWS Lambda
+Data Processing: Pandas, PySpark, SQL, Schema Evolution, Partitioning Strategies
+Cloud & DevOps: AWS (EC2, S3, Glue, IAM), Docker, Git, CI/CD pipelines
+Monitoring & Logging: AWS CloudWatch, Splunk (basic), Prometheus
+Scripting: Python, Bash
+
+Experience
+Chicago Data Labs, Data Engineer Intern, Chicago, IL Jun 2024 – Aug 2024
+- Built a daily ETL pipeline in PySpark to process 500M+ sensor records from IoT devices, reducing data ingestion time by 40% and improving data availability by 25%
+- Designed a scalable Delta Lake table schema with Z-ordering and column pruning, cutting query latency by 30% for time-series analytics dashboards
+- Integrated Kafka streams with AWS Glue to enable real-time ingestion of customer transaction events, achieving 99.8% message delivery rate over 7 days of testing
+
+Project: Real-Time Traffic Monitoring System | Spark, Kafka, Databricks, AWS S3
+- Developed a real-time data pipeline processing 10K+ traffic sensor updates per minute using Kafka as the ingestion layer and Spark Streaming for processing
+- Stored processed data in a Delta Lake table in Databricks with partitioning by time and location, enabling sub-second query performance on traffic congestion analysis
+- Implemented schema evolution in Delta Lake to handle new sensor types without pipeline downtime, supporting 3 new sensor types with zero data loss
+
+Project: Energy Consumption Analytics | PySpark, AWS Glue, PostgreSQL
+- Processed 12M+ utility meter readings monthly using AWS Glue and PySpark, reducing data processing time from 4 hours to 28 minutes via task parallelization and efficient data filtering
+- Created a partitioned, delta-optimized data warehouse in Databricks, enabling users to query historical consumption patterns in under 30 seconds even at full dataset scale
+
+Achievements
+Recognized as Top Intern in Data Engineering at Chicago Data Labs for innovation in pipeline reliability
+Received Dean’s List honors in 2023 and 2024 for academic performance in computer science and data systems

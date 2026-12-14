@@ -1,0 +1,38 @@
+user_id: rsyn:0154
+stage: year_3_4   (final year, graduating 2027)
+country: US   (based in Denver)
+target: software engineer (backend) roles, preferably remote or hybrid
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/year_3_4/US, seed 700153
+
+Education
+University of Colorado Denver, Denver, CO  Sep 2022 – Expected May 2027, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Backend Frameworks: Django, Go, Node.js, Rust
+Cloud & DevOps: AWS (EC2, S3, Lambda, RDS), Kubernetes (Docker, Helm, kubectl)
+Databases: PostgreSQL, MongoDB, Redis
+Tools & Practices: Git, Docker, CI/CD (GitHub Actions), REST APIs, gRPC
+Languages: Python, Go, Rust, JavaScript, Bash
+
+Experience
+CodeCraft Labs, Denver, CO Remote Jun 2024 – Aug 2024
+- Built a scalable task scheduling service in Python using Django and Celery that processed 10K+ user jobs daily with 99.5% uptime over a 6-week period
+- Containerized the service using Docker and deployed it to AWS EC2 with Kubernetes on EKS, reducing deployment time by 40% compared to manual setup
+- Integrated Redis for caching frequent queries, cutting average response time from 350ms to 120ms for high-traffic endpoints
+
+Project
+InventorySync API | Python (Django), PostgreSQL, Redis, Docker
+- Designed and implemented a real-time inventory sync system for a small e-commerce startup that handles up to 500 concurrent requests per minute
+- Used Django REST Framework to build secure, paginated APIs with rate limiting and JWT authentication, reducing API errors by 60% through better error logging and input validation
+- Deployed the service on AWS using Docker and Elastic Beanstalk, achieving 99.8% availability during peak sales events
+
+Project
+Rust-based Network Monitor | Rust, Node.js, PostgreSQL
+- Developed a lightweight network health checker in Rust that monitors 100+ endpoints with sub-second response times, running on a Raspberry Pi cluster
+- Exposed metrics via a Node.js backend for visualization using Prometheus and Grafana, enabling real-time monitoring of network latency and uptime
+- Reduced CPU usage by 35% compared to a Python-based version due to Rust’s memory safety and performance advantages
+
+Achievements
+Completed a full-cycle backend project from design to deployment in under 8 weeks during a university capstone course
+Ranked top 10% in the University of Colorado Denver’s Software Engineering Challenge for best performance in scalable backend design
+Earned AWS Certified Cloud Practitioner in May 2026 as part of a university-led certification program

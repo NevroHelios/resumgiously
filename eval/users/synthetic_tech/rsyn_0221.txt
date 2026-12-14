@@ -1,0 +1,36 @@
+user_id: rsyn:0221
+stage: exp_0_2   (0-2 years of work)
+country: IN   (based in Mumbai)
+target: React developer roles, preferably in product-based companies with strong design systems and real-time features
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona frontend/exp_0_2/IN, seed 700220
+
+Education
+Indian Institute of Technology Bombay, Mumbai, IN 2022 – 2026, B.Tech in Computer Science and Engineering, CGPA 3.6
+
+Technical Skills
+Frontend Development: React, JavaScript (ES6+), TypeScript, HTML5, CSS3, Tailwind CSS, Responsive Design
+State Management: Redux, React Context, Zustand
+APIs & Data: GraphQL, REST, Apollo Client
+Design Systems & Tools: Figma, Storybook, Component Libraries, Accessibility (a11y)
+Version Control: Git, GitHub
+DevOps & Tools: Vite, Webpack, npm, CI/CD pipelines
+
+Experience
+ProductHive, Senior Frontend Developer, Mumbai, IN Mar 2025 – Present
+- Built and maintained a real-time collaboration dashboard using React and Redux, reducing UI lag by 40% through optimized state updates and memoization
+- Designed and implemented a reusable design system with 150+ components in Tailwind, adopted by 12+ product teams, cutting onboarding time by 30%
+- Integrated GraphQL with Apollo Client to fetch user, project, and comment data, improving API response time by 25% and reducing redundant calls by 35%
+- Led the migration of 5 legacy components to modern React patterns, increasing component reusability and reducing code duplication by 45%
+
+TechSolutions Pvt Ltd, Frontend Engineer (Intern), Pune, IN Jul 2024 – Sep 2024
+- Developed a task management UI using React and Tailwind, supporting drag-and-drop functionality with 100+ tasks and real-time sync across devices
+- Collaborated with UX designers to implement a responsive component library aligned with Figma prototypes, achieving 95% consistency across platforms
+- Resolved 12+ critical UI bugs in production, improving user satisfaction scores by 15% in internal feedback
+
+Projects
+TaskFlow Dashboard | React, TypeScript, Tailwind, GraphQL, Zustand
+- Created a lightweight task management app with real-time updates and filtering, supporting up to 500 concurrent users in staging
+
+Achievements
+Improved team productivity by streamlining frontend workflows through reusable components and design system adoption
+Received internal innovation award for best UI performance improvement in Q1 2025

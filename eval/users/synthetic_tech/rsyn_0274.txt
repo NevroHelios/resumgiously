@@ -1,0 +1,40 @@
+user_id: rsyn:0274
+stage: exp_2_5   (2-5 years of work)
+country: DE   (based in Berlin)
+target: Full-stack software roles involving backend development, API design, and data processing using Node.js, PHP, or Python — especially in systems that handle user data, real-time updates, or moderate-scale analytics
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona fullstack/exp_2_5/DE, seed 700273
+
+Education
+Technische Universität Berlin, Berlin, DE  Sep 2020 – Jun 2024, Bachelor of Science in Computer Science, GPA 3.6/4.0
+
+Technical Skills
+Backend Development: Node.js, PHP (Laravel), Python (Django, Flask), Express, FastAPI
+Databases: MongoDB, PostgreSQL, MySQL
+DevOps & Tools: Docker, Git, AWS (EC2, S3), Linux (Ubuntu), CLI tools
+Frontend Basics: HTML, CSS, JavaScript (vanilla and React)
+Testing & Monitoring: Jest, Postman, Sentry, LogRocket
+
+Experience
+CodeHive GmbH, Berlin, DE  Mar 2024 – Present
+Full-Stack Developer
+- Built and maintained the user management system for a B2B SaaS platform using Node.js and MongoDB, reducing onboarding time by 30% and cutting API response latency from 450ms to 180ms
+- Integrated Laravel-based admin dashboard with real-time notifications using WebSocket and Redis, improving admin task completion speed by 25%
+- Refactored legacy PHP codebase into modular components with clear separation of concerns, reducing deployment bugs by 40% and improving CI/CD pipeline stability
+
+DataFlow Labs, Berlin, DE  Jun 2022 – Feb 2024
+Backend Developer (Remote)
+- Developed a batch processing pipeline in Python (PySpark) to analyze user behavior logs from 10M+ daily events, delivering insights that improved retention by 12%
+- Designed and implemented a scalable event tracking system with MongoDB and Node.js, supporting 50K+ events per hour with <50ms average latency
+- Collaborated with product teams to build a REST API for internal analytics tools, increasing data access speed by 35% and reducing report generation time from 15 to 4 minutes
+
+Projects
+EcoTrack | Node.js, MongoDB, Express
+- Created a real-time environmental impact tracker for users, storing and visualizing carbon footprint data with geolocation and activity logging — processed over 200K user entries in 6 months
+
+BudgetFlow | PHP (Laravel), PostgreSQL
+- Built a small accounting tool for freelancers that automates expense categorization and invoice generation, reducing manual data entry by 60% and increasing user satisfaction scores to 4.7/5
+
+Achievements
+Improved API performance by 35% through better caching and indexing strategies
+Reduced incident response time by 50% by implementing automated alerting and monitoring in production systems
+Received internal innovation award for reusing reusable auth modules across three different services

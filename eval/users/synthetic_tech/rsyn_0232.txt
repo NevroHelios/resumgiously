@@ -1,0 +1,32 @@
+user_id: rsyn:0232
+stage: exp_0_2   (0-2 years of work)
+country: UK   (based in Manchester)
+target: Data analyst roles focused on building dashboards and reporting systems using SQL and visualization tools, preferably in e-commerce, retail, or SaaS environments with access to web analytics and transactional data
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/exp_0_2/UK, seed 700231
+
+Education
+University of Manchester, Manchester, UK  Sep 2023 – Jun 2025, BSc in Data Science, 2:1
+
+Technical Skills
+SQL: Advanced querying, joins, window functions, performance optimization in large datasets (5M+ rows)
+Tableau: Dashboard development, data storytelling, drill-down analysis, live data connections
+Looker: Building exploratory reports, creating dimensions and metrics, integrating with BigQuery
+Google Analytics: Event tracking, user behavior analysis, conversion funnel modeling (GA4)
+Excel: Pivot tables, VLOOKUP, power queries, data cleaning, automation with macros
+Statistics: Descriptive and inferential analysis, hypothesis testing, confidence intervals
+
+Experience
+BrightPath SaaS, Manchester, UK  Mar 2025 – Present
+Data Analyst Intern (transitioned to full-time)
+- Built a customer retention dashboard in Tableau using SQL to extract monthly churn data from a PostgreSQL database, reducing manual reporting time by 40% and enabling weekly forecasting of at-risk users
+- Developed a Looker report to track user engagement in the onboarding flow, identifying a 12% drop in completion rate after a UI update, leading to a redesign that improved completion by 8% within one month
+- Integrated Google Analytics 4 with internal CRM data to track conversion from demo to trial, increasing visibility into the sales funnel and contributing to a 15% improvement in trial-to-paid conversion through targeted follow-ups
+
+Project
+E-Commerce Sales Insights | SQL, Tableau, Google Analytics
+- Analyzed 18 months of sales data from a UK-based retail client to identify seasonal trends and top-performing product categories, resulting in a 10% increase in targeted marketing spend during peak periods
+- Created a dynamic Tableau dashboard showing daily sales, regional performance, and cart abandonment rates, which was adopted by the marketing team for real-time decision-making
+
+Achievements
+Improved data pipeline efficiency by 30% through optimizing SQL queries and reducing data duplication
+Recognized as top performer in the internship cohort for delivering actionable insights from raw data within 2 weeks of assignment

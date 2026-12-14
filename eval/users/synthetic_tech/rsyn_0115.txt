@@ -1,0 +1,39 @@
+user_id: rsyn:0115
+stage: exp_5_10   (5-10 years of work)
+country: US   (based in Seattle)
+target: backend systems with scalable cloud architectures using AWS and .NET, particularly in data-intensive or high-availability services
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona backend/exp_5_10/US, seed 700114
+
+Education
+University of Washington, Seattle 2017 – 2021, Bachelor of Science in Computer Science, GPA: 3.7
+
+Technical Skills
+Cloud & Infrastructure: AWS (EC2, S3, Lambda, RDS, CloudWatch, ECS), Kubernetes, Docker
+Languages: C#, Java, Python
+Databases: PostgreSQL, Redis, MongoDB
+DevOps & Tooling: Git, Jenkins, Terraform, CI/CD pipelines, ELK stack
+Networking & Security: HTTPS, JWT, OAuth2, API gateways, rate limiting
+
+Experience
+ApexCloud Solutions, Senior Backend Engineer, Seattle 2022 – Present
+- Led the redesign of their user authentication service, migrating from a monolithic Java app to a microservices architecture on AWS ECS, reducing auth latency by 45% and improving system availability to 99.99%
+- Built a real-time session management system using Redis with expiration policies and distributed locks, handling up to 50K concurrent sessions with sub-100ms response times
+- Integrated PostgreSQL with connection pooling and schema migrations via Flyway, reducing database startup time by 60% and cutting downtime during updates from 15 minutes to under 2 minutes
+- Implemented automated rollback and alerting via CloudWatch and SNS, reducing incident response time by 70%
+
+DataFlow Inc., Senior Backend Developer, Remote 2020 – 2022
+- Developed a data ingestion pipeline using AWS Kinesis and Python, processing 10M+ events/day from IoT devices, reducing data loss to <0.01% and enabling real-time analytics dashboards
+- Architected a fault-tolerant data storage layer using PostgreSQL with partitioning and indexing, improving query performance by 3x for large historical datasets
+- Used Java Spring Boot to build a batch processing service that reduced weekly report generation time from 4 hours to 20 minutes using parallelized jobs
+
+TechNova Labs, Backend Engineer, Seattle 2018 – 2020
+- Built a core billing engine in C# with PostgreSQL and Redis, supporting 20K+ active users with monthly revenue processing of $1.2M
+- Implemented rate limiting and caching strategies using Redis to reduce API load by 65% and improve response times from 400ms to 120ms
+
+Projects
+RealTime Analytics Engine | C#, PostgreSQL, Redis, AWS Lambda
+- Created a scalable data pipeline that ingests sensor data every 5 seconds, storing it in time-series tables and enabling real-time dashboards with sub-second latency
+
+Achievements
+Reduced backend service failure rate by 80% over 2 years through better error handling and monitoring
+Recognized as “Top Contributor” in 2023 for leading a successful AWS migration with zero downtime

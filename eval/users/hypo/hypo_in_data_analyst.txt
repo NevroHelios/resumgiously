@@ -1,0 +1,29 @@
+user_id: hypo:in_data_analyst
+stage: exp_0_2   (1 year of full-time work)
+country: IN   (based in Hyderabad)
+target: Data analyst / business intelligence / product analyst roles (SQL, Python, Power BI, Excel); entry level; Hyderabad or Bengaluru onsite/hybrid, or remote India
+heldout: true
+source: hypothetical applicant written by hand for evaluation, not a real person (they/them)
+
+Education
+Osmania University, Hyderabad, 2021 – 2025, Bachelor of Technology in Electronics and Communication Engineering, CGPA 8.1/10
+Languages: English (fluent), Telugu (native), Hindi (fluent)
+
+Technical Skills
+Analysis: SQL (PostgreSQL, MySQL), Python (pandas, NumPy, matplotlib), Excel (pivot tables, VLOOKUP, Power Query), statistics, A/B testing basics
+BI: Power BI (DAX), Tableau, Looker Studio
+Other: Google Analytics, Git, Jira
+
+Experience
+Quickbasket Retail Pvt. Ltd., Data Analyst, Hyderabad, Dec 2025 – Present
+- Built Power BI dashboards on order and delivery data used by 40 city managers for daily operations reviews
+- Wrote SQL queries and Python scripts that automated a weekly Excel report, saving the ops team about 6 hours a week
+- Analysed coupon campaign results and found that two of five offers lost money, which led to them being discontinued
+
+Mindtrail EdTech, Data Analytics Intern, Remote, Jun 2025 – Nov 2025
+- Cleaned student engagement data in pandas and built a Tableau dashboard of course drop-off by module
+
+Projects
+IPL match analysis | Python, pandas, Tableau
+- Analysed 15 seasons of ball-by-ball data and published an interactive Tableau dashboard
+Certifications: Google Data Analytics Professional Certificate; Microsoft PL-300 (Power BI Data Analyst)

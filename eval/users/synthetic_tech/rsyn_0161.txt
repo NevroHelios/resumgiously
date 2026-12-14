@@ -1,0 +1,35 @@
+user_id: rsyn:0161
+stage: year_1   (1st-2nd year student)
+country: UK   (based in London)
+target: Data analyst roles focused on stakeholder reporting, dashboarding, and business insights using SQL and Excel
+source: synthetic, Qwen/Qwen3-4B-Instruct-2507, persona data_analyst/year_1/UK, seed 700160
+
+Education
+University of London, London  October 2024 – June 2028, BSc Data Science, Second Class Upper Division
+
+Technical Skills
+Stakeholder Reporting: dashboard design, KPI tracking, executive summaries
+Data Analysis: descriptive statistics, trend analysis, hypothesis testing
+SQL: queries, joins, aggregations, filtering, subqueries
+Excel: pivot tables, VLOOKUP, data cleaning, conditional formatting
+Visualization: Power BI, Tableau (basic), Excel charts
+Tools: Google Sheets, GitHub (for version control), Jupyter Notebooks
+
+Experience
+City Data Hub, London  January 2026 – Present
+- Built a monthly sales performance dashboard in Power BI for 3 regional teams, tracking revenue, conversion rates, and order volume; reduced report turnaround time from 4 days to 1 day
+- Automated monthly customer retention metrics using Excel macros and SQL, saving 10 hours of manual work per month
+- Collaborated with marketing and operations teams to identify top-performing product lines using statistical trends; recommended focus on two underperforming categories, resulting in a 12% increase in trial sign-ups
+
+Projects
+Urban Mobility Trends | SQL, Excel, Power BI
+- Analyzed 12 months of public transport usage data from London boroughs to identify peak travel times and commuter patterns; created a dynamic dashboard showing mode of transport, peak hours, and average trip duration, shared with the university urban planning club
+- Used SQL to extract and clean data from a CSV of bus route schedules and combined it with weather data to explore the impact of weather on travel volume, identifying a 15% drop in usage during rainy weeks
+
+Student Analytics Club, University of London  October 2025 – Present
+- Led a team of 5 students in a hackathon to build a real-time student feedback dashboard using Google Forms and Power BI; collected and visualized data from 500+ responses on course satisfaction, with a focus on feedback frequency and sentiment trends
+- Designed a weekly report template for club members that tracked participation rates, engagement levels, and event outcomes using Excel and basic statistical summaries
+
+Achievements
+Recognized with the University of London Student Innovation Award for the student feedback dashboard project
+Top performer in the 2026 Data Science Skills Challenge, scoring in the top 10% on SQL and visualization tasks
